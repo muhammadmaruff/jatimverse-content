@@ -1,384 +1,251 @@
-## https://web.mojokertokota.go.id/berita/bale-wilwatikta-jadi-percontohan-pemanfaatan-aset-publik-untuk-gerakkan-ekonomi-rakyat-kx0i8hzjcy
+## https://portal.lamongankab.go.id/posting/65794
 STATUS 200
-JUDUL: Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik untuk Gerakkan Ekonomi Rakyat
+JUDUL: Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan | Portal Berita Pemerintah Kabupaten Lamongan
 TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/0EmcOtrugF2Xs1UT3U2tLVLAsQmTbbWw2dseQs7N.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/0EmcOtrugF2Xs1UT3U2tLVLAsQmTbbWw2dseQs7N.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
+OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png
+GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/180b01c08057b5f408d0a932ab3cd7ca.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a1becdd685514b2b382fd5babf31c566.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/8804d340f6a024edf17a80f109dfd067.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/b162f714bc4bb7a03fd0a40b37a34d8f.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/0f15b224083d85636173078b3cc2a399.png
 ISI:
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat - Kota Mojokerto
-Kementerian Koordinator Bidang Pemberdayaan Masyarakat RI memilih Kota Mojokerto sebagai lokasi percontohan (piloting) penyelenggaraan 1001 Pasar Rakyat.
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
- 28 November 2026
- Administrator
-Kota Mojokerto – Pemanfaatan aset pemerintah sebagai ruang ekonomi produktif mulai diwujudkan di Kota Mojokerto melalui kegiatan 1001 Pasar Rakyat. Berlangsung pada 27–29 November 2026 di Gedung Bale Wilwatikta, Kelurahan Kedundung, Kecamatan Magersari, kegiatan ini melibatkan tak kurang dari 40 UMKM lokal dari sektor makanan dan minuman, kriya, hingga fashion.
-Wali Kota Mojokerto Ika Puspitasari menyampaikan apresiasi kepada Kementerian Koordinator Bidang Pemberdayaan Masyarakat RI yang telah memilih Kota Mojokerto sebagai lokasi percontohan (piloting) penyelenggaraan 1001 Pasar Rakyat. Hal tersebut disampaikannya pada Sabtu (28/11), seusai  jalan santai yang juga menjadi bagian dari rangkaian kegiatan 1001 Pasar Rakyat ini..
-"Terima kasih, Pak Sesmen dan Pak Deputi. Saya ucapkan selamat datang kepada tamu-tamu kehormatan yang sudah berkenan menyelenggarakan kegiatan Seribu Satu Pasar Rakyat di Bale Wilwatikta," tutur Ning Ita.
-Ia menjelaskan, Bale Wilwatikta berada di kawasan kolam retensi yang fungsi utamanya sebagai sarana pengendalian banjir. Namun, keberadaan gedung di kawasan tersebut juga dioptimalkan untuk mendukung aktivitas masyarakat, termasuk menyediakan ruang bagi pelaku UMKM untuk memasarkan produknya.
-"Tempat ini sejatinya adalah kolam retensi, kolam atau danau untuk pengendalian banjir. Namun, sekaligus kita manfaatkan, ada gedung yang bisa digunakan untuk tempat kegiatan dan bisa digunakan untuk UMKM menempati ruang ini," jelasnya.
-Menurut Ning Ita, penyelenggaraan 1001 Pasar Rakyat menjadi pengalaman pertama Bale Wilwatikta sebagai lokasi percontohan kegiatan tersebut. Produk-produk UMKM yang ditampilkan juga telah melalui proses kurasi dengan dukungan Kemenko Pemberdayaan Masyarakat RI.
-Sementara itu, Sekretaris Kemenko Pemberdayaan Masyarakat (PM) Andie Megantara mengatakan, program 1001 Pasar Rakyat menjadi upaya mengoptimalkan aset pemerintah agar memiliki nilai ekonomi sekaligus menggerakkan usaha masyarakat.
-"1001 Pasar Rakyat itu intinya bagaimana aset yang sudah ada, milik pemerintah daerah, pemerintah pusat, maupun swasta, kita hidupkan daya gunanya. Fungsinya tetap jalan, tapi nilai ekonominya ikut digarap untuk menggerakkan usaha rakyat," terang Andie.
-Sebagai informasi, Kemenko PM akan menjadikan pelaksanaan 1001 Pasar Rakyat sebagai bahan penyusunan rekomendasi kebijakan pemanfaatan aset publik secara berkelanjutan. Hasilnya diharapkan dapat menjadi rujukan bagi daerah lain dalam mengembangkan aset yang dimiliki menjadi ruang produktif bagi masyarakat.
-Dalam kesempatan tersebut, Ning Ita menerima apresiasi dari Menteri Koordinator Bidang Pemberdayaan Masyarakat sebagai Mitra Inspiratif Pemberdayaan Masyarakat. Penghargaan serupa juga diberikan kepada sejumlah pelaku usaha lokal, yakni Batik Erna, Kerupuk Cassava, Saga Next, Awake Footwear, Halawa dan LeSimpul. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-Menteri Pppa Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual
-Administrator
-, 
-28 November 2026
-Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, Tetapi Juga Jaga Keamanan
-Administrator
-, 
-28 November 2026
-Monev Ktr, Wawali Mojokerto Dorong Budaya Sehat Masyarakat
-Administrator
-, 
-27 November 2026
-Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045
-Administrator
-, 
-27 November 2026
+Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan | Portal Berita Pemerintah Kabupaten Lamongan
+ Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan 
+berita
+Sabtu, 28 November 2026
+96x dilihat
+Desa Kebalankulon, Kecamatan Sekaran, menjadi salah satu desa di Kabupaten Lamongan yang menyandang status Desa Mandiri. Capaian tersebut menjadi bagian dari peningkatan kemandirian desa di Lamongan, yang kini pada tahun 2026 memiliki 304 Desa Mandiri dari total 462 desa, bertambah 25 Desa Mandiri dibandingkan tahun 2025. Dengan status tersebut, Desa Kebalankulon diharapkan mampu mengoptimalkan potensi lokal dan menjadi penggerak kebangkitan ekonomi masyarakat.
+Harapan tersebut disampaikan Bupati Lamongan Yuhronur Efendi saat menghadiri Tabligh Akbar Milad ke 114 Muhammadiyah sekaligus Peresmian Masjid At-Taqwa, Sabtu (28/11) di Gedung Perguruan Muhammadiyah Ranting Kebalankulon. Dalam sambutannya, Bupati yang akrab disapa Pak Yes mengapresiasi kontribusi masyarakat Kebalankulon dalam mendukung pembangunan daerah, khususnya sektor pertanian. Kabupaten Lamongan sendiri menjadi salah satu daerah dengan produksi beras terbesar, mencapai sekitar 1,3 juta ton, dengan Kebalankulon sebagai salah satu desa penyumbangnya.
+“Ketahanan pangan Lamongan luar biasa. Produksi beras kita mencapai sekitar 1,3 juta ton. Kebalankulon juga menjadi salah satu desa yang berkontribusi. Sebagai desa mandiri, kami berharap Kebalankulon bisa menjadi pusat kebangkitan ekonomi baru, terlebih dengan adanya program Koperasi Desa/Kelurahan Merah Putih (KDKMP),” tutur Pak Yes.
+Pak Yes menegaskan, keberhasilan pembangunan tidak hanya diukur dari pembangunan fisik, tetapi juga dari keharmonisan dan kepedulian sosial masyarakat. Sejalan dengan teologi Al-Ma'un yang diajarkan Muhammadiyah, semangat saling membantu dan berbagi diharapkan terus tumbuh untuk mewujudkan kesejahteraan lahir dan batin.
+Sementara itu, hadir secara langsung Menteri Koordinator Bidang Pangan RI Zulkifli Hasan menjelaskan bahwa Asta Cita menjadi arah pembangunan nasional yang menekankan penguatan ketahanan pangan, peningkatan kualitas sumber daya manusia, serta pemerataan kesejahteraan masyarakat. Kolaborasi antara pemerintah dan seluruh elemen masyarakat, termasuk organisasi kemasyarakatan seperti Muhammadiyah, menjadi bagian penting dalam mendukung terwujudnya agenda pembangunan tersebut.
+Pada kesempatan yang sama, hadir juga Wakil Menteri Transmigrasi RI Viva Yoga Mauladi yang menyampaikan dukungan terhadap pengembangan potensi desa, baik di bidang pertanian, perikanan, maupun pendidikan. Ia mendorong masyarakat memanfaatkan berbagai program pemerintah untuk meningkatkan kapasitas sumber daya manusia dan produktivitas ekonomi.
+Dukungan tersebut di antaranya melalui penyediaan alat dan mesin pertanian (alsintan), pengembangan budidaya ikan air tawar, serta program peningkatan fasilitas pendidikan dari jenjang PAUD hingga SMA. 
+Rangkaian Milad Muhammadiyah di Kebalankulon telah diisi dengan berbagai kegiatan sosial dan pendidikan. Di antaranya pawai taaruf, pembagian 340 paket sembako pada 18 November, serta upgrading bagi 33 tenaga pendidik di lingkungan Muhammadiyah Kebalankulon pada 22 November.
+ Topik Terkait: 
+ Keagamaan 
+ Muhammadiyah 
+ Bagikan Posting Ini 
+Sebarkan informasi ini melalui platform:
+Posting Lainnya
+ Berita • 28 November 2026 
+Harmoni Sosial Jadi Penggerak Pembangunan
+ Berita • 27 November 2026 
+Merawat Tradisi, Bangkitkan Ekonomi
+ Berita • 27 November 2026 
+Rasa Legendaris Kebanggaan Lamongan
+ Berita • 24 November 2026 
+Program Prioritas Lamongan di Mata Masyarakat
+ Berita • 24 November 2026 
+Tidur Nyenyak Tanpa Takut Bocor Lagi!
+ Berita • 22 November 2026 
+Tradisi Menguatkan Ekonomi, Perlindungan Menguatkan Nelayan
+ Berita • 22 November 2026 
+Menjadi Wisudawan Membawa Manfaat
+ Berita • 20 November 2026 
+Kenalan dengan Rovino, Atlet Berprestasi PBSI Lamongan
+ Berita • 20 November 2026 
+Semakin Hijau dan Manis, Pesona Tabebuya
+ Berita • 18 November 2026 
+Kolaborasi Erat Wujudkan Pembangunan Kuat
+ Berita • 18 November 2026 
+Bukan Sekadar Tumbuh, Ekonomi Lamongan Semakin Tangguh
+ Berita • 18 November 2026 
+Tak Perlu Takut Memulai Usaha
+LAPOR!
+Kategori Publikasi
+Agenda 
+Berita 
+Informasi 
+Pengumuman 
+Siaran Pers 
+PEMERINTAH KABUPATEN LAMONGAN
+ Jl. Basuki Rahmad No. 1, Kecamatan Lamongan, Kabupaten Lamongan, Provinsi Jawa Timur, Kode Pos 62214 
+ diskominfo@lamongankab.go.id 
+ +628113021708 
+ © 2026 Pemerintah Kabupaten Lamongan
 
-## https://web.mojokertokota.go.id/berita/menteri-pppa-apresiasi-respons-cepat-pemkot-mojokerto-tangani-korban-kekerasan-seksual-wdmxslfuu7
+## https://portal.lamongankab.go.id/posting/65793
 STATUS 200
-JUDUL: Menteri PPPA Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual
+JUDUL: Harmoni Sosial Jadi Penggerak Pembangunan | Portal Berita Pemerintah Kabupaten Lamongan
 TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/ukjDvDysiTkObeKv47FYVgFda5luT5UCkl9F3t60.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/ukjDvDysiTkObeKv47FYVgFda5luT5UCkl9F3t60.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
+OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png
+GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/180b01c08057b5f408d0a932ab3cd7ca.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a1becdd685514b2b382fd5babf31c566.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/8804d340f6a024edf17a80f109dfd067.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/b162f714bc4bb7a03fd0a40b37a34d8f.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/0f15b224083d85636173078b3cc2a399.png
 ISI:
-Menteri Pppa Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual - Kota Mojokerto
-Wali Kota Mojokerto Ning Ita mendampingi Menteri PPPA Arifah Fauzi saat mengunjungi korban kekerasan seksual di Kota Mojokerto
-Menteri Pppa Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual
- 28 November 2026
- Administrator
-Kota Mojokerto – Menteri Pemberdayaan Perempuan dan Perlindungan Anak (PPPA) Arifah Fauzi mengapresiasi langkah cepat Pemerintah Kota Mojokerto bersama Polres Mojokerto Kota dalam menangani kasus kekerasan seksual terhadap anak. Apresiasi tersebut disampaikan saat mengunjungi korban di Kota Mojokerto, Sabtu (28/11/2026).
-Dalam kunjungan tersebut, Menteri PPPA menyampaikan bahwa kondisi korban saat ini dalam keadaan sehat. Ia juga mengapresiasi koordinasi pemerintah daerah dan kepolisian yang dinilai telah memprioritaskan kepentingan terbaik bagi korban.
-“Alhamdulillah, (korban) dalam keadaan sehat. Kami berterima kasih kepada pemda Kota Mojokerto dan juga Polres dan jajarannya yang bekerja dengan cepat, memprioritaskan kepentingan terbaik untuk korban,” tuturnya.
-Ia menegaskan, langkah pertama yang harus dipastikan adalah keamanan korban, sementara proses penanganan perkara selanjutnya telah ditangani oleh kepolisian. Ia berharap proses tersebut dapat segera diselesaikan.
-Selain penanganan kasus, Menteri PPPA menekankan pentingnya penguatan pengasuhan anak di lingkungan keluarga. Menurutnya, orang tua perlu meningkatkan pengawasan terhadap aktivitas anak, termasuk konten yang diakses dan penggunaan media sosial.
-“Bagaimana orang tua bisa memantau apa yang ditonton oleh anak-anak kita, apa yang mereka lakukan melalui media sosialnya. Karena banyak kasus-kasus seperti ini diawali dengan penggunaan media sosial yang tidak bijak, kemudian beranjak menjadi peristiwa-peristiwa yang tidak kita inginkan bersama,” katanya.
-Ia menambahkan, upaya perlindungan anak membutuhkan keterlibatan seluruh pihak, mulai dari keluarga, masyarakat, satuan pendidikan hingga pemerintah. Kesadaran untuk menjadikan perlindungan anak sebagai prioritas harus tumbuh dari lingkungan keluarga.
-Terkait pendampingan korban, Menteri PPPA menjelaskan bahwa Pemerintah Kota Mojokerto melalui UPTD telah melakukan pendampingan sejak kasus diketahui, termasuk pemeriksaan dan pendampingan psikologis untuk membantu pemulihan trauma korban.
-Untuk keberlanjutan pendidikan, ia memastikan hak anak tetap menjadi perhatian agar korban tidak tertinggal dalam proses belajar. Terlebih, korban memiliki cita-cita menjadi seorang guru.
-“Pertama, hak mereka untuk pendidikan, tetap diupayakan supaya tidak tertinggal. Karena si korban ini bercita-cita menjadi guru. Jadi, tadi Ibu Wali juga sudah menyampaikan komitmennya, agar anak ini tetap bisa melanjutkan pendidikannya,” ungkapnya.
-Sejalan dengan hal tersebut, Wali Kota Mojokerto Ika Puspitasari menegaskan komitmen pemerintah daerah untuk memastikan korban memperoleh pendampingan secara berkelanjutan, baik dari sisi psikologis maupun pemenuhan hak pendidikan.
-“Pemerintah Kota Mojokerto  memastikan korban mendapatkan pendampingan secara berkelanjutan, baik dari sisi psikologis maupun pemenuhan hak pendidikannya. Kami ingin memastikan bahwa peristiwa ini tidak menghambat masa depan dan cita-cita anak. Karena itu, kami akan terus berkoordinasi dengan keluarga dan perangkat daerah terkait agar seluruh kebutuhan pendampingan dapat terpenuhi,” tutur Ning Ita, sapaan akrab. Wali Kota Mojokerto.
-Adapun untuk tahap selanjutnya, pendampingan akan dikoordinasikan bersama keluarga dengan mempertimbangkan kondisi dan kebutuhan korban. Salah satu opsi yang disiapkan adalah pembelajaran secara daring sementara waktu hingga kondisi psikologis korban dinilai cukup kuat.
-Pemerintah daerah juga akan tetap memberikan pendampingan sesuai kebutuhan korban, dengan mengutamakan pemulihan psikologis, rasa aman, serta keberlanjutan pendidikan. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-Menteri Pppa Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual
-Administrator
-, 
-28 November 2026
-Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, Tetapi Juga Jaga Keamanan
-Administrator
-, 
-28 November 2026
-Monev Ktr, Wawali Mojokerto Dorong Budaya Sehat Masyarakat
-Administrator
-, 
-27 November 2026
-Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045
-Administrator
-, 
-27 November 2026
+Harmoni Sosial Jadi Penggerak Pembangunan | Portal Berita Pemerintah Kabupaten Lamongan
+ Harmoni Sosial Jadi Penggerak Pembangunan 
+berita
+Sabtu, 28 November 2026
+60x dilihat
+Harmoni sosial menjadi salah satu fondasi penting dalam mewujudkan pembangunan berkelanjutan dan kesejahteraan masyarakat. Tercatat, Indeks Harmoni Indonesia (IHaI) Kabupaten Lamongan yang berhasil meraih skor 7,60 dan menempatkan Lamongan pada peringkat kedua se-Jawa Timur. Capaian ini menunjukkan kondisi harmoni sosial di Lamongan yang menjadi salah satu modal penting dalam mendukung terciptanya kehidupan masyarakat yang rukun, toleran, dan kondusif bagi keberlangsungan pembangunan daerah.
+Hal tersebut disampaikan Bupati Lamongan Yuhronur Efendi saat membuka Musyawarah Daerah (Musda) X Dewan Pimpinan Daerah Lembaga Dakwah Islam Indonesia (DPD LDII) Kabupaten Lamongan, Sabtu (28/11) di Gedung DPD LDII Kabupaten Lamongan.
+“Ketika harmonisasi sosial terjaga, tentu kami dapat menjalankan berbagai aktivitas dan pembangunan dengan baik. Pertumbuhan ekonomi harus terus meningkat dan semakin merata, sehingga manfaat pembangunan benar-benar dirasakan oleh seluruh masyarakat,” tutur Bupati yang akrab disapa Pak Yes.
+Mengusung tema “Kontribusi LDII untuk Mewujudkan Kejayaan Lamongan yang Berkelanjutan”, Musda X LDII mendapat apresiasi oleh Bupati Yuhronur karena sejalan dengan arah pembangunan Kabupaten Lamongan yang tidak hanya berorientasi pada pembangunan fisik, tetapi juga pertumbuhan ekonomi, harmonisasi sosial, dan pemberdayaan masyarakat.
+“Keberhasilan pembangunan Lamongan tidak hanya diukur dari pembangunan fisik saja. Ada pertumbuhan ekonomi, harmonisasi sosial, dan pemberdayaan masyarakat yang juga menjadi ukuran kejayaan Lamongan. Tentu, berbagai capaian yang kita raih tidak lepas dari kontribusi seluruh elemen masyarakat, termasuk LDII, organisasi kemasyarakatan, dan tokoh agama,” kata orang nomor satu di Kota Soto.
+Pak Yes menerangkan, capaian peringkat kedua Indeks Harmoni Indonesia se-Jawa Timur merupakan hasil kolaborasi dan kontribusi masyarakat dalam menjaga kerukunan serta kehidupan sosial yang kondusif. Selain itu, Indeks Pembangunan Manusia (IPM) Lamongan mencapai 76,9, sementara Indeks Kerukunan Umat Beragama tercatat sebesar 80,10 atau masuk kategori tinggi.
+Dari sisi ekonomi, kinerja Kabupaten Lamongan juga menunjukkan tren positif. Pada triwulan II 2026, ekonomi Lamongan tumbuh 6,64 persen secara quarter-to-quarter (q-to-q) dibandingkan triwulan I 2026, serta tumbuh 6,26 persen secara year-on-year (y-on-y) dibandingkan periode yang sama tahun sebelumnya.
+Sementara itu, Ketua DPD LDII Kabupaten Lamongan Agus Yudi, menyampaikan bahwa dukungan berbagai organisasi kemasyarakatan dan tokoh masyarakat dalam kegiatan Musda menjadi salah satu wujud sinergi tersebut.
+Ia berharap Musda X dapat menghasilkan keputusan strategis melalui tiga agenda utama, yakni penyampaian laporan pertanggungjawaban, penyusunan program kerja, serta pemilihan kepengurusan baru. 
+Ketua DPW LDII Jawa Timur, Amrodji Konawi, menambahkan bahwa Musda merupakan momentum evaluasi sekaligus penyusunan arah organisasi untuk lima tahun mendatang. Ia menegaskan, program kerja LDII di daerah harus selaras dengan delapan program pengabdian LDII untuk masyarakat serta mendukung prioritas pembangunan pemerintah daerah.
+ Topik Terkait: 
+ Keagamaan 
+ Lembaga Dakwah Islam Indonesia (LDII) 
+ Bagikan Posting Ini 
+Sebarkan informasi ini melalui platform:
+Posting Lainnya
+ Berita • 28 November 2026 
+Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan
+ Berita • 27 November 2026 
+Merawat Tradisi, Bangkitkan Ekonomi
+ Berita • 27 November 2026 
+Rasa Legendaris Kebanggaan Lamongan
+ Berita • 24 November 2026 
+Program Prioritas Lamongan di Mata Masyarakat
+ Berita • 24 November 2026 
+Tidur Nyenyak Tanpa Takut Bocor Lagi!
+ Berita • 22 November 2026 
+Tradisi Menguatkan Ekonomi, Perlindungan Menguatkan Nelayan
+ Berita • 22 November 2026 
+Menjadi Wisudawan Membawa Manfaat
+ Berita • 20 November 2026 
+Kenalan dengan Rovino, Atlet Berprestasi PBSI Lamongan
+ Berita • 20 November 2026 
+Semakin Hijau dan Manis, Pesona Tabebuya
+ Berita • 18 November 2026 
+Kolaborasi Erat Wujudkan Pembangunan Kuat
+ Berita • 18 November 2026 
+Bukan Sekadar Tumbuh, Ekonomi Lamongan Semakin Tangguh
+ Berita • 18 November 2026 
+Tak Perlu Takut Memulai Usaha
+LAPOR!
+Kategori Publikasi
+Agenda 
+Berita 
+Informasi 
+Pengumuman 
+Siaran Pers 
+PEMERINTAH KABUPATEN LAMONGAN
+ Jl. Basuki Rahmad No. 1, Kecamatan Lamongan, Kabupaten Lamongan, Provinsi Jawa Timur, Kode Pos 62214 
+ diskominfo@lamongankab.go.id 
+ +628113021708 
+ © 2026 Pemerintah Kabupaten Lamongan
 
-## https://web.mojokertokota.go.id/berita/sosialisasi-jukir-ning-ita-juru-parkir-bukan-sekadar-atur-kendaraan-tetapi-juga-jaga-keamanan-6ll0agnliv
+## https://portal.lamongankab.go.id/posting/65792
 STATUS 200
-JUDUL: Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, tetapi Juga Jaga Keamanan
+JUDUL: Merawat Tradisi, Bangkitkan Ekonomi | Portal Berita Pemerintah Kabupaten Lamongan
 TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/7HVLlD3nJKj22DEWa0NcvlZrDUUhxv21fk92qb7y.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/7HVLlD3nJKj22DEWa0NcvlZrDUUhxv21fk92qb7y.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
+OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/180b01c08057b5f408d0a932ab3cd7ca.png
+GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/180b01c08057b5f408d0a932ab3cd7ca.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a1becdd685514b2b382fd5babf31c566.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/8804d340f6a024edf17a80f109dfd067.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/b162f714bc4bb7a03fd0a40b37a34d8f.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/0f15b224083d85636173078b3cc2a399.png
 ISI:
-Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, Tetapi Juga Jaga Keamanan - Kota Mojokerto
-Wali Kota Mojokerto Ning Ita bersama juru parkir perempuan penerima hadiah sepeda
-Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, Tetapi Juga Jaga Keamanan
- 28 November 2026
- Administrator
-Kota Mojokerto – Pemerintah Kota Mojokerto terus berupaya meningkatkan kualitas pelayanan perparkiran melalui sosialisasi dan pembinaan kepada juru parkir (jukir). Kegiatan ini menjadi momentum untuk memperkuat komitmen para jukir dalam memberikan pelayanan yang aman, tertib, dan nyaman bagi masyarakat.
-Wali Kota Mojokerto Ika Puspitasari menegaskan bahwa tugas juru parkir tidak sebatas mengatur kendaraan dan menyediakan tempat parkir. Lebih dari itu, jukir memiliki tanggung jawab untuk memastikan keamanan kendaraan masyarakat selama ditinggalkan.
-Menurutnya, kualitas pelayanan parkir turut memengaruhi kenyamanan dan kesan masyarakat yang berkunjung ke Kota Mojokerto. Terlebih, aktivitas ekonomi dan kunjungan masyarakat ke Kota Mojokerto terus menunjukkan perkembangan, sebagaimana tercermin dalam data statistik Badan Pusat Statistik (BPS).
-“Peran panjenengan semua sangat penting. Ketika juru parkir di Kota Mojokerto amanah dan bisa menjalankan tugas dengan baik, maka orang akan senang untuk terus berkunjung ke Kota Mojokerto,” tutur Ning Ita.
-Ia mengingatkan agar setiap juru parkir menjalankan tugas secara profesional, memberikan pelayanan dengan ramah, menjaga kendaraan yang diparkir, serta menerapkan ketentuan dan regulasi perparkiran yang telah ditetapkan Pemerintah Kota Mojokerto, termasuk kebijakan parkir berlangganan.
-Selain peningkatan pelayanan, Ning Ita juga menyoroti persoalan praktik premanisme di sejumlah titik parkir. Ia menyampaikan bahwa berdasarkan koordinasi dengan Polres Mojokerto Kota, masih terdapat laporan mengenai munculnya oknum yang melakukan praktik parkir secara tidak resmi.
-Untuk itu, ia meminta para juru parkir resmi agar tidak membiarkan praktik tersebut berlangsung. Apabila menemukan indikasi premanisme atau pungutan parkir yang tidak sesuai ketentuan, para jukir diminta segera melaporkannya kepada Dinas Perhubungan agar dapat ditindaklanjuti bersama aparat kepolisian.
-“Jangan dibiarkan saja. Kalau menemukan adanya praktik-praktik seperti itu, segera laporkan. Kita akan turun tangan bersama-sama untuk menangani,” tegasnya.
-Ning Ita juga mengingatkan pentingnya pengaturan posisi kendaraan agar tidak mengganggu kelancaran arus lalu lintas. Juru parkir diminta memastikan kendaraan terparkir pada tempat yang semestinya sehingga tidak menimbulkan kemacetan, terutama pada titik-titik yang ramai aktivitas masyarakat.
-Ia mencontohkan sejumlah kota tujuan wisata yang menghadapi persoalan kemacetan akibat tidak seimbangnya pertumbuhan aktivitas usaha dengan ketersediaan fasilitas parkir. Menurutnya, perkembangan kafe, restoran, dan pusat aktivitas ekonomi di Kota Mojokerto perlu diimbangi dengan pengelolaan parkir yang tertib.
-“Jangan sampai semakin banyak masyarakat yang datang, usaha dan ekonomi tumbuh, tetapi justru terganggu karena persoalan parkir. Kita ingin masyarakat merasa aman dan nyaman ketika berkunjung ke Kota Mojokerto,” imbuhnya.
-Melalui kegiatan sosialisasi dan pembinaan ini, Pemerintah Kota Mojokerto berharap seluruh juru parkir semakin memahami tugas dan tanggung jawabnya. Tidak hanya berkontribusi terhadap optimalisasi Pendapatan Asli Daerah (PAD), tetapi juga menjadi bagian penting dalam menjaga keamanan, ketertiban, serta citra pelayanan Kota Mojokerto.
-Dengan pelayanan parkir yang semakin baik, diharapkan masyarakat maupun pengunjung dari luar daerah dapat merasakan kenyamanan saat beraktivitas, berbelanja, maupun menikmati wisata kuliner di Kota Mojokerto. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-Menteri Pppa Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual
-Administrator
-, 
-28 November 2026
-Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, Tetapi Juga Jaga Keamanan
-Administrator
-, 
-28 November 2026
-Monev Ktr, Wawali Mojokerto Dorong Budaya Sehat Masyarakat
-Administrator
-, 
-27 November 2026
-Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045
-Administrator
-, 
-27 November 2026
+Merawat Tradisi, Bangkitkan Ekonomi | Portal Berita Pemerintah Kabupaten Lamongan
+ Merawat Tradisi, Bangkitkan Ekonomi 
+berita
+Jumat, 27 November 2026
+70x dilihat
+Siapa bilang acara budaya hanyalah sebuah tontonan? Realitanya kemeriahan pagelaran seni selalu beriringan dengan larisnya lapak-lapak UMKM lokal. Mulai dari berbagai kuliner hingga kerajinan tangan dapat terekspos, dikenal, dan lebih menarik minat masyarakat.
+Tidak hanya menjadi panggung pelestarian dan pengembangan adat budaya di Lamongan, Festival Adat Budaya Lamongan (FABL) yang kali pertama digelar pada Jum'at (27/11) ini juga terbukti memiliki dampak bagi ekonomi masyarakat, terutama UMKM (Usaha Mikro, Kecil, dan Menengah) Lamongan. Melibatkan puluhan stan pelaku UMKM, acara yg digelar 2 hari ini sukses menarik minat pengunjung sekaligus meningkatkan perputaran ekonomi di tingkat lokal secara signifikan.
+Salah satu pelaku usaha UMKM Lamongan Soe Art, Rima Yuni mengaku adanya festival semacam ini selain membantu promosi juga dapat menjadi riset akan kebutuhan dan minat masyarakat akan produk yang dimiliki.
+"Adanya festival seperti ini dapat membantu penjualan secara offline kami. Alhamdulillah sangat luar biasa karena kami bisa bertemu secara langsung dengan customer-customer. Penambahan jumlah penjualan dan omset tentunya pasti ada. Manfaat lainnya kita bisa mengetahui kebutuhan customer seperti apa? dan bisa kita masukkan ke list produksi selanjutnya," ungkapnya.
+Hadir pula dalam kesempatan tersebut, Bupati Lamongan Yuhronur Efendi mengapresiasi terselenggaranya kegiatan FABL 2026. Beliau juga menerima secara langsung surat pencatatan KIK atas 4 kuliner khas Lamongan (wingko babat, sego boran, pecel lele, dan tahu campur) dari Kepala Kantor Wilayah Kementerian Hukum Jawa Timur, Saiful Sahri.
+"Selamat dan sukses kepada DPD mantra yang menyelenggarakan acara ini sebagai satu ikhtiar untuk terus menjaga warisan budaya leluhur kita baik lisan tulis atau adat istiadat dan sebagainya yang ada di Lamongan ini," ujarnya.
+Lebih lanjut, di hari kedua FABL 2026 juga akan lebih meriah dengan adanya Kirab Budaya yabg menampilkan keberagamab seni dan ekspresi budaya khas Lamongan, penyerahan hadiah lomba, penyerahan buku sejarah desa, hingga tradisi rebutan Gunungan Lele, juga pagelaran campursari.
+ Topik Terkait: 
+ Budaya 
+ Ekonomi 
+ Ekonomi dan Bisnis 
+ Festival Adat Budaya Lamongan (FABL) 
+ Festival Adat Budaya Nusantara 
+ UMKM 
+ UMKM Naik Kelas 
+ Bagikan Posting Ini 
+Sebarkan informasi ini melalui platform:
+Posting Lainnya
+ Berita • 28 November 2026 
+Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan
+ Berita • 28 November 2026 
+Harmoni Sosial Jadi Penggerak Pembangunan
+ Berita • 27 November 2026 
+Rasa Legendaris Kebanggaan Lamongan
+ Berita • 24 November 2026 
+Program Prioritas Lamongan di Mata Masyarakat
+ Berita • 24 November 2026 
+Tidur Nyenyak Tanpa Takut Bocor Lagi!
+ Berita • 22 November 2026 
+Tradisi Menguatkan Ekonomi, Perlindungan Menguatkan Nelayan
+ Berita • 22 November 2026 
+Menjadi Wisudawan Membawa Manfaat
+ Berita • 20 November 2026 
+Kenalan dengan Rovino, Atlet Berprestasi PBSI Lamongan
+ Berita • 20 November 2026 
+Semakin Hijau dan Manis, Pesona Tabebuya
+ Berita • 18 November 2026 
+Kolaborasi Erat Wujudkan Pembangunan Kuat
+ Berita • 18 November 2026 
+Bukan Sekadar Tumbuh, Ekonomi Lamongan Semakin Tangguh
+ Berita • 18 November 2026 
+Tak Perlu Takut Memulai Usaha
+LAPOR!
+Kategori Publikasi
+Agenda 
+Berita 
+Informasi 
+Pengumuman 
+Siaran Pers 
+PEMERINTAH KABUPATEN LAMONGAN
+ Jl. Basuki Rahmad No. 1, Kecamatan Lamongan, Kabupaten Lamongan, Provinsi Jawa Timur, Kode Pos 62214 
+ diskominfo@lamongankab.go.id 
+ +628113021708 
+ © 2026 Pemerintah Kabupaten Lamongan
 
-## https://web.mojokertokota.go.id/berita/monev-ktr-wawali-mojokerto-dorong-budaya-sehat-masyarakat-mx9aztj7hk
+## https://www.jombangkab.go.id/berita/jombang-tuan-rumah-jatim-art-forum-2026-sebanyak-40-pelaku-budaya-jombang-terima-p
 STATUS 200
-JUDUL: Monev KTR, Wawali Mojokerto Dorong Budaya Sehat Masyarakat
+JUDUL: Berita Tidak Ditemukan - Pemerintah Kabupaten Jombang
 TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/q5oAciF43KwLW4EJdDgPtnhhN5mLQdpzaSlaeNce.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/q5oAciF43KwLW4EJdDgPtnhhN5mLQdpzaSlaeNce.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
+OG_IMAGE: https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
+GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
 ISI:
-Monev Ktr, Wawali Mojokerto Dorong Budaya Sehat Masyarakat - Kota Mojokerto
-Monev KTR yang dihadiri Wakil Wali Kota Mojokerto Rachman Sidharta Arisandi
-Monev Ktr, Wawali Mojokerto Dorong Budaya Sehat Masyarakat
- 27 November 2026
- Administrator
-Kota Mojokerto – Monitoring dan evaluasi (monev) Kawasan Tanpa Rokok (KTR) tidak sekadar menjadi kegiatan administratif, tetapi juga momentum untuk merefleksikan efektivitas kebijakan pemerintah dalam membangun budaya kesehatan masyarakat. Hal tersebut ditekankan Wakil Wali Kota Mojokerto, Rachman Sidharta Arisandi, dalam monev KTR di Pendapa Sabha Kridatama, Rumah Rakyat, Jumat (27/11).
-Menurutnya, implementasi KTR tidak sebatas persoalan merokok atau tidak merokok, tetapi juga berkaitan dengan perilaku, lingkungan, norma sosial, budaya dan tanggung jawab pemerintah dalam melindungi kesehatan masyarakat.
-“Orientasi kita bukan sekadar membangun kepatuhan terhadap regulasi, melainkan membangun budaya kesehatan masyarakat. Regulasi ini merupakan instrumen, sementara perlindungan kesehatan masyarakat adalah tujuan,” terangnya.
-Ia mengajak seluruh pihak dalam mengevaluasi kebijakan menggunakan tiga tahapan, yakni membaca data untuk mengetahui kondisi objektif di lapangan, melakukan diagnosis guna memahami penyebab persoalan, serta menentukan intervensi yang tepat. Dengan pendekatan tersebut, langkah perbaikan diharapkan lebih terarah dan sesuai dengan kondisi masing-masing tatanan.
-Berdasarkan hasil monev, dari 382 sasaran KTR yang terdata, sebanyak 370 telah dilakukan monitoring atau mencapai cakupan 96,9 persen. Meski cakupan pengawasan tersebut patut diapresiasi, Wawali mengingatkan bahwa luasnya monitoring tidak serta-merta menunjukkan tingkat kepatuhan terhadap kebijakan KTR.
-“Cakupan monitoring menunjukkan seberapa luas pemerintah melakukan pengawasan, sementara tingkat kepatuhan menunjukkan sejauh mana kebijakan tersebut dilaksanakan. Tingginya cakupan monitoring belum tentu menunjukkan tingginya keberhasilan implementasi kebijakan. Di sinilah pentingnya kita membaca data secara tepat,” tegasnya.
-Dari hasil pemantauan, capaian implementasi KTR di sejumlah tatanan menunjukkan hasil yang perlu dianalisis lebih lanjut. Tempat anak bermain mencatat capaian 87,7 persen, fasilitas pelayanan kesehatan 53,6 persen, lingkungan pendidikan 48,7 persen, tempat ibadah 45,2 persen, tempat kerja 30,2 persen, dan tempat umum 7,4 persen. Evaluasi diperlukan untuk memahami berbagai faktor yang memengaruhi implementasi kebijakan, sehingga intervensi yang dilakukan dapat lebih tepat sasaran dan sesuai karakteristik masing-masing lingkungan.
-Melalui monev tersebut, Pemkot Mojokerto diharapkan dapat mengidentifikasi faktor yang memengaruhi implementasi KTR sekaligus merumuskan langkah perbaikan yang lebih efektif. Penguatan kebijakan tidak hanya diarahkan pada perubahan perilaku individu, tetapi juga pada pembentukan lingkungan yang mendukung masyarakat untuk hidup sehat. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-Menteri Pppa Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual
-Administrator
-, 
-28 November 2026
-Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, Tetapi Juga Jaga Keamanan
-Administrator
-, 
-28 November 2026
-Monev Ktr, Wawali Mojokerto Dorong Budaya Sehat Masyarakat
-Administrator
-, 
-27 November 2026
-Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045
-Administrator
-, 
-27 November 2026
+Berita Tidak Ditemukan - Pemerintah Kabupaten Jombang
+Beranda
+/
+Berita
+Berita Tidak Ditemukan
+Berita mungkin belum terbit atau tautan yang dibuka tidak tersedia.
+Berita tidak ditemukan.
+Berita mungkin belum terbit atau slug yang diminta tidak tersedia.
+Kembali ke Daftar Berita
+↑
 
-## https://web.mojokertokota.go.id/berita/perluas-akses-keadilan-warga-ning-ita-serahkan-sertifikat-paralegal-posbankum-18-kelurahan-d8tyrm1jns
+## https://kedirikota.go.id/p/berita/10114237/kota-kediri-siap-jadi-tuan-rumah-porprov-jatim-xi-tahun-2029-bidik-lahirnya
 STATUS 200
-JUDUL: Perluas Akses Keadilan Warga, Ning Ita Serahkan Sertifikat Paralegal Posbankum 18 Kelurahan
+JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/vKarXsZCUTC275RFBdAjW9wfyqG7HznPJhYCogbV.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/vKarXsZCUTC275RFBdAjW9wfyqG7HznPJhYCogbV.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55619360438_b7f27e8342_z.jpg | https://live.staticflickr.com/65535/54484129453_ba8dc3f973_b.jpg
 ISI:
-Perluas Akses Keadilan Warga, Ning Ita Serahkan Sertifikat Paralegal Posbankum 18 Kelurahan - Kota Mojokerto
-Penyerahan Sertifikat Paralegal dan Penguatan Pos Bantuan Hukum Kelurahan se-Kota Mojokerto
-Perluas Akses Keadilan Warga, Ning Ita Serahkan Sertifikat Paralegal Posbankum 18 Kelurahan
- 26 November 2026
- Administrator
-Kota Mojokerto - Wali Kota Mojokerto Ika Puspitasari menyerahkan sertifikat kelulusan paralegal sekaligus menguatkan peran Pos Bantuan Hukum (Posbankum) tingkat kelurahan guna memperluas akses keadilan bagi masyarakat. Kegiatan bertajuk Penyerahan Sertifikat Paralegal dan Penguatan Pos Bantuan Hukum Kelurahan se-Kota Mojokerto tersebut berlangsung di Pendopo Sabha Krida Tama, Rumah Rakyat Kota Mojokerto, Kamis (26/11).
-Acara tersebut turut dihadiri Kepala Kejaksaan Negeri Kota Mojokerto, Kanit 2 Pidana Korupsi Satreskrim Polres Mojokerto Kota mewakili Kapolres Mojokerto Kota, Penyuluh Hukum Ahli Madya Kanwil Kementerian Hukum RI Provinsi Jawa Timur, Direktur Lembaga Pendampingan Perempuan dan Anak (LPPA) Bina Anisa Kota Mojokerto, Asisten Pemerintahan dan Kesejahteraan Rakyat Setda, Kepala Bagian Hukum Setda, serta para camat, lurah, dan 75 paralegal se-Kota Mojokerto.
-Wali kota yang akrab disapa Ning Ita menjelaskan bahwa penyediaan Posbankum di seluruh 18 kelurahan merupakan amanah Undang-Undang Nomor 16 Tahun 2011, Permenkum RI Nomor 34 Tahun 2025, dan Permenkum RI Nomor 11 Tahun 2026, sekaligus wujud implementasi cita keempat Panca Cita Kota Mojokerto dalam RPJMD terkait reformasi birokrasi dan pelayanan publik prima. 
-“Dari total 75 paralegal yang telah mengantongi surat keputusan (SK) lurah, sebanyak 18 orang resmi menerima sertifikat Certified Paralegal of Legal Aid (CPLA) beserta rompi dan kartu identitas, sementara 17 orang tengah menjalani proses pelatihan di LPPA Bina Anisa dan 40 orang sisanya dijadwalkan mengikuti pelatihan pada 2027, Semoga apa yang sudah diterima hari ini bisa menjadi semangat bagi semuanya untuk menjalankan tugas tanggung jawab,” tutur Ning Ita.
-Ning Ita menekankan bahwa paralegal kelurahan berperan penting menjalankan edukasi, pendampingan non-litigasi, serta penyelesaian sengketa melalui keadilan restoratif (restorative justice) agar persoalan warga tuntas di tingkat kelurahan tanpa harus berujung ke persidangan maupun lembaga pemasyarakatan. Ia pun mengapresiasi kinerja paralegal Posbankum yang telah berhasil memediasi beberapa perkara warga.
-“Tugas panjenengan semua paralegal adalah melakukan upaya pencegahan, melakukan upaya promotif, preventif, sehingga tidak sampai terjadi ada kasus yang harus berakhir di persidangan atau di lembaga pemasyarakatan. Dengan begitu maka Kota Mojokerto ini akan menjadi kota yang aman, kota yang nyaman bagi siapa saja yang berdomisili di kota ini, karena kenyamanan masyarakat adalah modal utama bagi tercapainya seluruh cita-cita kita,” tegasnya.
-Senada dengan hal tersebut, Kepala Kejaksaan Negeri Kota Mojokerto Nurul Anwar mengingatkan bahwa paralegal merupakan jembatan nyata yang membuka akses keadilan bagi masyarakat, meski bukan berstatus advokat yang beracara di pengadilan. Tugas utama paralegal berfokus pada pemberdayaan hukum dan penyelesaian persoalan secara non-litigasi dengan penuh integritas.
-Melalui sinergi lintas sektor antara Pemkot Mojokerto, kejaksaan, kepolisian, Kanwil Kementerian Hukum Jatim, dan lembaga bantuan hukum tersebut, penguatan Posbankum diharapkan turut mendongkrak capaian indikator kinerja daerah tahun 2026, di antaranya indeks reformasi birokrasi sebesar 89,80, indeks pelayanan publik 4,69, serta peningkatan indeks pembangunan masyarakat menuju Kota Mojokerto yang aman dan berkeadilan. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-Menteri Pppa Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual
-Administrator
-, 
-28 November 2026
-Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, Tetapi Juga Jaga Keamanan
-Administrator
-, 
-28 November 2026
-Monev Ktr, Wawali Mojokerto Dorong Budaya Sehat Masyarakat
-Administrator
-, 
-27 November 2026
-Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045
-Administrator
-, 
-27 November 2026
+Website Resmi Pemerintah Kota Kediri
+404
+The page you are looking for was not found.
+Back to Home
+×
 
-## https://web.mojokertokota.go.id/berita/ning-ita-ajak-pelajar-siapkan-diri-menuju-indonesia-emas-2045-x4ees0d1va
+## https://kedirikota.go.id/p/berita/10114239/pemkot-kediri-sosialisasikan-pp-nomor-33-tahun-2026-masyarakat-diimbau-lebi
 STATUS 200
-JUDUL: Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045
+JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/usKUe9qPkOiZAHw6hyY5Og0Cso0OdgHaj4BTI8zU.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/usKUe9qPkOiZAHw6hyY5Og0Cso0OdgHaj4BTI8zU.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55619360438_b7f27e8342_z.jpg | https://live.staticflickr.com/65535/54484129453_ba8dc3f973_b.jpg
 ISI:
-Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045 - Kota Mojokerto
-Fun walk puncak rangkaian peringatan HUT ke-55 Korpri sekaligus HUT ke-81 PGRI
-Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045
- 27 November 2026
- Administrator
-Kota Mojokerto - Wali Kota Mojokerto Ika Puspitasari mengajak pelajar di Kota Mojokerto mempersiapkan diri menjadi sumber daya manusia (SDM) unggul untuk menyongsong Indonesia Emas 2045. Generasi muda tidak hanya dituntut memiliki kecerdasan intelektual, tetapi juga kecerdasan emosional serta karakter dan akhlak yang kuat.
-Pesan tersebut disampaikan Ning Ita, sapaan akrab wali kota, saat menghadiri kegiatan fun walk yang menjadi puncak rangkaian peringatan HUT ke-55 Korpri sekaligus HUT ke-81 PGRI Tahun 2026 di Taman Bahari Mojopahit (TBM), Jumat (27/11/2026).
-"Harapan kita setelah 81 tahun guru mengabdi untuk mempersiapkan Indonesia Emas di tahun 2045, maka anak-anak para pelajar Kota Mojokerto juga harus memiliki visi ke depan bagaimana menjadikan dirinya sebagai SDM unggul, generasi penerus bangsa yang tidak hanya memiliki kecerdasan secara intelektual saja, tetapi juga memiliki kecerdasan emosional dan juga memiliki karakter dan akhlak yang kuat," pesan Ning Ita.
-Ia menambahkan, penguatan karakter bangsa menjadi fondasi penting dalam mewujudkan Indonesia Emas 2045. Hal itu perlu diwujudkan melalui pengamalan ideologi Pancasila, nilai ketuhanan, dan semangat gotong royong di tengah keberagaman.
-Selain menyampaikan pesan kepada pelajar, Ning Ita juga mengapresiasi pengabdian para guru yang selama ini berperan penting dalam mencerdaskan kehidupan bangsa.
-"Saya atas nama pemerintah Kota Mojokerto mengucapkan terima kasih dan apresiasi yang tinggi kepada seluruh guru se-Kota Mojokerto pada hari ulang tahunnya ke-81 ini bahwa kemajuan sebuah bangsa sangat ditentukan oleh kekuatan dari guru-gurunya," tuturnya.
-Menurutnya, keberhasilan seseorang dalam menduduki berbagai jabatan, termasuk presiden, menteri hingga kepala daerah, tidak terlepas dari jasa para guru yang telah mendidik dan mencerdaskan generasi bangsa.
-Kegiatan fun walk diikuti ratusan guru hingga siswa se Kota Mojokerto, dan dimeriahkan beragam doorprize menarik seperti sepeda motor listrik, sepeda gunung hingga barang elektronik. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-Menteri Pppa Apresiasi Respons Cepat Pemkot Mojokerto Tangani Korban Kekerasan Seksual
-Administrator
-, 
-28 November 2026
-Sosialisasi Jukir, Ning Ita: Juru Parkir Bukan Sekadar Atur Kendaraan, Tetapi Juga Jaga Keamanan
-Administrator
-, 
-28 November 2026
-Monev Ktr, Wawali Mojokerto Dorong Budaya Sehat Masyarakat
-Administrator
-, 
-27 November 2026
-Ning Ita Ajak Pelajar Siapkan Diri Menuju Indonesia Emas 2045
-Administrator
-, 
-27 November 2026
+Website Resmi Pemerintah Kota Kediri
+404
+The page you are looking for was not found.
+Back to Home
+×
+
+## https://kedirikota.go.id/p/berita/10114240/pemkot-kediri-gelar-sayembara-desain-monumen-ikon-dan-lampu-hias-pedestrian
+STATUS 200
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55619360438_b7f27e8342_z.jpg | https://live.staticflickr.com/65535/54484129453_ba8dc3f973_b.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+404
+The page you are looking for was not found.
+Back to Home
+×
