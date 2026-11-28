@@ -1,251 +1,178 @@
-## https://portal.lamongankab.go.id/posting/65794
+## https://kedirikota.go.id/p/berita/10114237/kota-kediri-siap-jadi-tuan-rumah-porprov-jatim-xi-tahun-2029-bidik-lahirnya-atlet-berprestasi-dan-dampak-ekonomi
 STATUS 200
-JUDUL: Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan | Portal Berita Pemerintah Kabupaten Lamongan
+JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
-OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png
-GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/180b01c08057b5f408d0a932ab3cd7ca.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a1becdd685514b2b382fd5babf31c566.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/8804d340f6a024edf17a80f109dfd067.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/b162f714bc4bb7a03fd0a40b37a34d8f.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/0f15b224083d85636173078b3cc2a399.png
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55661545001_87b0b34e3d_w.jpg | https://live.staticflickr.com/65535/55661670068_b5be849dc8_w.jpg | https://live.staticflickr.com/65535/55661670043_e2d0a18ddb_z.jpg | https://live.staticflickr.com/65535/55661731044_ffea25b88f_c.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg
 ISI:
-Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan | Portal Berita Pemerintah Kabupaten Lamongan
- Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan 
+Website Resmi Pemerintah Kota Kediri
+Beranda
 berita
-Sabtu, 28 November 2026
-96x dilihat
-Desa Kebalankulon, Kecamatan Sekaran, menjadi salah satu desa di Kabupaten Lamongan yang menyandang status Desa Mandiri. Capaian tersebut menjadi bagian dari peningkatan kemandirian desa di Lamongan, yang kini pada tahun 2026 memiliki 304 Desa Mandiri dari total 462 desa, bertambah 25 Desa Mandiri dibandingkan tahun 2025. Dengan status tersebut, Desa Kebalankulon diharapkan mampu mengoptimalkan potensi lokal dan menjadi penggerak kebangkitan ekonomi masyarakat.
-Harapan tersebut disampaikan Bupati Lamongan Yuhronur Efendi saat menghadiri Tabligh Akbar Milad ke 114 Muhammadiyah sekaligus Peresmian Masjid At-Taqwa, Sabtu (28/11) di Gedung Perguruan Muhammadiyah Ranting Kebalankulon. Dalam sambutannya, Bupati yang akrab disapa Pak Yes mengapresiasi kontribusi masyarakat Kebalankulon dalam mendukung pembangunan daerah, khususnya sektor pertanian. Kabupaten Lamongan sendiri menjadi salah satu daerah dengan produksi beras terbesar, mencapai sekitar 1,3 juta ton, dengan Kebalankulon sebagai salah satu desa penyumbangnya.
-“Ketahanan pangan Lamongan luar biasa. Produksi beras kita mencapai sekitar 1,3 juta ton. Kebalankulon juga menjadi salah satu desa yang berkontribusi. Sebagai desa mandiri, kami berharap Kebalankulon bisa menjadi pusat kebangkitan ekonomi baru, terlebih dengan adanya program Koperasi Desa/Kelurahan Merah Putih (KDKMP),” tutur Pak Yes.
-Pak Yes menegaskan, keberhasilan pembangunan tidak hanya diukur dari pembangunan fisik, tetapi juga dari keharmonisan dan kepedulian sosial masyarakat. Sejalan dengan teologi Al-Ma'un yang diajarkan Muhammadiyah, semangat saling membantu dan berbagi diharapkan terus tumbuh untuk mewujudkan kesejahteraan lahir dan batin.
-Sementara itu, hadir secara langsung Menteri Koordinator Bidang Pangan RI Zulkifli Hasan menjelaskan bahwa Asta Cita menjadi arah pembangunan nasional yang menekankan penguatan ketahanan pangan, peningkatan kualitas sumber daya manusia, serta pemerataan kesejahteraan masyarakat. Kolaborasi antara pemerintah dan seluruh elemen masyarakat, termasuk organisasi kemasyarakatan seperti Muhammadiyah, menjadi bagian penting dalam mendukung terwujudnya agenda pembangunan tersebut.
-Pada kesempatan yang sama, hadir juga Wakil Menteri Transmigrasi RI Viva Yoga Mauladi yang menyampaikan dukungan terhadap pengembangan potensi desa, baik di bidang pertanian, perikanan, maupun pendidikan. Ia mendorong masyarakat memanfaatkan berbagai program pemerintah untuk meningkatkan kapasitas sumber daya manusia dan produktivitas ekonomi.
-Dukungan tersebut di antaranya melalui penyediaan alat dan mesin pertanian (alsintan), pengembangan budidaya ikan air tawar, serta program peningkatan fasilitas pendidikan dari jenjang PAUD hingga SMA. 
-Rangkaian Milad Muhammadiyah di Kebalankulon telah diisi dengan berbagai kegiatan sosial dan pendidikan. Di antaranya pawai taaruf, pembagian 340 paket sembako pada 18 November, serta upgrading bagi 33 tenaga pendidik di lingkungan Muhammadiyah Kebalankulon pada 22 November.
- Topik Terkait: 
- Keagamaan 
- Muhammadiyah 
- Bagikan Posting Ini 
-Sebarkan informasi ini melalui platform:
-Posting Lainnya
- Berita • 28 November 2026 
-Harmoni Sosial Jadi Penggerak Pembangunan
- Berita • 27 November 2026 
-Merawat Tradisi, Bangkitkan Ekonomi
- Berita • 27 November 2026 
-Rasa Legendaris Kebanggaan Lamongan
- Berita • 24 November 2026 
-Program Prioritas Lamongan di Mata Masyarakat
- Berita • 24 November 2026 
-Tidur Nyenyak Tanpa Takut Bocor Lagi!
- Berita • 22 November 2026 
-Tradisi Menguatkan Ekonomi, Perlindungan Menguatkan Nelayan
- Berita • 22 November 2026 
-Menjadi Wisudawan Membawa Manfaat
- Berita • 20 November 2026 
-Kenalan dengan Rovino, Atlet Berprestasi PBSI Lamongan
- Berita • 20 November 2026 
-Semakin Hijau dan Manis, Pesona Tabebuya
- Berita • 18 November 2026 
-Kolaborasi Erat Wujudkan Pembangunan Kuat
- Berita • 18 November 2026 
-Bukan Sekadar Tumbuh, Ekonomi Lamongan Semakin Tangguh
- Berita • 18 November 2026 
-Tak Perlu Takut Memulai Usaha
-LAPOR!
-Kategori Publikasi
-Agenda 
-Berita 
-Informasi 
-Pengumuman 
-Siaran Pers 
-PEMERINTAH KABUPATEN LAMONGAN
- Jl. Basuki Rahmad No. 1, Kecamatan Lamongan, Kabupaten Lamongan, Provinsi Jawa Timur, Kode Pos 62214 
- diskominfo@lamongankab.go.id 
- +628113021708 
- © 2026 Pemerintah Kabupaten Lamongan
+Kota Kediri Siap Jadi Tuan Rumah Porprov Jatim XI…
+Kota Kediri Siap Jadi Tuan Rumah Porprov Jatim XI Tahun 2029, Bidik Lahirnya Atlet Berprestasi dan Dampak Ekonomi
+ berita | 
+ 18/11/2026
+Kota Kediri menyatakan kesiapan untuk menjadi tuan rumah Pekan Olahraga Provinsi (Porprov) Jawa Timur XI Tahun 2029. Kesiapan tersebut dibahas dalam audiensi antara Wakil Wali Kota Kediri Qowimuddin dan jajaran Komite Olahraga Nasional Indonesia (KONI) Provinsi Jawa Timur di Balai Kota Kediri, Rabu (18/11/2026).
+Pertemuan ini menjadi simbol komitmen Pemerintah Kota Kediri dalam mempersiapkan diri sebagai calon tuan rumah ajang olahraga tingkat provinsi tersebut. Pertemuan tersebut menjadi ruang koordinasi untuk membahas berbagai aspek yang perlu dipersiapkan, mulai dari kesiapan sarana dan prasarana olahraga hingga dukungan berbagai pihak dalam penyelenggaraan Porprov.
+Wakil Wali Kota Kediri Qowimuddin menyampaikan kesiapan tersebut didukung oleh berbagai persiapan yang telah dilakukan sejak Juni, termasuk koordinasi dengan daerah penyangga, yakni Kabupaten Kediri dan Kabupaten Blitar. Menurutnya, penyelenggaraan Porprov membutuhkan kerja sama dengan daerah lain sehingga tidak dapat dilaksanakan oleh Kota Kediri sendiri. "Alhamdulillah kami baru saja melakukan audiensi dengan KONI Jawa Timur. Insya Allah kami siap menjadi tuan rumah penyelenggaraan Porprov Jawa Timur ke-XI tahun 2029 mendatang," ujarnya.
+Gus Qowim menjelaskan, rencana penyelenggaraan Porprov sejalan dengan visi dan misi Kota Kediri, yakni Kediri City Tourism. Sebab, ajang olahraga tersebut tidak hanya menjadi sarana pengembangan potensi olahraga dan melahirkan atlet-atlet berprestasi, tetapi juga berpeluang memberikan dampak positif terhadap perekonomian daerah. "Harapan kami Kota Kediri mendapat manfaat tidak hanya lahirnya atlet-atlet berprestasi tetapi juga perputaran ekonomi," jelasnya.
+Terkait dukungan anggaran, Sekretaris Daerah Kota Kediri Endang Kartika Sari menyampaikan bahwa estimasi anggaran untuk persiapan penyelenggaraan Porprov mencapai Rp32.250.000.000. Anggaran tersebut direncanakan untuk dialokasikan pada tahun 2027 dan 2028, terutama untuk pembangunan venue olahraga. Beberapa fasilitas yang menjadi prioritas di Kota Kediri meliputi lintasan atletik, lintasan sepatu roda, serta fasilitas panjat tebing nomor speed. "Untuk mengurangi biaya nanti kita upayakan ada CSR dari perusahaan-perusahaan di Kota Kediri. Lalu kami juga akan mengumpulkan pihak-pihak terkait untuk menuju Porprov 2029. Nanti kita akan mendata jadi untuk akomodasi Kota Kediri bisa mencukupi," imbuh Endang.
+Ketua KONI Jawa Timur Muhammad Nabil menyampaikan bahwa audiensi tersebut merupakan tindak lanjut dari undangan Pemerintah Kota Kediri terkait pengajuan sebagai calon tuan rumah Porprov Jawa Timur XI Tahun 2029. Persiapan sejak dini diperlukan karena pemerintah daerah perlu mengalokasikan anggaran pada tahun 2027 dan 2028, sekaligus menyiapkan venue cabang olahraga apabila nantinya mendapat amanah sebagai tuan rumah.
+"Hari ini ada pertemuan audiensi atas undangan Pemkot Kediri. Poinnya bahwa Kota Kediri siap menjadi tuan rumah pelaksanaan Porprov Jatim XI tahun 2029. Saya bersyukur Pemkot Kediri didampingi jajaran perangkat daerah, anggota DPRD, KONI siap melaksanakan Porprov dan ini poin bagi kami," ungkapnya.
+Lebih lanjut, Muhammad Nabil menjelaskan bahwa rencana penyelenggaraan Porprov Jawa Timur XI Tahun 2029 akan melibatkan empat daerah, yakni Kota Kediri, Kabupaten Kediri, Kota Blitar, dan Kabupaten Blitar. Saat ini, prosesnya masih berada pada tahap pengajuan dari daerah calon tuan rumah. Selanjutnya, usulan tersebut akan dibahas dalam Rapat Kerja Provinsi (Rakerprov) KONI Jawa Timur. Lalu keputusan Gubernur Jawa Timur.
+Terkait pembagian cabang olahraga, Muhammad Nabil menjelaskan bahwa setiap daerah nantinya akan menyampaikan kesiapan venue untuk cabang olahraga tertentu. Pembagian tersebut akan disesuaikan dengan kesepakatan bersama antar pimpinan daerah yang terlibat. "Tadi saya sampaikan kepada Bapak Wakil Wali Kota sebagai catatan penyelenggaraan di Malang Raya kemarin pesertanya sekitar 22 ribu. Saya lihat Kota Kediri ini siap tinggal nanti kita lihat perkembangan Kota Kediri dan lainnya ini seperti apa," pungkasnya.
+Dari hasil pertemuan tersebut, Muhammad Nabil menilai Kota Kediri telah menunjukkan kesiapan awal yang baik. Selanjutnya, perkembangan kesiapan Kota Kediri bersama daerah lainnya akan terus dipantau dalam proses menuju penetapan tuan rumah. Ia juga menambahkan bahwa pembangunan venue baru perlu diikuti dengan kesinambungan pembinaan olahraga agar fasilitas yang tersedia dapat dimanfaatkan untuk mendukung peningkatan prestasi atlet.
+Turut hadir dalam kegiatan tersebut jajaran KONI Jawa Timur, Anggota DPRD Kota Kediri Imam Wihdan, Kepala Disbudparpora Un Ahamd, OPD terkait, Ketua KONI Kota Kediri Eko Agus Koko, serta tamu undangan lainnya.
+Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
+Berita Terkait
+Kota Kediri Tuan Rumah Jatim Martial Arts Championship 2026, Jadi Ajang Prestasi sekaligus Promosi Wisata
+Sabuk Wali Kota Kediri Jadi Panggung Sportivitas, 118 Atlet Bertarung di "Tarung Juara Sejati"
+Kota Kediri Jadi Tuan Rumah Perkemahan Wirakarya Jatim 2026, Mbak Wali Sambut Kolaborasi Pramuka Bedah RTLH
+Empat Calon Paskibraka Kota Kediri Ikuti Seleksi di Tingkat Provinsi Jawa Timur, Mbak Wali Beri Motivasi dan Semangat
+Kota Kediri Jadi Tuan Rumah Babak Kualifikasi Porprov Jatim IX/2025, Mbak Vinanda Harapkan Kota Kediri Jadi Destinasi Sport Tourism
+×
 
-## https://portal.lamongankab.go.id/posting/65793
+## https://kedirikota.go.id/p/berita/10114239/pemkot-kediri-sosialisasikan-pp-nomor-33-tahun-2026-masyarakat-diimbau-lebih-bijak-membagikan-data-pribadi-di-ruang-digital
 STATUS 200
-JUDUL: Harmoni Sosial Jadi Penggerak Pembangunan | Portal Berita Pemerintah Kabupaten Lamongan
+JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
-OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png
-GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/180b01c08057b5f408d0a932ab3cd7ca.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a1becdd685514b2b382fd5babf31c566.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/8804d340f6a024edf17a80f109dfd067.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/b162f714bc4bb7a03fd0a40b37a34d8f.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/0f15b224083d85636173078b3cc2a399.png
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795235074.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795235074.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1794999356.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795011101.jpg
 ISI:
-Harmoni Sosial Jadi Penggerak Pembangunan | Portal Berita Pemerintah Kabupaten Lamongan
- Harmoni Sosial Jadi Penggerak Pembangunan 
+Website Resmi Pemerintah Kota Kediri
+Beranda
 berita
-Sabtu, 28 November 2026
-60x dilihat
-Harmoni sosial menjadi salah satu fondasi penting dalam mewujudkan pembangunan berkelanjutan dan kesejahteraan masyarakat. Tercatat, Indeks Harmoni Indonesia (IHaI) Kabupaten Lamongan yang berhasil meraih skor 7,60 dan menempatkan Lamongan pada peringkat kedua se-Jawa Timur. Capaian ini menunjukkan kondisi harmoni sosial di Lamongan yang menjadi salah satu modal penting dalam mendukung terciptanya kehidupan masyarakat yang rukun, toleran, dan kondusif bagi keberlangsungan pembangunan daerah.
-Hal tersebut disampaikan Bupati Lamongan Yuhronur Efendi saat membuka Musyawarah Daerah (Musda) X Dewan Pimpinan Daerah Lembaga Dakwah Islam Indonesia (DPD LDII) Kabupaten Lamongan, Sabtu (28/11) di Gedung DPD LDII Kabupaten Lamongan.
-“Ketika harmonisasi sosial terjaga, tentu kami dapat menjalankan berbagai aktivitas dan pembangunan dengan baik. Pertumbuhan ekonomi harus terus meningkat dan semakin merata, sehingga manfaat pembangunan benar-benar dirasakan oleh seluruh masyarakat,” tutur Bupati yang akrab disapa Pak Yes.
-Mengusung tema “Kontribusi LDII untuk Mewujudkan Kejayaan Lamongan yang Berkelanjutan”, Musda X LDII mendapat apresiasi oleh Bupati Yuhronur karena sejalan dengan arah pembangunan Kabupaten Lamongan yang tidak hanya berorientasi pada pembangunan fisik, tetapi juga pertumbuhan ekonomi, harmonisasi sosial, dan pemberdayaan masyarakat.
-“Keberhasilan pembangunan Lamongan tidak hanya diukur dari pembangunan fisik saja. Ada pertumbuhan ekonomi, harmonisasi sosial, dan pemberdayaan masyarakat yang juga menjadi ukuran kejayaan Lamongan. Tentu, berbagai capaian yang kita raih tidak lepas dari kontribusi seluruh elemen masyarakat, termasuk LDII, organisasi kemasyarakatan, dan tokoh agama,” kata orang nomor satu di Kota Soto.
-Pak Yes menerangkan, capaian peringkat kedua Indeks Harmoni Indonesia se-Jawa Timur merupakan hasil kolaborasi dan kontribusi masyarakat dalam menjaga kerukunan serta kehidupan sosial yang kondusif. Selain itu, Indeks Pembangunan Manusia (IPM) Lamongan mencapai 76,9, sementara Indeks Kerukunan Umat Beragama tercatat sebesar 80,10 atau masuk kategori tinggi.
-Dari sisi ekonomi, kinerja Kabupaten Lamongan juga menunjukkan tren positif. Pada triwulan II 2026, ekonomi Lamongan tumbuh 6,64 persen secara quarter-to-quarter (q-to-q) dibandingkan triwulan I 2026, serta tumbuh 6,26 persen secara year-on-year (y-on-y) dibandingkan periode yang sama tahun sebelumnya.
-Sementara itu, Ketua DPD LDII Kabupaten Lamongan Agus Yudi, menyampaikan bahwa dukungan berbagai organisasi kemasyarakatan dan tokoh masyarakat dalam kegiatan Musda menjadi salah satu wujud sinergi tersebut.
-Ia berharap Musda X dapat menghasilkan keputusan strategis melalui tiga agenda utama, yakni penyampaian laporan pertanggungjawaban, penyusunan program kerja, serta pemilihan kepengurusan baru. 
-Ketua DPW LDII Jawa Timur, Amrodji Konawi, menambahkan bahwa Musda merupakan momentum evaluasi sekaligus penyusunan arah organisasi untuk lima tahun mendatang. Ia menegaskan, program kerja LDII di daerah harus selaras dengan delapan program pengabdian LDII untuk masyarakat serta mendukung prioritas pembangunan pemerintah daerah.
- Topik Terkait: 
- Keagamaan 
- Lembaga Dakwah Islam Indonesia (LDII) 
- Bagikan Posting Ini 
-Sebarkan informasi ini melalui platform:
-Posting Lainnya
- Berita • 28 November 2026 
-Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan
- Berita • 27 November 2026 
-Merawat Tradisi, Bangkitkan Ekonomi
- Berita • 27 November 2026 
-Rasa Legendaris Kebanggaan Lamongan
- Berita • 24 November 2026 
-Program Prioritas Lamongan di Mata Masyarakat
- Berita • 24 November 2026 
-Tidur Nyenyak Tanpa Takut Bocor Lagi!
- Berita • 22 November 2026 
-Tradisi Menguatkan Ekonomi, Perlindungan Menguatkan Nelayan
- Berita • 22 November 2026 
-Menjadi Wisudawan Membawa Manfaat
- Berita • 20 November 2026 
-Kenalan dengan Rovino, Atlet Berprestasi PBSI Lamongan
- Berita • 20 November 2026 
-Semakin Hijau dan Manis, Pesona Tabebuya
- Berita • 18 November 2026 
-Kolaborasi Erat Wujudkan Pembangunan Kuat
- Berita • 18 November 2026 
-Bukan Sekadar Tumbuh, Ekonomi Lamongan Semakin Tangguh
- Berita • 18 November 2026 
-Tak Perlu Takut Memulai Usaha
-LAPOR!
-Kategori Publikasi
-Agenda 
-Berita 
-Informasi 
-Pengumuman 
-Siaran Pers 
-PEMERINTAH KABUPATEN LAMONGAN
- Jl. Basuki Rahmad No. 1, Kecamatan Lamongan, Kabupaten Lamongan, Provinsi Jawa Timur, Kode Pos 62214 
- diskominfo@lamongankab.go.id 
- +628113021708 
- © 2026 Pemerintah Kabupaten Lamongan
+Pemkot Kediri Sosialisasikan PP Nomor 33 Tahun 2026,…
+Pemkot Kediri Sosialisasikan PP Nomor 33 Tahun 2026, Masyarakat Diimbau Lebih Bijak Membagikan Data Pribadi di Ruang Digital
+ berita | 
+ 21/11/2026
+ Pemerintah Kota Kediri melalui Dinas Komunikasi dan Informatika terus mendorong peningkatan kesadaran masyarakat terhadap pentingnya pelindungan data pribadi di tengah pesatnya perkembangan teknologi digital. Salah satu upaya tersebut dilakukan melalui sosialisasi Peraturan Pemerintah (PP) Nomor 33 Tahun 2026 tentang Peraturan Pelaksanaan Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.
+Jumat (20/11), Kepala Dinas Komunikasi dan Informatika Kota Kediri, Sugeng Wahyu Purba Kelana mengatakan dengan terbitnya PP Nomor 33 Tahun 2026 tentang Pelindungan Data Pribadi, menjadi momen penting dan strategis dalam menghadapi era transformasi digital. Untuk itu perlu dilakukan sosialisasi ke instansi pemerintah, pelaku usaha serta masyarakat agar semakin memahami pentingnya menjaga privasi dan keamanan data dalam aktivitas sehari-hari di ruang digital. 
+Data pribadi merupakan informasi yang harus dijaga dan digunakan secara bertanggung jawab. Data seperti nomor induk kependudukan (NIK), alamat rumah, nomor telepon, informasi rekening, dokumen identitas, hingga data kesehatan perlu dilindungi agar tidak disalahgunakan oleh pihak yang tidak bertanggung jawab. “Pelindungan data pribadi bukan hanya menjadi tanggung jawab pemerintah atau penyelenggara layanan digital, tetapi juga membutuhkan kesadaran setiap individu. Masyarakat harus semakin bijak dalam menggunakan media sosial dan berbagai platform digital, terutama ketika membagikan informasi yang berkaitan dengan identitas diri maupun orang lain,” pesannya.
+Sugeng juga mengingatkan masyarakat agar tidak mudah mengunggah atau menyebarluaskan data pribadi ke publik tanpa mempertimbangkan risiko yang ditimbulkan. Dengan membagikan foto dokumen identitas, kartu keluarga, alamat tempat tinggal atau tangkapan layar percakapan yang mengandung data sensitif, dapat membuka peluang terjadinya penipuan, pencurian identitas, peretasan akun, hingga berbagai bentuk penyalahgunaan lainnya.
+“Jangan sampai karena ingin berbagi informasi atau sekadar mengikuti tren di media sosial, kita justru membuka celah bagi pihak lain untuk menyalahgunakan data kita. Sebelum mengunggah atau meneruskan suatu informasi, pastikan terlebih dahulu apakah informasi tersebut valid, aman untuk dibagikan dan apakah kita sudah memiliki izin untuk menyebarkannya,” tegasnya.
+Lebih lanjut, Sugeng mengatakan bahwa penyebaran data pribadi secara sembarangan, khususnya data milik orang lain tanpa izin dapat berpotensi menimbulkan konsekuensi hukum. Untuk itu, pihaknya mengimbau agar masyarakat tidak menyebarkan identitas, nomor telepon, alamat, dokumen, informasi sensitif baik milik pribadi maupun orang lain.
+Melalui sosialisasi ini, Sugeng juga menyampaikan beberapa upaya yang dapat dilakukan untuk melindungi dan mengelola data pribadi. Upaya tersebut dapat dilakukan dengan membatasi informasi pribadi yang dibagikan, menggunakan pengaturan privasi pada akun digital, menjaga keamanan kata sandi hingga memastikan kebenaran dan keamanan informasi sebelum membagikannya kepada orang lain.
+“Mari kita bangun budaya digital yang aman, bertanggung jawab dan saling menghormati privasi. Sebelum mengunggah apapun di media sosial, kita biasakan untuk berpikir dan memeriksa data maupun informasi sebelum dibagikan dan tidak menyebarluaskan data pribadi secara sembarangan, saring dulu sebelum share. Dengan begitu, kita dapat bersama-sama menciptakan ruang digital yang lebih aman bagi masyarakat Kota Kediri,” pungkasnya.
+Berita Terkait
+Pemkot Kediri Ikuti Evaluasi PEMDI 2026, Targetkan Indeks Pemerintahan Digital Capai 2,2
+Pemkot Kediri Ikuti Evaluasi PEMDI 2026, Targetkan Indeks Pemerintahan Digital Capai 2,2
+Pj Wali Kota Kediri Buka Sosialisasi Gempur Rokok Ilegal, Ajak Masyarakat Perangi Peredaran Rokok Ilegal
+Pemkot Kediri Sosialisasikan Pengelolaan dan Pemanfaatan Data Kependudukan untuk Jaga Keamanan Data
+Pemkot Kediri dan Bakorwil I Madiun Pantau Perkembangan Harga Migor di Pasar Bandar
+×
 
-## https://portal.lamongankab.go.id/posting/65792
+## https://kedirikota.go.id/p/berita/10114240/pemkot-kediri-gelar-sayembara-desain-monumen-ikon-dan-lampu-hias-pedestrian-jalan-dhoho-bertema-dahanapura
 STATUS 200
-JUDUL: Merawat Tradisi, Bangkitkan Ekonomi | Portal Berita Pemerintah Kabupaten Lamongan
+JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
-OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/180b01c08057b5f408d0a932ab3cd7ca.png
-GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/180b01c08057b5f408d0a932ab3cd7ca.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a1becdd685514b2b382fd5babf31c566.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/8804d340f6a024edf17a80f109dfd067.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/b162f714bc4bb7a03fd0a40b37a34d8f.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/0f15b224083d85636173078b3cc2a399.png
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795235074.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1794999356.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795011101.jpg
 ISI:
-Merawat Tradisi, Bangkitkan Ekonomi | Portal Berita Pemerintah Kabupaten Lamongan
- Merawat Tradisi, Bangkitkan Ekonomi 
+Website Resmi Pemerintah Kota Kediri
+Beranda
 berita
-Jumat, 27 November 2026
-70x dilihat
-Siapa bilang acara budaya hanyalah sebuah tontonan? Realitanya kemeriahan pagelaran seni selalu beriringan dengan larisnya lapak-lapak UMKM lokal. Mulai dari berbagai kuliner hingga kerajinan tangan dapat terekspos, dikenal, dan lebih menarik minat masyarakat.
-Tidak hanya menjadi panggung pelestarian dan pengembangan adat budaya di Lamongan, Festival Adat Budaya Lamongan (FABL) yang kali pertama digelar pada Jum'at (27/11) ini juga terbukti memiliki dampak bagi ekonomi masyarakat, terutama UMKM (Usaha Mikro, Kecil, dan Menengah) Lamongan. Melibatkan puluhan stan pelaku UMKM, acara yg digelar 2 hari ini sukses menarik minat pengunjung sekaligus meningkatkan perputaran ekonomi di tingkat lokal secara signifikan.
-Salah satu pelaku usaha UMKM Lamongan Soe Art, Rima Yuni mengaku adanya festival semacam ini selain membantu promosi juga dapat menjadi riset akan kebutuhan dan minat masyarakat akan produk yang dimiliki.
-"Adanya festival seperti ini dapat membantu penjualan secara offline kami. Alhamdulillah sangat luar biasa karena kami bisa bertemu secara langsung dengan customer-customer. Penambahan jumlah penjualan dan omset tentunya pasti ada. Manfaat lainnya kita bisa mengetahui kebutuhan customer seperti apa? dan bisa kita masukkan ke list produksi selanjutnya," ungkapnya.
-Hadir pula dalam kesempatan tersebut, Bupati Lamongan Yuhronur Efendi mengapresiasi terselenggaranya kegiatan FABL 2026. Beliau juga menerima secara langsung surat pencatatan KIK atas 4 kuliner khas Lamongan (wingko babat, sego boran, pecel lele, dan tahu campur) dari Kepala Kantor Wilayah Kementerian Hukum Jawa Timur, Saiful Sahri.
-"Selamat dan sukses kepada DPD mantra yang menyelenggarakan acara ini sebagai satu ikhtiar untuk terus menjaga warisan budaya leluhur kita baik lisan tulis atau adat istiadat dan sebagainya yang ada di Lamongan ini," ujarnya.
-Lebih lanjut, di hari kedua FABL 2026 juga akan lebih meriah dengan adanya Kirab Budaya yabg menampilkan keberagamab seni dan ekspresi budaya khas Lamongan, penyerahan hadiah lomba, penyerahan buku sejarah desa, hingga tradisi rebutan Gunungan Lele, juga pagelaran campursari.
- Topik Terkait: 
- Budaya 
- Ekonomi 
- Ekonomi dan Bisnis 
- Festival Adat Budaya Lamongan (FABL) 
- Festival Adat Budaya Nusantara 
- UMKM 
- UMKM Naik Kelas 
- Bagikan Posting Ini 
-Sebarkan informasi ini melalui platform:
-Posting Lainnya
- Berita • 28 November 2026 
-Kebalankulon, Desa Mandiri Pendukung Pertanian Lamongan
- Berita • 28 November 2026 
-Harmoni Sosial Jadi Penggerak Pembangunan
- Berita • 27 November 2026 
-Rasa Legendaris Kebanggaan Lamongan
- Berita • 24 November 2026 
-Program Prioritas Lamongan di Mata Masyarakat
- Berita • 24 November 2026 
-Tidur Nyenyak Tanpa Takut Bocor Lagi!
- Berita • 22 November 2026 
-Tradisi Menguatkan Ekonomi, Perlindungan Menguatkan Nelayan
- Berita • 22 November 2026 
-Menjadi Wisudawan Membawa Manfaat
- Berita • 20 November 2026 
-Kenalan dengan Rovino, Atlet Berprestasi PBSI Lamongan
- Berita • 20 November 2026 
-Semakin Hijau dan Manis, Pesona Tabebuya
- Berita • 18 November 2026 
-Kolaborasi Erat Wujudkan Pembangunan Kuat
- Berita • 18 November 2026 
-Bukan Sekadar Tumbuh, Ekonomi Lamongan Semakin Tangguh
- Berita • 18 November 2026 
-Tak Perlu Takut Memulai Usaha
-LAPOR!
-Kategori Publikasi
-Agenda 
-Berita 
-Informasi 
-Pengumuman 
-Siaran Pers 
-PEMERINTAH KABUPATEN LAMONGAN
- Jl. Basuki Rahmad No. 1, Kecamatan Lamongan, Kabupaten Lamongan, Provinsi Jawa Timur, Kode Pos 62214 
- diskominfo@lamongankab.go.id 
- +628113021708 
- © 2026 Pemerintah Kabupaten Lamongan
+Pemkot Kediri Gelar Sayembara Desain Monumen Ikon…
+Pemkot Kediri Gelar Sayembara Desain Monumen Ikon dan Lampu Hias Pedestrian Jalan Dhoho Bertema Dahanapura
+ berita | 
+ 21/11/2026
+ Pemerintah Kota Kediri membuka kesempatan bagi masyarakat untuk berkontribusi dalam memperkuat identitas dan karakter Kota Kediri melalui Sayembara Desain Monumen Ikon dan Lampu Hias Pedestrian Jalan Dhoho dengan mengusung tema “Dahanapura”. Sebagai langkah awal, Badan Perencanaan Pembangunan Daerah (BAPPEDA) Kota Kediri menggelar technical meeting sayembara secara daring pada Jumat (20/11/2026).
+Sayembara ini merupakan tindak lanjut dari hasil Focus Group Discussion (FGD) perumusan ikon Kota Kediri yang sebelumnya diselenggarakan oleh Pemerintah Kota Kediri bersama akademisi, sejarawan, budayawan, serta perwakilan masyarakat. Melalui kegiatan tersebut, dirumuskan gagasan untuk menghadirkan identitas visual kota yang merepresentasikan nilai sejarah, budaya, dan karakter Kota Kediri.
+Dikonfirmasi secara terpisah, Salim Darmawan, Plt. Kepala BAPPEDA Kota Kediri menjelaskan, sayembara ini terbuka bagi perorangan maupun tim yang memiliki minat dan kompetensi di bidang arsitektur, desain perkotaan, desain produk, seni rupa, lanskap, pencahayaan, maupun bidang relevan lainnya.
+Dalam ketentuannya, peserta yang mendaftar secara tim terdiri atas maksimal tiga orang, termasuk ketua tim. Setiap peserta wajib menyampaikan satu paket desain yang mencakup dua objek sekaligus, yakni monumen ikon dan lampu hias pedestrian. Peserta diperbolehkan mengirimkan lebih dari satu paket desain dengan jumlah maksimal tiga paket.
+Selain itu, peserta wajib melengkapi formulir identitas, surat pernyataan orisinalitas dan kepatuhan, serta berkas karya sesuai format yang telah ditetapkan dan formatnya bisa diunduh pada laman https://bit.ly/Sayembara_IkonKotaKediri. Salim menegaskan bahwa karya yang diikutsertakan harus orisinal dan tidak melanggar hak cipta, hak desain, maupun hak kekayaan intelektual (HAKI). Karya juga belum pernah dipublikasikan maupun dinyatakan sebagai pemenang dalam sayembara sejenis. Sementara itu, anggota tim juri tidak diperkenankan mengikuti sayembara.
+Adapun tahapan pelaksanaan sayembara dimulai dari pendaftaran dan pengumpulan karya pada 20 November hingga 2 Desember 2026. Selanjutnya, penjurian tahap pertama berlangsung pada 27 November hingga 4 Desember 2026. Tiga peserta terbaik akan diumumkan pada 7 Desember 2026 untuk kemudian mengikuti presentasi dan penjurian tahap kedua pada 10 Desember 2026. Sementara pengumuman pemenang dijadwalkan pada 14 Desember 2026.
+Pemerintah Kota Kediri juga telah menyiapkan apresiasi bagi para pemenang. Juara pertama akan memperoleh uang tunai sebesar Rp 13 juta beserta Piagam Penghargaan Wali Kota Kediri. Juara kedua memperoleh Rp 3 juta dan Piagam Penghargaan Wali Kota Kediri, sedangkan juara ketiga memperoleh Rp 2 juta dan Piagam Penghargaan Wali Kota Kediri. Seluruh proses pendaftaran sayembara ini tidak dipungut biaya atau gratis.
+"Untuk gambaran lokasi penataan, monumen ikon direncanakan berada di ujung utara Jalan Dhoho, tepatnya pada area pedestrian sisi timur. Sementara itu, lampu hias pedestrian akan ditempatkan di sepanjang Jalan Dhoho dengan titik-titik pemasangan yang nantinya ditetapkan oleh Dinas Pekerjaan Umum dan Penataan Ruang (PUPR) Kota Kediri," ucapnya.
+Melalui sayembara ini, Salim berharap dapat menjaring gagasan dan kreativitas masyarakat dalam menghadirkan desain monumen serta elemen pencahayaan yang tidak hanya memiliki nilai estetika, tetapi juga mencerminkan identitas historis dan budaya Kota Kediri. "Kehadiran ikon dan lampu hias tersebut diharapkan dapat memperkuat karakter Jalan Dhoho sebagai salah satu kawasan yang merepresentasikan wajah Kota Kediri," tandasnya.
+Berita Terkait
+Pemkot Kediri Perkuat Kesejahteraan Warga melalui Bantuan Pangan dan Perbaikan Fasilitas Pendidikan serta Kesehatan
+Pemkot Kediri Gelar Rakor Pelayanan Adminduk bagi Penduduk Rentan dan Penduduk Non Permanen
+Pemkot Kediri Gelar Rakor Pelayanan Adminduk bagi Penduduk Rentan dan Penduduk Non Permanen
+Pemkot Kediri Ikuti Asistensi, Monitoring, dan Evaluasi Pasca Demonstrasi oleh Kemendgri
+Pj Wali Kota Kediri Ajak Masyarakat Manfaatkan Program Pemeriksaan Kesehatan Gratis
+×
 
-## https://www.jombangkab.go.id/berita/jombang-tuan-rumah-jatim-art-forum-2026-sebanyak-40-pelaku-budaya-jombang-terima-p
+## https://kedirikota.go.id/p/berita/10114231/turnamen-sepak-bola-wali-kota-cup-u-12-mbak-wali-dukung-penjaringan-bibit-atlet-sejak-dini
 STATUS 200
-JUDUL: Berita Tidak Ditemukan - Pemerintah Kabupaten Jombang
+JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
-OG_IMAGE: https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
-GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55657410568_fd50b6c4ae_w.jpg | https://live.staticflickr.com/65535/55657473684_1efc7472ee_w.jpg | https://live.staticflickr.com/65535/55657699730_cfdc9559c9_w.jpg | https://live.staticflickr.com/65535/55657410573_a6527eafe3.jpg | https://live.staticflickr.com/65535/55657699695_646bb6262d_c.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg
 ISI:
-Berita Tidak Ditemukan - Pemerintah Kabupaten Jombang
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+Turnamen Sepak Bola Wali Kota Cup U-12, Mbak Wali…
+Turnamen Sepak Bola Wali Kota Cup U-12, Mbak Wali Dukung Penjaringan Bibit Atlet Sejak Dini
+ berita | 
+ 16/11/2026
+Turnamen Sepak Bola Piala Wali Kota Cup U-12 SD/MI Kota Kediri menjadi wadah bagi pelajar untuk mengasah kemampuan dan memperoleh pengalaman bertanding sejak dini. Sebanyak 18 tim dari tiga kecamatan ambil bagian dalam kompetisi yang dibuka langsung oleh Wali Kota Kediri Vinanda Prameswati melalui tendangan kick off di Ngronggo Sport Art Center, Senin (16/11/2026). Pertandingan berlangsung selama tiga hari, 16–18 November 2026.
+Mbak Wali menyampaikan, kompetisi ini menjadi salah satu upaya untuk menjaring atlet-atlet potensial yang nantinya dapat dipersiapkan mengikuti ajang olahraga di tingkat lebih tinggi, seperti Popda, Porprov, dan kompetisi lainnya.
+Sebelum berlaga di tingkat kota, para peserta telah melalui seleksi secara bertahap, mulai dari tingkat kelurahan hingga kecamatan. Dari proses tersebut, atlet yang menunjukkan potensi dan kemampuan menonjol akan dipantau untuk mendapatkan pembinaan lebih lanjut.
+“Kalau nanti ada bibit-bibit unggul dalam bidang sepak bola ini, tentu akan terus kita lakukan pembinaan melalui kolaborasi dengan KONI dan Disbudparpora. Harapannya, anak-anak bisa terus mengembangkan potensi yang dimiliki, salah satunya di bidang olahraga sepak bola,” ujarnya.
+Selain kemampuan bermain, Mbak Wali juga mengingatkan para peserta untuk menjunjung tinggi sportivitas dan kejujuran selama bertanding. Ia berpesan agar setiap pemain menghormati lawan dan wasit serta menerima hasil pertandingan dengan lapang dada.
+“Yang terpenting adalah bagaimana kita tetap menjaga persaudaraan. Jadi, tetap jujur dalam bermain, hormati lawan dan wasit, apa pun hasilnya nanti,” pesannya.
+Rangkaian pembukaan turut dimeriahkan dengan penampilan drum band Gema Bahana dari siswa SDN Ngronggo 5 dan tari bertajuk Pitutur Simbah yang dibawakan siswa SDN Bangsal 3. Acara kemudian dilanjutkan dengan pertandingan ekshibisi sepak bola putri.
+Hadir dalam kegiatan tersebut Kepala Dinas Pendidikan Kota Kediri Mandung Sulaksono, Kepala Kantor Kementerian Agama Kota Kediri A. Zamroni, Ketua Askot PSSI Kota Kediri Tomi Ari Wibowo, Lurah Ngronggo Achmad Koharudin, pengawas dan kepala SD negeri maupun swasta se-Kota Kediri, serta para peserta turnamen.
+Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
+Berita Terkait
+Kota Kediri Raih ATM Award 2026, Mbak Wali Tegaskan Pentingnya Deteksi Dini
+Tasyakuran Kantor Baru Satpol PP, Mbak Wali Dorong Pelayanan yang Lebih Cepat dan Humanis
+Sekolah Rakyat Terintegrasi 2 Kota Kediri Mulai Beroperasi, Mbak Wali: Pendidikan Berkualitas untuk Semua Anak
+Berbagai Lomba Meriahkan Larasati PAUD, Mbak Wali Dorong Penguatan Pendidikan Anak Usia Dini
+Tinjau Wilayah Terdampak Gangguan Air PDAM, Mbak Wali Pastikan Penanganan Cepat untuk Warga
+×
+
+## https://www.jombangkab.go.id/berita/jombang-tuan-rumah-jatim-art-forum-2026-sebanyak-40-pelaku-budaya-jombang-terima-penghargaan-dari-bupati-warsubi-24984
+STATUS 200
+JUDUL: Jombang Tuan Rumah Jatim Art Forum 2026: Sebanyak 40 Pelaku Budaya Jombang Terima Penghargaan Dari Bupati Warsubi - Pemerintah Kabupaten Jombang
+TGL_META: 
+OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/11/562197ae-ff3e-48e2-bd87-43d6d4e964c7.jpg
+GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/11/562197ae-ff3e-48e2-bd87-43d6d4e964c7.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/556f5d1f-e204-47f6-8fe0-a29a851f7402.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/dc3e78b1-b335-416f-88e5-0b899c3cfda1.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/73c4e0a0-01b9-4a79-aee5-e080fb31064e.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/644e7fb2-bb66-4fa3-9607-4937e79d1974.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/502b0875-7b90-43cb-8b4e-354454f4c5d6.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/bb39da96-9e95-42e1-af8f-b6e267110d52.jpg
+ISI:
+Jombang Tuan Rumah Jatim Art Forum 2026: Sebanyak 40 Pelaku Budaya Jombang Terima Penghargaan Dari Bupati Warsubi - Pemerintah Kabupaten Jombang
 Beranda
 /
 Berita
-Berita Tidak Ditemukan
-Berita mungkin belum terbit atau tautan yang dibuka tidak tersedia.
-Berita tidak ditemukan.
-Berita mungkin belum terbit atau slug yang diminta tidak tersedia.
-Kembali ke Daftar Berita
+/
+Detail
+Detail Berita
+Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
+ Kembali ke daftar berita
+Kabupaten
+Jombang Tuan Rumah Jatim Art Forum 2026: Sebanyak 40 Pelaku Budaya Jombang Terima Penghargaan Dari Bupati Warsubi
+Gelaran Jatim Art Forum 2026 di Gedung Kesenian Jombang, Sabtu (28/11/2026), resmi dibuka oleh Bupati Jombang, Warsubi, S.H., M.Si. Momentum ini sekaligus dirangkai dengan penyerahan Penghargaan Pelaku Budaya Kabupaten Jombang Tahun 2026. Berlangsung selama tiga hari hingga Senin (30/11/2026), kegiatan tersebut menjadi ruang pertemuan strategis bagi para seniman, budayawan, dan akademisi se-Jawa Timur.
+ 28 November 2026
+ Pemerintah Kabupaten Jombang
+ 61 views
+#Jatim Art Forum 2026
+#Gedung Kesenian Jombang
+#Pelestari Budaya
+#Pelopor/Pembaharu Kebudayaan
+#Penggerak Budaya Masyarakat
+#Maestro Seni dan Budaya
+#Seniman Muda Berprestasi
+#Komunitas Pelestari Budaya
+#Jombang Maju dan Sejahtera Untuk Semua
+#Ludruk
+JOMBANGKAB
+ – Gelaran Jatim Art Forum 2026 di Gedung Kesenian Jombang, Sabtu (28/11/2026), resmi dibuka oleh Bupati Jombang, Warsubi, S.H., M.Si., ditandai dengan pemukulan kenthongan. Momentum ini sekaligus dirangkai dengan penyerahan Penghargaan Pelaku Budaya Kabupaten Jombang Tahun 2026. Berlangsung selama tiga hari hingga Senin (30/11/2026), kegiatan tersebut menjadi ruang pertemuan strategis bagi para seniman, budayawan, dan akademisi se-Jawa Timur.
+Dalam sambutannya, Bupati Warsubi menekankan bahwa Kabupaten Jombang memiliki kekayaan seni tradisi yang kuat dan berakar dari kehidupan masyarakat, seperti Ludruk, Besutan, Gambus Misri, hingga berbagai kesenian rakyat lainnya. Ia menegaskan pentingnya menjaga identitas daerah tersebut sembari mendorong regenerasi.
+"Melalui Jatim Art Forum, saya berharap para seniman dan budayawan dapat saling bertukar gagasan, memperkenalkan karya, dan membangun kerja sama, sehingga seni budaya Jawa Timur dapat terus berkembang tanpa kehilangan akar tradisinya," ujar Warsubi Bupati Jombang.
+Bupati juga menyoroti posisi historis Kabupaten Jombang sebagai tanah kelahiran kesenian ludruk di Jawa Timur yang pelestariannya harus terus diperkuat, salah satunya melalui penyelenggaraan festival secara berkelanjutan. Selain itu, Pemerintah Kabupaten Jombang berkomitmen mengoptimalkan fungsi Gedung Kesenian Jombang sebagai ruang kreasi dan pertunjukan yang aktif bagi seniman lokal.
+"Pemerintah Kabupaten Jombang berkomitmen untuk terus mendukung perkembangan seni dan budaya daerah. Upaya ini kami lakukan melalui penyediaan fasilitas bagi para pelaku seni, penguatan regenerasi seniman muda, pelestarian seni tradisi, serta mendorong lahirnya karya-karya baru yang tetap berakar pada budaya lokal dan mampu mengikuti perkembangan zaman," tambahnya.
+Sementara itu, Kepala Dinas Pendidikan dan Kebudayaan Kabupaten Jombang, Dra. Wor Windari, M.Si., selaku ketua pelaksana melaporkan bahwa pemberian penghargaan pelaku budaya tahun ini didasarkan pada Keputusan Bupati Jombang Nomor 100.3.3.2/344/415.10.1.3/2026.
+Sebanyak 40 pelaku budaya terpilih dalam enam kategori, yakni Pelestari Budaya, Pelopor/Pembaharu Kebudayaan, Penggerak Budaya Masyarakat, Maestro Seni dan Budaya, Seniman Muda Berprestasi, serta Komunitas Pelestari Budaya.
+Para penerima penghargaan mencakup beragam disiplin seni dan tradisi lokal Jombang, mulai dari Seni Besutan, Ludruk, Pedalangan, Karawitan, Tari Remo Boletan, Wayang Topeng Jatiduwur, Wayang Potehi Gudo, Jaranan Dor, Gambus Misri, Ishari, hingga tradisi lisan, Tradisi Arak Tumpeng Ponco Tuk, Tradisi Wiwit Kopi, dan pelestarian cagar budaya.
+"Semoga Jatim Art Forum 2026 dan Penghargaan Pelaku Budaya Tahun 2026 dapat menjadi momentum penguatan identitas budaya Jombang, serta mendorong generasi muda untuk terus mencintai, melestarikan, dan mengembangkan warisan budaya kita," tutur Wor Windari.
+Tidak hanya itu, dalam acara yang dihadiri Ketua DPRD Kabupaten Jombang Hadi Atmaji, S.Ag., Wakapolres Jombang, Dewan Kesenian Jawa Timur Suroso, Sekretaris Daerah Kabupaten Jombang Agus Purnomo, S.H., M.Si., Ketua Tim Penggerak PKK Kabupaten Jombang Yuliati Nugrahani Warsubi, bersama Ning Ema Erfina Salmanudin, Ketua DWP Kabupaten Jombang Lilik Agus Purnomo, serta jajaran kepala perangkat daerah lingkup Pemkab Jombang ini, Bupati Jombang Warsubi memberikan 2 hadiah umroh kepada penerima penghargaan dengan cara diundi. Dan yang beruntung mendapatkan hadiah umroh adalah Tajib, maestro seni dan budaya, Seni Ludruk Besutan dan Didik Purwanto Pelestari Budaya Seni Ludruk.
+Rangkaian Agenda Jatim Art Forum 2026
+Selama tiga hari pelaksanaan di area dalam dan luar Gedung Kesenian Jombang, masyarakat dapat menikmati beragam agenda kebudayaan secara terbuka:
+Sabtu (28/11/2026):
+ Pembukaan resmi, fragmen Besutan, Orasi Kebudayaan oleh Sapto Anggoro, Dramatari Sarip Tambakoso, pemutaran dan diskusi film Besutan "Akar Metamorfosa Seni Pertunjukan Jawa Timur", serta pentas malam Ludruk Guyub Rukun bersama Kartolo CS.
+Minggu (29/11/2026):
+ Sarasehan Ludruk pada pagi hingga siang hari, dilanjutkan pertunjukan Teater Laksana dan Musik Joel Tampeng feat Hewodn pada sore hari, serta pentas lakon ASU dari Komunitas Tombo Ati pada malam hari.
+Senin (30/11/2026):
+ Diskusi sastra pada siang hari, monolog Rendra Narendra dan diskusi teater pada sore hari, serta ditutup pada malam hari dengan Orasi Kebudayaan oleh Romo Sindhunata dan pertunjukan Ludruk Budhi Wijaya.
 ↑
-
-## https://kedirikota.go.id/p/berita/10114237/kota-kediri-siap-jadi-tuan-rumah-porprov-jatim-xi-tahun-2029-bidik-lahirnya
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55619360438_b7f27e8342_z.jpg | https://live.staticflickr.com/65535/54484129453_ba8dc3f973_b.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-404
-The page you are looking for was not found.
-Back to Home
-×
-
-## https://kedirikota.go.id/p/berita/10114239/pemkot-kediri-sosialisasikan-pp-nomor-33-tahun-2026-masyarakat-diimbau-lebi
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55619360438_b7f27e8342_z.jpg | https://live.staticflickr.com/65535/54484129453_ba8dc3f973_b.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-404
-The page you are looking for was not found.
-Back to Home
-×
-
-## https://kedirikota.go.id/p/berita/10114240/pemkot-kediri-gelar-sayembara-desain-monumen-ikon-dan-lampu-hias-pedestrian
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55619360438_b7f27e8342_z.jpg | https://live.staticflickr.com/65535/54484129453_ba8dc3f973_b.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-404
-The page you are looking for was not found.
-Back to Home
-×
