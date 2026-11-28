@@ -1,178 +1,358 @@
-## https://kedirikota.go.id/p/berita/10114237/kota-kediri-siap-jadi-tuan-rumah-porprov-jatim-xi-tahun-2029-bidik-lahirnya-atlet-berprestasi-dan-dampak-ekonomi
+## https://banyuwangikab.go.id/berita/umk-banyuwangi-2027-ditetapkan-rp-3-2-juta-naik-7-85-persen
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen
 TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55661545001_87b0b34e3d_w.jpg | https://live.staticflickr.com/65535/55661670068_b5be849dc8_w.jpg | https://live.staticflickr.com/65535/55661670043_e2d0a18ddb_z.jpg | https://live.staticflickr.com/65535/55661731044_ffea25b88f_c.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg
+OG_IMAGE: https://banyuwangikab.go.id/media/berita/thumbnail/thmb_kcbidlcurc_whatsapp-image-2026-11-26-at-195151.jpeg
+GAMBAR: https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png
 ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Kota Kediri Siap Jadi Tuan Rumah Porprov Jatim XI…
-Kota Kediri Siap Jadi Tuan Rumah Porprov Jatim XI Tahun 2029, Bidik Lahirnya Atlet Berprestasi dan Dampak Ekonomi
- berita | 
- 18/11/2026
-Kota Kediri menyatakan kesiapan untuk menjadi tuan rumah Pekan Olahraga Provinsi (Porprov) Jawa Timur XI Tahun 2029. Kesiapan tersebut dibahas dalam audiensi antara Wakil Wali Kota Kediri Qowimuddin dan jajaran Komite Olahraga Nasional Indonesia (KONI) Provinsi Jawa Timur di Balai Kota Kediri, Rabu (18/11/2026).
-Pertemuan ini menjadi simbol komitmen Pemerintah Kota Kediri dalam mempersiapkan diri sebagai calon tuan rumah ajang olahraga tingkat provinsi tersebut. Pertemuan tersebut menjadi ruang koordinasi untuk membahas berbagai aspek yang perlu dipersiapkan, mulai dari kesiapan sarana dan prasarana olahraga hingga dukungan berbagai pihak dalam penyelenggaraan Porprov.
-Wakil Wali Kota Kediri Qowimuddin menyampaikan kesiapan tersebut didukung oleh berbagai persiapan yang telah dilakukan sejak Juni, termasuk koordinasi dengan daerah penyangga, yakni Kabupaten Kediri dan Kabupaten Blitar. Menurutnya, penyelenggaraan Porprov membutuhkan kerja sama dengan daerah lain sehingga tidak dapat dilaksanakan oleh Kota Kediri sendiri. "Alhamdulillah kami baru saja melakukan audiensi dengan KONI Jawa Timur. Insya Allah kami siap menjadi tuan rumah penyelenggaraan Porprov Jawa Timur ke-XI tahun 2029 mendatang," ujarnya.
-Gus Qowim menjelaskan, rencana penyelenggaraan Porprov sejalan dengan visi dan misi Kota Kediri, yakni Kediri City Tourism. Sebab, ajang olahraga tersebut tidak hanya menjadi sarana pengembangan potensi olahraga dan melahirkan atlet-atlet berprestasi, tetapi juga berpeluang memberikan dampak positif terhadap perekonomian daerah. "Harapan kami Kota Kediri mendapat manfaat tidak hanya lahirnya atlet-atlet berprestasi tetapi juga perputaran ekonomi," jelasnya.
-Terkait dukungan anggaran, Sekretaris Daerah Kota Kediri Endang Kartika Sari menyampaikan bahwa estimasi anggaran untuk persiapan penyelenggaraan Porprov mencapai Rp32.250.000.000. Anggaran tersebut direncanakan untuk dialokasikan pada tahun 2027 dan 2028, terutama untuk pembangunan venue olahraga. Beberapa fasilitas yang menjadi prioritas di Kota Kediri meliputi lintasan atletik, lintasan sepatu roda, serta fasilitas panjat tebing nomor speed. "Untuk mengurangi biaya nanti kita upayakan ada CSR dari perusahaan-perusahaan di Kota Kediri. Lalu kami juga akan mengumpulkan pihak-pihak terkait untuk menuju Porprov 2029. Nanti kita akan mendata jadi untuk akomodasi Kota Kediri bisa mencukupi," imbuh Endang.
-Ketua KONI Jawa Timur Muhammad Nabil menyampaikan bahwa audiensi tersebut merupakan tindak lanjut dari undangan Pemerintah Kota Kediri terkait pengajuan sebagai calon tuan rumah Porprov Jawa Timur XI Tahun 2029. Persiapan sejak dini diperlukan karena pemerintah daerah perlu mengalokasikan anggaran pada tahun 2027 dan 2028, sekaligus menyiapkan venue cabang olahraga apabila nantinya mendapat amanah sebagai tuan rumah.
-"Hari ini ada pertemuan audiensi atas undangan Pemkot Kediri. Poinnya bahwa Kota Kediri siap menjadi tuan rumah pelaksanaan Porprov Jatim XI tahun 2029. Saya bersyukur Pemkot Kediri didampingi jajaran perangkat daerah, anggota DPRD, KONI siap melaksanakan Porprov dan ini poin bagi kami," ungkapnya.
-Lebih lanjut, Muhammad Nabil menjelaskan bahwa rencana penyelenggaraan Porprov Jawa Timur XI Tahun 2029 akan melibatkan empat daerah, yakni Kota Kediri, Kabupaten Kediri, Kota Blitar, dan Kabupaten Blitar. Saat ini, prosesnya masih berada pada tahap pengajuan dari daerah calon tuan rumah. Selanjutnya, usulan tersebut akan dibahas dalam Rapat Kerja Provinsi (Rakerprov) KONI Jawa Timur. Lalu keputusan Gubernur Jawa Timur.
-Terkait pembagian cabang olahraga, Muhammad Nabil menjelaskan bahwa setiap daerah nantinya akan menyampaikan kesiapan venue untuk cabang olahraga tertentu. Pembagian tersebut akan disesuaikan dengan kesepakatan bersama antar pimpinan daerah yang terlibat. "Tadi saya sampaikan kepada Bapak Wakil Wali Kota sebagai catatan penyelenggaraan di Malang Raya kemarin pesertanya sekitar 22 ribu. Saya lihat Kota Kediri ini siap tinggal nanti kita lihat perkembangan Kota Kediri dan lainnya ini seperti apa," pungkasnya.
-Dari hasil pertemuan tersebut, Muhammad Nabil menilai Kota Kediri telah menunjukkan kesiapan awal yang baik. Selanjutnya, perkembangan kesiapan Kota Kediri bersama daerah lainnya akan terus dipantau dalam proses menuju penetapan tuan rumah. Ia juga menambahkan bahwa pembangunan venue baru perlu diikuti dengan kesinambungan pembinaan olahraga agar fasilitas yang tersedia dapat dimanfaatkan untuk mendukung peningkatan prestasi atlet.
-Turut hadir dalam kegiatan tersebut jajaran KONI Jawa Timur, Anggota DPRD Kota Kediri Imam Wihdan, Kepala Disbudparpora Un Ahamd, OPD terkait, Ketua KONI Kota Kediri Eko Agus Koko, serta tamu undangan lainnya.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Kota Kediri Tuan Rumah Jatim Martial Arts Championship 2026, Jadi Ajang Prestasi sekaligus Promosi Wisata
-Sabuk Wali Kota Kediri Jadi Panggung Sportivitas, 118 Atlet Bertarung di "Tarung Juara Sejati"
-Kota Kediri Jadi Tuan Rumah Perkemahan Wirakarya Jatim 2026, Mbak Wali Sambut Kolaborasi Pramuka Bedah RTLH
-Empat Calon Paskibraka Kota Kediri Ikuti Seleksi di Tingkat Provinsi Jawa Timur, Mbak Wali Beri Motivasi dan Semangat
-Kota Kediri Jadi Tuan Rumah Babak Kualifikasi Porprov Jatim IX/2025, Mbak Vinanda Harapkan Kota Kediri Jadi Destinasi Sport Tourism
+UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen | Berita Banyuwangi 
+ Jumat, 27 November 2026 
+BANYUWANGI – Upah Minimum Kabupaten (UMK) di Kabupaten Banyuwangi tahun 2027 ditetapkan sebesar Rp 3.223.793, naik 7,85 persen atau Rp 234.648 dibandingkan UMK tahun sebelumnya yang sebesar Rp 2.989.145.
+UMK Banyuwangi 2027 resmi ditetapkan Pemerintah Provinsi Jawa Timur bersamaan dengan kabupaten/kota lainnya berdasarkan Surat Keputusan Gubernur Jawa Timur Nomor 100.3.3.1/778/013/2026 tertanggal 25 November 2026.
+"UMK sesuai dengan apa yang diusulkan, yakni sebesar 7,85 persen lebih tinggi dibandingkan tahun lalu, menjadi Rp 3.223.793," kata Kepala Dinas Tenaga Kerja, Transmigrasi, dan Perindustrian (Disnakertrans) Banyuwangi, Wawan Yadmadi,, Kamis (26/11/2026).
+Rekomendasi usulan penetapan UMK Banyuwangi didasarkan pada hasil rapat Dewan Pengupahan Kabupaten Banyuwangi bersama Disnakertrans, 19 November lalu.
+Penghitungan upah minimum ini menggunakan aturan yang tertuang dalam Peraturan Pemerintah Nomor 49 Tahun 2025 tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan.
+Selain itu juga menggunakan indek 0,5 sampai dengan 1,0 menggunakan Undang-Undang Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan.
+"Pedoman tersebut mencakup penggunaan data Kebutuhan Hidup Layak (KHL), kondisi ekonomi, dan ketenagakerjaan sebagai dasar dalam proses penetapan upah minimum tahun 2027," terang Wawan.
+UMK Banyuwangi termasuk tinggi di kawasan Sekar Kijang. Lebih tinggi dari Kabupaten Lumajang (Rp 2.746.942,13), Kabupaten Bondowoso (Rp 2.730.000), Kabupaten Situbondo (Rp 2.730.000), dan terpaut tipis dari Kabupaten Jember Rp 3.277.270,34.
+"Kenaikan ini merupakan bentuk komitmen bersama antara pemerintah dan semua unsur, antara lain perusahaan dan pekerja, dalam upaya meningkatkan perlindungan dan kesejahteraan pekerja, sekaligus menjaga daya beli masyarakat di tengah dinamika kebutuhan hidup dan perkembangan ekonomi," kata Wawan.
+Kebijakan pengupahan juga mempertimbangkan keberlangsungan dunia usaha, produktivitas perusahaan, serta iklim investasi yang kondusif.
+Penkab Banyuwangi khususnya akan terus mendorong agar kenaikan UMK ini menjadi momentum untuk membangun hubungan industrial yang harmonis, meningkatkan produktivitas tenaga kerja, dan memperkuat daya saing dunia usaha.
+"Harapan kita, kesejahteraan pekerja semakin meningkat, perusahaan semakin berkembang, investasi semakin tumbuh, dan pada akhirnya semakin banyak lapangan kerja tercipta bagi masyarakat Banyuwangi," ungkapnya.
+Dalam waktu dekat, pihaknya akan segera melakukan sosialisasi terkait kenaikan upah ini kepada sejumlah perusahaan yang ada di Banyuwangi. (*)
+Bagikan:
+Pindai QR Code
 ×
+Scan dengan kamera HP untuk membuka halaman ini
+ Unduh QR
+Tutup
+Tautan berhasil disalin ke clipboard!
+ Berita Terkait
 
-## https://kedirikota.go.id/p/berita/10114239/pemkot-kediri-sosialisasikan-pp-nomor-33-tahun-2026-masyarakat-diimbau-lebih-bijak-membagikan-data-pribadi-di-ruang-digital
+## https://banyuwangikab.go.id/berita/jadikan-data-sebagai-kompas-pembangunan-banyuwangi-perkuat-satu-data-daerah
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah
 TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795235074.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795235074.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1794999356.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795011101.jpg
+OG_IMAGE: https://banyuwangikab.go.id/media/berita/thumbnail/thmb_xiwbydsjde_whatsapp-image-2026-11-26-at-160113.jpeg
+GAMBAR: https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png
 ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Pemkot Kediri Sosialisasikan PP Nomor 33 Tahun 2026,…
-Pemkot Kediri Sosialisasikan PP Nomor 33 Tahun 2026, Masyarakat Diimbau Lebih Bijak Membagikan Data Pribadi di Ruang Digital
- berita | 
- 21/11/2026
- Pemerintah Kota Kediri melalui Dinas Komunikasi dan Informatika terus mendorong peningkatan kesadaran masyarakat terhadap pentingnya pelindungan data pribadi di tengah pesatnya perkembangan teknologi digital. Salah satu upaya tersebut dilakukan melalui sosialisasi Peraturan Pemerintah (PP) Nomor 33 Tahun 2026 tentang Peraturan Pelaksanaan Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.
-Jumat (20/11), Kepala Dinas Komunikasi dan Informatika Kota Kediri, Sugeng Wahyu Purba Kelana mengatakan dengan terbitnya PP Nomor 33 Tahun 2026 tentang Pelindungan Data Pribadi, menjadi momen penting dan strategis dalam menghadapi era transformasi digital. Untuk itu perlu dilakukan sosialisasi ke instansi pemerintah, pelaku usaha serta masyarakat agar semakin memahami pentingnya menjaga privasi dan keamanan data dalam aktivitas sehari-hari di ruang digital. 
-Data pribadi merupakan informasi yang harus dijaga dan digunakan secara bertanggung jawab. Data seperti nomor induk kependudukan (NIK), alamat rumah, nomor telepon, informasi rekening, dokumen identitas, hingga data kesehatan perlu dilindungi agar tidak disalahgunakan oleh pihak yang tidak bertanggung jawab. “Pelindungan data pribadi bukan hanya menjadi tanggung jawab pemerintah atau penyelenggara layanan digital, tetapi juga membutuhkan kesadaran setiap individu. Masyarakat harus semakin bijak dalam menggunakan media sosial dan berbagai platform digital, terutama ketika membagikan informasi yang berkaitan dengan identitas diri maupun orang lain,” pesannya.
-Sugeng juga mengingatkan masyarakat agar tidak mudah mengunggah atau menyebarluaskan data pribadi ke publik tanpa mempertimbangkan risiko yang ditimbulkan. Dengan membagikan foto dokumen identitas, kartu keluarga, alamat tempat tinggal atau tangkapan layar percakapan yang mengandung data sensitif, dapat membuka peluang terjadinya penipuan, pencurian identitas, peretasan akun, hingga berbagai bentuk penyalahgunaan lainnya.
-“Jangan sampai karena ingin berbagi informasi atau sekadar mengikuti tren di media sosial, kita justru membuka celah bagi pihak lain untuk menyalahgunakan data kita. Sebelum mengunggah atau meneruskan suatu informasi, pastikan terlebih dahulu apakah informasi tersebut valid, aman untuk dibagikan dan apakah kita sudah memiliki izin untuk menyebarkannya,” tegasnya.
-Lebih lanjut, Sugeng mengatakan bahwa penyebaran data pribadi secara sembarangan, khususnya data milik orang lain tanpa izin dapat berpotensi menimbulkan konsekuensi hukum. Untuk itu, pihaknya mengimbau agar masyarakat tidak menyebarkan identitas, nomor telepon, alamat, dokumen, informasi sensitif baik milik pribadi maupun orang lain.
-Melalui sosialisasi ini, Sugeng juga menyampaikan beberapa upaya yang dapat dilakukan untuk melindungi dan mengelola data pribadi. Upaya tersebut dapat dilakukan dengan membatasi informasi pribadi yang dibagikan, menggunakan pengaturan privasi pada akun digital, menjaga keamanan kata sandi hingga memastikan kebenaran dan keamanan informasi sebelum membagikannya kepada orang lain.
-“Mari kita bangun budaya digital yang aman, bertanggung jawab dan saling menghormati privasi. Sebelum mengunggah apapun di media sosial, kita biasakan untuk berpikir dan memeriksa data maupun informasi sebelum dibagikan dan tidak menyebarluaskan data pribadi secara sembarangan, saring dulu sebelum share. Dengan begitu, kita dapat bersama-sama menciptakan ruang digital yang lebih aman bagi masyarakat Kota Kediri,” pungkasnya.
-Berita Terkait
-Pemkot Kediri Ikuti Evaluasi PEMDI 2026, Targetkan Indeks Pemerintahan Digital Capai 2,2
-Pemkot Kediri Ikuti Evaluasi PEMDI 2026, Targetkan Indeks Pemerintahan Digital Capai 2,2
-Pj Wali Kota Kediri Buka Sosialisasi Gempur Rokok Ilegal, Ajak Masyarakat Perangi Peredaran Rokok Ilegal
-Pemkot Kediri Sosialisasikan Pengelolaan dan Pemanfaatan Data Kependudukan untuk Jaga Keamanan Data
-Pemkot Kediri dan Bakorwil I Madiun Pantau Perkembangan Harga Migor di Pasar Bandar
+Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah | Berita Banyuwangi 
+ Kamis, 26 November 2026 
+Banyuwangi – Pemkab Banyuwangi terus berupaya memperkuat tata kelola data sebagai pondasi utama mewujudkan pembangunan daerah yang semakin terarah. Upaya tersebut salah satunya diwujudkan dengan menggelar Forum Satu Data Kabupaten Banyuwangi di Aula Minak Jinggo, Kamis (26/11/2026).
+Kegiatan ini melibatkan empat pilar Satu Data Indonesia, yang terdiri atas Badan Pusat Statistik (BPS) sebagai pembina data, Badan Perencanaan Pembangunan Daerah (Bappeda) sebagai koordinator data, Diskominfo sebagai wali data, serta perwakilan seluruh OPD sebagai produsen data.
+“Pertemuan ini menjadi momentum untuk menyamakan persepsi sekaligus memperkuat sinergi antarpilar dalam menghasilkan data yang akurat, valid, terpadu dan dapat dipertanggungjawabkan,” ujar Asisten Administrasi Umum, Budi Santoso, saat membuka kegiatan. Turut hadir, Kepala BPS Banyuwangi Abdus Salam.
+Menurutnya, kualitas data menjadi pondasi utama dalam penyusunan kebijakan dan perencanaan pembangunan daerah. Sebab, setiap kebijakan yang dirumuskan pemerintah harus berangkat dari data yang berkualitas.
+"Semua kebijakan dan perencanaan berawal dari data. Maka, data terus kita maksimalkan. Ketika sumber datanya bagus, insyaallah perencanaan hingga implementasinya juga akan berjalan dengan baik dan memberikan manfaat nyata bagi masyarakat," ujarnya.
+“Melalui Forum Satu Data ini, seluruh perangkat daerah semakin memperkuat komitmen dalam menghasilkan dan mengelola data berkualitas,” imbuhnya.
+Sementara itu, Kepala BPS Banyuwangi Abdus Salam menegaskan pihaknya terus mendukung upaya pemkab dalam aktualisasi Satu Data Banyuwangi.
+Menurutnya, sinergi seluruh pilar menjadi kunci untuk meningkatkan kualitas tata kelola satu data di Banyuwangi. BPS siap membantu pemkab dalam memaksimalkan penyajian data sesuai dengan prinsip Satu Data. 
+"Dengan kolaborasi bersama kita berharap peningkatan kualitas dan integrasi Satu Data Banyuwangi bisa terwujud," ujarnya. (*)
+Bagikan:
+Pindai QR Code
 ×
+Scan dengan kamera HP untuk membuka halaman ini
+ Unduh QR
+Tutup
+Tautan berhasil disalin ke clipboard!
+ Berita Terkait
 
-## https://kedirikota.go.id/p/berita/10114240/pemkot-kediri-gelar-sayembara-desain-monumen-ikon-dan-lampu-hias-pedestrian-jalan-dhoho-bertema-dahanapura
+## https://banyuwangikab.go.id/berita/tangani-sampah-secara-sirkular-program-banyuwangi-hijau-telah-jangkau-79-desa
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: Tangani Sampah Secara Sirkular, Program Banyuwangi Hijau Telah Jangkau 79 Desa
 TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795235074.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1794999356.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795011101.jpg
+OG_IMAGE: https://banyuwangikab.go.id/media/berita/thumbnail/thmb_iamedfxats_whatsapp-image-2026-11-26-at-111659.jpeg
+GAMBAR: https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png
 ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Pemkot Kediri Gelar Sayembara Desain Monumen Ikon…
-Pemkot Kediri Gelar Sayembara Desain Monumen Ikon dan Lampu Hias Pedestrian Jalan Dhoho Bertema Dahanapura
- berita | 
- 21/11/2026
- Pemerintah Kota Kediri membuka kesempatan bagi masyarakat untuk berkontribusi dalam memperkuat identitas dan karakter Kota Kediri melalui Sayembara Desain Monumen Ikon dan Lampu Hias Pedestrian Jalan Dhoho dengan mengusung tema “Dahanapura”. Sebagai langkah awal, Badan Perencanaan Pembangunan Daerah (BAPPEDA) Kota Kediri menggelar technical meeting sayembara secara daring pada Jumat (20/11/2026).
-Sayembara ini merupakan tindak lanjut dari hasil Focus Group Discussion (FGD) perumusan ikon Kota Kediri yang sebelumnya diselenggarakan oleh Pemerintah Kota Kediri bersama akademisi, sejarawan, budayawan, serta perwakilan masyarakat. Melalui kegiatan tersebut, dirumuskan gagasan untuk menghadirkan identitas visual kota yang merepresentasikan nilai sejarah, budaya, dan karakter Kota Kediri.
-Dikonfirmasi secara terpisah, Salim Darmawan, Plt. Kepala BAPPEDA Kota Kediri menjelaskan, sayembara ini terbuka bagi perorangan maupun tim yang memiliki minat dan kompetensi di bidang arsitektur, desain perkotaan, desain produk, seni rupa, lanskap, pencahayaan, maupun bidang relevan lainnya.
-Dalam ketentuannya, peserta yang mendaftar secara tim terdiri atas maksimal tiga orang, termasuk ketua tim. Setiap peserta wajib menyampaikan satu paket desain yang mencakup dua objek sekaligus, yakni monumen ikon dan lampu hias pedestrian. Peserta diperbolehkan mengirimkan lebih dari satu paket desain dengan jumlah maksimal tiga paket.
-Selain itu, peserta wajib melengkapi formulir identitas, surat pernyataan orisinalitas dan kepatuhan, serta berkas karya sesuai format yang telah ditetapkan dan formatnya bisa diunduh pada laman https://bit.ly/Sayembara_IkonKotaKediri. Salim menegaskan bahwa karya yang diikutsertakan harus orisinal dan tidak melanggar hak cipta, hak desain, maupun hak kekayaan intelektual (HAKI). Karya juga belum pernah dipublikasikan maupun dinyatakan sebagai pemenang dalam sayembara sejenis. Sementara itu, anggota tim juri tidak diperkenankan mengikuti sayembara.
-Adapun tahapan pelaksanaan sayembara dimulai dari pendaftaran dan pengumpulan karya pada 20 November hingga 2 Desember 2026. Selanjutnya, penjurian tahap pertama berlangsung pada 27 November hingga 4 Desember 2026. Tiga peserta terbaik akan diumumkan pada 7 Desember 2026 untuk kemudian mengikuti presentasi dan penjurian tahap kedua pada 10 Desember 2026. Sementara pengumuman pemenang dijadwalkan pada 14 Desember 2026.
-Pemerintah Kota Kediri juga telah menyiapkan apresiasi bagi para pemenang. Juara pertama akan memperoleh uang tunai sebesar Rp 13 juta beserta Piagam Penghargaan Wali Kota Kediri. Juara kedua memperoleh Rp 3 juta dan Piagam Penghargaan Wali Kota Kediri, sedangkan juara ketiga memperoleh Rp 2 juta dan Piagam Penghargaan Wali Kota Kediri. Seluruh proses pendaftaran sayembara ini tidak dipungut biaya atau gratis.
-"Untuk gambaran lokasi penataan, monumen ikon direncanakan berada di ujung utara Jalan Dhoho, tepatnya pada area pedestrian sisi timur. Sementara itu, lampu hias pedestrian akan ditempatkan di sepanjang Jalan Dhoho dengan titik-titik pemasangan yang nantinya ditetapkan oleh Dinas Pekerjaan Umum dan Penataan Ruang (PUPR) Kota Kediri," ucapnya.
-Melalui sayembara ini, Salim berharap dapat menjaring gagasan dan kreativitas masyarakat dalam menghadirkan desain monumen serta elemen pencahayaan yang tidak hanya memiliki nilai estetika, tetapi juga mencerminkan identitas historis dan budaya Kota Kediri. "Kehadiran ikon dan lampu hias tersebut diharapkan dapat memperkuat karakter Jalan Dhoho sebagai salah satu kawasan yang merepresentasikan wajah Kota Kediri," tandasnya.
-Berita Terkait
-Pemkot Kediri Perkuat Kesejahteraan Warga melalui Bantuan Pangan dan Perbaikan Fasilitas Pendidikan serta Kesehatan
-Pemkot Kediri Gelar Rakor Pelayanan Adminduk bagi Penduduk Rentan dan Penduduk Non Permanen
-Pemkot Kediri Gelar Rakor Pelayanan Adminduk bagi Penduduk Rentan dan Penduduk Non Permanen
-Pemkot Kediri Ikuti Asistensi, Monitoring, dan Evaluasi Pasca Demonstrasi oleh Kemendgri
-Pj Wali Kota Kediri Ajak Masyarakat Manfaatkan Program Pemeriksaan Kesehatan Gratis
+Tangani Sampah Secara Sirkular, Program Banyuwangi Hijau Telah Jangkau 79 Desa | Berita Banyuwangi 
+ Kamis, 26 November 2026 
+BANYUWANGI – Pemkab Banyuwangi terus memperkuat pengelolaan sampah secara berkelanjutan melalui program Banyuwangi Hijau. Mengusung pendekatan dari hulu ke hilir, program ini telah menjangkau 79 desa yang tersebar di 10 kecamatan.
+Banyuwangi Hijau merupakan program pengelolaan sampah terintegrasi yang tidak hanya berfokus pada penyediaan fasilitas pengolahan sampah, tetapi juga membangun kesadaran dan mengubah perilaku masyarakat. Upaya tersebut dilakukan melalui edukasi, layanan pengangkutan sampah, hingga penyediaan infrastruktur pengolahan sampah berupa Tempat Pengolahan Sampah Reduce, Reuse, Recycle (TPS3R) minim residu.
+Bupati Ipuk Fiestiandani mengapresiasi warga masyarakat yang terus mendukung program Banyuwangi Hijau sebagai upaya pengurangan sampah dari hulu. Menurutnya, pengelolaan sampah membutuhkan komitmen semua pihak, mulai dari pengelola hingga masyarakat.
+“Banyuwangi Hijau menjadi salah satu ujung tombak pengelolaan sampah di Banyuwangi, dan kami terus berharap warga mengikuti program ini. Karena ini adalah program pengelolaan sampah yang sirkular dan ramah lingkungan. Sampah yang masuk diolah lebih lanjut,” kata Ipuk. 
+Hingga saat ini, layanan Banyuwangi Hijau telah menjangkau 79 desa di 10 kecamatan, baik melalui layanan pengangkutan sampah maupun edukasi kepada masyarakat.
+Berbagai kegiatan edukasi dilakukan secara berkelanjutan, mulai dari pemicuan Sanitasi Total Berbasis Masyarakat (STBM), kunjungan rumah, pendampingan warga, hingga penguatan peran pemerintah desa.
+Sejumlah desa mencatatkan tingkat partisipasi warga yang cukup tinggi untuk ikut program Banyuwangi Hijau. Di antaranya Desa Kaligung, Kecamatan Blimbingsari, sebesar 47,1 persen; Desa Sukonatar, Kecamatan Srono, sebesar 38,9 persen; dan Desa Aliyan, Kecamatan Rogojampi, sebesar 37,1 persen.
+Ipuk mengatakan, edukasi menjadi fondasi penting dalam membangun budaya pengelolaan sampah yang baik. Sebab, keberhasilan pengelolaan sampah tidak cukup hanya dengan menyediakan fasilitas, tetapi juga membutuhkan perubahan kebiasaan masyarakat.
+Selain edukasi dan layanan pengangkutan, Banyuwangi Hijau juga memperkuat infrastruktur pengolahan sampah. Salah satunya lewat TPS3R Balak di Kecamatan Songgon yang memiliki kapasitas pengolahan hingga 84 ton sampah per hari.
+TPS3R tersebut tidak hanya mengolah sampah rumah tangga lebih lanjut, namun juga mengolah sampah menjadi produk turunan berupa kompos, material daur ulang, serta Refuse Derived Fuel (RDF) yang dapat dimanfaatkan sebagai bahan bakar industri.
+Saat ini, pembangunan fasilitas serupa juga tengah dilakukan di dua tempat. Yakni TPS3R Karetan, Kecamatan Purwoharjo, dengan kapasitas pengolahan hingga 160 ton sampah per hari, dan TPS3R Kertosari dengan kapasitas 50 ton yang meng-cover wilayah perkotaan. 
+“Harapan kami, dengan berdirinya tiga TPS3R yang tersebar di wilayah Banyuwangi ini, maka seluruh desa dan bisa kelurahan bisa memafaatkan layana ini. Kehadiran fasilitas ini semakin memperkuat sistem pengelolaan sampah dari hulu hingga hilir di Banyuwangi,” tutur Ipuk.
+Sementara itu, Senior Program Manager Banyuwangi Hijau, Lintong Manik, mengatakan capaian program tersebut merupakan hasil kolaborasi berbagai pihak, mulai dari pemerintah daerah, pemerintah desa, operator layanan, hingga masyarakat.
+Menurutnya, tantangan ke depan adalah menjaga konsistensi perubahan perilaku sekaligus memperluas keterlibatan masyarakat dalam pengelolaan sampah.
+“Capaian yang ada saat ini merupakan hasil kolaborasi berbagai pihak. Ke depan, yang perlu kita jaga adalah konsistensi perubahan perilaku sekaligus memperluas partisipasi masyarakat agar semakin banyak warga yang menggunakan layanan persampahan dan mengelola sampah dengan cara yang lebih bertanggung jawab,” kata Lintong. (*)
+Bagikan:
+Pindai QR Code
 ×
+Scan dengan kamera HP untuk membuka halaman ini
+ Unduh QR
+Tutup
+Tautan berhasil disalin ke clipboard!
+ Berita Terkait
 
-## https://kedirikota.go.id/p/berita/10114231/turnamen-sepak-bola-wali-kota-cup-u-12-mbak-wali-dukung-penjaringan-bibit-atlet-sejak-dini
+## https://banyuwangikab.go.id/berita/kapal-tanpa-awak-kemenhan-buatan-banyuwangi-diserahkan-ke-tni-al
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: Kapal Tanpa Awak Kemenhan Buatan Banyuwangi Diserahkan ke TNI AL
 TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55657410568_fd50b6c4ae_w.jpg | https://live.staticflickr.com/65535/55657473684_1efc7472ee_w.jpg | https://live.staticflickr.com/65535/55657699730_cfdc9559c9_w.jpg | https://live.staticflickr.com/65535/55657410573_a6527eafe3.jpg | https://live.staticflickr.com/65535/55657699695_646bb6262d_c.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg
+OG_IMAGE: https://banyuwangikab.go.id/media/berita/thumbnail/thmb_twzimvywhu_whatsapp-image-2026-11-25-at-175120.jpeg
+GAMBAR: https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png
 ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Turnamen Sepak Bola Wali Kota Cup U-12, Mbak Wali…
-Turnamen Sepak Bola Wali Kota Cup U-12, Mbak Wali Dukung Penjaringan Bibit Atlet Sejak Dini
- berita | 
- 16/11/2026
-Turnamen Sepak Bola Piala Wali Kota Cup U-12 SD/MI Kota Kediri menjadi wadah bagi pelajar untuk mengasah kemampuan dan memperoleh pengalaman bertanding sejak dini. Sebanyak 18 tim dari tiga kecamatan ambil bagian dalam kompetisi yang dibuka langsung oleh Wali Kota Kediri Vinanda Prameswati melalui tendangan kick off di Ngronggo Sport Art Center, Senin (16/11/2026). Pertandingan berlangsung selama tiga hari, 16–18 November 2026.
-Mbak Wali menyampaikan, kompetisi ini menjadi salah satu upaya untuk menjaring atlet-atlet potensial yang nantinya dapat dipersiapkan mengikuti ajang olahraga di tingkat lebih tinggi, seperti Popda, Porprov, dan kompetisi lainnya.
-Sebelum berlaga di tingkat kota, para peserta telah melalui seleksi secara bertahap, mulai dari tingkat kelurahan hingga kecamatan. Dari proses tersebut, atlet yang menunjukkan potensi dan kemampuan menonjol akan dipantau untuk mendapatkan pembinaan lebih lanjut.
-“Kalau nanti ada bibit-bibit unggul dalam bidang sepak bola ini, tentu akan terus kita lakukan pembinaan melalui kolaborasi dengan KONI dan Disbudparpora. Harapannya, anak-anak bisa terus mengembangkan potensi yang dimiliki, salah satunya di bidang olahraga sepak bola,” ujarnya.
-Selain kemampuan bermain, Mbak Wali juga mengingatkan para peserta untuk menjunjung tinggi sportivitas dan kejujuran selama bertanding. Ia berpesan agar setiap pemain menghormati lawan dan wasit serta menerima hasil pertandingan dengan lapang dada.
-“Yang terpenting adalah bagaimana kita tetap menjaga persaudaraan. Jadi, tetap jujur dalam bermain, hormati lawan dan wasit, apa pun hasilnya nanti,” pesannya.
-Rangkaian pembukaan turut dimeriahkan dengan penampilan drum band Gema Bahana dari siswa SDN Ngronggo 5 dan tari bertajuk Pitutur Simbah yang dibawakan siswa SDN Bangsal 3. Acara kemudian dilanjutkan dengan pertandingan ekshibisi sepak bola putri.
-Hadir dalam kegiatan tersebut Kepala Dinas Pendidikan Kota Kediri Mandung Sulaksono, Kepala Kantor Kementerian Agama Kota Kediri A. Zamroni, Ketua Askot PSSI Kota Kediri Tomi Ari Wibowo, Lurah Ngronggo Achmad Koharudin, pengawas dan kepala SD negeri maupun swasta se-Kota Kediri, serta para peserta turnamen.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Kota Kediri Raih ATM Award 2026, Mbak Wali Tegaskan Pentingnya Deteksi Dini
-Tasyakuran Kantor Baru Satpol PP, Mbak Wali Dorong Pelayanan yang Lebih Cepat dan Humanis
-Sekolah Rakyat Terintegrasi 2 Kota Kediri Mulai Beroperasi, Mbak Wali: Pendidikan Berkualitas untuk Semua Anak
-Berbagai Lomba Meriahkan Larasati PAUD, Mbak Wali Dorong Penguatan Pendidikan Anak Usia Dini
-Tinjau Wilayah Terdampak Gangguan Air PDAM, Mbak Wali Pastikan Penanganan Cepat untuk Warga
+Kapal Tanpa Awak Kemenhan Buatan Banyuwangi Diserahkan ke TNI AL | Berita Banyuwangi 
+ Rabu, 25 November 2026 
+BANYUWANGI – Kabupaten Banyuwangi kembali menjadi lokasi pembuatan kapal alutsista untuk kebutuhan militer. Kali ini kapal Patroli Keamanan Laut (Patkamla) Geledek, nomor lambung II-5-46, milik Kementerian Pertahanan juga dibuat di Banyuwangi. 
+Kapal buatan PT Lundin Industry Invest Banyuwangi diserahkan kepada TNI Angkatan Laut (TNI AL), Rabu (25/11/2026).
+Kapal permukaan tanpa awak atau Unmanned Surface Vehicle (USV) tersebut dirancang untuk mendukung pengamanan wilayah perairan Indonesia. Patkamla Geledek akan ditempatkan di wilayah kerja pangkalan TNI AL (Lanal) yang berada di bawah Komando Daerah TNI Angkatan Laut (Kodaeral) V Surabaya.
+Tenaga Ahli Bidang Industri Pertahanan Kemhan, Marsekal Muda (Marsda) TNI Ir. Wajariman mengatakan, kapal tersebut upaya pemerintah memperkuat kedaulatan negara melalui pemanfaatan kemampuan industri pertahanan dalam negeri.
+"Kementerian Pertahanan ingin menjaga kedaulatan negara Republik Indonesia menggunakan aset-aset dalam negeri," ujar Wajariman, saat menyerahkan Patkamla Gledek di Pantai Marina Boom, Banyuwangi.
+Menurutnya, kapal buatan Banyuwangi ini menjadi salah satu kontribusi industri dalam negeri untuk mewujudkan kemandirian pertahanan Indonesia.
+"Mudah-mudahan kontribusi yang dilakukan oleh industri pertahanan dalam negeri ini bisa membangun kekuatan pertahanan negara Republik Indonesia," harapnya.
+Patkamla Geledek memiliki spesifikasi panjang 20 meter, lebar 4,60 meter, dan sarat air 1,20 meter. Bahannya terbuat dari komposit 100% serat karbon yang dengan metode vacuum infusion menggunakan resin tahan api.
+Kapal tersebut dirancang dengan kemampuan operasi tanpa awak maupun menggunakan awak. Kapal tersebut dapat menampung hingga enam personel untuk mendukung penugasan tertentu.
+Dari sisi persenjataan, Patkamla Geledek dilengkapi remote weapon station kaliber 12,7 milimeter dan disiapkan untuk membawa rudal antikapal jarak jauh dengan jangkauan hingga 300 kilometer.
+Kapal tersebut juga menggunakan sistem navigasi otonom berbasis kecerdasan buatan (AI) dari Skandinavia. Teknologi ini memungkinkan kapal melakukan navigasi mandiri sekaligus menghindari tabrakan sesuai Peraturan Internasional Pencegahan Tubrukan di Laut (COLREG).
+Direktur PT Lundin Industry Invest, John Lundin mengaku bangga kapal yang dirancang dan dibangun di Banyuwangi dapat memperkuat armada TNI AL. 
+Menurut dia, kapal tanpa awak dan kapal dengan pilihan operasi berawak menjadi bagian dari perkembangan teknologi pertahanan maritim.
+"Kami bangga kapal yang dirancang dan dibangun oleh tangan-tangan Indonesia di Banyuwangi kini berlayar sebagai kapal TNI Angkatan Laut," ujar John Lundin.
+Patkamla Geledek dibangun di fasilitas galangan North Sea Boats seluas 50.000 meter persegi di Banyuwangi. Penggunaan material serat karbon menjadi salah satu keunggulan konstruksi kapal karena menghasilkan lambung ringan, kuat, serta tahan korosi.
+Penyerahan kapal ini merupakan bagian dari hasil pengadaan Kementerian Pertahanan Tahun Anggaran 2020-2024. Patkamla Geledek telah ditetapkan sebagai Kapal Angkatan Laut melalui Keputusan Kepala Staf Angkatan Laut Nomor Kep/2334/XI/2026 tertanggal 18 November 2026, dengan nomor lambung II-5-46. 
+Turut hadir dalam penyerahan Wakil Komandan Komando Daerah TNI Angkatan Laut V (Wadan Kodaeral V) Brigadir Jenderal TNI (Mar) Suwandi, Wakil Bupati Banyuwangi Mujiono, Danlanal Banyuwangi Letkol Laut (P) Wishnu Krestiawan, Kapolresta Banyuwangi Kombes Pol Muharman Arta, dan lainnya. (*)
+Bagikan:
+Pindai QR Code
 ×
+Scan dengan kamera HP untuk membuka halaman ini
+ Unduh QR
+Tutup
+Tautan berhasil disalin ke clipboard!
+ Berita Terkait
 
-## https://www.jombangkab.go.id/berita/jombang-tuan-rumah-jatim-art-forum-2026-sebanyak-40-pelaku-budaya-jombang-terima-penghargaan-dari-bupati-warsubi-24984
+## https://pasuruankab.go.id/berita/dprd-setujui-raperda-apbd-kabupaten-pasuruan-tahun-anggaran-2027-jadi-perda
 STATUS 200
-JUDUL: Jombang Tuan Rumah Jatim Art Forum 2026: Sebanyak 40 Pelaku Budaya Jombang Terima Penghargaan Dari Bupati Warsubi - Pemerintah Kabupaten Jombang
+JUDUL: DPRD Setujui Raperda APBD Kabupaten Pasuruan tahun Anggaran 2027 Jadi Perda
 TGL_META: 
-OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/11/562197ae-ff3e-48e2-bd87-43d6d4e964c7.jpg
-GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/11/562197ae-ff3e-48e2-bd87-43d6d4e964c7.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/556f5d1f-e204-47f6-8fe0-a29a851f7402.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/dc3e78b1-b335-416f-88e5-0b899c3cfda1.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/73c4e0a0-01b9-4a79-aee5-e080fb31064e.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/644e7fb2-bb66-4fa3-9607-4937e79d1974.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/502b0875-7b90-43cb-8b4e-354454f4c5d6.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/bb39da96-9e95-42e1-af8f-b6e267110d52.jpg
+OG_IMAGE: https://pasuruankab.go.id/download-image/dprd-setujui-raperda-apbd-kabupaten-pasuruan-tahun-anggaran-2027-jadi-perda/posts/tumbnail
+GAMBAR: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Lambang_Kabupaten_Pasuruan.png/250px-Lambang_Kabupaten_Pasuruan.png | https://pasuruankab.go.id/download-file/eyJpdiI6Imw3a2RjY2UxVHNCeW1SWVoyWGVXZVE9PSIsInZhbHVlIjoiRXVSYkRHSFdOT2NKV0ZKdnJuVjlydz09IiwibWFjIjoiYWY3YmQ1MDc4MDE4NThkOGZiN2Y3Mjk1NWY2M2VhOTM3MTcxNTY1Mjg3ZmMzNWNmMjc2NmEzMGNiMmEwMDE4OCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IkdrTkVZbGtMNVNSNEZTcEdnNTF6TXc9PSIsInZhbHVlIjoiM01ldU0xYXA0dEVnem5XVkJNUzlyUT09IiwibWFjIjoiYzZjMzRlODBjOGE1Y2YxZjc5MzIxZTY5NjA0N2FlNWJhNjRlNGM2ZDJhNjkwMmRmMmIyZjdkYzA3NzFkYmNmYyIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IlBEMGwrcVp4UnFlOHd1RExnS29rZ1E9PSIsInZhbHVlIjoiSUZ4RVpQY2ltc2NackFvRmpCd09jQT09IiwibWFjIjoiZDc1ODUzYWIyY2Y3Mzg5ODUwZDgxZjlkMzNhNDA2NGMyMWY4YzNjNGZmNmU5MmJiZmI1ZmE3MTQ0ZWUyMjNlNyIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6Ikc5MXVjR25xVTMwVjlwczQ5R09MZ2c9PSIsInZhbHVlIjoiQm9wSEQzSE81ZldHb3UzcGw1dmd4QT09IiwibWFjIjoiNjJjMTM4MTM0OTFhZGQ5ZGNkNjFmNTc0ODk1OGUzZTM2ODkyYWE1MDc2NmViN2JiZmViZTQ2YjZhZjA0ZjkwMCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IjQ3bEZMT3RIcEVRTktYVTRyNFRjV2c9PSIsInZhbHVlIjoieXppTUZwdFFRM2JEdnN3MFNhS3p6dz09IiwibWFjIjoiZTA0MzBlNTMzYWQwNzAyNGYzZjM4OTM5NDkxZGIyNDUyZDI1NzA2OTQ5ZDdkNWNiMmJhNTBiYTQzMzQ2NzMyOCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6InY5WWR4ZURXMzh6M3FXNXV6QVFPZXc9PSIsInZhbHVlIjoibTQzMkRtTko5d0RueGhPZjk2TjBjUT09IiwibWFjIjoiOGJiZDE1NThlNDY5YjdmNjRiNzk1NTZmY2M0NmM5M2I2NzkzOTk1Y2JmZWQxOTFlYTU2NWUxMGUxZGFjOGZiYiIsInRhZyI6IiJ9/posts/gambar_posts/berita
 ISI:
-Jombang Tuan Rumah Jatim Art Forum 2026: Sebanyak 40 Pelaku Budaya Jombang Terima Penghargaan Dari Bupati Warsubi - Pemerintah Kabupaten Jombang
-Beranda
-/
-Berita
-/
-Detail
-Detail Berita
-Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
- Kembali ke daftar berita
-Kabupaten
-Jombang Tuan Rumah Jatim Art Forum 2026: Sebanyak 40 Pelaku Budaya Jombang Terima Penghargaan Dari Bupati Warsubi
-Gelaran Jatim Art Forum 2026 di Gedung Kesenian Jombang, Sabtu (28/11/2026), resmi dibuka oleh Bupati Jombang, Warsubi, S.H., M.Si. Momentum ini sekaligus dirangkai dengan penyerahan Penghargaan Pelaku Budaya Kabupaten Jombang Tahun 2026. Berlangsung selama tiga hari hingga Senin (30/11/2026), kegiatan tersebut menjadi ruang pertemuan strategis bagi para seniman, budayawan, dan akademisi se-Jawa Timur.
- 28 November 2026
- Pemerintah Kabupaten Jombang
- 61 views
-#Jatim Art Forum 2026
-#Gedung Kesenian Jombang
-#Pelestari Budaya
-#Pelopor/Pembaharu Kebudayaan
-#Penggerak Budaya Masyarakat
-#Maestro Seni dan Budaya
-#Seniman Muda Berprestasi
-#Komunitas Pelestari Budaya
-#Jombang Maju dan Sejahtera Untuk Semua
-#Ludruk
-JOMBANGKAB
- – Gelaran Jatim Art Forum 2026 di Gedung Kesenian Jombang, Sabtu (28/11/2026), resmi dibuka oleh Bupati Jombang, Warsubi, S.H., M.Si., ditandai dengan pemukulan kenthongan. Momentum ini sekaligus dirangkai dengan penyerahan Penghargaan Pelaku Budaya Kabupaten Jombang Tahun 2026. Berlangsung selama tiga hari hingga Senin (30/11/2026), kegiatan tersebut menjadi ruang pertemuan strategis bagi para seniman, budayawan, dan akademisi se-Jawa Timur.
-Dalam sambutannya, Bupati Warsubi menekankan bahwa Kabupaten Jombang memiliki kekayaan seni tradisi yang kuat dan berakar dari kehidupan masyarakat, seperti Ludruk, Besutan, Gambus Misri, hingga berbagai kesenian rakyat lainnya. Ia menegaskan pentingnya menjaga identitas daerah tersebut sembari mendorong regenerasi.
-"Melalui Jatim Art Forum, saya berharap para seniman dan budayawan dapat saling bertukar gagasan, memperkenalkan karya, dan membangun kerja sama, sehingga seni budaya Jawa Timur dapat terus berkembang tanpa kehilangan akar tradisinya," ujar Warsubi Bupati Jombang.
-Bupati juga menyoroti posisi historis Kabupaten Jombang sebagai tanah kelahiran kesenian ludruk di Jawa Timur yang pelestariannya harus terus diperkuat, salah satunya melalui penyelenggaraan festival secara berkelanjutan. Selain itu, Pemerintah Kabupaten Jombang berkomitmen mengoptimalkan fungsi Gedung Kesenian Jombang sebagai ruang kreasi dan pertunjukan yang aktif bagi seniman lokal.
-"Pemerintah Kabupaten Jombang berkomitmen untuk terus mendukung perkembangan seni dan budaya daerah. Upaya ini kami lakukan melalui penyediaan fasilitas bagi para pelaku seni, penguatan regenerasi seniman muda, pelestarian seni tradisi, serta mendorong lahirnya karya-karya baru yang tetap berakar pada budaya lokal dan mampu mengikuti perkembangan zaman," tambahnya.
-Sementara itu, Kepala Dinas Pendidikan dan Kebudayaan Kabupaten Jombang, Dra. Wor Windari, M.Si., selaku ketua pelaksana melaporkan bahwa pemberian penghargaan pelaku budaya tahun ini didasarkan pada Keputusan Bupati Jombang Nomor 100.3.3.2/344/415.10.1.3/2026.
-Sebanyak 40 pelaku budaya terpilih dalam enam kategori, yakni Pelestari Budaya, Pelopor/Pembaharu Kebudayaan, Penggerak Budaya Masyarakat, Maestro Seni dan Budaya, Seniman Muda Berprestasi, serta Komunitas Pelestari Budaya.
-Para penerima penghargaan mencakup beragam disiplin seni dan tradisi lokal Jombang, mulai dari Seni Besutan, Ludruk, Pedalangan, Karawitan, Tari Remo Boletan, Wayang Topeng Jatiduwur, Wayang Potehi Gudo, Jaranan Dor, Gambus Misri, Ishari, hingga tradisi lisan, Tradisi Arak Tumpeng Ponco Tuk, Tradisi Wiwit Kopi, dan pelestarian cagar budaya.
-"Semoga Jatim Art Forum 2026 dan Penghargaan Pelaku Budaya Tahun 2026 dapat menjadi momentum penguatan identitas budaya Jombang, serta mendorong generasi muda untuk terus mencintai, melestarikan, dan mengembangkan warisan budaya kita," tutur Wor Windari.
-Tidak hanya itu, dalam acara yang dihadiri Ketua DPRD Kabupaten Jombang Hadi Atmaji, S.Ag., Wakapolres Jombang, Dewan Kesenian Jawa Timur Suroso, Sekretaris Daerah Kabupaten Jombang Agus Purnomo, S.H., M.Si., Ketua Tim Penggerak PKK Kabupaten Jombang Yuliati Nugrahani Warsubi, bersama Ning Ema Erfina Salmanudin, Ketua DWP Kabupaten Jombang Lilik Agus Purnomo, serta jajaran kepala perangkat daerah lingkup Pemkab Jombang ini, Bupati Jombang Warsubi memberikan 2 hadiah umroh kepada penerima penghargaan dengan cara diundi. Dan yang beruntung mendapatkan hadiah umroh adalah Tajib, maestro seni dan budaya, Seni Ludruk Besutan dan Didik Purwanto Pelestari Budaya Seni Ludruk.
-Rangkaian Agenda Jatim Art Forum 2026
-Selama tiga hari pelaksanaan di area dalam dan luar Gedung Kesenian Jombang, masyarakat dapat menikmati beragam agenda kebudayaan secara terbuka:
-Sabtu (28/11/2026):
- Pembukaan resmi, fragmen Besutan, Orasi Kebudayaan oleh Sapto Anggoro, Dramatari Sarip Tambakoso, pemutaran dan diskusi film Besutan "Akar Metamorfosa Seni Pertunjukan Jawa Timur", serta pentas malam Ludruk Guyub Rukun bersama Kartolo CS.
-Minggu (29/11/2026):
- Sarasehan Ludruk pada pagi hingga siang hari, dilanjutkan pertunjukan Teater Laksana dan Musik Joel Tampeng feat Hewodn pada sore hari, serta pentas lakon ASU dari Komunitas Tombo Ati pada malam hari.
-Senin (30/11/2026):
- Diskusi sastra pada siang hari, monolog Rendra Narendra dan diskusi teater pada sore hari, serta ditutup pada malam hari dengan Orasi Kebudayaan oleh Romo Sindhunata dan pertunjukan Ludruk Budhi Wijaya.
-↑
+DPRD Setujui Raperda APBD Kabupaten Pasuruan tahun Anggaran 2027 Jadi Perda | Website Pemerintah Kabupaten Pasuruan
+ DPRD Setujui Raperda APBD Kabupaten Pasuruan tahun Anggaran 2027 Jadi Perda
+28 November 2026 (16:31)
+Politik
+118x Dilihat
+0 Komentar
+Emil Akbar
+ E-Paper PDF
+ E-Paper JPG
+DPRD Kabupaten Pasuruan menyetujui Rancangan Peraturan Daerah (Raperda) APBD Kabupaten Pasuruan tahun anggaran 2027 menjadi Peraturan Daerah (Perda).
+Persetujuan tersebut diwujudkan dengan penandatanganan berita acara persetujuan oleh Pimpinan DPRD Kabupaten Pasuruan maupun Bupati Pasuruan, Rusdi Sutejo dalam Rapat Paripurna di Gedung DPRD Kabupaten Pasuruan, Sabtu (28/11/2026) siang. 
+Pantauan di lokasi, sebelum disetujui, Ketua DPRD Kabupaten Pasuruan, Samsul Hidayat terlebih dulu membuka acara sekaligus menyatakan bahwa rapat paripurna telah dinyatakan quorum, dan selanjutnya mendengatkan Laporan Badan Anggaran DPRD Kabupaten Pasuruan terhadap Raperda APBD Kabupaten Pasuruan tahun anggaran 2027 yang disampaikan M.Sholeh.
+Dalam laporannya, Sholeh menyatakan bahwa berdasarkan seluruh rangkaian pembahasan, pencermatan dan penyempurnaan Tim Anggaran Pemerintah Kabupaten Pasuruan dan Badan anggaran DPRD Kabupaten Pasuruan, menyimpulkan dan menyetujui Raperda tentang APBD Kabupaten Pasuruan tahun anggaran 2027 dengan komposisi akhir Pendapatan daerah sebesar Rp 3.642.590.980.774. Kemudian belanja daerah sebesar Rp 4.082.374. 039.983, Defisit sebesar Rp 439.778.059.209, pembiayaan netto sebesar Rp 439.778.059.209  dan SILPA 0 (sisa lebih pembiayaan anggaran daerah) atau berimbang.
+"Untuk selanjutmya disetujui bersama dan ditetapkan menjadi Perda dalam Rapat Paripurna DPRD Kabupaten Pasuruan," ucapnya.
+Usai penyampaian laporan Badan Anggaran DPRD Kabupaten Pasuruan, acara dilanjutkan dengan pembacaan  Keputusan DPRD Kabupaten Pasuruan oleh Ketua DPRD, Samsul Hidayat.
+Berdasarkan Keputusan DPRD Kabupaten Pasuruan nomor 21 tahun 2026 tentang persetujuan Raperda APBD Kabupaten Pasuruan tahun anggaran 2027 berdasarkan Surat Bupati Pasuruan nomor 900/921/202/2026 tanggal 11 september perihal Raperda APBD Tahun anggaran 2027, maka DPRD Kabupaten Pasuruan menyetujui Raperda APBD Kabupaten Pasuruan tahun anggaran 2027, menjadi Perda.
+"Hasil rapat paripurna DPRD Kabupaten Pasuruan tanggal 26 november 2026 memutuskan, menetapkan, menyetujui Raperda APBD Kabupaten Pasuruan tahun anggaran 2027 menjadi Perda. Keputusan ini mulai berlaku sejak tanggal ditetapkan dan ditandatangani oleh seluruh Pimpinan DPRD Kabupaten Pasuruan serta Bupati Pasuruan," kata Samsul dilanjutkan dengan mengetuk palu sidang sebanyak tiga kali.
+Sementara itu, Bupati Pasuruan, Rusdi Sutejo menyampaikan terima kasih dan penghargaan yang setinggi – tingginya kepada segenap pimpinan dan seluruh anggota DPRD Kabupaten Pasuruan atas atensi, masukan, saran dan pendapatnya yang konstruktif.
+"Semoga persetujuan bersama terhadap rancangan peraturan daerah tentang APBD tahun anggaran 2027 ini dapat menjadi titik awal bagi sinergi yang lebih kuat antara eksekutif dan legislatif dalam mewujudkan pembangunan daerah yang inklusif, berkelanjutan, dan berpihak kepada masyarakat," tegasnya. 
+Terkait adanya penurunan fiskal, Pemerintah Kabupaten Pasuruan menurut Mas Rusdi akan berkomitmen untuk mengelola APBD tahun anggaran 2027 secara efektif, efisien, transparan, akuntabel, dan berorientasi pada hasil.
+"Belanja daerah akan diarahkan untuk memenuhi kebutuhan belanja yang bersifat wajib dan mengikat, mendukung program prioritas nasional, serta mendukung pencapaian visi, misi dan prioritas pembangunan daerah Kabupaten Pasuruan," tutupnya. (emil)
+Bagikan :
+8
+8
+Ringkasan AI 
+Beta
+ Ringkasan AI adalah alat untuk mempermudah Anda membaca berita dalam bentuk poin-poin
+ penting. Ringkasan ini dibuat oleh kecerdasan buatan (AI), dan kami tidak menjamin
+ keakuratan sepenuhnya.
+ Silakan klik tombol di bawah ini untuk menghasilkan ringkasan berita oleh AI.
+ Generate Ringkasan oleh AI 
+ Komentar
+ Belum ada komentar. Jadilah yang pertama berkomentar!
+Tinggalkan Komentar:
+Berita Lainnya
+ DPRD Setujui Raperda APBD Kabupaten Pasuruan tahun Anggaran 2027 Jadi Perda
+ DPRD Kabupaten Pasuruan menyetujui Rancangan Peraturan Daerah (Raperda) APBD Kab...
+28 November 2026
+ Politik
+ Arumi Bachsin Emil Dardak dan Merita Rusdi Sutejo Ajak Para Ibu "Ajek" ke Posyandu
+ Ketua Tim Pembina (TP) Posyandu Provinsi Jawa Timur, Arumi Bachsin Emil Dardak k...
+27 November 2026
+ Kesehatan
+ Jalin Kerjasama dengan Pemkot Tangsel, Pemkab Pasuruan Siap Adopsi Sistem Tanah dan Pajak
+ Pemerintah Kabupaten Pasuruan menjalin kerja sama dengan Pemerintah Kota Tangera...
+27 November 2026
+ Pelayanan Publik
+ Peringati HKN ke 62. Wabup Gus Shobih Ajak Masyarakat Jadikan Kesehatan sebagai Gaya Hidup
+ Pemerintah Kabupaten Pasuruan menggelar Puncak Peringatan Hari Kesehatan Nasiona...
+26 November 2026
+ Kesehatan
+ HUT KORPRI ke 55, Pemkab Pasuruan Gelar Upacara Ziarah, Tabur Bunga, Baksos Lansia dan Warga Kampung Janda
+ Dalam rangka HUT KORPRI ke 55, Pemerintah Kabupaten Pasuruan menggelar Upacara Z...
+26 November 2026
+ Pelayanan Publik
+Kategori
+Agrowisata
+Bantuan
+Budaya
+Ekonomi
+Kepegawaian
+Kesehatan
+Lingkungan
+Nasionalisme
+Olahraga
+Pariwisata
+Pelayanan Publik
+Pemerintahan
+Pendidikan
+Politik
+Umum
+Wisata Budaya 
+ Home
+ Profil
+ Profil Daerah
+ Arti Lambang
+ Peta Pasuruan
+ Visi dan Misi
+ Sejarah Kabupaten Pasuruan
+ Gambaran Umum Kabupaten Pasuruan
+ Pimpinan Daerah
+ Bupati & Wakil Bupati
+ Lembaga Legislatif
+ Lembaga Eksekutif
+ Perangkat Daerah
+ Layanan
+ Kependudukan
+ Perizinan & Investasi
+ Perpajakan & Retribusi
+ Kesehatan
+ Pendidikan
+ Transportasi dan Perhubungan
+ Perikanan
+ Keolahragaan
+ Tanaga Kerja
+ Lingkungan Hidup & Persampahan
+ Informasi
+ Berita
+ Agenda
+ Galeri
+ Galeri Foto
+ Galeri Video
+ PPID
+ Jelajah
+ Fasilitas Umum
+ Potensi Daerah
+ Kontak
+
+## https://pamekasankab.go.id/berita/1632/upacara-hari-jadi-ke496-pemkab-pamekasan-apresiasi-tokoh-penggerak-pendidikan-hingga-santunan-kematian
+STATUS 200
+JUDUL: Pemerintah Kabupaten Pamekasan
+TGL_META: 
+OG_IMAGE: https://pamekasankab.go.id/img-berita/631793687430.jpg
+GAMBAR: https://pamekasankab.go.id/img/lambang.jpg | https://pamekasankab.go.id//img-berita/631793687430.jpg | https://pamekasankab.go.id/img-berita/small_391795506781.jpg | https://pamekasankab.go.id/img-berita/small_51795415926.jpg | https://pamekasankab.go.id/img-berita/small_511795083839.jpg | https://pamekasankab.go.id/img-berita/small_571795075023.jpg | https://pamekasankab.go.id/img-berita/small_881794462649.jpg | https://pamekasankab.go.id/img-berita/small_611793687597.jpg
+ISI:
+Pemerintah Kabupaten Pamekasan
+ diskominfo@pamekasankab.go.id
+ Jl. Jokotole Gg IV No.01 Pamekasan, Jawa Timur.
+Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingga Santunan Kematian
+ Selasa, 03 November 2026 
+ 596  
+Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur menggelar upacara hari jadi ke-496 Kabupaten Pamekasan di Lapangan Mandhapa Aghung Ronggosukowati, Selasa (3/11/2026) pagi.
+Upacara berbahasa Madura tersebut diikuti Bupati dan Wakil Bupati Pamekasan, Sekretaris Daerah, Forum Koordinasi Pimpinan Daerah, pimpinan organisasi perangkat daerah (OPD), sejumlah tokoh, dan jajaran aparatur sipil negara (ASN) di lingkungan Pemkab Pamekasan.
+"Di usia yang ke 496 ini, Pamekasan mampu menumbuhkan perekonomian, pendidikan, budaya dan lain-lain sebagaimana yang diharapkan Panembahan Ronggosukowati," kata Bupati Pamekasan, Dr. KH. Kholilurrahman saat menjadi pembina upacara pada kesempatan tersebut.
+Dia berharap, masyarakat turut berpartisipasi dalam upaya memajukan pembangunan Pamekasan yang telah berusia 496 tahun tersebut. Karena pembangunan itu tidak cukup menjadi tugas pimpinan daerah, melainkan kerja sama masyarakat menjadi hal yang wajib untuk mewujudkan cita-cita bersama.
+"Semoga Allah memberikan kekuatan kepada kita semua agar bisa melaksanakan tugas pemerintahan dengan baik demi mewujudkan Pamekasan bangkit," tandasnya.
+Dia menyampaikan terima kasih kepada semua pihak yang telah bersama-sama mendukung program pembangunan dari berbagai sektor. Sehingga Pamekasan mampu meraih sejumlah penghargaan sejumlah kategori dalam satu tahun terakhir.
+"Kami sampaikan terima kasih atas kepercayaannya ini, mohon maaf apabila ada hal-hal yang kurang berkenan," pungkasnya.
+Usai upacara, Bupati Pamekasan, Dr. KH. Kholilurrahman bersama jajarannya memberikan apresiasi kepada sejumlah pihak, mulai pemenang lomba selama pelaksanaan hari jadi Pamekasan, tokoh penggerak pendidikan, santunan kepada disabilitas, santunan kematian, dan lain sebagainya.
+Dokumentasi Kegiatan
+ Sebelumnya
+ Wow! Malam Kemilau Madura Berlangsung Spektakuler 
+Selanjutnya 
+ KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+BERITA LAINNYA
+Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat
+ Selasa, 24 November 2026 
+Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim
+ Senin, 23 November 2026 
+Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasa
+ Kamis, 19 November 2026 
+HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan
+ Kamis, 19 November 2026 
+KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+ Kamis, 12 November 2026 
+Wow! Malam Kemilau Madura Berlangsung Spektakuler
+ Selasa, 03 November 2026 
+Ayo Daftar! Pamekasan Sediakan 1.491 Lapangan Kerja
+ Kamis, 29 Oktober 2026
+
+## https://pamekasankab.go.id/berita/1633/ksad-dan-gubernur-jatim-hadiri-penutupan-tmmd-ke-130-di-pamekasan-
+STATUS 200
+JUDUL: Pemerintah Kabupaten Pamekasan
+TGL_META: 
+OG_IMAGE: https://pamekasankab.go.id/img-berita/881794462649.jpg
+GAMBAR: https://pamekasankab.go.id/img/lambang.jpg | https://pamekasankab.go.id//img-berita/881794462649.jpg | https://pamekasankab.go.id/img-berita/small_391795506781.jpg | https://pamekasankab.go.id/img-berita/small_51795415926.jpg | https://pamekasankab.go.id/img-berita/small_511795083839.jpg | https://pamekasankab.go.id/img-berita/small_571795075023.jpg | https://pamekasankab.go.id/img-berita/small_631793687430.jpg | https://pamekasankab.go.id/img-berita/small_611793687597.jpg
+ISI:
+Pemerintah Kabupaten Pamekasan
+ diskominfo@pamekasankab.go.id
+ Jl. Jokotole Gg IV No.01 Pamekasan, Jawa Timur.
+KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+ Kamis, 12 November 2026 
+ 740  
+Pemkab Pamekasan- Penutupan TNI Manunggal Membangun Desa (TMMD) ke 130 yang berlangsung di Lapangan Nagara Bhakti Mandhapa Aghung Ronggosukowati Kabupaten Pamekasan, Madura, Jawa Timur berlangsung meriah, Kamis (12/11/2026).
+Acara tersebut dihadiri langsung Kepala Staf TNI Angkatan Darat, Jenderal TNI Tandyo Budi Revita, Gubernur Jawa Timur, Khofifah Indarparawansa, Danrem 084/Bhaskara Jaya, Brigjen TNI, Kohir, Pangdam V Brawijaya, Mayjen TNI Piek Budyakto, Kapolda Jawa Timur, Irjen Pol Dekananto Eko Purwono, Bupati Pamekasan, Dr. KH. Kholilurrahman, dan jajaran pejabat lainnya.
+"Saya selaku penanggungjawab operasional TMMD menyampaikan terima kasih yang sebesar besarnya kepada Ibu Gubernur, dan Pak Bupati yang telah menganggarkan, karena ini merupakan implementasi dari Undang Undang Dasar 1945 pasal 30 khususnya," kata Kepala Staf TNI Angkatan Darat, Jenderal TNI Tandyo Budi Revita saat menjadi inspektur dalam upacara tersebut.
+Menurutnya, TMMD merupakan salah satu implementasi dari menjaga keamanan negara melalui pembangunan infrastruktur, ekonomi, wawasan kebangsaan, dan lain sebagainya. Sehingga membangun seluruh komponen bangsa menjadi satu kekuatan tersendiri.
+"Hasil (pembangunan, red) secara fisik tentunya akan menumbuhkan kebanggaan kita, menumbuhkan rasa memiliki. Untuk itu kami mengajak seluruh masyarakat memilihara apa yang kita bangun bersama-sama. Ini merupakan kontribusi kita semua," tandasnya.
+Dikatakan, TNI, Polri dan seluruh lapisan masyarakat bersatu padu membangun Indonesia menjadi negara yang adil dan makmur. Baik membangun fisik maupun non fisik untuk menjadi satu sebagai kunci utama ketahanan Indonesia.
+"Kegiatan yang selama ini terbangun menjadi wadah silaturrahmi untuk memahami antara satu komponen dengan komponen lainnya," ungkapnya.
+Pantauan di lokasi, KSAD, Gubernur Jatim, Pandam V Brawiyaya, Danrem, Kapolda Jatim disambut musik daul saat tiba di Pamekasan. Para pimpinan tinggi itu diarak menaiki musik daul mulai Jalan Kabupaten hingga finish di pendopo rumah dinas bupati.
+Tidak hanya itu, usai acara upacara para tamu juga disuguhi tarian kolosal khas Pamekasan sebelum akhirnya mereka bersama meninjau bazar sembako, makanan dan minuman dan beberapa olahan lainnya.
+"Saya selaku penanggungjawab operasional TMMD menyampaikan permohonan maaf apabila dalam pelaksanaan ada hal yang kurang berkenan. Mudah-mudahan menjadi evaluasi ke depan apakah itu polanya ataupun bentuknya, sehingga kegiatannya lebih berkontribusi lagi kepada masyarakat," pungkasnya.
+Link YouTube
+ Sebelumnya
+ Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingga Santunan Kematian 
+Selanjutnya 
+ HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan 
+BERITA LAINNYA
+Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat
+ Selasa, 24 November 2026 
+Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim
+ Senin, 23 November 2026 
+Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasa
+ Kamis, 19 November 2026 
+HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan
+ Kamis, 19 November 2026 
+Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingg
+ Selasa, 03 November 2026 
+Wow! Malam Kemilau Madura Berlangsung Spektakuler
+ Selasa, 03 November 2026 
+Ayo Daftar! Pamekasan Sediakan 1.491 Lapangan Kerja
+ Kamis, 29 Oktober 2026
+
+## https://sumenepkab.go.id/berita/baca/bupati-sumenep-asn-jadikan-hidup-sehat-sebagai-gaya-hidup-sehari-hari
+STATUS 200
+JUDUL: Bupati Sumenep: ASN Jadikan Hidup Sehat sebagai Gaya Hidup Sehari-hari
+TGL_META: 
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/50291dbdaf4d8c152406786c268277e8f281d8b8.jpg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/50291dbdaf4d8c152406786c268277e8f281d8b8.jpg | https://sumenepkab.go.id/uploads/images/news_news/50291dbdaf4d8c152406786c268277e8f281d8b8.jpg | https://sumenepkab.go.id/uploads/images/news_news/f518c2976093151c2c2edf9deb9e2f74bf4fb9d3.jpg | https://sumenepkab.go.id/uploads/images/news_news/d66f59b9c9668400f98598a7dc0bd54b27d63775.jpg | https://sumenepkab.go.id/uploads/images/news_news/f01840dab407d20d6aa1f656973efae502aece63.jpg | https://sumenepkab.go.id/uploads/images/news_news/16b27fae62f94b4c9d9ed0dad6929068e9c23da5.jpg
+ISI:
+Bupati Sumenep: ASN Jadikan Hidup Sehat sebagai Gaya Hidup Sehari-hari | Kabupaten Sumenep
+ADMIN
+27-11-2026
+451 Kali
+Bupati Sumenep: ASN Jadikan Hidup Sehat sebagai Gaya Hidup Sehari-hari
+Media Center, Jumat ( 27/11 ) Seluruh Aparatur Sipil Negara (ASN) di lingkungan Pemerintah Kabupaten Sumenep hendaknya membudayakan pola hidup sehat dalam kehidupan sehari-hari, baik di lingkungan kerja maupun di tengah masyarakat.
+ASN harus memiliki kesadaran terhadap pentingnya menjaga kesehatan dan kebugaran tubuh, karena dengan kondisi fisik yang sehat bisa menjalankan tugas dan tanggung jawab sehari-hari.
+Bupati Sumenep Achmad Fauzi Wongsojudo mengatakan, ASN dalam menjalankan tugas dan tanggung jawab harus sehat sebagai modal utama, sehingga menjaga kesehatan harus menjadi bagian dari gaya hidup sehari-hari, bukan hanya dilakukan ketika tubuh sedang mengalami gangguan kesehatan.
+"ASN dengan tubuh yang sehat dan bugar, tentu saja bisa menjalankan tugas dan memberikan pelayanan kepada masyarakat secara optimal," kata Bupati di sela-sela Jalan-Jalan Sehat, Pemeriksaan Kesehatan Gratis, dan Donor Darah bagi seluruh ASN lingkungan Pemkab Sumenep, di halaman Kantor Bupati, Jumat (27/11/2026).
+ASN membudayakan hidup sehat tidak hanya penting untuk menjaga kesehatan pribadi, tetapi menjadi bagian dari upaya membangun lingkungan kerja yang produktif, disiplin, dan berkualitas.
+"Selain itu, ASN diharapkan mampu menghindari kebiasaan yang dapat berdampak buruk bagi kesehatan, seperti kurangnya aktivitas fisik, pola makan tidak teratur, serta mengabaikan kebutuhan istirahat," terang Bupati.
+la menyatakan, seluruh ASN hendaknya menerapkan pola hidup sehat secara konsisten sebagai salah satu contoh positif bagi masyarakat, sekaligus mendukung terwujudnya pelayanan publik yang semakin baik.
+"ASN sadar dalam menjaga kesehatan tidak sekadar menjadi kegiatan sesaat seperti Jalan-Jalan Sehat, Pemeriksaan Kesehatan Gratis, dan Donor Darah, tetapi tumbuh menjadi kebiasaan dan budaya dalam kehidupan seluruh ASN di lingkungan Pemkab Sumenep," pungkas Bupati. ( Yasik, Fer )
+Berita Terbaru
+27-11-2026
+Bupati Sumenep: ASN Jadikan Hidup Sehat sebagai Gaya Hidup Sehari-hari
+27-11-2026
+Mutasi Pejabat Disdukcapil Sumenep, Bupati Tekankan Peningkatan Kualitas Pelayanan
+27-11-2026
+Ketua TP-PKK Sumenep Ajak Masyarakat Perkuat Ketahanan Keluarga dan Pemberdayaan Ekonomi
+27-11-2026
+Jumat Berkah, KBS Sumenep Bagi-bagi Ratusan Nasi Bungkus Warga Melintas
+27-11-2026
+Babinsa Pasongsongan Bantu Warga Rehab Rumah
