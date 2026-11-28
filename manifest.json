@@ -11235,6 +11235,84 @@
       "file_md": "artikel/2026-11-27_surabaya-raya_fun-walk-hut-korpri-pgri-mojokerto-indonesia-emas.md",
       "status": "butuh_gambar",
       "catatan": ""
+    },
+    {
+      "id": "2026-11-28_pantura_kebalankulon-desa-mandiri-lamongan-304-desa",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Lamongan",
+      "judul": "Lamongan Kini Punya 304 Desa Mandiri, Kebalankulon Jadi Salah Satunya",
+      "url_sumber": [
+        "https://portal.lamongankab.go.id/posting/65794"
+      ],
+      "url_foto_sumber": "https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3e50590bc1e4535ab890dafb6823b4c9.png",
+      "tgl_terbit_sumber": "2026-11-28",
+      "kredit_foto": "Pemkab Lamongan",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Desa Mandiri",
+        "Kebalankulon",
+        "Ketahanan Pangan",
+        "KDKMP",
+        "Bupati Lamongan"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 265,
+      "file_md": "artikel/2026-11-28_pantura_kebalankulon-desa-mandiri-lamongan-304-desa.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-11-28_pantura_indeks-harmoni-lamongan-peringkat-dua-jatim",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Lamongan",
+      "judul": "Indeks Harmoni Lamongan Skor 7,60, Peringkat Kedua se-Jawa Timur",
+      "url_sumber": [
+        "https://portal.lamongankab.go.id/posting/65793"
+      ],
+      "url_foto_sumber": "https://lamongankab.go.id/beranda/images/article/thumbnail/portal/283a0e162c53c14a8617ebbbfe71c06a.png",
+      "tgl_terbit_sumber": "2026-11-28",
+      "kredit_foto": "Pemkab Lamongan",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Indeks Harmoni Indonesia",
+        "LDII Lamongan",
+        "Kerukunan Umat Beragama",
+        "IPM Lamongan",
+        "Pertumbuhan Ekonomi"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 254,
+      "file_md": "artikel/2026-11-28_pantura_indeks-harmoni-lamongan-peringkat-dua-jatim.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-11-28_mataraman_jatim-art-forum-2026-jombang-40-pelaku-budaya",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Jatim Art Forum 2026 Dibuka di Jombang, 40 Pelaku Budaya Terima Penghargaan",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/jombang-tuan-rumah-jatim-art-forum-2026-sebanyak-40-pelaku-budaya-jombang-terima-penghargaan-dari-bupati-warsubi-24984"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/11/562197ae-ff3e-48e2-bd87-43d6d4e964c7.jpg",
+      "tgl_terbit_sumber": "2026-11-28",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "jelajah",
+      "rubrik": "jelajah-jatim",
+      "tag": [
+        "Jatim Art Forum 2026",
+        "Ludruk",
+        "Gedung Kesenian Jombang",
+        "Pelaku Budaya",
+        "Bupati Warsubi"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 314,
+      "file_md": "artikel/2026-11-28_mataraman_jatim-art-forum-2026-jombang-40-pelaku-budaya.md",
+      "status": "butuh_gambar",
+      "catatan": ""
     }
   ]
 }
