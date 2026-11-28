@@ -1,0 +1,11 @@
+# DPRD Setujui APBD Kabupaten Pasuruan 2027, Belanja Rp4,08 Triliun
+
+PASURUAN – DPRD Kabupaten Pasuruan menyetujui Rancangan Peraturan Daerah (Raperda) tentang APBD tahun anggaran 2027 menjadi peraturan daerah (perda). Persetujuan diwujudkan melalui penandatanganan berita acara oleh pimpinan DPRD dan Bupati Pasuruan Rusdi Sutejo dalam rapat paripurna di Gedung DPRD Kabupaten Pasuruan, Sabtu (28/11/2026) siang.
+
+Ketua DPRD Samsul Hidayat membuka rapat setelah menyatakan kuorum, lalu mendengarkan laporan Badan Anggaran DPRD yang disampaikan M. Sholeh. Sholeh menyatakan, berdasarkan rangkaian pembahasan dan penyempurnaan bersama Tim Anggaran Pemkab, komposisi akhir APBD 2027 meliputi pendapatan daerah Rp3.642.590.980.774, belanja daerah Rp4.082.374.039.983, dan defisit Rp439.778.059.209. Pembiayaan netto tercatat sama dengan defisit, yakni Rp439.778.059.209, sehingga sisa lebih pembiayaan anggaran (SILPA) nol atau berimbang.
+
+Usai laporan, Samsul membacakan Keputusan DPRD Nomor 21 Tahun 2026 tentang persetujuan Raperda APBD 2027, berdasarkan Surat Bupati Nomor 900/921/202/2026 tanggal 11 September perihal Raperda APBD tahun anggaran 2027. "Hasil rapat paripurna DPRD Kabupaten Pasuruan tanggal 26 November 2026 memutuskan, menetapkan, menyetujui Raperda APBD Kabupaten Pasuruan tahun anggaran 2027 menjadi Perda," kata Samsul sambil mengetukkan palu tiga kali. Keputusan itu berlaku sejak ditetapkan dan ditandatangani seluruh pimpinan DPRD serta bupati.
+
+Bupati Rusdi Sutejo mengucapkan terima kasih kepada pimpinan dan anggota DPRD atas masukan yang konstruktif. "Semoga persetujuan bersama terhadap rancangan peraturan daerah tentang APBD tahun anggaran 2027 ini dapat menjadi titik awal bagi sinergi yang lebih kuat antara eksekutif dan legislatif dalam mewujudkan pembangunan daerah yang inklusif, berkelanjutan, dan berpihak kepada masyarakat," ujarnya.
+
+Terkait penurunan fiskal, Rusdi menyatakan Pemkab Pasuruan berkomitmen mengelola APBD 2027 secara efektif, efisien, transparan, akuntabel, dan berorientasi pada hasil. Menurutnya, belanja daerah diarahkan untuk memenuhi belanja wajib dan mengikat, mendukung program prioritas nasional, serta mencapai visi, misi, dan prioritas pembangunan daerah.
