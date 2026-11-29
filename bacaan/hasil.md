@@ -1,440 +1,464 @@
-## https://bojonegorokab.go.id/berita/10251/pasar-rakyat-dan-pass-isya-hadir-di-gondang-dekatkan-layanan-pemerintah-dan-dorong-ekonomi-umkm
+## https://kabar.tulungagung.go.id/50-inovasi-mejeng-di-giga-fest-2026-ide-sederhana-bisa-bawa-perubahan-besar/
 STATUS 200
-JUDUL: Pasar Rakyat dan PASS ISYA Hadir di Gondang, Dekatkan Layanan Pemerintah dan Dorong Ekonomi UMKM
+JUDUL: 50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Perubahan Besar
 TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/AyYeQcSaVBtUB4H4.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/AyYeQcSaVBtUB4H4.jpg | https://bojonegorokab.go.id/storage/photos/shares/dsc08967-2.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
+OG_IMAGE: https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261125203100_IMG_8084-SAP-Decoration-1024x681.jpg
+GAMBAR: https://kabar.tulungagung.go.id/wp-content/uploads/2025/07/cropped-cropped-640px-Lambang-tulungagung.png | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261125203100_IMG_8084-SAP-Decoration-scaled.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC_4627-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC09466-1-scaled-e1795831163784-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC09466-1-scaled-e1795831163784-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC_4627-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC00281-Ratnoeko-Utomo-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/25-x-4-m-640x1024.jpg
 ISI:
-Situs Resmi Pemkab Bojonegoro
-Pasar Rakyat dan PASS ISYA Hadir di Gondang, Dekatkan Layanan Pemerintah dan Dorong Ekonomi UMKM
-Pasar Rakyat dan PASS ISYA Hadir di Gondang, Dekatkan Layanan Pemerintah dan Dorong Ekonomi UMKM
-Redaksi
-28 Nov 2026
-78 dilihat
- Pasar Rakyat dan PASS ISYA Hadir di Gondang, Dekatkan Layanan Pemerintah dan Dorong Ekonomi UMKM
-Bojonegorokab.go.id – Langkah Pemkab Bojonegoro mendekatkan layanan pemerintah kepada masyarakat sekaligus mendorong ekonomi UMKM, mendapat sambutan hangat dari masyarakat. Langkah itu dolakukan dalam bentuk Pasar Rakyat 2026 dan Pasar Setelah Sholat Isya (PASS ISYA).
-Pada Jumat (27/11/2026) malam, PASS ISYA dan Pasar Rakyat digelar di Desa Senganten, Kecamatan Gondang. Kegiatan ini tidak hanya menjadi wadah bagi pelaku usaha mikro, kecil, dan menengah (UMKM) untuk memasarkan produk, tetapi juga menjadi sarana mendekatkan pelayanan pemerintah kepada masyarakat.
-Acara tersebut dihadiri Wakil Bupati Nurul Azizah, Kepala Dinas Perdagangan, Koperasi, dan Usaha Mikro Ahmadi, Camat Gondang, Forkopimcam Gondang, seluruh kepala desa se-Kecamatan Gondang. Hadir juga tokoh agama, Forum Kerukunan Umat Beragama (FKUB) Kabupaten Bojonegoro, serta PD-DMI Bojonegoro.
-Wakil Bupati Nurul Azizah, dalam sambutan usai membuka acara, menyampaikan lewat kegiatan pasar rakyat, pemerintah menghadirkan sejumlah layanan dari organisasi perangkat daerah (OPD), di antaranya Dinas Tenaga Kerja, Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu (PTSP), serta Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil). Layanan tersebut hadir agar masyarakat dapat mengurus berbagai keperluan administrasi dan mendapatkan pelayanan publik tanpa harus datang ke pusat Kabupaten Bojonegoro.
-"Kami ingin pelayanan pemerintah bisa lebih dekat dengan masyarakat. Warga tidak perlu jauh-jauh datang ke pusat kabupaten untuk mengurus kebutuhan administrasi maupun mendapatkan pelayanan lainnya," ungkapnya.
-Selain itu, Nurul Azizah juga menjelaskan sejumlah persoalan yang berkaitan langsung dengan kebutuhan masyarakat. Mulai dari kepesertaan BPJS Kesehatan yang nonaktif dan mekanisme pengaktifannya, hingga rencana peluncuran RSUD Temayang untuk meningkatkan akses pelayanan kesehatan bagi masyarakat di wilayah sekitar.
-Dengan hadirnya RSUD Temayang, masyarakat diharapkan tidak perlu menempuh perjalanan jauh ke pusat kota Bojonegoro untuk mendapatkan pelayanan kesehatan yang lebih lengkap.
-Kepala Dinas Perdagangan, Koperasi, dan Usaha Mikro (Disdagkop UM) Ahmadi menyampaikan bahwa Pasar Rakyat 2026 mengusung tema Menggerakkan Ekonomi Lokal, Menguatkan UMKM  Mewujudkan Masyarakat Bahagia, Makmur, dan Membanggakan. Kegiatan ini menjadi salah satu upaya mendorong pertumbuhan ekonomi masyarakat sekaligus memperkenalkan berbagai program pemberdayaan UMKM
-"Melalui kegiatan Pasar Rakyat 2026 ini, kami ingin menggerakkan ekonomi lokal dan menguatkan UMKM,” katanya.
-Kegiatan ini, lanjut dia, juga menjadi kesempatan bagi masyarakat untuk mengenal berbagai program pemerintah. Salah satunya Singa Mikro, yakni fasilitas pinjaman modal bagi pelaku usaha mikro dengan subsidi bunga dari pemerintah daerah. Sehingga pelaku usaha cukup mengembalikan pokok pinjamannya, sedangkan bunganya ditanggung Pemkab Bojonegoro.[*/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 33.633
-Hari ini : 486
-Bulan ini : 231.698
-Tahun ini : 2.891.082
-Total : 35.850.927
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
-
-## https://bojonegorokab.go.id/berita/10249/makna-dan-filosofi-gejabaleng-motif-baru-batik-bojonegoro-yang-lahir-dari-nilai-lokalitas
-STATUS 200
-JUDUL: Makna dan Filosofi Gejabaleng, Motif Baru Batik Bojonegoro yang Lahir dari Nilai Lokalitas
-TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/HJYvm8xWwSFoSbN0.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/HJYvm8xWwSFoSbN0.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-28-at-181755-2.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
-ISI:
-Situs Resmi Pemkab Bojonegoro
-Makna dan Filosofi Gejabaleng, Motif Baru Batik Bojonegoro yang Lahir dari Nilai Lokalitas
-Makna dan Filosofi Gejabaleng, Motif Baru Batik Bojonegoro yang Lahir dari Nilai Lokalitas
-Redaksi
-28 Nov 2026
-123 dilihat
- Makna dan Filosofi Gejabaleng, Motif Baru Batik Bojonegoro yang Lahir dari Nilai Lokalitas
-Bojonegorokab.go.id -  Pengembangan motif batik terus dikembangkan Pemkab Bojonegoro. Inspirasi itu datang dari realitas kehidupan masyarakat lokal. Motif batik terbaru Bojonegoro adalah Gejabaleng. Motif ini sendiri berasal dari empat unsur lokal Bojonegoro. Yaitu Geni, Jati, Banyu, dan Lenga. Motif Gejabaleng telah diresmikan saat Festival Kreasik pada Kamis (19/11/2026) lalu.
-Kedalaman makna Gejabaleng lahir melalui proses interpretasi, menjadikan keempat unsur ini memiliki filosofi yang menggambarkan kekayaan alam, sosial, ekonomi dan kebudayaan. Mulai dari Bengawan Solo, hutan dan kerajinan jati, Kayangan Api, kesenian tradisional, kearifan masyarakat, hingga perkembangan sumber daya minyak dan gas.
-"Proses ini melibatkan para perajin dan pengusaha batik, seniman serta budayawan Bojonegoro. Juga Dekranasda Bojonegoro, Dinas Perindustrian dan Tenaga Kerja Bojonegoro dan Dinas Kebudayaan dan Pariwisata," Jelas Kepala Dinas Kebudayaan dan Pariwisata Kabupaten Bojonegoro Elzadeba Agustina, Kamis (21/11/2026).
-Hasil pengelompokan empat unsur motif Batik Gejabaleng ini datang dari diskusi kelompok yang dipandu oleh para dosen dari Jurusan Kriya ISI Surakarta melalui BIMTEK bersama pengrajin batik yang diselenggarakan di Dinas Perindustrian dan Tenaga Kerja Bojonegoro. Dalam bimtek tersebut, mengungkapkan identitas Bojonegoro tidak dapat direduksi pada satu objek tunggal. Identitas tersusun melalui pertemuan antara alam, sejarah, pekerjaan, kehidupan sosial, kebudayaan, perubahan ekonomi, serta ingatan masyarakat.
-Dari proses tersebut secara bertahap menguat empat unsur, yaitu Geni, Jati, Banyu, dan Lenga. Geni dipahami memiliki hubungan dengan Kayangan Api dan narasi budaya Bojonegoro; Jati dengan hutan, sumber daya, serta tradisi pengolahan kayu; Banyu dengan Bengawan Solo dan sistem kehidupan masyarakat; sedangkan Lenga dengan sumber daya minyak serta transformasi ekonomi kontemporer.
-Dalam Naskah Akademik Motif Gejabaleng, menceritakan setiap unsur membawa dimensi yang berbeda namun mempunyai hubungan dengan pengalaman masyarakat. Keempat unsur tersebut juga membentuk spektrum pengalaman yang luas.
-Geni dan banyu mempunyai kedekatan dengan fenomena alam; Jati mempertemukan alam dengan produksi dan kriya; sedangkan Lenga menghadirkan sumber daya serta perubahan ekonomi. Keseluruhannya memperlihatkan hubungan antara alam, manusia, kreativitas, energi, kehidupan, sumber daya, dan perubahan sosial.
-Dari bagian kata Geni, Jati, Banyu, dan Lenga inilah terbentuk nama Motif Gejabaleng. Pembentukan nama tersebut bukan sekedar bekerja sebagai akronim, namun lebih memuat sebuah sarana untuk mengikat empat unsur yang sebelumnya berdiri sebagai representasi yang berbeda.
-Dari motif Gejabaleng, Geni dimaknai sebagai energi, semangat, penempaan, dan transformasi. Sedangkan Jati sebagai keteguhan, kematangan, ketahanan, dan jati diri. Banyu sebagai kehidupan, kesinambungan, keluwesan, dan kemampuan beradaptasi. Sedangkan Lenga merepresentasikan energi, perubahan, peluang kemakmuran, tanggungjawab, serta keberlanjutan dalam pengelolaan sumber daya.
-Makna tersebut ditempatkan sebagai simbolisme yang bersifat khusus, unik, dan khas, sebagai hasil pembacaan yang berangkat dari realitas dan pengalaman masyarakat Bojonegoro.
-"Motif Gejabaleng dimaksudkan untuk menguatkan dan memperkaya perkembangan Batik Jonegoroan yang telah ada serta mempererat kesinambungan identitas visual daerah," imbuhnya.
-Keberadaannya diharapkan dapat menjadi salah satu bentuk representasi Bojonegoro kontemporer yang berakar pada pengalaman lokal, terbuka terhadap inovasi, serta memiliki orientasi terhadap keberlanjutan budaya, sosial, ekonomi, dan lingkungan. [cs/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 33.633
-Hari ini : 486
-Bulan ini : 231.698
-Tahun ini : 2.891.082
-Total : 35.850.927
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
-
-## https://bojonegorokab.go.id/berita/10250/pemkab-bojonegoro-dan-perhutani-gelar-tanam-pohon-di-temayang-langkah-nyata-hijaukan-hutan
-STATUS 200
-JUDUL: Pemkab Bojonegoro dan Perhutani Gelar Tanam Pohon di Temayang, Langkah Nyata Hijaukan Hutan
-TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/hu2HVZgk5JQV2wqy.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/hu2HVZgk5JQV2wqy.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-28-at-191920.jpeg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-28-at-191920-2.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png
-ISI:
-Situs Resmi Pemkab Bojonegoro
-Pemkab Bojonegoro dan Perhutani Gelar Tanam Pohon di Temayang, Langkah Nyata Hijaukan Hutan
-Pemkab Bojonegoro dan Perhutani Gelar Tanam Pohon di Temayang, Langkah Nyata Hijaukan Hutan
-Redaksi
-28 Nov 2026
-448 dilihat
- Pemkab Bojonegoro dan Perhutani Gelar Tanam Pohon di Temayang, Langkah Nyata Hijaukan Hutan
-Bojonegorokab.go.id – Pemkab Bojonegoro melalui Dinas Lingkungan Hidup (DLH) bekerjasama dengan Perum Perhutani KPH Bojonegoro menggelar penanaman pohon di Petak 12 B-1 DKPH Trestes, Desa Kedungsumber, Kecamatan Temayang, Sabtu (28/11/2026). Kegiatan ini sekaligus memperingati Hari Menanam Pohon Indonesia sekaligus HUT ke-55 Korps Pegawai Republik Indonesia (KORPRI).
-Wakil Bupati Bojonegoro Nurul Azizah dalam sambutannya mengungkapkan bahwa acara ini sangat penting karena masyarakat merindukan hutan yang kembali lebat. Ia memaparkan bahwa dari luas Bojonegoro sekitar 231 ribu hektare, kawasan hutan mencakup sekitar 90 ribu hektare, lahan sawah baku sekitar 92 ribu hektare, dan lahan lainnya sekitar 49 ribu hektare.
-Ia menuturkan, hutan Bojonegoro dahulu terkenal dengan kayu jatinya, namun kini hasilnya tidak sebanyak dulu. Sebagian kawasan kini dikelola masyarakat melalui Kawasan Hutan dengan Pengelolaan Khusus (KHDPK). Pada musim tanam ini, direncanakan penanaman sekitar 1,8 juta pohon di lahan seluas sekitar 20.000 hektare.
-Wabup Nurul menekankan bahwa tantangan terbesar penanaman adalah perawatan. Ia meminta kolaborasi dan sinergi antara pemkab, Perhutani, Forkopimda, serta OPD terkait, sejalan dengan arahan Presiden RI bahwa pengelolaan lingkungan adalah tanggung jawab bersama.
-"Kami meminta semua pihak berikhtiar untuk membangun Bojonegoro menjadi kebanggaan kita," pungkasnya.
-Sekretaris Daerah Bojonegoro Edi Susanto menambahkan bahwa dalam momentum HUT ke-55 KORPRI berkomitmen memberikan kontribusi nyata bagi masyarakat, salah satunya melalui penanaman pohon.
-Ia menyebut tantangan lingkungan kini terlihat nyata, terutama perubahan iklim dan kenaikan suhu. Menurutnya, hal tersebut menjadi tantangan yang perlu dijawab melalui kontribusi bersama. "Menanam pohon sesungguhnya menanam kehidupan untuk masa yang akan datang," ujarnya.
-Dalam kesempatan sama, Kepala DLH Bojonegoro Agus Susetyo Hardiyanto dalam sambutannya mengatakan kegiatan ini tidak berhenti pada simbolis semata. Penanaman akan berlanjut di lokasi-lokasi strategis lainnya, terutama di sekitar sumber mata air yang membutuhkan penguatan vegetasi dan perlindungan lingkungan.
-"Kami berharap kegiatan ini dapat menjadi kegiatan berkelanjutan yang tidak hanya dilakukan pada momentum peringatan tertentu, tetapi menjadi budaya bersama dalam menjaga kelestarian lingkungan di Kabupaten Bojonegoro," ujarnya.
-Ke depan, pihaknya bersama para pemangku kepentingan akan mendorong penanaman yang lebih terarah, dengan memperhatikan kesesuaian jenis tanaman terhadap kondisi lahan, kebutuhan konservasi, fungsi kawasan, dan ketersediaan air.
-Ia juga mengajak seluruh unsur pemerintah, dunia usaha, komunitas, dan masyarakat untuk bergandengan tangan merawat pohon yang telah ditanam, melindungi sumber mata air, serta menjaga kawasan hutan.
-Sementara itu, Administrator Perhutani KPH Bojonegoro, Slamet Juwanto, menuturkan alam kita sering memberi peringatan, yakni dengan banyaknya bencana alam. Peningkatan suhu akibat perubahan iklim juga semakin terasa.
-"Kondisi ini menuntut kita melakukan gerak nyata dan gerak cepat melalui aksi penghijauan," kata Slamet.
-Menurutnya, menanam jutaan bibit saja belum cukup. Karena menanam itu mudah, tetapi memelihara dan mempertahankannya tidak mudah. Oleh karena itu, Perhutani mengusung semangat "Menanam Pohon dengan Sepenuh Hati". Yaitu menanam dengan ketulusan dan merawat dengan rasa memiliki. Ia menegaskan bahwa pengelolaan hutan bukan hanya tanggung jawab Perhutani, melainkan tanggung jawab bersama. [del/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 33.633
-Hari ini : 486
-Bulan ini : 231.698
-Tahun ini : 2.891.082
-Total : 35.850.927
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
-
-## https://www.jombangkab.go.id/berita/dukung-penuh-kreativitas-anak-bupati-warsubi-hadir-membersamai-grand-final-apresiasi-mamamia-kolase-2026-26076
-STATUS 200
-JUDUL: Dukung Penuh Kreativitas Anak, Bupati Warsubi Hadir Membersamai Grand Final Apresiasi Mamamia Kolase 2026 - Pemerintah Kabupaten Jombang
-TGL_META: 
-OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/11/d0d69ce6-55c7-4906-bceb-317d3a2f250b.jpg
-GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/11/d0d69ce6-55c7-4906-bceb-317d3a2f250b.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/fad99146-ec85-41e1-a175-63e7da0860a9.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/ba28849c-77d9-4bd6-8467-bdb1b5e5940e.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/ad105331-7be3-4002-a97a-95b60e900576.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
-ISI:
-Dukung Penuh Kreativitas Anak, Bupati Warsubi Hadir Membersamai Grand Final Apresiasi Mamamia Kolase 2026 - Pemerintah Kabupaten Jombang
-Beranda
-/
-Berita
-/
-Detail
-Detail Berita
-Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
- Kembali ke daftar berita
-Kabupaten
-Dukung Penuh Kreativitas Anak, Bupati Warsubi Hadir Membersamai Grand Final Apresiasi Mamamia Kolase 2026
-Wujud komitmen dan dukungan penuh terhadap dunia pendidikan anak usia dini ditunjukkan Bupati Jombang, H. Warsubi, S.H., M.Si. Di tengah padatnya agenda kegiatan, orang nomor satu di Kabupaten Jombang ini tetap meluangkan waktu untuk hadir langsung membersamai jalannya Grand Final Apresiasi Mamamia Kolase 2026 di Pendopo Kabupaten Jombang, Sabtu (28/11).
- 28 November 2026
- Pemerintah Kabupaten Jombang
- 36 views
-#Himpaudi
-#Grand Final Apresiasi Mamamia Kolase 2026
-#Kolase
-#PAUD
-#Jombang Maju dan Sejahtera Untuk Semua
-JOMBANGKAB
- – Wujud komitmen dan dukungan penuh terhadap dunia pendidikan anak usia dini ditunjukkan Bupati Jombang, H. Warsubi, S.H., M.Si. Di tengah padatnya agenda kegiatan, orang nomor satu di Kabupaten Jombang ini tetap meluangkan waktu untuk hadir langsung membersamai jalannya Grand Final Apresiasi Mamamia Kolase 2026 di Pendopo Kabupaten Jombang, Sabtu (28/11).
-Dalam kegiatan yang digelar HIMPAUDI Kabupaten Jombang bersama Jawa Pos Radar Jombang untuk memperingati Hari Pahlawan tersebut, Bupati Warsubi melalui sambutan yang dibacakan Staf Ahli Bupati Bidang Keuangan, Ekonomi, dan Pembangunan, Sri Surjati, S.Si., M.Si., menyampaikan apresiasi atas kolaborasi yang terjalin.
-Bupati menegaskan, lomba kolase memiliki dimensi pembelajaran yang luas bagi tumbuh kembang anak, tidak sebatas ajang unjuk kreativitas antara ibu dan anak.
-"Melalui kegiatan kolase, anak-anak bisa mengenal warna, melatih keterampilan tangan, belajar sabar, dan berani menuangkan ide-ide mereka. Hasil karya setiap anak tentu berbeda, tetapi justru itu sesuatu yang bermakna, unik, dan menunjukkan keistimewaannya," tutur Sri Surjati membacakan sambutan Bupati Jombang.
-Lebih jauh, Bupati Warsubi berpesan agar para orang tua dan tenaga pendidik senantiasa mendampingi proses belajar anak sesuai dengan kemampuan dan potensi unik masing-masing. Dukungan dari lingkungan terdekat diyakini menjadi kunci utama tumbuhnya rasa percaya diri pada diri anak.
-"Berikan semangat dan ruang bagi anak-anak untuk berkarya. Dukungan dan perhatian kita tentu akan membuat anak lebih percaya diri untuk belajar dan berkembang," imbuhnya.
-Pemkab Jombang berharap kegiatan Apresiasi Mamamia Kolase dapat terus dilaksanakan secara berkelanjutan guna mempererat sinergi antara lembaga pendidikan, orang tua, dan berbagai elemen masyarakat.
-Kehadiran Bupati Warsubi di Pendopo Kabupaten Jombang turut didampingi Bunda PAUD Kabupaten Jombang Yuliati Nugrahani Warsubi, Wakil Bupati Jombang Salmanudin, Ketua 1 TP PKK Kabupaten Jombang Ning Ema Erfina Salmanudin, Sekretaris Daerah Kabupaten Jombang Agus Purnomo, S.H., M.Si., Ketua DWP Kabupaten Jombang Lilik Agus Purnomo, Staf Ahli Bupati Jombang Bidang Keuangan, Ekonomi, dan Pembangunan Sri Surjati, S.Si., M.Si, Staf Ahli Bidang Sumber Daya Manusia (SDM) dan Kemasyarakatan, Endah Rachmawati, S.Pi., M.Si, Kepala Dinas Pendidikan Kabupaten Jombang, Dra. Wor Windari, M.Si, Kabid Pembinaan PAUD dan Pendidikan Non Formal Dinas Pendidikan dan kebudayaan Jombang, Maria Ulfah, S.Hut., M.M, Jajaran Penilik PAUD, Ketua HIMPAUDI Kabupaten Jombang, Purnomo, S.Pd, Jajaran pengurus HIMPAUDI kabupaten Jombang dan ketua HIMPAUDI kecamatan.
-Acara puncak yang diawali penampilan tari Ringin Contong dari KB Al Warda Peterongan ini diikuti 84 finalis perwakilan kecamatan. Direktur Jawa Pos Radar Jombang, M. Nur Kholis, menerangkan bahwa para finalis tersebut merupakan peserta terbaik yang tersaring dari total 9.102 anak PAUD se-Kabupaten Jombang pada babak seleksi tingkat kecamatan.
-Selain mengapresiasi kepercayaan HIMPAUDI dalam berkolaborasi, M. Nur Kholis turut mengajak para guru dan pengurus lembaga PAUD untuk aktif mendokumentasikan serta menulis kegiatan maupun profil sekolah agar dapat dipublikasikan melalui jaringan media Jawa Pos Radar Jombang.
-↑
-
-## https://www.blitarkab.go.id/2026/11/29/bupati-blitar-buka-kontes-ternak-dan-expo-peternakan-2026-dorong-kebangkitan-ekonomi-peternak/
-STATUS 200
-JUDUL: Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
-TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/11/IMG-20261129-WA0047-1.jpg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/11/IMG-20261129-WA0047-1.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
-ISI:
-Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
-Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
-Upload by Web Admin - Minggu, 29 November 2026
-Pemkab Blitar
- – Bupati Blitar Drs. H. Rijanto MM, secara resmi membuka Kontes Kambing Boer, Domba, dan Kambing PE Bupati Blitar Cup serta Expo Peternakan dan Perikanan Tahun 2026 di Pasar Hewan Terpadu Srengat pada Minggu (29/11/2026).
-Dalam sambutannya, Bupati Blitar menyampaikan bahwa Kabupaten Blitar memiliki potensi peternakan yang besar, dengan populasi kambing mencapai 376.456 ekor dan domba sebanyak 21.204 ekor. Potensi tersebut diharapkan dapat terus dikembangkan untuk meningkatkan perekonomian dan kesejahteraan masyarakat.
-Melalui kontes dan expo ini menjadi momentum untuk menggerakkan kembali aktivitas perdagangan ternak, memperluas jejaring usaha, serta meningkatkan kualitas dan daya saing peternak.
-Tak hanya kontes kambing dan domba, kegiatan juga dimeriahkan dengan kontes burung kicau, kontes entog, lomba mewarnai tingkat TK, serta Expo Peternakan dan Perikanan.
-Melalui kegiatan ini, Pemerintah Kabupaten Blitar berharap sektor peternakan dan perikanan semakin berkembang, melahirkan ternak unggul, memperkuat peluang usaha, serta memberikan kontribusi nyata bagi kesejahteraan masyarakat.
-Sejalan dengan tema “Unggul Ternaknya, Maju Usahanya, Sejahtera Bersama Menuju Terwujudnya Kabupaten Blitar Berdaya dan Berjaya”, kegiatan ini diharapkan menjadi salah satu penggerak kemajuan sektor peternakan di Kabupaten Blitar
-Berita Lainnya
-Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
-Bupati Blitar: Menanam Pohon Harus Jadi Budaya, Bukan Seremonial
-Bupati Blitar Ajak Perkuat Komitmen Pelayanan Kesehatan Pada Peringatan HKN ke-62
-Pemkab Blitar Salurkan Bantuan Benih Pertanian di Serang
-Bupati Blitar Resmikan Produksi Obat Herbal di Desa Tapakrejo
-
-## https://kedirikota.go.id/p/berita/10114237/kota-kediri-siap-jadi-tuan-rumah-porprov-jatim-xi-tahun-2029-bidik-lahirnya-atlet-berprestasi-dan-dampak-ekonomi
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55661545001_87b0b34e3d_w.jpg | https://live.staticflickr.com/65535/55661670068_b5be849dc8_w.jpg | https://live.staticflickr.com/65535/55661670043_e2d0a18ddb_z.jpg | https://live.staticflickr.com/65535/55661731044_ffea25b88f_c.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Kota Kediri Siap Jadi Tuan Rumah Porprov Jatim XI…
-Kota Kediri Siap Jadi Tuan Rumah Porprov Jatim XI Tahun 2029, Bidik Lahirnya Atlet Berprestasi dan Dampak Ekonomi
- berita | 
- 18/11/2026
-Kota Kediri menyatakan kesiapan untuk menjadi tuan rumah Pekan Olahraga Provinsi (Porprov) Jawa Timur XI Tahun 2029. Kesiapan tersebut dibahas dalam audiensi antara Wakil Wali Kota Kediri Qowimuddin dan jajaran Komite Olahraga Nasional Indonesia (KONI) Provinsi Jawa Timur di Balai Kota Kediri, Rabu (18/11/2026).
-Pertemuan ini menjadi simbol komitmen Pemerintah Kota Kediri dalam mempersiapkan diri sebagai calon tuan rumah ajang olahraga tingkat provinsi tersebut. Pertemuan tersebut menjadi ruang koordinasi untuk membahas berbagai aspek yang perlu dipersiapkan, mulai dari kesiapan sarana dan prasarana olahraga hingga dukungan berbagai pihak dalam penyelenggaraan Porprov.
-Wakil Wali Kota Kediri Qowimuddin menyampaikan kesiapan tersebut didukung oleh berbagai persiapan yang telah dilakukan sejak Juni, termasuk koordinasi dengan daerah penyangga, yakni Kabupaten Kediri dan Kabupaten Blitar. Menurutnya, penyelenggaraan Porprov membutuhkan kerja sama dengan daerah lain sehingga tidak dapat dilaksanakan oleh Kota Kediri sendiri. "Alhamdulillah kami baru saja melakukan audiensi dengan KONI Jawa Timur. Insya Allah kami siap menjadi tuan rumah penyelenggaraan Porprov Jawa Timur ke-XI tahun 2029 mendatang," ujarnya.
-Gus Qowim menjelaskan, rencana penyelenggaraan Porprov sejalan dengan visi dan misi Kota Kediri, yakni Kediri City Tourism. Sebab, ajang olahraga tersebut tidak hanya menjadi sarana pengembangan potensi olahraga dan melahirkan atlet-atlet berprestasi, tetapi juga berpeluang memberikan dampak positif terhadap perekonomian daerah. "Harapan kami Kota Kediri mendapat manfaat tidak hanya lahirnya atlet-atlet berprestasi tetapi juga perputaran ekonomi," jelasnya.
-Terkait dukungan anggaran, Sekretaris Daerah Kota Kediri Endang Kartika Sari menyampaikan bahwa estimasi anggaran untuk persiapan penyelenggaraan Porprov mencapai Rp32.250.000.000. Anggaran tersebut direncanakan untuk dialokasikan pada tahun 2027 dan 2028, terutama untuk pembangunan venue olahraga. Beberapa fasilitas yang menjadi prioritas di Kota Kediri meliputi lintasan atletik, lintasan sepatu roda, serta fasilitas panjat tebing nomor speed. "Untuk mengurangi biaya nanti kita upayakan ada CSR dari perusahaan-perusahaan di Kota Kediri. Lalu kami juga akan mengumpulkan pihak-pihak terkait untuk menuju Porprov 2029. Nanti kita akan mendata jadi untuk akomodasi Kota Kediri bisa mencukupi," imbuh Endang.
-Ketua KONI Jawa Timur Muhammad Nabil menyampaikan bahwa audiensi tersebut merupakan tindak lanjut dari undangan Pemerintah Kota Kediri terkait pengajuan sebagai calon tuan rumah Porprov Jawa Timur XI Tahun 2029. Persiapan sejak dini diperlukan karena pemerintah daerah perlu mengalokasikan anggaran pada tahun 2027 dan 2028, sekaligus menyiapkan venue cabang olahraga apabila nantinya mendapat amanah sebagai tuan rumah.
-"Hari ini ada pertemuan audiensi atas undangan Pemkot Kediri. Poinnya bahwa Kota Kediri siap menjadi tuan rumah pelaksanaan Porprov Jatim XI tahun 2029. Saya bersyukur Pemkot Kediri didampingi jajaran perangkat daerah, anggota DPRD, KONI siap melaksanakan Porprov dan ini poin bagi kami," ungkapnya.
-Lebih lanjut, Muhammad Nabil menjelaskan bahwa rencana penyelenggaraan Porprov Jawa Timur XI Tahun 2029 akan melibatkan empat daerah, yakni Kota Kediri, Kabupaten Kediri, Kota Blitar, dan Kabupaten Blitar. Saat ini, prosesnya masih berada pada tahap pengajuan dari daerah calon tuan rumah. Selanjutnya, usulan tersebut akan dibahas dalam Rapat Kerja Provinsi (Rakerprov) KONI Jawa Timur. Lalu keputusan Gubernur Jawa Timur.
-Terkait pembagian cabang olahraga, Muhammad Nabil menjelaskan bahwa setiap daerah nantinya akan menyampaikan kesiapan venue untuk cabang olahraga tertentu. Pembagian tersebut akan disesuaikan dengan kesepakatan bersama antar pimpinan daerah yang terlibat. "Tadi saya sampaikan kepada Bapak Wakil Wali Kota sebagai catatan penyelenggaraan di Malang Raya kemarin pesertanya sekitar 22 ribu. Saya lihat Kota Kediri ini siap tinggal nanti kita lihat perkembangan Kota Kediri dan lainnya ini seperti apa," pungkasnya.
-Dari hasil pertemuan tersebut, Muhammad Nabil menilai Kota Kediri telah menunjukkan kesiapan awal yang baik. Selanjutnya, perkembangan kesiapan Kota Kediri bersama daerah lainnya akan terus dipantau dalam proses menuju penetapan tuan rumah. Ia juga menambahkan bahwa pembangunan venue baru perlu diikuti dengan kesinambungan pembinaan olahraga agar fasilitas yang tersedia dapat dimanfaatkan untuk mendukung peningkatan prestasi atlet.
-Turut hadir dalam kegiatan tersebut jajaran KONI Jawa Timur, Anggota DPRD Kota Kediri Imam Wihdan, Kepala Disbudparpora Un Ahamd, OPD terkait, Ketua KONI Kota Kediri Eko Agus Koko, serta tamu undangan lainnya.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
+50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Perubahan Besar – KABAR TULUNGAGUNG
+Skip to content
+50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Perubahan Besar
+By 
+Diskominfo
+28 November 2026 
+8:56 am
+TULUNGAGUNG
+ – Sebanyak 50 inovasi dan teknologi hasil karya perangkat daerah, lembaga pendidikan, BUMD, BLUD, hingga masyarakat dipamerkan dalam Gebyar Inovasi dan Teknologi (GIGA Fest) 2026 Kabupaten Tulungagung. Kegiatan yang berlangsung di Ballroom Crown Victoria Hotel Tulungagung, Rabu (25/11/2026), menjadi ajang unjuk kreativitas sekaligus mendorong lahirnya berbagai terobosan untuk mendukung pembangunan daerah.
+GIGA Fest 2026 merupakan bagian dari rangkaian peringatan Hari Jadi ke-821 Kabupaten Tulungagung. Selain menjadi ruang pamer hasil inovasi, kegiatan ini juga menjadi wadah kolaborasi antara pemerintah, akademisi, pelaku usaha, komunitas, dan masyarakat untuk bertukar gagasan serta mengembangkan potensi inovasi daerah.
+Sekretaris Daerah Kabupaten Tulungagung, Tri Hariadi, yang hadir mewakili Plt. Bupati Tulungagung, Ahmad Baharudin, menegaskan bahwa inovasi dan teknologi memiliki peran penting dalam menentukan kemajuan daerah. Terlebih, perkembangan zaman dan transformasi digital menuntut seluruh elemen masyarakat untuk terus beradaptasi dan menciptakan terobosan.
+Menurutnya, inovasi tidak selalu harus diwujudkan melalui teknologi canggih dengan biaya besar. Ide sederhana yang berangkat dari persoalan di lingkungan masyarakat juga dapat menjadi solusi apabila dikembangkan dengan kreativitas dan kemauan untuk melakukan perubahan.
+“Saya melihat bahwa potensi inovasi di Kabupaten Tulungagung sangat besar. Potensi tersebut tersebar di berbagai kalangan, mulai dari aparatur pemerintah, akademisi, guru, pelajar, mahasiswa, komunitas masyarakat, hingga para pelaku usaha,” ungkap Tri Hariadi.
+Ia berharap, GIGA Fest tidak sekadar menjadi ajang memamerkan hasil karya, tetapi juga mampu memperkuat kolaborasi lintas sektor. Dengan demikian, berbagai inovasi yang dihasilkan dapat diterapkan untuk meningkatkan produktivitas, memperbaiki kualitas pelayanan publik, serta menjawab berbagai persoalan di tengah masyarakat.
+Tri Hariadi juga menekankan pentingnya keberlanjutan inovasi agar tidak berhenti pada kegiatan pameran maupun perlombaan. Setiap gagasan yang dihasilkan diharapkan terus dikembangkan dan diterapkan sehingga memberikan manfaat nyata bagi masyarakat.
+Sementara itu, Kepala Badan Riset dan Inovasi Daerah (BRIDA) Kabupaten Tulungagung, Esty Purwantik, menjelaskan bahwa GIGA Fest 2026 menghadirkan sekitar 50 inovasi dan teknologi dari berbagai sektor. Dari jumlah tersebut, sebanyak 20 inovasi dari berbagai bidang berhasil lolos seleksi tim juri untuk memperoleh penghargaan tahun ini.
+Menurutnya, kegiatan tersebut dirancang untuk memperkuat ekosistem inovasi daerah melalui keterlibatan pemerintah, akademisi, pelaku Industri Kecil dan Menengah (IKM) dan Usaha Mikro, Kecil, dan Menengah (UMKM), masyarakat, serta berbagai pemangku kepentingan lainnya.
+“Melalui kegiatan ini, kami ingin memperkuat kolaborasi antara pemerintah, akademisi, pelaku IKM/UMKM, masyarakat maupun para stakeholder nonpemerintah yang lainnya dalam bidang inovasi dan teknologi,” jelas Esty.
+Selain pameran, kegiatan yang berlangsung mulai pukul 08.30 hingga 16.00 WIB tersebut juga diisi dengan penilaian inovasi, kunjungan akademisi, siswa, masyarakat, dan perangkat daerah. Rangkaian kegiatan turut meliputi penilaian publik, penandatanganan komitmen bersama, pemberian penghargaan, serta pemaparan materi mengenai perkembangan inovasi dan teknologi di Tulungagung.
+Esty berharap, penyelenggaraan GIGA Fest dapat memacu semangat inovasi di berbagai bidang, mulai dari pemerintahan, pendidikan, kesehatan, sektor swasta, hingga masyarakat, khususnya generasi muda.
+“Dengan harapan dapat mendorong semangat inovasi di tingkat pemerintahan, pendidikan, kesehatan, swasta, dan kalangan masyarakat, terutama kaum milenial, sehingga dapat mempertemukan para inovator dengan berbagai pihak terkait serta memamerkan hasil-hasil inovasi yang telah dicapai,” imbuhnya.
+Melalui GIGA Fest 2026, Pemkab Tulungagung berharap semakin banyak inovator baru yang lahir dengan menghasilkan karya kreatif, aplikatif, dan berdaya guna. Semangat berinovasi tersebut diharapkan menjadi bagian dari budaya kerja pemerintahan sekaligus mendorong Tulungagung semakin maju, mandiri, dan berdaya saing.
+Daftar Pemenang GIGA Fest 2026
+1. Kategori Perangkat Daerah
+Peringkat 1:
+ Dinas Kependudukan dan Pencatatan Sipil – Pelayanan Administrasi Kependudukan Cepat, Akurat, dan Terintegrasi (Pandu Cakti).
+Peringkat 2:
+ Badan Penanggulangan Bencana Daerah – Windstorm Early Warning System (WEWS).
+Peringkat 3:
+ Kecamatan Boyolangu – Dolan dan Belajar (Dobel).
+Harapan 1:
+ Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu – Pelayanan Inklusif Tulungagung untuk Disabilitas Peduli dan Aman (Pinta Disapa).
+Harapan 2:
+ Kecamatan Pagerwojo – Pelayanan Perekaman dan Pencetakan e-KTP (Permata).
+2. Kategori Pendidikan
+Peringkat 1:
+ MAN 2 Tulungagung – Generasi Terampil Bertani (Gen-Tani).
+Peringkat 2:
+ SDN 02 Kradinan – Digital Kelulusan (Digilus).
+Peringkat 3:
+ SMPN 04 Tulungagung – Pemanfaatan Computer Based E-Test Online (CEO).
+Harapan 1:
+ MAN 1 Tulungagung – Transformasi Teknologi Panel Surya DSSC.
+Harapan 2:
+ MTs Negeri 1 Tulungagung – Pengembangan Bar Mini, Sistem Pengolahan Limbah Batik Skala UMKM Menggunakan Bio Adsorben Residu Kopi Hijau Tulungagung.
+3. Kategori Kesehatan
+Peringkat 1:
+ RSUD dr. Iskak Tulungagung – Inti Cendana.
+Peringkat 2:
+ Puskesmas Pucung – Gerakan Jaring Diabetes dan Hipertensi Masyarakat Pucung (Gedi Jadi Mancung).
+Peringkat 3:
+ Puskesmas Besole – Mari Ibu Hamil Dikunjungi dan Ditentukan Risikonya (Mabuk Teri).
+Harapan 1:
+ Puskesmas Tiudan – Gebyar Pandu Sekawan.
+4. Kategori Masyarakat
+Peringkat 1:
+ Sutomo – Awino.
+Peringkat 2:
+ Tim Ezy – Pembuatan Sabun Eco-Fast dari Bahan Jelantah.
+Peringkat 3:
+ Frida Nasaida – Kain Motif Jumput Marmer.
+Harapan 1:
+ Nita Kurnia Sari – Akselerasi Standardisasi dan Inovasi Diversifikasi Olahan Telur Asin Berbasis Mutu Terpadu (ASINOVA TMP).
+Harapan 2:
+ Masbachul Munir – Resep Telur Asap M&H.
+Harapan 3:
+ Mukharomah – Cucur Krispi.
+Pemenang Jawara Jatim 2026
+Peringkat 1:
+ MAN 2 Tulungagung – Generasi Terampil Bertani (Gen-Tani).
+Peringkat 2:
+ MAN 1 Tulungagung – E-Smart Lelang.
+Peringkat 3:
+ Puskesmas Sumbergempol – Jemput Bola Edukasi Kesehatan Siswa-Siswi TK (Jempol Sikesi).
+Poin Jatim 2026 – Top 20
+dr. Zuhrotul Aini dan Apr. Binti Muzayyannah – Policy Brief berjudul 
+Transformasi Digital Mempercepat Waktu Tunggu Layanan Farmasi di RSUD dr. Iskak Tulungagung
+. (moh/diskominfotulungagung)
+Previous Article
+Gerak Jalan Kreasi Napak Tilas Ketandan Bonorowo Semarakkan Hari Jadi ke-821
+Tulungagung dan Hari Guru Nasional 2026
+Next Article
+Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISGITA
 Berita Terkait
-Kota Kediri Tuan Rumah Jatim Martial Arts Championship 2026, Jadi Ajang Prestasi sekaligus Promosi Wisata
-Sabuk Wali Kota Kediri Jadi Panggung Sportivitas, 118 Atlet Bertarung di "Tarung Juara Sejati"
-Kota Kediri Jadi Tuan Rumah Perkemahan Wirakarya Jatim 2026, Mbak Wali Sambut Kolaborasi Pramuka Bedah RTLH
-Empat Calon Paskibraka Kota Kediri Ikuti Seleksi di Tingkat Provinsi Jawa Timur, Mbak Wali Beri Motivasi dan Semangat
-Kota Kediri Jadi Tuan Rumah Babak Kualifikasi Porprov Jatim IX/2025, Mbak Vinanda Harapkan Kota Kediri Jadi Destinasi Sport Tourism
-×
+ Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Me
 
-## https://kedirikota.go.id/p/berita/10114240/pemkot-kediri-gelar-sayembara-desain-monumen-ikon-dan-lampu-hias-pedestrian-jalan-dhoho-bertema-dahanapura
+## https://kabar.tulungagung.go.id/plt-bupati-tulungagung-buka-konsultasi-publik-i-rdtr-wilayah-perencanaan-ngunut-besukidan-sendang/
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: Plt Bupati Tulungagung Buka Konsultasi Publik I RDTR Wilayah Perencanaan Ngunut, Besuki,<div>dan Sendang</div>
 TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795235074.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1794999356.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795011101.jpg
+OG_IMAGE: https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC00281-Ratnoeko-Utomo-1024x684.jpg
+GAMBAR: https://kabar.tulungagung.go.id/wp-content/uploads/2025/07/cropped-cropped-640px-Lambang-tulungagung.png | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC00281-Ratnoeko-Utomo.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_20261123_220517-SAP-Decoration-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC_4627-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC09466-1-scaled-e1795831163784-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261125203100_IMG_8084-SAP-Decoration-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC_4627-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/25-x-4-m-640x1024.jpg
 ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Pemkot Kediri Gelar Sayembara Desain Monumen Ikon…
-Pemkot Kediri Gelar Sayembara Desain Monumen Ikon dan Lampu Hias Pedestrian Jalan Dhoho Bertema Dahanapura
- berita | 
- 21/11/2026
- Pemerintah Kota Kediri membuka kesempatan bagi masyarakat untuk berkontribusi dalam memperkuat identitas dan karakter Kota Kediri melalui Sayembara Desain Monumen Ikon dan Lampu Hias Pedestrian Jalan Dhoho dengan mengusung tema “Dahanapura”. Sebagai langkah awal, Badan Perencanaan Pembangunan Daerah (BAPPEDA) Kota Kediri menggelar technical meeting sayembara secara daring pada Jumat (20/11/2026).
-Sayembara ini merupakan tindak lanjut dari hasil Focus Group Discussion (FGD) perumusan ikon Kota Kediri yang sebelumnya diselenggarakan oleh Pemerintah Kota Kediri bersama akademisi, sejarawan, budayawan, serta perwakilan masyarakat. Melalui kegiatan tersebut, dirumuskan gagasan untuk menghadirkan identitas visual kota yang merepresentasikan nilai sejarah, budaya, dan karakter Kota Kediri.
-Dikonfirmasi secara terpisah, Salim Darmawan, Plt. Kepala BAPPEDA Kota Kediri menjelaskan, sayembara ini terbuka bagi perorangan maupun tim yang memiliki minat dan kompetensi di bidang arsitektur, desain perkotaan, desain produk, seni rupa, lanskap, pencahayaan, maupun bidang relevan lainnya.
-Dalam ketentuannya, peserta yang mendaftar secara tim terdiri atas maksimal tiga orang, termasuk ketua tim. Setiap peserta wajib menyampaikan satu paket desain yang mencakup dua objek sekaligus, yakni monumen ikon dan lampu hias pedestrian. Peserta diperbolehkan mengirimkan lebih dari satu paket desain dengan jumlah maksimal tiga paket.
-Selain itu, peserta wajib melengkapi formulir identitas, surat pernyataan orisinalitas dan kepatuhan, serta berkas karya sesuai format yang telah ditetapkan dan formatnya bisa diunduh pada laman https://bit.ly/Sayembara_IkonKotaKediri. Salim menegaskan bahwa karya yang diikutsertakan harus orisinal dan tidak melanggar hak cipta, hak desain, maupun hak kekayaan intelektual (HAKI). Karya juga belum pernah dipublikasikan maupun dinyatakan sebagai pemenang dalam sayembara sejenis. Sementara itu, anggota tim juri tidak diperkenankan mengikuti sayembara.
-Adapun tahapan pelaksanaan sayembara dimulai dari pendaftaran dan pengumpulan karya pada 20 November hingga 2 Desember 2026. Selanjutnya, penjurian tahap pertama berlangsung pada 27 November hingga 4 Desember 2026. Tiga peserta terbaik akan diumumkan pada 7 Desember 2026 untuk kemudian mengikuti presentasi dan penjurian tahap kedua pada 10 Desember 2026. Sementara pengumuman pemenang dijadwalkan pada 14 Desember 2026.
-Pemerintah Kota Kediri juga telah menyiapkan apresiasi bagi para pemenang. Juara pertama akan memperoleh uang tunai sebesar Rp 13 juta beserta Piagam Penghargaan Wali Kota Kediri. Juara kedua memperoleh Rp 3 juta dan Piagam Penghargaan Wali Kota Kediri, sedangkan juara ketiga memperoleh Rp 2 juta dan Piagam Penghargaan Wali Kota Kediri. Seluruh proses pendaftaran sayembara ini tidak dipungut biaya atau gratis.
-"Untuk gambaran lokasi penataan, monumen ikon direncanakan berada di ujung utara Jalan Dhoho, tepatnya pada area pedestrian sisi timur. Sementara itu, lampu hias pedestrian akan ditempatkan di sepanjang Jalan Dhoho dengan titik-titik pemasangan yang nantinya ditetapkan oleh Dinas Pekerjaan Umum dan Penataan Ruang (PUPR) Kota Kediri," ucapnya.
-Melalui sayembara ini, Salim berharap dapat menjaring gagasan dan kreativitas masyarakat dalam menghadirkan desain monumen serta elemen pencahayaan yang tidak hanya memiliki nilai estetika, tetapi juga mencerminkan identitas historis dan budaya Kota Kediri. "Kehadiran ikon dan lampu hias tersebut diharapkan dapat memperkuat karakter Jalan Dhoho sebagai salah satu kawasan yang merepresentasikan wajah Kota Kediri," tandasnya.
+Plt Bupati Tulungagung Buka Konsultasi Publik I RDTR Wilayah Perencanaan Ngunut, Besuki,dan Sendang – KABAR TULUNGAGUNG
+Skip to content
+Plt Bupati Tulungagung Buka Konsultasi Publik I RDTR Wilayah Perencanaan Ngunut, Besuki,
+dan Sendang
+By 
+Diskominfo
+25 November 2026 
+10:51 am
+Pelaksana Tugas (Plt) Bupati Tulungagung Ahmad Baharudin S.M., M.M., secara resmi
+membuka kegiatan Konsultasi Publik I Penyusunan Rencana Detail Tata Ruang (RDTR)
+Wilayah Perencanaan Ngunut, Besuki, dan Sendang, yang dirangkaikan dengan Focus Group
+Discussion (FGD) Kajian Lingkungan Hidup Strategis (KLHS) Selasa (24/11/2026) mulai pukul
+10.00 wib bertempat di Hotel Lojikka. Forum ini digelar sebagai tindak lanjut Peraturan Daerah
+(Perda) tentang Rencana Tata Ruang Wilayah (RTRW) Kabupaten Tulungagung sekaligus
+upaya menyerap aspirasi masyarakat sejak dari tingkat kecamatan.
+Dalam sambutannya, Plt Bupati Tulungagung menegaskan bahwa penyusunan dan pembakuan
+aturan tata ruang menjadi kebutuhan mendesak seiring pesatnya dinamika pembangunan di
+Tulungagung yang merupakan daerah berkembang. Tanpa regulasi yang jelas dan terarah, laju pembangunan dikhawatirkan memicu berbagai persoalan di masa mendatang. Karena itu, proses pembahasan melibatkan unsur Forkopimda, Forkopimcam, perangkat daerah terkait seperti Dinas PUPR dan Dishub, unsur ATR/BPN, kepala desa, hingga tokoh masyarakat dan tokoh agama dari tiga kecamatan.
+Plt Bupati menekankan bahwa kepala desa dan elemen masyarakat setempat memiliki
+pemahaman paling dekat terhadap karakteristik wilayahnya, mulai dari peruntukan industri,
+pertanian maupun perkebunan, hingga kawasan permukiman. Masukan dari berbagai pihak
+sangat dibutuhkan agar dokumen RDTR menjadi acuan yang tepat sasaran. Ia menambahkan,
+pemerintah daerah tidak menghalangi warga yang ingin berusaha atau mendirikan bangunan,
+melainkan hadir untuk menata, mengarahkan, serta memberikan kemudahan dan
+pendampingan sesuai aturan dan kebijakan pemerintah pusat, sebagai wujud pelayanan terbaik kepada masyarakat.
+Mengakhiri arahannya, Plt Bupati berharap diskusi berjalan konstruktif dan membawa manfaat
+luas bagi warga Kabupaten Tulungagung. “Semoga kegiatan hari ini berjalan lancar dan
+menghasilkan masukan yang konstruktif demi terwujudnya tujuan penataan ruang Kabupaten
+Tulungagung yang dapat dilaksanakan dengan optimal sehingga pembangunan yang
+berkelanjutan dapat terwujud,” ujarnya sebelum membuka kegiatan secara resmi. (rat/diskominfotulungagung)
+Previous Article
+Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung
+Next Article
+Gerak Jalan Kreasi Napak Tilas Ketandan Bonorowo Semarakkan Hari Jadi ke-821
+Tulungagung dan Hari Guru Nasional 2026
 Berita Terkait
-Pemkot Kediri Perkuat Kesejahteraan Warga melalui Bantuan Pangan dan Perbaikan Fasilitas Pendidikan serta Kesehatan
-Pemkot Kediri Gelar Rakor Pelayanan Adminduk bagi Penduduk Rentan dan Penduduk Non Permanen
-Pemkot Kediri Gelar Rakor Pelayanan Adminduk bagi Penduduk Rentan dan Penduduk Non Permanen
-Pemkot Kediri Ikuti Asistensi, Monitoring, dan Evaluasi Pasca Demonstrasi oleh Kemendgri
-Pj Wali Kota Kediri Ajak Masyarakat Manfaatkan Program Pemeriksaan Kesehatan Gratis
-×
+ Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISG ... 
+28 November 2026
+ 50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Peru ... 
+28 November 2026
+ Gerak Jalan Kreasi Napak Tilas Ketandan Bonorowo Semarakkan Hari ... 
+25 November 2026
+Berita Terkait
+1
+PLT Bupati Serahkan Alsintan Untuk Kelompok Tani di Tulungagung
+14 October 2026
+2
+Tangani Dampak Kekeringan, Pemkab Tulungagung Salurkan 6 Truk Tangki Air Bersih ke Wilayah Terdampak
+12 October 2026
+3
+Pemkab Tulungagung Perkuat Sinergi Lintas Sektor untuk Kendalikan Inflasi dan Jaga Ketahanan Pangan
+13 August 2026
+Kategori
+BANTUAN SOSIAL
+(78)
+BERITA RESMI STATISTIK
+(2)
+CPNS PPPK
+(24)
+DINKES
+(6)
+EKONOMI DAN KEUANGAN
+(60)
+FOTO KEGIATAN
+(1076)
+JURNALIS WARGA
+(12)
+KEAGAMAAN
+(101)
+KEBUDAYAAN
+(84)
+KESEHATAN
+(109)
+KETAHANAN PANGAN
+(16)
+OLAHRAGA
+(52)
+PARIWISATA
+(40)
+PEMBANGUNAN & INFRASTRUKTUR
+(16)
+PEMERINTAHAN
+(1311)
+TEKNOLOGI DAN INFORMASI
+(24)
+Tulungagung Update
+(1178)
+UMKM & KOPERASI
+(15)
+error: 
+Content is protected !!
+
+## https://kabar.tulungagung.go.id/pemkab-tulungagung-dukung-sensus-ekonomi-2026-1-145-petugas-sisir-143-ribu-lebih-usaha-di-tulungagung/
+STATUS 200
+JUDUL: Pemkab Tulungagung Dukung Sensus Ekonomi 2026, 1.145 Petugas Sisir 143 Ribu Lebih Usaha di Tulungagung
+TGL_META: 
+OG_IMAGE: https://kabar.tulungagung.go.id/wp-content/uploads/2026/06/20260612162107_IMG_4734-SAP-Decoration-1024x681.jpg
+GAMBAR: https://kabar.tulungagung.go.id/wp-content/uploads/2025/07/cropped-cropped-640px-Lambang-tulungagung.png | https://kabar.tulungagung.go.id/wp-content/uploads/2026/06/20260612162107_IMG_4734-SAP-Decoration-scaled.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/06/20260612162227_IMG_4738-SAP-Decoration-1024x681.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/06/20260612162016_IMG_4727-SAP-Decoration-1024x681.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/06/IMG_0206-Knox-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/06/20260616000738_IMG_4761-SAP-Decoration-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2025/11/20251124180047_IMG_3034-SAP-Decoration-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2025/11/IMG_4517-330x220.jpg
+ISI:
+Pemkab Tulungagung Dukung Sensus Ekonomi 2026, 1.145 Petugas Sisir 143 Ribu Lebih Usaha di Tulungagung – KABAR TULUNGAGUNG
+Skip to content
+Pemkab Tulungagung Dukung Sensus Ekonomi 2026, 1.145 Petugas Sisir 143 Ribu Lebih Usaha di Tulungagung
+By 
+Diskominfo
+12 June 2026 
+3:55 pm
+Badan Pusat Statistik (BPS) Kabupaten Tulungagung mulai mematangkan pelaksanaan Sensus Ekonomi (SE) 2026. Ditandai dengan pelaksanaan pencanangan pelaksanaan Sensus Ekonomi (SE) 2026, pada Jumat (12/06/2026) di ruang Pringgitan Pendopo Kongas Arum Kusumaning Bongso Tulungagung. Kegiatan yang dihadiri oleh Plt Bupati Tulungagung, Ahmad Baharudin beserta jajaran dan Forkopimda itu, menjadi momentum sekaligus bentuk dukungan Pemkab Tulungagung dalam suksesnya kegiatan SE 2026.
+Sensus ekonomi 2026 ini diharapkan menjadi momentum penting untuk memperbarui data ekonomi daerah sekaligus menjadi dasar penyusunan kebijakan pembangunan yang lebih tepat sasaran. Kepala BPS Tulungagung, Dyah Sari Prihantari dalam sambutannya menegaskan bahwa pemerintah daerah perlu menjaga pertumbuhan ekonomi agar tidak hanya tumbuh, tetapi juga merata dan memiliki daya tahan terhadap berbagai guncangan.
+“Pemerintah daerah harus menjaga pertumbuhan ekonomi sehingga terjadi pemerataan ekonomi dan ekonomi menjadi lebih kuat menghadapi goncangan. Selain itu, juga harus mampu menyerap dinamika usaha yang berkembang sangat cepat serta menjawab kebutuhan masyarakat terhadap lingkungan kerja yang semakin berubah,” ujarnya.
+Menurut Dyah, tantangan tersebut membutuhkan dukungan data yang akurat, lengkap, dan mutakhir. “Karena itu diperlukan sensus ekonomi. Hasilnya nanti akan menyediakan informasi mengenai struktur ekonomi, karakteristik usaha, hingga perkembangan ekonomi digital dan ekonomi lingkungan,” jelasnya.
+Dalam kesempatan tersebut, Dyah juga memaparkan sasaran sensus sesuai dengan data yang saat ini dimiliki oleh BPS, yakni 143.845 unit usaha tersebar di 19 kecamatan di Kabupaten Tulungagung. Jumlah usaha terbanyak berada di Kecamatan Kedungwaru, Tulungagung Kota, dan Ngunut dengan masing-masing mencapai sekitar 15 ribu unit usaha. Sementara kecamatan dengan jumlah usaha paling sedikit berada di Tanggunggunung, Pagerwojo, dan Pucanglaban.
+“SBR merupakan basis data yang berisi daftar perusahaan beserta berbagai informasi yang melekat pada usaha tersebut,” terang Dyah.
+Untuk menyukseskan pendataan, BPS Tulungagung menyiapkan 1.145 petugas sensus, mereka telah mendapatkan pembekalan untuk melaksanakan sensus. Selain mendata 143.845 pelaku usaha, petugas juga akan melakukan pendataan terhadap sektor pertanian yang mencakup 55 badan usaha pertanian, 174.863 usaha pertanian perorangan, serta 362.641 keluarga di Kabupaten Tulungagung. Termasuk mendata perkembangan ekonomi digital dan ekonomi lingkungan di Tulungagung.
+“Tujuan akhirnya adalah menghasilkan data yang berkualitas sebagai acuan pembangunan daerah yang tepat sasaran,” imbuhnya. Ia menambahkan, SE 2026 diharapkan menjadi sensus ekonomi terbaik, baik di tingkat nasional maupun di Kabupaten Tulungagung.
+Sementara itu, Plt Bupati Tulungagung Ahmad Baharudin menyambut baik pelaksanaan SE 2026. Menurutnya, sensus ini menjadi momentum penting dalam mendukung pengembangan daerah di tengah perubahan struktur ekonomi yang terus berlangsung.
+“Ekonomi kita terus mengalami perbaikan. Struktur ekonomi juga mengalami perubahan dengan munculnya berbagai sektor industri dan usaha pendukung lainnya,” ujarnya.
+Meski demikian, Plt. Bupati Tulungagung mengakui masih terdapat sejumlah tantangan yang harus dihadapi. Seperti sektor pertanian yang masih menjadi kontributor utama perekonomian, basis data ekonomi keluarga yang belum sempurna, dinamika usaha yang sangat cepat, serta pentingnya memastikan seluruh unit usaha tercakup dalam pendataan.
+“Kita harus bergerak dalam satu visi dan misi yang sama agar menghasilkan data yang baik. Data tersebut nantinya menjadi dasar penentuan arah kebijakan pemerintah sehingga kebijakan yang diambil benar-benar tepat sasaran,” tegasnya.
+Kepada seluruh petugas sensus, Ahmad Baharudin berpesan agar selalu menjaga integritas dan profesionalitas selama menjalankan tugas di lapangan.
+“Saya minta petugas menjaga kevalidan data karena data sangat penting dalam menentukan kebijakan pemerintah. Kedepankan profesionalitas agar masyarakat memahami tujuan kegiatan ini dan tidak terjadi salah pemahaman,” pesannya.
+Ia juga mengajak seluruh aparatur pemerintah, mulai dari ASN, camat, lurah hingga kepala desa untuk ikut memberikan pemahaman kepada masyarakat mengenai pentingnya SE 2026.
+“Kami berharap seluruh jajaran pemerintah dapat membantu menyosialisasikan kegiatan ini sehingga masyarakat bisa menyambut petugas dengan baik dan memberikan informasi yang dibutuhkan,” pungkasnya. (ron/diskominfotulungagung)
+Previous Article
+Pemkab Tulungagung Fasilitasi Nobar Perdana Piala Dunia di GOR Lembu Peteng
+Next Article
+Tutup Tahun Baru Hijriah dengan Doa, Pemkab Tulungagung Gelar Istighosah dan Sholawat Barzanji di Pendopo
+Berita Terkait
+ TULUNGAGUNG PERCEPAT DIGITALISASI KEUANGAN DAERAH – SOSIALISASI E ... 
+24 November 2025
+ GELAR KARYA UMKM 2025 : SEMANGAT EKONOMI KREATIF RAYAKAN HARI JAD ... 
+24 November 2025
+ RAPAT PARIPURNA DPRD TULUNGAGUNG SAHKAN APBD 2026 DAN UMUMKAN PRO ... 
+24 November 2025
+Berita Terkait
+1
+PLT Bupati Serahkan Alsintan Untuk Kelompok Tani di Tulungagung
+14 October 2026
+2
+Tangani Dampak Kekeringan, Pemkab Tulungagung Salurkan 6 Truk Tangki Air Bersih ke Wilayah Terdampak
+12 October 2026
+3
+Pemkab Tulungagung Perkuat Sinergi Lintas Sektor untuk Kendalikan Inflasi dan Jaga Ketahanan Pangan
+13 August 2026
+Kategori
+BANTUAN SOSIAL
+(78)
+BERITA RESMI STATISTIK
+(2)
+CPNS PPPK
+(24)
+DINKES
+(6)
+EKONOMI DAN KEUANGAN
+(60)
+FOTO KEGIATAN
+(1076)
+JURNALIS WARGA
+(12)
+KEAGAMAAN
+(101)
+KEBUDAYAAN
+(84)
+KESEHATAN
+(109)
+KETAHANAN PANGAN
+(16)
+OLAHRAGA
+(52)
+PARIWISATA
+(40)
+PEMBANGUNAN & INFRASTRUKTUR
+(16)
+PEMERINTAHAN
+(1311)
+TEKNOLOGI DAN INFORMASI
+(24)
+Tulungagung Update
+(1178)
+UMKM & KOPERASI
+(15)
+error: 
+Content is protected !!
+
+## https://kabar.tulungagung.go.id/plt-bupati-tulungagung-pimpin-dialog-kinerja-perkuat-sinkronisasi-dan-akselerasi-pembangunan-2027/
+STATUS 200
+JUDUL: Plt. Bupati Tulungagung Pimpin Dialog Kinerja, Perkuat Sinkronisasi dan Akselerasi Pembangunan 2027
+TGL_META: 
+OG_IMAGE: https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_3346-1024x683.jpg
+GAMBAR: https://kabar.tulungagung.go.id/wp-content/uploads/2025/07/cropped-cropped-640px-Lambang-tulungagung.png | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_3346-scaled.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/1-e1795339299414-150x150.jpeg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_20261123_220517-SAP-Decoration-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC09466-1-scaled-e1795831163784-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261125203100_IMG_8084-SAP-Decoration-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC_4627-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/25-x-4-m-640x1024.jpg
+ISI:
+Plt. Bupati Tulungagung Pimpin Dialog Kinerja, Perkuat Sinkronisasi dan Akselerasi Pembangunan 2027 – KABAR TULUNGAGUNG
+Skip to content
+Plt. Bupati Tulungagung Pimpin Dialog Kinerja, Perkuat Sinkronisasi dan Akselerasi Pembangunan 2027
+By 
+Diskominfo
+22 November 2026 
+4:27 pm
+SURABAYA – Plt. Bupati Tulungagung, H. Ahmad Baharudin, S.M., M.M., didampingi Sekretaris Daerah Kabupaten Tulungagung, Drs. Tri Hariadi M.Si menghadiri sekaligus memberikan arahan kepada seluruh Kepala Perangkat Daerah Kabupaten Tulungagung dalam rangka Sinkronisasi dan Akselerasi Pencapaian Kinerja Pembangunan Daerah Tahun 2027.
+Kegiatan tersebut berlangsung di Ballroom Hotel Mövenpick Surabaya, Jum’at (20/11/2026).
+Dalam arahannya, Plt. Bupati Tulungagung menyampaikan bahwa pembangunan pada hakikatnya bukan sekadar tentang banyaknya program yang dilaksanakan atau besarnya anggaran yang dibelanjakan. Hal terpenting adalah sejauh mana program tersebut mampu menjawab persoalan, meningkatkan kualitas pelayanan, serta memberikan manfaat nyata bagi masyarakat.
+Atas dasar itulah, Dialog Kinerja menjadi forum yang sangat penting. Ia berharap forum tersebut tidak hanya berhenti pada evaluasi capaian maupun pembahasan anggaran, tetapi benar-benar menjadi ruang untuk menyelaraskan target, menentukan prioritas, dan memastikan setiap anggaran yang dialokasikan mampu memberikan hasil yang optimal.
+Dalam kesempatan tersebut, Plt. Bupati menyampaikan tiga hal penting yang perlu menjadi perhatian bersama.
+Pertama, penetapan target kinerja Tahun 2027 harus didasarkan pada evaluasi capaian dan permasalahan yang dihadapi.
+Setiap Kepala Perangkat Daerah harus memahami apa yang telah dicapai, apa yang belum terpenuhi, serta kendala yang dihadapi. Berdasarkan hasil evaluasi tersebut, target harus ditetapkan secara terukur, realistis, dan menantang, disertai langkah-langkah konkret untuk mencapainya.
+Kedua, setiap alokasi anggaran harus diarahkan untuk menjawab kebutuhan dan menyelesaikan permasalahan masyarakat.
+Setiap kegiatan Tahun 2027 harus sesuai dengan kewenangan, mendukung prioritas pembangunan, serta memberikan manfaat nyata bagi masyarakat. Kegiatan yang dinilai kurang efektif perlu dievaluasi, sementara kebutuhan yang mendesak harus menjadi prioritas.
+Plt. Bupati juga meminta Sekretaris Daerah bersama jajaran Tim Anggaran Pemerintah Daerah (TAPD) untuk memastikan alokasi anggaran selaras dengan target kinerja dan prioritas pembangunan, dengan tetap memperhatikan kemampuan keuangan daerah.
+Ketiga, selain mempersiapkan kinerja Tahun 2027, seluruh perangkat daerah juga harus menuntaskan tanggung jawab pelaksanaan anggaran Tahun 2026.
+Seluruh Kepala Perangkat Daerah diminta mencermati realisasi anggaran sampai dengan 31 Oktober 2026, mengidentifikasi berbagai kendala, serta segera mengambil langkah percepatan sesuai dengan ketentuan yang berlaku.
+Lebih lanjut, apabila terdapat kegiatan penting yang belum terakomodasi dalam RAPBD Tahun 2027, agar disampaikan dengan argumentasi yang kuat dan didukung data, termasuk penjelasan mengenai urgensi, dampak, serta konsekuensi apabila kegiatan tersebut tidak dilaksanakan.
+Mengakhiri arahannya, Plt. Bupati menegaskan bahwa keberhasilan pembangunan Kabupaten Tulungagung merupakan tanggung jawab bersama.
+Ia mengajak seluruh jajaran perangkat daerah menjadikan Dialog Kinerja tersebut sebagai momentum untuk memperkuat komitmen, mempertajam prioritas, serta membangun pola kerja pemerintahan yang lebih efektif, terukur, dan bertanggung jawab terhadap hasil.
+“Semoga melalui forum ini, kita dapat merumuskan langkah-langkah nyata untuk mewujudkan Kabupaten Tulungagung yang semakin maju dan sejahtera,” pungkasnya.
+Previous Article
+Gebyar Undian Pajak Daerah 2026, Pemkab Tulungagung Apresiasi Wajib Pajak yang Taat
+Next Article
+Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung
+Berita Terkait
+ Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISG ... 
+28 November 2026
+ 50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Peru ... 
+28 November 2026
+ Gerak Jalan Kreasi Napak Tilas Ketandan Bonorowo Semarakkan Hari ... 
+25 November 2026
+Berita Terkait
+1
+PLT Bupati Serahkan Alsintan Untuk Kelompok Tani di Tulungagung
+14 October 2026
+2
+Tangani Dampak Kekeringan, Pemkab Tulungagung Salurkan 6 Truk Tangki Air Bersih ke Wilayah Terdampak
+12 October 2026
+3
+Pemkab Tulungagung Perkuat Sinergi Lintas Sektor untuk Kendalikan Inflasi dan Jaga Ketahanan Pangan
+13 August 2026
+Kategori
+BANTUAN SOSIAL
+(78)
+BERITA RESMI STATISTIK
+(2)
+CPNS PPPK
+(24)
+DINKES
+(6)
+EKONOMI DAN KEUANGAN
+(60)
+FOTO KEGIATAN
+(1076)
+JURNALIS WARGA
+(12)
+KEAGAMAAN
+(101)
+KEBUDAYAAN
+(84)
+KESEHATAN
+(109)
+KETAHANAN PANGAN
+(16)
+OLAHRAGA
+(52)
+PARIWISATA
+(40)
+PEMBANGUNAN & INFRASTRUKTUR
+(16)
+PEMERINTAHAN
+(1311)
+TEKNOLOGI DAN INFORMASI
+(24)
+Tulungagung Update
+(1178)
+UMKM & KOPERASI
+(15)
+error: 
+Content is protected !!
+
+## https://kabar.tulungagung.go.id/sirajapatni-gayatri-terpilih-sebagai-ikon-baru-tulungagung/
+STATUS 200
+JUDUL: Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung
+TGL_META: 
+OG_IMAGE: https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_20261123_220517-SAP-Decoration-1024x681.jpg
+GAMBAR: https://kabar.tulungagung.go.id/wp-content/uploads/2025/07/cropped-cropped-640px-Lambang-tulungagung.png | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_20261123_220517-SAP-Decoration-scaled.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_3346-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC00281-Ratnoeko-Utomo-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC09466-1-scaled-e1795831163784-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261125203100_IMG_8084-SAP-Decoration-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC_4627-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/25-x-4-m-640x1024.jpg
+ISI:
+Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung – KABAR TULUNGAGUNG
+Skip to content
+Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung
+By 
+Diskominfo
+24 November 2026 
+10:48 am
+TULUNGAGUNG
+ – Pemerintah Kabupaten (Pemkab) Tulungagung mulai merumuskan ikon daerah yang diharapkan menjadi representasi identitas, sejarah, budaya, sekaligus kebanggaan masyarakat. Sosok Gayatri Rajapatni menjadi salah satu figur yang mengemuka dalam sarasehan pertimbangan pemilihan ikon daerah yang digelar di Pendopo Kongas Arum Kusumaning Bongso, Senin (23/11/2026).
+Dalam sarasehan tersebut, terdapat empat calon ikon yang menjadi bahan pembahasan, yakni Homo Wajakensis, Gayatri Rajapatni, Reog Kendang, dan Tombak Kiai Upas. Keempatnya dinilai memiliki akar sejarah dan budaya yang kuat serta merepresentasikan kekayaan Kabupaten Tulungagung.
+Plt. Bupati Tulungagung, Ahmad Baharudin, yang membuka kegiatan tersebut menyampaikan bahwa Tulungagung memiliki perjalanan peradaban panjang yang menjadi kekuatan dalam membangun identitas daerah.
+Menurutnya, keberadaan Homo Wajakensis yang dikenal hingga dunia internasional menjadi bukti penting sejarah peradaban manusia di Tulungagung. Selain itu, sosok Gayatri Rajapatni juga memiliki peran besar dalam perjalanan sejarah kerajaan di Nusantara.
+“Peradaban tua zaman purba ditandai fosil Wajakensis yang diakui dunia yang ada di Tulungagung. Juga Ibu Gayatri yang telah memberikan ilmunya kepada para bangsawan dan para raja, sehingga Tulungagung ini penuh sejarah,” ujar Ahmad Baharudin.
+Ia menambahkan, berbagai situs peninggalan sejarah menunjukkan bahwa peradaban di wilayah Tulungagung telah berkembang jauh sebelum masuknya Islam.
+“Tulungagung ini kalau dilihat dari sejarah, ini adalah miniatur Indonesia dan juga disebut gudangnya seni budaya dan ilmu di Indonesia, bahkan Solonya Jawa Timur,” imbuhnya.
+Melalui sarasehan tersebut, Ahmad Baharudin berharap para tokoh budaya, sejarawan, akademisi, dan pemerhati sejarah dapat memberikan pandangan serta pertimbangan secara objektif dalam menentukan ikon daerah.
+Pemkab Tulungagung menginginkan ikon yang dipilih tidak hanya dikenal di tingkat lokal, tetapi juga mampu memperkenalkan dan mengangkat nama Tulungagung di tingkat nasional hingga internasional.
+“Maka dari itu kami hadirkan jenengan semua, nanti dibahas agar ada ikon bagi Kabupaten Tulungagung yang bisa diangkat secara internasional dan nasional untuk menjadi wajah Kabupaten Tulungagung,” jelasnya.
+Ia menegaskan, penentuan ikon daerah perlu mempertimbangkan berbagai aspek, mulai dari nilai sejarah, filosofi, kekuatan identitas, potensi pengembangan, hingga penerimaan masyarakat.
+Ikon yang ditetapkan nantinya diharapkan mampu mencerminkan karakter dan jati diri Tulungagung, sekaligus memiliki landasan historis dan filosofis yang kuat.
+Ahmad Baharudin juga mengajak seluruh peserta sarasehan untuk menyampaikan pandangan secara terbuka dan objektif. Dengan demikian, keputusan yang dihasilkan tidak sekadar menjadi simbol daerah, tetapi juga dapat menumbuhkan rasa memiliki dan kebanggaan masyarakat terhadap Tulungagung.
+Sementara itu, Kepala Dinas Lingkungan Hidup (DLH) Kabupaten Tulungagung, Anang Pratistianto, mengatakan bahwa ikon daerah yang dirumuskan tersebut direncanakan akan diwujudkan dalam bentuk monumen untuk menggantikan monumen yang saat ini telah ada.
+Previous Article
+Plt. Bupati Tulungagung Pimpin Dialog Kinerja, Perkuat Sinkronisasi dan Akselerasi Pembangunan 2027
+Next Article
+Plt Bupati Tulungagung Buka Konsultasi Publik I RDTR Wilayah Perencanaan Ngunut, Besuki,
+dan Sendang
+Berita Terkait
+ Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISG ... 
+28 November 2026
+ 50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Peru ... 
+28 November 2026
+ Gerak Jalan Kreasi Napak Tilas Ketandan Bonorowo Semarakkan Hari ... 
+25 November 2026
+Berita Terkait
+1
+PLT Bupati Serahkan Alsintan Untuk Kelompok Tani di Tulungagung
+14 October 2026
+2
+Tangani Dampak Kekeringan, Pemkab Tulungagung Salurkan 6 Truk Tangki Air Bersih ke Wilayah Terdampak
+12 October 2026
+3
+Pemkab Tulungagung Perkuat Sinergi Lintas Sektor untuk Kendalikan Inflasi dan Jaga Ketahanan Pangan
+13 August 2026
+Kategori
+BANTUAN SOSIAL
+(78)
+BERITA RESMI STATISTIK
+(2)
+CPNS PPPK
+(24)
+DINKES
+(6)
+EKONOMI DAN KEUANGAN
+(60)
+FOTO KEGIATAN
+(1076)
+JURNALIS WARGA
+(12)
+KEAGAMAAN
+(101)
+KEBUDAYAAN
+(84)
+KESEHATAN
+(109)
+KETAHANAN PANGAN
+(16)
+OLAHRAGA
+(52)
+PARIWISATA
+(40)
+PEMBANGUNAN & INFRASTRUKTUR
+(16)
+PEMERINTAHAN
+(1311)
+TEKNOLOGI DAN INFORMASI
+(24)
+Tulungagung Update
+(1178)
+UMKM & KOPERASI
+(15)
+error: 
+Content is protected !!
