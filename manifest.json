@@ -10608,7 +10608,7 @@
         "Detail Engineering Design",
         "APBD Surabaya"
       ],
-      "catatan": "foto ganda dengan 2026-11-05_surabaya-raya_pengamanan-traffic-light-surabaya",
+      "catatan": "foto ganda dengan 2026-11-05_surabaya-raya_pengamanan-traffic-light-surabaya; di luar rentang waktu",
       "judul": "Pemkot Surabaya Dukung SRRL, Lelang Konstruksi Diproyeksikan Awal 2028",
       "jumlah_kata": 223,
       "file_md": "artikel/2026-11-28_surabaya-raya_srrl-ded-2027-lelang-2028.md",
@@ -10637,7 +10637,7 @@
         "Perda ketertiban umum",
         "Tipiring"
       ],
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "judul": "Satpol PP Surabaya Beri Waktu Tiga Hari Pedagang Bongkar Lapak di Pedestrian",
       "jumlah_kata": 235,
       "file_md": "artikel/2026-11-28_surabaya-raya_satpol-pp-tertibkan-pedagang-pedestrian.md",
@@ -10740,7 +10740,7 @@
         "DBH CHT",
         "Sukosewu"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "judul": "Operasi Cukai Ilegal di Sukosewu Bojonegoro Tak Temukan Rokok Tanpa Pita",
       "jumlah_kata": 224,
       "file_md": "artikel/2026-11-28_pantura_operasi-cukai-ilegal-sukosewu.md",
@@ -10766,7 +10766,7 @@
         "Disbudpar Bojonegoro",
         "UMKM"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "judul": "80 Siswa SMKN Purwosari Belajar Membuat Ledre Khas Bojonegoro",
       "jumlah_kata": 233,
       "file_md": "artikel/2026-11-28_pantura_pelatihan-ledre-smkn-purwosari.md",
@@ -10829,7 +10829,7 @@
         "Kedewan",
         "Pelayanan publik"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "judul": "Pemkab Bojonegoro Tindak Lanjuti Keluhan Aspal Jembatan di Desa Beji",
       "jumlah_kata": 214,
       "file_md": "artikel/2026-11-28_pantura_aspal-jembatan-beji-kedewan.md",
@@ -10855,7 +10855,7 @@
         "BPS",
         "Satu Data Indonesia"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "judul": "Bojonegoro Raih Predikat Baik pada Evaluasi Statistik Sektoral 2026",
       "jumlah_kata": 212,
       "file_md": "artikel/2026-11-28_pantura_epss-2026-bojonegoro-ips-289.md",
@@ -10992,7 +10992,7 @@
         "Angka kematian ibu",
         "Dinkes Pasuruan"
       ],
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "judul": "HKN ke-62 Pasuruan: UGD 24 Jam di Semua Puskesmas, RSUD Purwodadi Dibangun 2027",
       "jumlah_kata": 223,
       "file_md": "artikel/2026-11-28_tapal-kuda_hkn-62-pasuruan-uigd-24-jam.md",
@@ -11021,7 +11021,7 @@
         "Achmad Fauzi Wongsojudo",
         "KTP elektronik"
       ],
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "judul": "Bupati Sumenep Lantik Pejabat, Tekankan Pelayanan Adminduk yang Mudah dan Pasti",
       "jumlah_kata": 207,
       "file_md": "artikel/2026-11-28_madura_mutasi-pejabat-disdukcapil-sumenep.md",
@@ -11129,8 +11129,19 @@
       "tanda_48j": true,
       "jumlah_kata": 296,
       "file_md": "artikel/2026-11-28_surabaya-raya_bale-wilwatikta-1001-pasar-rakyat-mojokerto.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-28_surabaya-raya_bale-wilwatikta-1001-pasar-rakyat-mojokerto.jpg",
+      "ukuran_kb": 96.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 2619,
+      "wp_post_id": 2620,
+      "wp_url": "https://jatimverse.id/?p=2620",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:23:20+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "61f5fdb35761cf6bef3b24f3a15204575168ea24",
+      "tgl_tayang": "2026-11-29T16:08+07:00"
     },
     {
       "id": "2026-11-28_surabaya-raya_menteri-pppa-apresiasi-pemkot-mojokerto-kasus-kekerasan-seksual-anak",
@@ -11155,8 +11166,11 @@
       "tanda_48j": true,
       "jumlah_kata": 265,
       "file_md": "artikel/2026-11-28_surabaya-raya_menteri-pppa-apresiasi-pemkot-mojokerto-kasus-kekerasan-seksual-anak.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "judul > ~70 karakter",
+      "file_jpg": "foto/2026-11-28_surabaya-raya_menteri-pppa-apresiasi-pemkot-mojokerto-kasus-kekerasan-seksual-anak.jpg",
+      "ukuran_kb": 96.9,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-28_surabaya-raya_sosialisasi-jukir-kota-mojokerto-premanisme-parkir",
@@ -11181,8 +11195,19 @@
       "tanda_48j": true,
       "jumlah_kata": 289,
       "file_md": "artikel/2026-11-28_surabaya-raya_sosialisasi-jukir-kota-mojokerto-premanisme-parkir.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-28_surabaya-raya_sosialisasi-jukir-kota-mojokerto-premanisme-parkir.jpg",
+      "ukuran_kb": 98.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 2621,
+      "wp_post_id": 2622,
+      "wp_url": "https://jatimverse.id/?p=2622",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:23:27+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0312b1cc914888514ae0832374891064e3ff7f2e",
+      "tgl_tayang": "2026-11-29T16:53+07:00"
     },
     {
       "id": "2026-11-27_surabaya-raya_monev-ktr-kota-mojokerto-cakupan-969-persen",
@@ -11207,8 +11232,11 @@
       "tanda_48j": true,
       "jumlah_kata": 260,
       "file_md": "artikel/2026-11-27_surabaya-raya_monev-ktr-kota-mojokerto-cakupan-969-persen.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "judul > ~70 karakter",
+      "file_jpg": "foto/2026-11-27_surabaya-raya_monev-ktr-kota-mojokerto-cakupan-969-persen.jpg",
+      "ukuran_kb": 95.5,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-27_surabaya-raya_fun-walk-hut-korpri-pgri-mojokerto-indonesia-emas",
@@ -11233,8 +11261,19 @@
       "tanda_48j": true,
       "jumlah_kata": 262,
       "file_md": "artikel/2026-11-27_surabaya-raya_fun-walk-hut-korpri-pgri-mojokerto-indonesia-emas.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-27_surabaya-raya_fun-walk-hut-korpri-pgri-mojokerto-indonesia-emas.jpg",
+      "ukuran_kb": 97.3,
+      "dimensi": "1280x720",
+      "wp_media_id": 2623,
+      "wp_post_id": 2624,
+      "wp_url": "https://jatimverse.id/?p=2624",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:23:33+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "17ff6cac0f1e63e215091fa0a6f069c85136e10c",
+      "tgl_tayang": "2026-11-29T17:38+07:00"
     },
     {
       "id": "2026-11-28_pantura_kebalankulon-desa-mandiri-lamongan-304-desa",
@@ -11259,8 +11298,19 @@
       "tanda_48j": true,
       "jumlah_kata": 265,
       "file_md": "artikel/2026-11-28_pantura_kebalankulon-desa-mandiri-lamongan-304-desa.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-28_pantura_kebalankulon-desa-mandiri-lamongan-304-desa.jpg",
+      "ukuran_kb": 97.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2625,
+      "wp_post_id": 2626,
+      "wp_url": "https://jatimverse.id/?p=2626",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:23:41+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "78ad76b82dde26d0e0e2d46221a8a2ad3ae8d19e",
+      "tgl_tayang": "2026-11-29T18:23+07:00"
     },
     {
       "id": "2026-11-28_pantura_indeks-harmoni-lamongan-peringkat-dua-jatim",
@@ -11285,8 +11335,19 @@
       "tanda_48j": true,
       "jumlah_kata": 254,
       "file_md": "artikel/2026-11-28_pantura_indeks-harmoni-lamongan-peringkat-dua-jatim.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-28_pantura_indeks-harmoni-lamongan-peringkat-dua-jatim.jpg",
+      "ukuran_kb": 97.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 2627,
+      "wp_post_id": 2628,
+      "wp_url": "https://jatimverse.id/?p=2628",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:23:47+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0f6306fb5483ea611b43ba9281510222992c30d3",
+      "tgl_tayang": "2026-11-29T19:08+07:00"
     },
     {
       "id": "2026-11-28_mataraman_jatim-art-forum-2026-jombang-40-pelaku-budaya",
@@ -11311,8 +11372,19 @@
       "tanda_48j": true,
       "jumlah_kata": 314,
       "file_md": "artikel/2026-11-28_mataraman_jatim-art-forum-2026-jombang-40-pelaku-budaya.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-28_mataraman_jatim-art-forum-2026-jombang-40-pelaku-budaya.jpg",
+      "ukuran_kb": 87.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2629,
+      "wp_post_id": 2630,
+      "wp_url": "https://jatimverse.id/?p=2630",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:23:56+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "ff51cd7fafee6554bc72a0447c45304ac731cd1d",
+      "tgl_tayang": "2026-11-29T19:53+07:00"
     },
     {
       "id": "2026-11-27_tapal-kuda_umk-banyuwangi-2027-rp3223793",
@@ -11337,8 +11409,19 @@
       "tanda_48j": true,
       "jumlah_kata": 277,
       "file_md": "artikel/2026-11-27_tapal-kuda_umk-banyuwangi-2027-rp3223793.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-27_tapal-kuda_umk-banyuwangi-2027-rp3223793.jpg",
+      "ukuran_kb": 94.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 2631,
+      "wp_post_id": 2632,
+      "wp_url": "https://jatimverse.id/?p=2632",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:24:03+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "513186a5875c8004c7a2b99d0fbc339b67b2955b",
+      "tgl_tayang": "2026-11-29T20:38+07:00"
     },
     {
       "id": "2026-11-28_tapal-kuda_dprd-setujui-apbd-pasuruan-2027-jadi-perda",
@@ -11363,8 +11446,19 @@
       "tanda_48j": true,
       "jumlah_kata": 270,
       "file_md": "artikel/2026-11-28_tapal-kuda_dprd-setujui-apbd-pasuruan-2027-jadi-perda.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-28_tapal-kuda_dprd-setujui-apbd-pasuruan-2027-jadi-perda.jpg",
+      "ukuran_kb": 95.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 2633,
+      "wp_post_id": 2634,
+      "wp_url": "https://jatimverse.id/?p=2634",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:24:09+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "5a1eb793b7db3bc8ecb93dfcd211ad3919d2691a",
+      "tgl_tayang": "2026-11-29T21:23+07:00"
     },
     {
       "id": "2026-11-27_madura_asn-sumenep-jalan-sehat-cek-kesehatan-donor-darah",
@@ -11389,8 +11483,19 @@
       "tanda_48j": true,
       "jumlah_kata": 228,
       "file_md": "artikel/2026-11-27_madura_asn-sumenep-jalan-sehat-cek-kesehatan-donor-darah.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-11-27_madura_asn-sumenep-jalan-sehat-cek-kesehatan-donor-darah.jpg",
+      "ukuran_kb": 93.6,
+      "dimensi": "1280x720",
+      "wp_media_id": 2635,
+      "wp_post_id": 2636,
+      "wp_url": "https://jatimverse.id/?p=2636",
+      "status_wp": "future",
+      "tgl_upload": "2026-11-29T15:24:17+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "8e598d48e94d066c2fd0943ec76adef3039f9043",
+      "tgl_tayang": "2026-11-29T22:08+07:00"
     }
   ]
 }
