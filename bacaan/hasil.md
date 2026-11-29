@@ -1,396 +1,440 @@
-## https://www.surabaya.go.id/id/berita/25989/pemkot-surabaya-kembali-gelar-lomba-paduan-suara-antar-gereja-2026-skala-diperluas-se-jawa-timur
+## https://bojonegorokab.go.id/berita/10251/pasar-rakyat-dan-pass-isya-hadir-di-gondang-dekatkan-layanan-pemerintah-dan-dorong-ekonomi-umkm
 STATUS 200
-JUDUL: Pemkot Surabaya Kembali Gelar Lomba Paduan Suara Antar Gereja 2026, Skala Diperluas se-Jawa Timur<!-- --> - Pemerintah Kota Surabaya
+JUDUL: Pasar Rakyat dan PASS ISYA Hadir di Gondang, Dekatkan Layanan Pemerintah dan Dorong Ekonomi UMKM
 TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_25989/blob_4291_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/AyYeQcSaVBtUB4H4.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/AyYeQcSaVBtUB4H4.jpg | https://bojonegorokab.go.id/storage/photos/shares/dsc08967-2.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
 ISI:
-Pemkot Surabaya Kembali Gelar Lomba Paduan Suara Antar Gereja 2026, Skala Diperluas se-Jawa Timur<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-Pemkot Surabaya Kembali Gelar Lomba Paduan Suara Antar Gereja 2026, Skala Diperluas se-Jawa Timur
-Sabtu, 28 November 2026 | 2 hari yang lalu
-Pemerintah Kota (Pemkot) Surabaya melalui Badan Kesatuan Bangsa dan Politik (Bakesbangpol) kembali menyelenggarakan Lomba Paduan Suara Antar Gereja se-Jawa Timur Tahun 2026. Babak final yang mempertemukan 10 grup paduan suara terbaik dari berbagai wilayah di Jawa Timur ini, diselenggarakan di Balai Budaya Kota Surabaya, Sabtu (28/11/2026).
-Mewakili Wali Kota Surabaya Eri Cahyadi, Asisten Administrasi Umum Kota Surabaya, Anna Fajriatin, membuka langsung jalannya perlombaan.
-Dalam sambutannya, Anna menyampaikan apresiasi tinggi atas antusiasme para peserta yang tidak hanya berasal dari Surabaya, tetapi juga dari berbagai daerah lain seperti Mojokerto, Kediri, dan Malang.
-"Pesan Bapak Wali Kota, jika pada tahun-tahun sebelumnya lomba serupa digelar antar-kota, kegiatan tersebut akan tetap dipertahankan. Namun, mulai tahun ini kita adakan untuk tingkat provinsi dan ke depannya akan terus dipersiapkan dengan lebih baik lagi," ujar Anna di hadapan para peserta.
-Menurut Anna, ajang ini bukan sekadar kompetisi seni tarik suara, melainkan wadah untuk merajut kebersamaan. Ia berharap semangat dari Kota Pahlawan ini dapat menular ke seluruh wilayah provinsi.
-"Dari Surabaya untuk Jawa Timur, mari kita bersama-sama mewujudkan toleransi dan kedamaian untuk kota dan provinsi tercinta. Selamat bertanding untuk ke-10 finalis, siapa pun yang menang itulah yang terbaik," tambahnya.
-Sementara itu, Kepala Bakesbangpol Kota Surabaya, Tundjung Iswandaru, dalam laporannya menjelaskan bahwa acara ini telah melalui proses kurasi dan seleksi yang panjang sejak pertengahan tahun.
-Ia merinci, rangkaian kegiatan dimulai dengan tahap sosialisasi dan pengumuman pada 1 Mei hingga 31 Juli 2026, dilanjutkan dengan pengiriman video penampilan peserta dari berbagai daerah di Jawa Timur pada 2 hingga 31 Agustus 2026.
-Panitia kemudian melakukan seleksi ketat pada 1–3 September 2026 hingga akhirnya menetapkan dan mengumumkan 10 finalis terbaik pada 4 September 2026 untuk tampil secara langsung di babak final.
-“Setiap tim yang tampil memiliki formasi maksimal 22 orang, yang sudah mencakup penyanyi, dirigen, serta pemain musik pengiring,” kata Tundjung.
-Adapun beberapa finalis paduan suara yang bertanding di babak puncak, diantaranya adalah Paduan Suara Gereja HKBP, Paduan Suara Gereja Katolik Kristus Raja, Paduan Suara Gereja Paroki St. Vincentius A Paulo, Surabaya, Paduan Suara Gereja GPPI Kediri, dan Paduan Suara Gereja GBI Rock Mojokerto.
-Tundjung menambahkan bahwa pada babak penentuan ini, masing-masing kelompok paduan suara diwajibkan membawakan dua buah karya. Lagu pertama merupakan lagu wajib bertajuk "Negeriku" yang dipopulerkan oleh mendiang Chrisye, sedangkan lagu kedua merupakan lagu pilihan bernuansa rohani.
-“Untuk mengapresiasi dedikasi dan kualitas musikalitas para peserta, Pemkot Surabaya telah menyiapkan piala tetap, piagam penghargaan, serta total uang pembinaan puluhan juta rupiah bagi para pemenang,” terangnya.
-Menutup laporannya, Tundjung menyampaikan terima kasih atas dukungan penuh Wali Kota Surabaya beserta jajaran dan seluruh pihak yang terlibat sehingga acara dapat terselenggara dengan lancar.
-“Kami mengucapkan terima kasih atas partisipasi para peserta dan seluruh pihak yang terlibat dalam acara ini. Semoga kegiatan ini membawa kedamaian bagi seluruh umat,” pungkasnya. (*)
-BERITA LAINNYA
-lihat semua
+Situs Resmi Pemkab Bojonegoro
+Pasar Rakyat dan PASS ISYA Hadir di Gondang, Dekatkan Layanan Pemerintah dan Dorong Ekonomi UMKM
+Pasar Rakyat dan PASS ISYA Hadir di Gondang, Dekatkan Layanan Pemerintah dan Dorong Ekonomi UMKM
+Redaksi
+28 Nov 2026
+78 dilihat
+ Pasar Rakyat dan PASS ISYA Hadir di Gondang, Dekatkan Layanan Pemerintah dan Dorong Ekonomi UMKM
+Bojonegorokab.go.id – Langkah Pemkab Bojonegoro mendekatkan layanan pemerintah kepada masyarakat sekaligus mendorong ekonomi UMKM, mendapat sambutan hangat dari masyarakat. Langkah itu dolakukan dalam bentuk Pasar Rakyat 2026 dan Pasar Setelah Sholat Isya (PASS ISYA).
+Pada Jumat (27/11/2026) malam, PASS ISYA dan Pasar Rakyat digelar di Desa Senganten, Kecamatan Gondang. Kegiatan ini tidak hanya menjadi wadah bagi pelaku usaha mikro, kecil, dan menengah (UMKM) untuk memasarkan produk, tetapi juga menjadi sarana mendekatkan pelayanan pemerintah kepada masyarakat.
+Acara tersebut dihadiri Wakil Bupati Nurul Azizah, Kepala Dinas Perdagangan, Koperasi, dan Usaha Mikro Ahmadi, Camat Gondang, Forkopimcam Gondang, seluruh kepala desa se-Kecamatan Gondang. Hadir juga tokoh agama, Forum Kerukunan Umat Beragama (FKUB) Kabupaten Bojonegoro, serta PD-DMI Bojonegoro.
+Wakil Bupati Nurul Azizah, dalam sambutan usai membuka acara, menyampaikan lewat kegiatan pasar rakyat, pemerintah menghadirkan sejumlah layanan dari organisasi perangkat daerah (OPD), di antaranya Dinas Tenaga Kerja, Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu (PTSP), serta Dinas Kependudukan dan Pencatatan Sipil (Disdukcapil). Layanan tersebut hadir agar masyarakat dapat mengurus berbagai keperluan administrasi dan mendapatkan pelayanan publik tanpa harus datang ke pusat Kabupaten Bojonegoro.
+"Kami ingin pelayanan pemerintah bisa lebih dekat dengan masyarakat. Warga tidak perlu jauh-jauh datang ke pusat kabupaten untuk mengurus kebutuhan administrasi maupun mendapatkan pelayanan lainnya," ungkapnya.
+Selain itu, Nurul Azizah juga menjelaskan sejumlah persoalan yang berkaitan langsung dengan kebutuhan masyarakat. Mulai dari kepesertaan BPJS Kesehatan yang nonaktif dan mekanisme pengaktifannya, hingga rencana peluncuran RSUD Temayang untuk meningkatkan akses pelayanan kesehatan bagi masyarakat di wilayah sekitar.
+Dengan hadirnya RSUD Temayang, masyarakat diharapkan tidak perlu menempuh perjalanan jauh ke pusat kota Bojonegoro untuk mendapatkan pelayanan kesehatan yang lebih lengkap.
+Kepala Dinas Perdagangan, Koperasi, dan Usaha Mikro (Disdagkop UM) Ahmadi menyampaikan bahwa Pasar Rakyat 2026 mengusung tema Menggerakkan Ekonomi Lokal, Menguatkan UMKM  Mewujudkan Masyarakat Bahagia, Makmur, dan Membanggakan. Kegiatan ini menjadi salah satu upaya mendorong pertumbuhan ekonomi masyarakat sekaligus memperkenalkan berbagai program pemberdayaan UMKM
+"Melalui kegiatan Pasar Rakyat 2026 ini, kami ingin menggerakkan ekonomi lokal dan menguatkan UMKM,” katanya.
+Kegiatan ini, lanjut dia, juga menjadi kesempatan bagi masyarakat untuk mengenal berbagai program pemerintah. Salah satunya Singa Mikro, yakni fasilitas pinjaman modal bagi pelaku usaha mikro dengan subsidi bunga dari pemerintah daerah. Sehingga pelaku usaha cukup mengembalikan pokok pinjamannya, sedangkan bunganya ditanggung Pemkab Bojonegoro.[*/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 33.633
+Hari ini : 486
+Bulan ini : 231.698
+Tahun ini : 2.891.082
+Total : 35.850.927
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
 
-## https://www.surabaya.go.id/id/berita/25988/cross-musea-lathi-x-tjangkrukan-djuang-hadir-27-29-november-2026-padukan-wisata-sejarah-dan-hiburan
+## https://bojonegorokab.go.id/berita/10249/makna-dan-filosofi-gejabaleng-motif-baru-batik-bojonegoro-yang-lahir-dari-nilai-lokalitas
 STATUS 200
-JUDUL: Cross Musea: Lathi x Tjangkrukan Djuang Hadir 27–29 November 2026, Padukan Wisata Sejarah dan Hiburan<!-- --> - Pemerintah Kota Surabaya
+JUDUL: Makna dan Filosofi Gejabaleng, Motif Baru Batik Bojonegoro yang Lahir dari Nilai Lokalitas
 TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_25988/blob_9444_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/HJYvm8xWwSFoSbN0.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/HJYvm8xWwSFoSbN0.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-28-at-181755-2.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
 ISI:
-Cross Musea: Lathi x Tjangkrukan Djuang Hadir 27–29 November 2026, Padukan Wisata Sejarah dan Hiburan<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-Cross Musea: Lathi x Tjangkrukan Djuang Hadir 27–29 November 2026, Padukan Wisata Sejarah dan Hiburan
-Sabtu, 28 November 2026 | 2 hari yang lalu
-Pemerintah Kota (Pemkot) Surabaya menghadirkan pengalaman berbeda dalam menikmati sejarah melalui kegiatan Cross Musea: Lathi x Tjangkrukan Djuang pada 27–29 November 2026 di kawasan Museum 10 Nopember, Tugu Pahlawan Surabaya. Menggabungkan pameran lintas museum, teknologi digital, kuliner tempo dulu, hingga pertunjukan seni, kegiatan ini menjadi alternatif rekreasi akhir pekan sekaligus ruang edukasi sejarah bagi masyarakat.
-Staf Ahli Wali Kota Surabaya Bidang Kemasyarakatan dan Sumber Daya Manusia, drg. Bisukma Kurniawati, yang mewakili Wali Kota Eri Cahyadi, menyampaikan bahwa Cross Musea merupakan agenda kolaborasi antarmuseum yang telah berlangsung sejak 2009. Mengusung tema Lathi, kegiatan ini mengajak pengunjung memahami peran tutur kata dan pemikiran dalam perjalanan sejarah bangsa.
-“Melalui koleksi dan narasi yang disajikan, masyarakat diajak memahami bahwa kata-kata bukan sekadar alat komunikasi, tetapi juga memiliki kekuatan untuk menggerakkan masyarakat, merekam pemikiran, dan membentuk perjalanan bangsa,” ujar drg. Betty, sapaan akrabnya, Jumat (27/11/2026).
-Menurutnya, pesan tersebut juga diharapkan dapat disampaikan melalui pengalaman berkunjung ke museum yang lebih beragam. Perpaduan sejarah, teknologi, kuliner, dan seni menjadi upaya untuk menghadirkan museum sebagai ruang publik yang tidak hanya menyimpan koleksi sejarah, tetapi juga hidup, interaktif, dan dekat dengan berbagai kalangan.
-“Kami ingin pengunjung mendapatkan pengalaman berbeda setiap datang ke museum. Tidak hanya melihat koleksi, tetapi juga bisa mendengar, mencoba, berinteraksi, menikmati kuliner, hingga menyaksikan pertunjukan seni. Harapannya, kegiatan ini menjadi alternatif mengisi akhir pekan sekaligus mengenal sejarah dan budaya dengan cara yang lebih menyenangkan,” ungkapnya.
-Kepala UPTD Museum dan Gedung Seni Balai Budaya Kota Surabaya, Saidatul Ma’munah, mengatakan konsep penyelenggaraan tahun ini dikembangkan dengan memadukan pameran Cross Musea dan Tjangkrukan Djuang. Jika sebelumnya Tjangkrukan Djuang lebih banyak menghadirkan kuliner tradisional, musik, dan pertunjukan kesenian, kali ini masyarakat juga diajak mengenal sejarah melalui koleksi sejumlah museum.
-“Jadi, masyarakat tidak hanya menikmati hiburan, tetapi juga bisa mendapatkan pengalaman mengenal sejarah dari berbagai museum. Kami ingin museum semakin dekat dengan masyarakat, khususnya generasi muda,” kata Saida, sapaan akrabnya.
-Pameran Cross Musea tahun ini mengangkat tema Lathi: Ketika Kata Mengubah Sejarah. Lathi dalam bahasa Jawa berarti lidah atau tutur kata. Tema tersebut mengajak pengunjung memahami kekuatan bahasa, gagasan, seruan, dan musik dalam membangun kesadaran, menumbuhkan persatuan, menyuarakan perlawanan, hingga memperjuangkan kemerdekaan melalui diplomasi.
-Sebanyak enam museum terlibat dalam pameran ini. Tiga di antaranya berasal dari luar Surabaya, yakni Monumen Pers Nasional Surakarta, Museum Musik Indonesia Malang, dan Perpustakaan Proklamator Bung Karno Blitar. Sementara Surabaya menghadirkan koleksi Museum Dr. Soetomo, Museum HOS Tjokroaminoto, dan Museum WR Soepratman.
-“Kami ingin menghadirkan pengalaman yang tidak hanya mengajak pengunjung melihat koleksi, tetapi juga berinteraksi langsung dengan sejarah. Karena itu, kami menghadirkan video mapping di monumen Tugu Pahlawan dan berbagai instalasi digital, mulai dari permainan puzzle untuk mengenali tokoh pahlawan hingga pengalaman interaktif berbasis suara. Dengan cara ini, kami berharap sejarah bisa terasa lebih dekat dan menarik, terutama bagi generasi muda,” jelasnya.
-Selain pameran, Tjangkrukan Djuang menghadirkan beragam kuliner tradisional, seperti polo pendem, rangin, bubur Madura, arbanat, petulo, serabi, putu, hingga lontong mi. Berbagai minuman tradisional dan sajian khas lainnya juga dapat dinikmati pengunjung. Selama tiga hari pelaksanaan, masyarakat juga disuguhi pertunjukan seni dan musik. 
-“Pengunjung juga akan dihibur dengan live music, Ludruk Dagelan Luntas pada 28 November, serta penampilan pelawak legendaris Surabaya, Kartolo, pada 29 November. Kedua pertunjukan tersebut akan dimulai pukul 20.45 WIB,” imbuhnya.
-Sementara itu, Kepala Monumen Pers Nasional Surakarta, Widodo Hastjaryo, mengapresiasi kolaborasi lintas museum tersebut. Menurutnya, tema Lathi memiliki keterkaitan erat dengan perjalanan pers Indonesia yang turut berperan membangun kesadaran kebangsaan melalui tulisan dan pemberitaan.
-Dalam pameran ini, Monumen Pers Nasional membawa sejumlah koleksi bersejarah, di antaranya surat kabar Medan Prijaji, Oetoesan Hindia, hingga koleksi yang merekam semangat Konferensi Asia Afrika 1955.
-“Perjuangan merebut, merawat, dan mengisi kemerdekaan tidak hanya dilakukan melalui perlawanan fisik dan senjata, tetapi juga melalui kekuatan kata-kata. Gagasan yang ditulis, berita yang disebarkan, hingga diplomasi yang diperjuangkan menjadi bagian penting dalam perjalanan bangsa,” pungkasnya. (*)
-BERITA LAINNYA
-lihat semua
+Situs Resmi Pemkab Bojonegoro
+Makna dan Filosofi Gejabaleng, Motif Baru Batik Bojonegoro yang Lahir dari Nilai Lokalitas
+Makna dan Filosofi Gejabaleng, Motif Baru Batik Bojonegoro yang Lahir dari Nilai Lokalitas
+Redaksi
+28 Nov 2026
+123 dilihat
+ Makna dan Filosofi Gejabaleng, Motif Baru Batik Bojonegoro yang Lahir dari Nilai Lokalitas
+Bojonegorokab.go.id -  Pengembangan motif batik terus dikembangkan Pemkab Bojonegoro. Inspirasi itu datang dari realitas kehidupan masyarakat lokal. Motif batik terbaru Bojonegoro adalah Gejabaleng. Motif ini sendiri berasal dari empat unsur lokal Bojonegoro. Yaitu Geni, Jati, Banyu, dan Lenga. Motif Gejabaleng telah diresmikan saat Festival Kreasik pada Kamis (19/11/2026) lalu.
+Kedalaman makna Gejabaleng lahir melalui proses interpretasi, menjadikan keempat unsur ini memiliki filosofi yang menggambarkan kekayaan alam, sosial, ekonomi dan kebudayaan. Mulai dari Bengawan Solo, hutan dan kerajinan jati, Kayangan Api, kesenian tradisional, kearifan masyarakat, hingga perkembangan sumber daya minyak dan gas.
+"Proses ini melibatkan para perajin dan pengusaha batik, seniman serta budayawan Bojonegoro. Juga Dekranasda Bojonegoro, Dinas Perindustrian dan Tenaga Kerja Bojonegoro dan Dinas Kebudayaan dan Pariwisata," Jelas Kepala Dinas Kebudayaan dan Pariwisata Kabupaten Bojonegoro Elzadeba Agustina, Kamis (21/11/2026).
+Hasil pengelompokan empat unsur motif Batik Gejabaleng ini datang dari diskusi kelompok yang dipandu oleh para dosen dari Jurusan Kriya ISI Surakarta melalui BIMTEK bersama pengrajin batik yang diselenggarakan di Dinas Perindustrian dan Tenaga Kerja Bojonegoro. Dalam bimtek tersebut, mengungkapkan identitas Bojonegoro tidak dapat direduksi pada satu objek tunggal. Identitas tersusun melalui pertemuan antara alam, sejarah, pekerjaan, kehidupan sosial, kebudayaan, perubahan ekonomi, serta ingatan masyarakat.
+Dari proses tersebut secara bertahap menguat empat unsur, yaitu Geni, Jati, Banyu, dan Lenga. Geni dipahami memiliki hubungan dengan Kayangan Api dan narasi budaya Bojonegoro; Jati dengan hutan, sumber daya, serta tradisi pengolahan kayu; Banyu dengan Bengawan Solo dan sistem kehidupan masyarakat; sedangkan Lenga dengan sumber daya minyak serta transformasi ekonomi kontemporer.
+Dalam Naskah Akademik Motif Gejabaleng, menceritakan setiap unsur membawa dimensi yang berbeda namun mempunyai hubungan dengan pengalaman masyarakat. Keempat unsur tersebut juga membentuk spektrum pengalaman yang luas.
+Geni dan banyu mempunyai kedekatan dengan fenomena alam; Jati mempertemukan alam dengan produksi dan kriya; sedangkan Lenga menghadirkan sumber daya serta perubahan ekonomi. Keseluruhannya memperlihatkan hubungan antara alam, manusia, kreativitas, energi, kehidupan, sumber daya, dan perubahan sosial.
+Dari bagian kata Geni, Jati, Banyu, dan Lenga inilah terbentuk nama Motif Gejabaleng. Pembentukan nama tersebut bukan sekedar bekerja sebagai akronim, namun lebih memuat sebuah sarana untuk mengikat empat unsur yang sebelumnya berdiri sebagai representasi yang berbeda.
+Dari motif Gejabaleng, Geni dimaknai sebagai energi, semangat, penempaan, dan transformasi. Sedangkan Jati sebagai keteguhan, kematangan, ketahanan, dan jati diri. Banyu sebagai kehidupan, kesinambungan, keluwesan, dan kemampuan beradaptasi. Sedangkan Lenga merepresentasikan energi, perubahan, peluang kemakmuran, tanggungjawab, serta keberlanjutan dalam pengelolaan sumber daya.
+Makna tersebut ditempatkan sebagai simbolisme yang bersifat khusus, unik, dan khas, sebagai hasil pembacaan yang berangkat dari realitas dan pengalaman masyarakat Bojonegoro.
+"Motif Gejabaleng dimaksudkan untuk menguatkan dan memperkaya perkembangan Batik Jonegoroan yang telah ada serta mempererat kesinambungan identitas visual daerah," imbuhnya.
+Keberadaannya diharapkan dapat menjadi salah satu bentuk representasi Bojonegoro kontemporer yang berakar pada pengalaman lokal, terbuka terhadap inovasi, serta memiliki orientasi terhadap keberlanjutan budaya, sosial, ekonomi, dan lingkungan. [cs/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 33.633
+Hari ini : 486
+Bulan ini : 231.698
+Tahun ini : 2.891.082
+Total : 35.850.927
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
 
-## https://web.mojokertokota.go.id/berita/perkuat-pembangunan-inklusif-ning-ita-buka-festival-olahraga-disabilitas-2026-jyfak4oxhz
+## https://bojonegorokab.go.id/berita/10250/pemkab-bojonegoro-dan-perhutani-gelar-tanam-pohon-di-temayang-langkah-nyata-hijaukan-hutan
 STATUS 200
-JUDUL: Perkuat Pembangunan Inklusif, Ning Ita Buka Festival Olahraga Disabilitas 2026
+JUDUL: Pemkab Bojonegoro dan Perhutani Gelar Tanam Pohon di Temayang, Langkah Nyata Hijaukan Hutan
 TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/tiNciVPXNM234cbr5lOPJ67RDwjN38xrFoZ3DTvw.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/tiNciVPXNM234cbr5lOPJ67RDwjN38xrFoZ3DTvw.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/hu2HVZgk5JQV2wqy.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/hu2HVZgk5JQV2wqy.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-28-at-191920.jpeg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-28-at-191920-2.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png
 ISI:
-Perkuat Pembangunan Inklusif, Ning Ita Buka Festival Olahraga Disabilitas 2026 - Kota Mojokerto
-Wali Kota Mojokerto Ning Ita menyapa peserta Festival Olahraga Hari Disabilitas Internasional 2026
-Perkuat Pembangunan Inklusif, Ning Ita Buka Festival Olahraga Disabilitas 2026
- 29 November 2026
- Administrator
-Kota Mojokerto – Wali Kota Mojokerto Ika Puspitasari resmi membuka Festival Olahraga Hari Disabilitas Internasional 2026 yang digelar Dinas Sosial, Pemberdayaan Perempuan dan Perlindungan Anak (Dinsos P3A) setempat, Minggu (29/11). Ajang yang diikuti sekitar 300 peserta dari berbagai daerah di Jawa Timur ini menjadi wujud komitmen pemkot dalam menghadirkan ruang prestasi dan kesetaraan bagi penyandang disabilitas.
-Pembukaan festival turut dihadiri Wakil Wali Kota Mojokerto, Sekretaris Daerah, Ketua Tim Penggerak PKK, Ketua Dharma Wanita Persatuan, Ketua NPCI Provinsi Jawa Timur, Ketua Baznas, perwakilan Cabang Dinas Pendidikan Wilayah Kabupaten dan Kota Mojokerto, serta jajaran kepala perangkat daerah, camat, dan lurah.
-Dalam sambutannya, wali kota yang akrab disapa Ning Ita menegaskan bahwa pembangunan inklusif dan pengarusutamaan gender merupakan bagian integral dari Pancacita Kota Mojokerto. Pemkot berkomitmen memastikan seluruh warga disabilitas, terutama kelompok rentan secara sosial ekonomi, mendapatkan perlindungan sosial yang merata melalui pengalokasian bantuan sosial pada APBD 2027.
-“Berdasarkan data yang kami miliki tahun 2026 ini, disabilitas Kota Mojokerto sebanyak 687 orang, dan 404 berada pada kelompok desil 1 sampai dengan desil 4. Kami sudah mengalokasikan pada APBD 2027 nanti 100 persen penyandang disabilitas Kota Mojokerto akan memperoleh bansos semuanya,” tutur Ning Ita.
-Selain perlindungan sosial, Ning Ita mengapresiasi capaian medali atlet paralimpik daerahnya pada Pekan Olahraga Paralimpik Provinsi (Peparprov) Jawa Timur yang didukung dana hibah pembinaan NPCI. Ia juga mendorong sinergi lintas kewenangan bersama Pemerintah Provinsi Jawa Timur agar potensi pelajar Sekolah Luar Biasa (SLB) dan atlet difabel memperoleh fasilitas yang semakin layak.
-“Melalui festival olahraga pada event Hari Disabilitas Internasional 2026 ini, kami ingin menunjukkan bukti cinta Pemerintah Kota Mojokerto kepada masyarakat disabilitas. Semangat untuk terus berprestasi karena kami tetap hadir, kami ada, dan kami memfasilitasi,” tegasnya.
-Sementara itu, Sekretaris Daerah Kota Mojokerto Gaguk Tri Prasetyo melaporkan bahwa peserta festival berasal dari kontingen NPCI kabupaten dan kota se-Jawa Timur, Persatuan Penyandang Disabilitas Indonesia (PPDI), serta pelajar SLB dan sekolah inklusi. 
-“Adapun cabang olahraga yang dipertandingkan meliputi lari 100 dan 200 meter, tolak peluru, lempar cakram, lempar lembing, dan lompat jauh untuk kategori disabilitas intelektual, daksa, dan rungu wicara dengan total hadiah Rp16 juta serta uang pembinaan atlet berprestasi sebesar Rp7,5 juta,” lapor Gaguk.
-Pada kesempatan tersebut, Ning Ita menyerahkan Disability Awareness Award 2026 kepada Baznas Kota Mojokerto (Social Care and Humanity Award), Yayasan Pendidikan Dharma Wanita (Inclusive Empowerment Award), dan Cabang Dinas Pendidikan Wilayah Kabupaten dan Kota Mojokerto (Inclusive Education Award). Diserahkan pula medali serta uang pembinaan bagi juara lempar cakram tunadaksa putra yang diraih Imanuel Tristanto (NPCI Kota Mojokerto 1), disusul Muhammad Fahmi Zulfadri (NPCI Kabupaten Kediri), dan Adam Kemal (NPCI Kota Pasuruan).
-Melalui ajang ini, Pemkot Mojokerto berharap ekosistem olahraga dan pendidikan inklusif semakin kuat sekaligus memotivasi para atlet difabel untuk terus menorehkan prestasi di tingkat regional maupun nasional. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Perkuat Pembangunan Inklusif, Ning Ita Buka Festival Olahraga Disabilitas 2026
-Administrator
-, 
-29 November 2026
-Pijak 2026 Tarik Peserta Lintas Daerah, Dorong Sport Tourism Kota Mojokerto
-Administrator
-, 
-29 November 2026
-Semarak Hakordia Run 2026, Ning Ita Ajak Kampanyekan Antikorupsi
-Administrator
-, 
-29 November 2026
-Gandeng Bssn, Pemkot Mojokerto Perkuat Keamanan Data
-Administrator
-, 
-29 November 2026
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
+Situs Resmi Pemkab Bojonegoro
+Pemkab Bojonegoro dan Perhutani Gelar Tanam Pohon di Temayang, Langkah Nyata Hijaukan Hutan
+Pemkab Bojonegoro dan Perhutani Gelar Tanam Pohon di Temayang, Langkah Nyata Hijaukan Hutan
+Redaksi
+28 Nov 2026
+448 dilihat
+ Pemkab Bojonegoro dan Perhutani Gelar Tanam Pohon di Temayang, Langkah Nyata Hijaukan Hutan
+Bojonegorokab.go.id – Pemkab Bojonegoro melalui Dinas Lingkungan Hidup (DLH) bekerjasama dengan Perum Perhutani KPH Bojonegoro menggelar penanaman pohon di Petak 12 B-1 DKPH Trestes, Desa Kedungsumber, Kecamatan Temayang, Sabtu (28/11/2026). Kegiatan ini sekaligus memperingati Hari Menanam Pohon Indonesia sekaligus HUT ke-55 Korps Pegawai Republik Indonesia (KORPRI).
+Wakil Bupati Bojonegoro Nurul Azizah dalam sambutannya mengungkapkan bahwa acara ini sangat penting karena masyarakat merindukan hutan yang kembali lebat. Ia memaparkan bahwa dari luas Bojonegoro sekitar 231 ribu hektare, kawasan hutan mencakup sekitar 90 ribu hektare, lahan sawah baku sekitar 92 ribu hektare, dan lahan lainnya sekitar 49 ribu hektare.
+Ia menuturkan, hutan Bojonegoro dahulu terkenal dengan kayu jatinya, namun kini hasilnya tidak sebanyak dulu. Sebagian kawasan kini dikelola masyarakat melalui Kawasan Hutan dengan Pengelolaan Khusus (KHDPK). Pada musim tanam ini, direncanakan penanaman sekitar 1,8 juta pohon di lahan seluas sekitar 20.000 hektare.
+Wabup Nurul menekankan bahwa tantangan terbesar penanaman adalah perawatan. Ia meminta kolaborasi dan sinergi antara pemkab, Perhutani, Forkopimda, serta OPD terkait, sejalan dengan arahan Presiden RI bahwa pengelolaan lingkungan adalah tanggung jawab bersama.
+"Kami meminta semua pihak berikhtiar untuk membangun Bojonegoro menjadi kebanggaan kita," pungkasnya.
+Sekretaris Daerah Bojonegoro Edi Susanto menambahkan bahwa dalam momentum HUT ke-55 KORPRI berkomitmen memberikan kontribusi nyata bagi masyarakat, salah satunya melalui penanaman pohon.
+Ia menyebut tantangan lingkungan kini terlihat nyata, terutama perubahan iklim dan kenaikan suhu. Menurutnya, hal tersebut menjadi tantangan yang perlu dijawab melalui kontribusi bersama. "Menanam pohon sesungguhnya menanam kehidupan untuk masa yang akan datang," ujarnya.
+Dalam kesempatan sama, Kepala DLH Bojonegoro Agus Susetyo Hardiyanto dalam sambutannya mengatakan kegiatan ini tidak berhenti pada simbolis semata. Penanaman akan berlanjut di lokasi-lokasi strategis lainnya, terutama di sekitar sumber mata air yang membutuhkan penguatan vegetasi dan perlindungan lingkungan.
+"Kami berharap kegiatan ini dapat menjadi kegiatan berkelanjutan yang tidak hanya dilakukan pada momentum peringatan tertentu, tetapi menjadi budaya bersama dalam menjaga kelestarian lingkungan di Kabupaten Bojonegoro," ujarnya.
+Ke depan, pihaknya bersama para pemangku kepentingan akan mendorong penanaman yang lebih terarah, dengan memperhatikan kesesuaian jenis tanaman terhadap kondisi lahan, kebutuhan konservasi, fungsi kawasan, dan ketersediaan air.
+Ia juga mengajak seluruh unsur pemerintah, dunia usaha, komunitas, dan masyarakat untuk bergandengan tangan merawat pohon yang telah ditanam, melindungi sumber mata air, serta menjaga kawasan hutan.
+Sementara itu, Administrator Perhutani KPH Bojonegoro, Slamet Juwanto, menuturkan alam kita sering memberi peringatan, yakni dengan banyaknya bencana alam. Peningkatan suhu akibat perubahan iklim juga semakin terasa.
+"Kondisi ini menuntut kita melakukan gerak nyata dan gerak cepat melalui aksi penghijauan," kata Slamet.
+Menurutnya, menanam jutaan bibit saja belum cukup. Karena menanam itu mudah, tetapi memelihara dan mempertahankannya tidak mudah. Oleh karena itu, Perhutani mengusung semangat "Menanam Pohon dengan Sepenuh Hati". Yaitu menanam dengan ketulusan dan merawat dengan rasa memiliki. Ia menegaskan bahwa pengelolaan hutan bukan hanya tanggung jawab Perhutani, melainkan tanggung jawab bersama. [del/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 33.633
+Hari ini : 486
+Bulan ini : 231.698
+Tahun ini : 2.891.082
+Total : 35.850.927
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
 
-## https://web.mojokertokota.go.id/berita/pijak-2026-tarik-peserta-lintas-daerah-dorong-sport-tourism-kota-mojokerto-rpzhlagzyg
+## https://www.jombangkab.go.id/berita/dukung-penuh-kreativitas-anak-bupati-warsubi-hadir-membersamai-grand-final-apresiasi-mamamia-kolase-2026-26076
 STATUS 200
-JUDUL: Pijak 2026 Tarik Peserta Lintas Daerah, Dorong Sport Tourism Kota Mojokerto
+JUDUL: Dukung Penuh Kreativitas Anak, Bupati Warsubi Hadir Membersamai Grand Final Apresiasi Mamamia Kolase 2026 - Pemerintah Kabupaten Jombang
 TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/ri1iZqtTpeCnNsWWwGPR5b5qywRSwvN40HJ10qZt.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/ri1iZqtTpeCnNsWWwGPR5b5qywRSwvN40HJ10qZt.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
+OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/11/d0d69ce6-55c7-4906-bceb-317d3a2f250b.jpg
+GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/11/d0d69ce6-55c7-4906-bceb-317d3a2f250b.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/fad99146-ec85-41e1-a175-63e7da0860a9.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/ba28849c-77d9-4bd6-8467-bdb1b5e5940e.jpg | https://resources.jombangkab.go.id/berita/content/2026/11/ad105331-7be3-4002-a97a-95b60e900576.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
 ISI:
-Pijak 2026 Tarik Peserta Lintas Daerah, Dorong Sport Tourism Kota Mojokerto - Kota Mojokerto
-Ratusan peserta dari berbagai daerah meramaikan Push Bike Sadar Pajak (Pijak) 2026 di Taman Bahari Mojopahit (TBM)
-Pijak 2026 Tarik Peserta Lintas Daerah, Dorong Sport Tourism Kota Mojokerto
- 29 November 2026
- Administrator
-Kota Mojokerto – Ratusan peserta dari berbagai daerah meramaikan Push Bike Sadar Pajak (Pijak) 2026 di Taman Bahari Mojopahit (TBM), Minggu (29/11). Digelar oleh Badan Pengelolaan Keuangan dan Pendapatan Daerah (BPKPD) Kota Mojokerto dalam program One OPD One Event, kegiatan ini menjadi bagian dari upaya memperkuat sport tourism sekaligus memperkenalkan Kota Mojokerto melalui event olahraga yang melibatkan komunitas lintas daerah.
-Wali Kota Mojokerto Ika Puspitasari mengatakan, One OPD One Event merupakan upaya mendorong setiap perangkat daerah menghadirkan kegiatan yang mampu menarik kunjungan masyarakat dari luar Kota Mojokerto. Pijak menjadi salah satu event yang tidak hanya menghadirkan aktivitas olahraga bagi anak-anak, tetapi juga berpotensi memperkuat daya tarik kota melalui kegiatan berbasis komunitas.
-“Push bike ini menjadi pendukung sport tourism di Kota Mojokerto. Event ini tidak hanya diikuti oleh warga Kota Mojokerto saja, tetapi berasal dari daerah lain di Jawa Timur, bahkan juga ada peserta yang berasal dari Kabupaten Berau, Kalimantan Timur,” kata Ning Ita.
-Menurutnya, penyelenggaraan event yang melibatkan berbagai komunitas dan peserta lintas daerah akan terus diupayakan melalui dukungan APBD serta sinergi lintas sektor. Peningkatan kunjungan masyarakat dari luar daerah diharapkan turut memberikan dampak terhadap aktivitas ekonomi lokal.
-“Event-event seperti ini memang akan terus kita ikhtiarkan. Ada support dari APBD, ada sinergi dari lintas sektor. Tujuannya, semakin banyak tingkat kunjungan ke Kota Mojokerto. Inilah yang akan menjadi salah satu faktor percepatan pertumbuhan ekonomi di kota kita,” ungkapnya.
-Ning Ita juga mendorong seluruh OPD untuk semakin kreatif dalam menghadirkan kegiatan yang tidak hanya menarik pengunjung, tetapi juga menyisipkan edukasi kepada masyarakat. Salah satunya melalui lomba video kreatif bertema kewajiban membayar pajak yang melibatkan generasi muda.
-Di sisi lain, ia mengajak masyarakat untuk menjadikan olahraga sebagai bagian dari gaya hidup sehat, terutama di tengah perubahan kondisi cuaca yang berpotensi memengaruhi daya tahan tubuh.
-“Pesan saya kepada seluruh masyarakat Kota Mojokerto agar terus menjaga kesehatan dan kebugaran dengan aktif bergerak. Salah satunya kita bisa melakukan pencegahan dengan aktif bergerak, berolahraga, menjaga kebugaran tubuh,” pesannya.
-Ia juga mengingatkan pentingnya kesadaran membayar pajak sebagai bentuk kontribusi masyarakat terhadap pembangunan daerah dan negara. Kepatuhan pajak, menurutnya, mencerminkan sikap disiplin dan tertib yang turut mendukung kemajuan Kota Mojokerto.
-Salah satu orang tua peserta, Winda Relarika asal Gresik, mengaku mengikutsertakan putranya, Ahmad Mecca Al Ghifari, dalam Pijak untuk membangun keberanian dan mental anak saat mengikuti kompetisi. Baginya, kemenangan bukan tujuan utama, melainkan pengalaman dan proses belajar bagi sang anak.
-“Motivasinya cuma biar anaknya berani aja sih sebenarnya. Kalau juara kan bonus ya. Yang penting anaknya berani, kuat mentalnya,” cerita Winda.
-Ia mengaku cukup sederhana dalam menjaga semangat anak saat mengikuti pertandingan, terlebih di tengah cuaca terik. Dukungan dan suasana bercanda menjadi cara yang ia lakukan agar anak tetap nyaman dan menikmati perlombaan.
-Pijak kali ini menjadi pengalaman kompetisi pertama bagi Mecca sekaligus raihan piala pertamanya. Meski baru menjalani empat kali latihan, ia berhasil meraih juara kedua pada kategori 2024 Mix Rookie.
-“Alhamdulillah, dia bisa juara dua. Ini piala pertamanya, race pertama juga, dan baru empat kali latihan, itu pun masih libur-libur,” ungkap Winda.
-Pijak menjadi bagian dari rangkaian Gebyar Hadiah Pembayaran PBB-P2 dan Opsen PKB yang digelar oleh BPKPD Kota Mojokerto selain  Senam Bersama Masyarakat Sadar Pajak (Semarak) serta lomba video kreatif Serempak 2026, sebagai upaya menggabungkan aktivitas masyarakat, edukasi perpajakan, dan promosi Kota Mojokerto. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Perkuat Pembangunan Inklusif, Ning Ita Buka Festival Olahraga Disabilitas 2026
-Administrator
-, 
-29 November 2026
-Pijak 2026 Tarik Peserta Lintas Daerah, Dorong Sport Tourism Kota Mojokerto
-Administrator
-, 
-29 November 2026
-Semarak Hakordia Run 2026, Ning Ita Ajak Kampanyekan Antikorupsi
-Administrator
-, 
-29 November 2026
-Gandeng Bssn, Pemkot Mojokerto Perkuat Keamanan Data
-Administrator
-, 
-29 November 2026
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-
-## https://web.mojokertokota.go.id/berita/semarak-hakordia-run-2026-ning-ita-ajak-kampanyekan-antikorupsi-zgm1svchm9
-STATUS 200
-JUDUL: Semarak Hakordia Run 2026, Ning Ita Ajak Kampanyekan Antikorupsi
-TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/g8sDh1k7WJvsYKDmWNFXmXKX67Yq5ZL0XEpvhgbn.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/g8sDh1k7WJvsYKDmWNFXmXKX67Yq5ZL0XEpvhgbn.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
-ISI:
-Semarak Hakordia Run 2026, Ning Ita Ajak Kampanyekan Antikorupsi - Kota Mojokerto
-Hakordia run 2026
-Semarak Hakordia Run 2026, Ning Ita Ajak Kampanyekan Antikorupsi
- 29 November 2026
- Administrator
-Kota Mojokerto – Semangat hidup sehat dan gerakan antikorupsi berpadu dalam gelaran Hakordia Run 5K yang berlangsung meriah di Kota Mojokerto, Minggu (29/11/2026). Dalam rangka memperingati Hari Antikorupsi Sedunia (Hakordia), kegiatan ini diikuti sekitar 1.500 peserta dengan titik start dan finish di Alun-Alun Wiraraja Kota Mojokerto.
-Wali Kota Mojokerto Ika Puspitasari atau yang akrab disapa Ning Ita secara langsung memberangkatkan para peserta bersama dengan Wakil Wali Kota Mojokerto, Ketua DPRD, Kapolres Mojokerto Kota, Dandim 0815, serta Kepala BNN.
-Dalam sambutannya, Ning Ita mengajak seluruh peserta dan masyarakat untuk menjadikan Hakordia Run sebagai momentum mengampanyekan semangat antikorupsi sekaligus membudayakan pola hidup sehat.
-“Dalam rangka memperingati Hari Antikorupsi Sedunia, kita menyelenggarakan Hakordia Run sebagai bentuk semangat bersama untuk melawan korupsi. Melalui kegiatan ini, kita tidak hanya mengajak masyarakat membangun kesadaran antikorupsi, tetapi juga mengampanyekan pola hidup sehat,” tutur Ning Ita.
-Ia juga menegaskan bahwa semangat antikorupsi perlu menjadi komitmen bersama, bukan hanya menjadi perhatian pemerintah atau aparat penegak hukum. Melalui kegiatan yang melibatkan masyarakat luas seperti Hakordia Run, pesan tentang pentingnya integritas dan budaya antikorupsi dapat disampaikan dengan cara yang lebih dekat, positif, dan menyenangkan.
-“Semangat melawan korupsi harus kita gaungkan bersama. Sebagaimana hari ini kita berlari bersama untuk menjaga kesehatan, kita juga harus memiliki semangat yang sama untuk membangun lingkungan yang bersih dari korupsi,” lanjutnya.
-Antusiasme peserta terlihat sejak awal kegiatan. Dengan menempuh jarak lima kilometer, para pelari dari berbagai kalangan mengikuti rute yang telah disiapkan dengan penuh semangat. Tidak hanya mengincar posisi tercepat saat mencapai garis finish, peserta juga berkesempatan memperoleh apresiasi melalui kategori kostum paling unik.
-Kemeriahan semakin terasa dengan beragam doorprize 3 unit sepeda gunung, mesin cuci, kulkas, serta puluhan doorprize menarik lainnya yang menambah antusiasme peserta. Selain itu kehadiran penyanyi dangdut Lala Widi menambah semangat dan semarak Hakordia Run.
-Melalui kegiatan ini, Pemerintah Kota Mojokerto berharap pesan antikorupsi dapat semakin dekat dengan masyarakat melalui kegiatan yang sehat, menyenangkan, dan melibatkan berbagai kalangan. Semangat melawan korupsi diharapkan tidak berhenti pada peringatan seremonial, tetapi tumbuh menjadi nilai yang diterapkan dalam kehidupan sehari-hari. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Perkuat Pembangunan Inklusif, Ning Ita Buka Festival Olahraga Disabilitas 2026
-Administrator
-, 
-29 November 2026
-Pijak 2026 Tarik Peserta Lintas Daerah, Dorong Sport Tourism Kota Mojokerto
-Administrator
-, 
-29 November 2026
-Semarak Hakordia Run 2026, Ning Ita Ajak Kampanyekan Antikorupsi
-Administrator
-, 
-29 November 2026
-Gandeng Bssn, Pemkot Mojokerto Perkuat Keamanan Data
-Administrator
-, 
-29 November 2026
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-
-## https://web.mojokertokota.go.id/berita/gandeng-bssn-pemkot-mojokerto-perkuat-keamanan-data-qrpipoeipu
-STATUS 200
-JUDUL: Gandeng BSSN, Pemkot Mojokerto Perkuat Keamanan Data
-TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/VCWow8UgubcQMnnphGnWW8n2CgHnXq6akEXyPjrS.png
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/VCWow8UgubcQMnnphGnWW8n2CgHnXq6akEXyPjrS.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
-ISI:
-Gandeng Bssn, Pemkot Mojokerto Perkuat Keamanan Data - Kota Mojokerto
-Pemkot Mojokerto gandeng BSSN menggelar Sosialisasi Keamanan Data
-Gandeng Bssn, Pemkot Mojokerto Perkuat Keamanan Data
- 29 November 2026
- Administrator
-Mojokerto - Pemerintah Kota Mojokerto menggandeng Badan Siber dan Sandi Negara (BSSN) untuk memperkuat keamanan informasi dan perlindungan data digital. Upaya tersebut dilakukan melalui kegiatan Sosialisasi Keamanan Data bertema Membangun, Merawat, dan Mengamankan Aplikasi untuk Keamanan Informasi yang berlangsung di Grand Whiz Hotel Trawas, Kabupaten Mojokerto 27–28 November 2026.
-Turut Hadir secara Daring Direktur Keamanan Siber dan Sandi Pemerintah Daerah BSSN, Danang Jaya, dan sebagai Narasumber, Sandiman Ahli Pertama BSSN, Eko Hari Wibowo.
-Kegiatan ini diikuti pranata komputer (Prakom) dari seluruh organisasi perangkat daerah (OPD) di lingkungan Pemerintah Kota Mojokerto. Sosialisasi tersebut bertujuan meningkatkan pemahaman pengelola aplikasi mengenai pentingnya menjaga keamanan sistem informasi yang digunakan dalam mendukung pekerjaan pemerintahan.
-Kepala Dinas Komunikasi dan Informatika (Diskominfo) Kota Mojokerto, Citra Mayangsari, mengatakan kegiatan ini dilatarbelakangi adanya kekhawatiran terhadap potensi kerentanan keamanan pada sejumlah aplikasi milik perangkat daerah.
-Ia mengungkapkan, Diskominfo Kota Mojokerto telah menutup sementara lebih dari 80 aplikasi karena ditemukan indikasi kerentanan yang berpotensi mengganggu keamanan sistem.
-"Semua OPD di Kota Mojokerto ini memiliki berbagai macam aplikasi dan itu sangat amat strategis untuk membantu atau tools mereka," kata Citra.
-Menurutnya, pengamanan aplikasi perlu menjadi perhatian bersama, mengingat setiap perangkat daerah memiliki tanggung jawab dalam mengelola aplikasi yang digunakan untuk menunjang pelaksanaan tugasnya.
-"Artinya bagaimana teman-teman seluruh pranata komputer di OPD Kota Mojokerto ini aware dan bukan hanya menggunakan aplikasi saja, tapi juga aware bagaimana aplikasi ini bisa bertahan lama, kemudian tidak ada gangguan keamanan data dan tidak ada gangguan-gangguan yang lain," tuturnya.
-Citra berharap, melalui sosialisasi bersama BSSN, para pranata komputer mendapatkan pemahaman mengenai langkah-langkah pengamanan aplikasi, termasuk identifikasi celah keamanan dan pengujian aplikasi atau penetration testing.
-Dengan peningkatan kapasitas sumber daya manusia tersebut, Pemkot Mojokerto berharap aplikasi di seluruh OPD dapat dikelola secara lebih aman, meminimalkan risiko gangguan siber, serta mendukung keberlanjutan penyelenggaraan pemerintahan berbasis digital. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Perkuat Pembangunan Inklusif, Ning Ita Buka Festival Olahraga Disabilitas 2026
-Administrator
-, 
-29 November 2026
-Pijak 2026 Tarik Peserta Lintas Daerah, Dorong Sport Tourism Kota Mojokerto
-Administrator
-, 
-29 November 2026
-Semarak Hakordia Run 2026, Ning Ita Ajak Kampanyekan Antikorupsi
-Administrator
-, 
-29 November 2026
-Gandeng Bssn, Pemkot Mojokerto Perkuat Keamanan Data
-Administrator
-, 
-29 November 2026
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
-
-## https://web.mojokertokota.go.id/berita/lantik-1189-pramuka-garuda-ning-ita-tekankan-peran-pramuka-dalam-membangun-karakter-bangsa-dxardx2zlk
-STATUS 200
-JUDUL: Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka dalam Membangun Karakter Bangsa
-TGL_META: 
-OG_IMAGE: https://web.mojokertokota.go.id/images/berita/KbwrY6bVIPrpeZq7mOxnWjGSlXXr0Bh6IEOaeld9.jpg
-GAMBAR: https://web.mojokertokota.go.id/canvas/images/logo.png | https://web.mojokertokota.go.id/canvas/images/logo@2x.png | https://web.mojokertokota.go.id/media/berita/KbwrY6bVIPrpeZq7mOxnWjGSlXXr0Bh6IEOaeld9.jpg | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png | https://web.mojokertokota.go.id/canvas/images/file.png
-ISI:
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa - Kota Mojokerto
-Secara simbolis Wali Kota Mojokerto Ning Ita melantik 1.189 Pramuka Garuda
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
+Dukung Penuh Kreativitas Anak, Bupati Warsubi Hadir Membersamai Grand Final Apresiasi Mamamia Kolase 2026 - Pemerintah Kabupaten Jombang
+Beranda
+/
+Berita
+/
+Detail
+Detail Berita
+Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
+ Kembali ke daftar berita
+Kabupaten
+Dukung Penuh Kreativitas Anak, Bupati Warsubi Hadir Membersamai Grand Final Apresiasi Mamamia Kolase 2026
+Wujud komitmen dan dukungan penuh terhadap dunia pendidikan anak usia dini ditunjukkan Bupati Jombang, H. Warsubi, S.H., M.Si. Di tengah padatnya agenda kegiatan, orang nomor satu di Kabupaten Jombang ini tetap meluangkan waktu untuk hadir langsung membersamai jalannya Grand Final Apresiasi Mamamia Kolase 2026 di Pendopo Kabupaten Jombang, Sabtu (28/11).
  28 November 2026
- Administrator
-Kota Mojokerto - Sebanyak 1.189 peserta mengikuti Upacara Pembukaan Perkemahan Peningkatan Kapasitas dan Pelantikan Pramuka Garuda golongan Siaga, Penggalang, dan Penegak di Bumi Perkemahan Taman Bahari Majapahit, Jumat (27/11/2026).
-Kegiatan ini menjadi momentum untuk memperkuat karakter generasi muda melalui Gerakan Pramuka, sekaligus memberikan apresiasi kepada anggota Pramuka yang telah mencapai tingkatan tertinggi dalam masing-masing golongan.
-Dalam sambutannya, Wali Kota Mojokerto Ika Puspitasari atau yang akrab disapa Ning Ita menyampaikan bahwa Gerakan Pramuka memiliki peran penting dalam membentuk pribadi generasi muda yang berakhlak mulia, berjiwa patriotik, disiplin, serta menjunjung tinggi nilai-nilai kebangsaan, yang mampu menjadi fondasi penting dalam membangun generasi penerus bangsa.
-“Pramuka menjadi salah satu wadah untuk membentuk karakter generasi muda. Nilai-nilai kepramukaan harus menjadi pedoman dalam kehidupan sehari-hari, baik dalam bersikap, bertindak, maupun berkontribusi bagi masyarakat,” tutur Ning Ita.
-Adapun 1.189 peserta dilantik menjadi pramuka garuda golongan siaga, golongan penggalang dan golongan penegak.
-Ning Ita menyampaikan apresiasi dan kebanggaannya kepada seluruh anggota Pramuka yang telah berhasil meraih predikat Pramuka Garuda. Pencapaian tersebut tidak hanya menjadi kebanggaan pribadi, tetapi juga membawa tanggung jawab untuk menjadi teladan bagi teman sebaya dan lingkungan masyarakat.
-Ia juga menekankan bahwa semangat kepramukaan sejalan dengan upaya mewujudkan Kota Mojokerto yang maju, berdaya saing, dan berkarakter. Melalui kegiatan kepramukaan, generasi muda diharapkan tumbuh dengan kepedulian sosial, memperkuat persatuan, menjaga kerukunan, serta mampu beradaptasi dan menghadirkan solusi atas berbagai tantangan di tengah masyarakat.
-“Teruslah berinovasi, berikan kontribusi nyata, dan jadilah penguat pembangunan bangsa menuju kemajuan yang berkelanjutan. Jadilah generasi yang cinta tanah air, menjunjung tinggi persatuan, dan menjaga kerukunan,” pesan Ning Ita
-Melalui perkemahan peningkatan kapasitas dan pelantikan Pramuka Garuda ini, Pemerintah Kota Mojokerto berharap Gerakan Pramuka terus menjadi ruang pembinaan generasi muda yang berkarakter, mandiri, bertanggung jawab, serta siap mengambil peran dalam pembangunan daerah maupun bangsa. (Humas)
-Pengumuman
-Agenda
-Perubahan Jadwal Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 27 November 2026
-Hasil Seleksi Administrasi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 19 November 2026
-Pengumuman Seleksi Calon Direksi Perusahaan Umum Daerah Air Minum Maja Tirta Kota Mojokerto Masa Jabatan Tahun 2027 - 2031
- 16 Oktober 2026
-Pengumuman Kerja Sama Media 2027
- 28 Agustus 2026
-Pengumuman Pemenang Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik
- 25 Juni 2026
-Pengumuman Konsolidasi Pengadaan Makanan Rapat Dan Kegiatan Berupa Nasi Kotak Reguler Kota Mojokerto Untuk Katalog Elektronik Kota Mojokerto
- 29 Mei 2026
-Semua Pengumuman
-Semua Agenda
-Berita Kota Terbaru
-Perkuat Pembangunan Inklusif, Ning Ita Buka Festival Olahraga Disabilitas 2026
-Administrator
-, 
-29 November 2026
-Pijak 2026 Tarik Peserta Lintas Daerah, Dorong Sport Tourism Kota Mojokerto
-Administrator
-, 
-29 November 2026
-Semarak Hakordia Run 2026, Ning Ita Ajak Kampanyekan Antikorupsi
-Administrator
-, 
-29 November 2026
-Gandeng Bssn, Pemkot Mojokerto Perkuat Keamanan Data
-Administrator
-, 
-29 November 2026
-Bale Wilwatikta Jadi Percontohan Pemanfaatan Aset Publik Untuk Gerakkan Ekonomi Rakyat
-Administrator
-, 
-28 November 2026
-Lantik 1.189 Pramuka Garuda, Ning Ita Tekankan Peran Pramuka Dalam Membangun Karakter Bangsa
-Administrator
-, 
-28 November 2026
+ Pemerintah Kabupaten Jombang
+ 36 views
+#Himpaudi
+#Grand Final Apresiasi Mamamia Kolase 2026
+#Kolase
+#PAUD
+#Jombang Maju dan Sejahtera Untuk Semua
+JOMBANGKAB
+ – Wujud komitmen dan dukungan penuh terhadap dunia pendidikan anak usia dini ditunjukkan Bupati Jombang, H. Warsubi, S.H., M.Si. Di tengah padatnya agenda kegiatan, orang nomor satu di Kabupaten Jombang ini tetap meluangkan waktu untuk hadir langsung membersamai jalannya Grand Final Apresiasi Mamamia Kolase 2026 di Pendopo Kabupaten Jombang, Sabtu (28/11).
+Dalam kegiatan yang digelar HIMPAUDI Kabupaten Jombang bersama Jawa Pos Radar Jombang untuk memperingati Hari Pahlawan tersebut, Bupati Warsubi melalui sambutan yang dibacakan Staf Ahli Bupati Bidang Keuangan, Ekonomi, dan Pembangunan, Sri Surjati, S.Si., M.Si., menyampaikan apresiasi atas kolaborasi yang terjalin.
+Bupati menegaskan, lomba kolase memiliki dimensi pembelajaran yang luas bagi tumbuh kembang anak, tidak sebatas ajang unjuk kreativitas antara ibu dan anak.
+"Melalui kegiatan kolase, anak-anak bisa mengenal warna, melatih keterampilan tangan, belajar sabar, dan berani menuangkan ide-ide mereka. Hasil karya setiap anak tentu berbeda, tetapi justru itu sesuatu yang bermakna, unik, dan menunjukkan keistimewaannya," tutur Sri Surjati membacakan sambutan Bupati Jombang.
+Lebih jauh, Bupati Warsubi berpesan agar para orang tua dan tenaga pendidik senantiasa mendampingi proses belajar anak sesuai dengan kemampuan dan potensi unik masing-masing. Dukungan dari lingkungan terdekat diyakini menjadi kunci utama tumbuhnya rasa percaya diri pada diri anak.
+"Berikan semangat dan ruang bagi anak-anak untuk berkarya. Dukungan dan perhatian kita tentu akan membuat anak lebih percaya diri untuk belajar dan berkembang," imbuhnya.
+Pemkab Jombang berharap kegiatan Apresiasi Mamamia Kolase dapat terus dilaksanakan secara berkelanjutan guna mempererat sinergi antara lembaga pendidikan, orang tua, dan berbagai elemen masyarakat.
+Kehadiran Bupati Warsubi di Pendopo Kabupaten Jombang turut didampingi Bunda PAUD Kabupaten Jombang Yuliati Nugrahani Warsubi, Wakil Bupati Jombang Salmanudin, Ketua 1 TP PKK Kabupaten Jombang Ning Ema Erfina Salmanudin, Sekretaris Daerah Kabupaten Jombang Agus Purnomo, S.H., M.Si., Ketua DWP Kabupaten Jombang Lilik Agus Purnomo, Staf Ahli Bupati Jombang Bidang Keuangan, Ekonomi, dan Pembangunan Sri Surjati, S.Si., M.Si, Staf Ahli Bidang Sumber Daya Manusia (SDM) dan Kemasyarakatan, Endah Rachmawati, S.Pi., M.Si, Kepala Dinas Pendidikan Kabupaten Jombang, Dra. Wor Windari, M.Si, Kabid Pembinaan PAUD dan Pendidikan Non Formal Dinas Pendidikan dan kebudayaan Jombang, Maria Ulfah, S.Hut., M.M, Jajaran Penilik PAUD, Ketua HIMPAUDI Kabupaten Jombang, Purnomo, S.Pd, Jajaran pengurus HIMPAUDI kabupaten Jombang dan ketua HIMPAUDI kecamatan.
+Acara puncak yang diawali penampilan tari Ringin Contong dari KB Al Warda Peterongan ini diikuti 84 finalis perwakilan kecamatan. Direktur Jawa Pos Radar Jombang, M. Nur Kholis, menerangkan bahwa para finalis tersebut merupakan peserta terbaik yang tersaring dari total 9.102 anak PAUD se-Kabupaten Jombang pada babak seleksi tingkat kecamatan.
+Selain mengapresiasi kepercayaan HIMPAUDI dalam berkolaborasi, M. Nur Kholis turut mengajak para guru dan pengurus lembaga PAUD untuk aktif mendokumentasikan serta menulis kegiatan maupun profil sekolah agar dapat dipublikasikan melalui jaringan media Jawa Pos Radar Jombang.
+↑
+
+## https://www.blitarkab.go.id/2026/11/29/bupati-blitar-buka-kontes-ternak-dan-expo-peternakan-2026-dorong-kebangkitan-ekonomi-peternak/
+STATUS 200
+JUDUL: Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
+TGL_META: 
+OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/11/IMG-20261129-WA0047-1.jpg?w=625&ssl=1
+GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/11/IMG-20261129-WA0047-1.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
+ISI:
+Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
+Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
+Upload by Web Admin - Minggu, 29 November 2026
+Pemkab Blitar
+ – Bupati Blitar Drs. H. Rijanto MM, secara resmi membuka Kontes Kambing Boer, Domba, dan Kambing PE Bupati Blitar Cup serta Expo Peternakan dan Perikanan Tahun 2026 di Pasar Hewan Terpadu Srengat pada Minggu (29/11/2026).
+Dalam sambutannya, Bupati Blitar menyampaikan bahwa Kabupaten Blitar memiliki potensi peternakan yang besar, dengan populasi kambing mencapai 376.456 ekor dan domba sebanyak 21.204 ekor. Potensi tersebut diharapkan dapat terus dikembangkan untuk meningkatkan perekonomian dan kesejahteraan masyarakat.
+Melalui kontes dan expo ini menjadi momentum untuk menggerakkan kembali aktivitas perdagangan ternak, memperluas jejaring usaha, serta meningkatkan kualitas dan daya saing peternak.
+Tak hanya kontes kambing dan domba, kegiatan juga dimeriahkan dengan kontes burung kicau, kontes entog, lomba mewarnai tingkat TK, serta Expo Peternakan dan Perikanan.
+Melalui kegiatan ini, Pemerintah Kabupaten Blitar berharap sektor peternakan dan perikanan semakin berkembang, melahirkan ternak unggul, memperkuat peluang usaha, serta memberikan kontribusi nyata bagi kesejahteraan masyarakat.
+Sejalan dengan tema “Unggul Ternaknya, Maju Usahanya, Sejahtera Bersama Menuju Terwujudnya Kabupaten Blitar Berdaya dan Berjaya”, kegiatan ini diharapkan menjadi salah satu penggerak kemajuan sektor peternakan di Kabupaten Blitar
+Berita Lainnya
+Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
+Bupati Blitar: Menanam Pohon Harus Jadi Budaya, Bukan Seremonial
+Bupati Blitar Ajak Perkuat Komitmen Pelayanan Kesehatan Pada Peringatan HKN ke-62
+Pemkab Blitar Salurkan Bantuan Benih Pertanian di Serang
+Bupati Blitar Resmikan Produksi Obat Herbal di Desa Tapakrejo
+
+## https://kedirikota.go.id/p/berita/10114237/kota-kediri-siap-jadi-tuan-rumah-porprov-jatim-xi-tahun-2029-bidik-lahirnya-atlet-berprestasi-dan-dampak-ekonomi
+STATUS 200
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55661545001_87b0b34e3d_w.jpg | https://live.staticflickr.com/65535/55661670068_b5be849dc8_w.jpg | https://live.staticflickr.com/65535/55661670043_e2d0a18ddb_z.jpg | https://live.staticflickr.com/65535/55661731044_ffea25b88f_c.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+Kota Kediri Siap Jadi Tuan Rumah Porprov Jatim XI…
+Kota Kediri Siap Jadi Tuan Rumah Porprov Jatim XI Tahun 2029, Bidik Lahirnya Atlet Berprestasi dan Dampak Ekonomi
+ berita | 
+ 18/11/2026
+Kota Kediri menyatakan kesiapan untuk menjadi tuan rumah Pekan Olahraga Provinsi (Porprov) Jawa Timur XI Tahun 2029. Kesiapan tersebut dibahas dalam audiensi antara Wakil Wali Kota Kediri Qowimuddin dan jajaran Komite Olahraga Nasional Indonesia (KONI) Provinsi Jawa Timur di Balai Kota Kediri, Rabu (18/11/2026).
+Pertemuan ini menjadi simbol komitmen Pemerintah Kota Kediri dalam mempersiapkan diri sebagai calon tuan rumah ajang olahraga tingkat provinsi tersebut. Pertemuan tersebut menjadi ruang koordinasi untuk membahas berbagai aspek yang perlu dipersiapkan, mulai dari kesiapan sarana dan prasarana olahraga hingga dukungan berbagai pihak dalam penyelenggaraan Porprov.
+Wakil Wali Kota Kediri Qowimuddin menyampaikan kesiapan tersebut didukung oleh berbagai persiapan yang telah dilakukan sejak Juni, termasuk koordinasi dengan daerah penyangga, yakni Kabupaten Kediri dan Kabupaten Blitar. Menurutnya, penyelenggaraan Porprov membutuhkan kerja sama dengan daerah lain sehingga tidak dapat dilaksanakan oleh Kota Kediri sendiri. "Alhamdulillah kami baru saja melakukan audiensi dengan KONI Jawa Timur. Insya Allah kami siap menjadi tuan rumah penyelenggaraan Porprov Jawa Timur ke-XI tahun 2029 mendatang," ujarnya.
+Gus Qowim menjelaskan, rencana penyelenggaraan Porprov sejalan dengan visi dan misi Kota Kediri, yakni Kediri City Tourism. Sebab, ajang olahraga tersebut tidak hanya menjadi sarana pengembangan potensi olahraga dan melahirkan atlet-atlet berprestasi, tetapi juga berpeluang memberikan dampak positif terhadap perekonomian daerah. "Harapan kami Kota Kediri mendapat manfaat tidak hanya lahirnya atlet-atlet berprestasi tetapi juga perputaran ekonomi," jelasnya.
+Terkait dukungan anggaran, Sekretaris Daerah Kota Kediri Endang Kartika Sari menyampaikan bahwa estimasi anggaran untuk persiapan penyelenggaraan Porprov mencapai Rp32.250.000.000. Anggaran tersebut direncanakan untuk dialokasikan pada tahun 2027 dan 2028, terutama untuk pembangunan venue olahraga. Beberapa fasilitas yang menjadi prioritas di Kota Kediri meliputi lintasan atletik, lintasan sepatu roda, serta fasilitas panjat tebing nomor speed. "Untuk mengurangi biaya nanti kita upayakan ada CSR dari perusahaan-perusahaan di Kota Kediri. Lalu kami juga akan mengumpulkan pihak-pihak terkait untuk menuju Porprov 2029. Nanti kita akan mendata jadi untuk akomodasi Kota Kediri bisa mencukupi," imbuh Endang.
+Ketua KONI Jawa Timur Muhammad Nabil menyampaikan bahwa audiensi tersebut merupakan tindak lanjut dari undangan Pemerintah Kota Kediri terkait pengajuan sebagai calon tuan rumah Porprov Jawa Timur XI Tahun 2029. Persiapan sejak dini diperlukan karena pemerintah daerah perlu mengalokasikan anggaran pada tahun 2027 dan 2028, sekaligus menyiapkan venue cabang olahraga apabila nantinya mendapat amanah sebagai tuan rumah.
+"Hari ini ada pertemuan audiensi atas undangan Pemkot Kediri. Poinnya bahwa Kota Kediri siap menjadi tuan rumah pelaksanaan Porprov Jatim XI tahun 2029. Saya bersyukur Pemkot Kediri didampingi jajaran perangkat daerah, anggota DPRD, KONI siap melaksanakan Porprov dan ini poin bagi kami," ungkapnya.
+Lebih lanjut, Muhammad Nabil menjelaskan bahwa rencana penyelenggaraan Porprov Jawa Timur XI Tahun 2029 akan melibatkan empat daerah, yakni Kota Kediri, Kabupaten Kediri, Kota Blitar, dan Kabupaten Blitar. Saat ini, prosesnya masih berada pada tahap pengajuan dari daerah calon tuan rumah. Selanjutnya, usulan tersebut akan dibahas dalam Rapat Kerja Provinsi (Rakerprov) KONI Jawa Timur. Lalu keputusan Gubernur Jawa Timur.
+Terkait pembagian cabang olahraga, Muhammad Nabil menjelaskan bahwa setiap daerah nantinya akan menyampaikan kesiapan venue untuk cabang olahraga tertentu. Pembagian tersebut akan disesuaikan dengan kesepakatan bersama antar pimpinan daerah yang terlibat. "Tadi saya sampaikan kepada Bapak Wakil Wali Kota sebagai catatan penyelenggaraan di Malang Raya kemarin pesertanya sekitar 22 ribu. Saya lihat Kota Kediri ini siap tinggal nanti kita lihat perkembangan Kota Kediri dan lainnya ini seperti apa," pungkasnya.
+Dari hasil pertemuan tersebut, Muhammad Nabil menilai Kota Kediri telah menunjukkan kesiapan awal yang baik. Selanjutnya, perkembangan kesiapan Kota Kediri bersama daerah lainnya akan terus dipantau dalam proses menuju penetapan tuan rumah. Ia juga menambahkan bahwa pembangunan venue baru perlu diikuti dengan kesinambungan pembinaan olahraga agar fasilitas yang tersedia dapat dimanfaatkan untuk mendukung peningkatan prestasi atlet.
+Turut hadir dalam kegiatan tersebut jajaran KONI Jawa Timur, Anggota DPRD Kota Kediri Imam Wihdan, Kepala Disbudparpora Un Ahamd, OPD terkait, Ketua KONI Kota Kediri Eko Agus Koko, serta tamu undangan lainnya.
+Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
+Berita Terkait
+Kota Kediri Tuan Rumah Jatim Martial Arts Championship 2026, Jadi Ajang Prestasi sekaligus Promosi Wisata
+Sabuk Wali Kota Kediri Jadi Panggung Sportivitas, 118 Atlet Bertarung di "Tarung Juara Sejati"
+Kota Kediri Jadi Tuan Rumah Perkemahan Wirakarya Jatim 2026, Mbak Wali Sambut Kolaborasi Pramuka Bedah RTLH
+Empat Calon Paskibraka Kota Kediri Ikuti Seleksi di Tingkat Provinsi Jawa Timur, Mbak Wali Beri Motivasi dan Semangat
+Kota Kediri Jadi Tuan Rumah Babak Kualifikasi Porprov Jatim IX/2025, Mbak Vinanda Harapkan Kota Kediri Jadi Destinasi Sport Tourism
+×
+
+## https://kedirikota.go.id/p/berita/10114240/pemkot-kediri-gelar-sayembara-desain-monumen-ikon-dan-lampu-hias-pedestrian-jalan-dhoho-bertema-dahanapura
+STATUS 200
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://live.staticflickr.com/65535/55661665133_282698901d_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795436556.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795234555.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795235074.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1794999356.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1795011101.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+Pemkot Kediri Gelar Sayembara Desain Monumen Ikon…
+Pemkot Kediri Gelar Sayembara Desain Monumen Ikon dan Lampu Hias Pedestrian Jalan Dhoho Bertema Dahanapura
+ berita | 
+ 21/11/2026
+ Pemerintah Kota Kediri membuka kesempatan bagi masyarakat untuk berkontribusi dalam memperkuat identitas dan karakter Kota Kediri melalui Sayembara Desain Monumen Ikon dan Lampu Hias Pedestrian Jalan Dhoho dengan mengusung tema “Dahanapura”. Sebagai langkah awal, Badan Perencanaan Pembangunan Daerah (BAPPEDA) Kota Kediri menggelar technical meeting sayembara secara daring pada Jumat (20/11/2026).
+Sayembara ini merupakan tindak lanjut dari hasil Focus Group Discussion (FGD) perumusan ikon Kota Kediri yang sebelumnya diselenggarakan oleh Pemerintah Kota Kediri bersama akademisi, sejarawan, budayawan, serta perwakilan masyarakat. Melalui kegiatan tersebut, dirumuskan gagasan untuk menghadirkan identitas visual kota yang merepresentasikan nilai sejarah, budaya, dan karakter Kota Kediri.
+Dikonfirmasi secara terpisah, Salim Darmawan, Plt. Kepala BAPPEDA Kota Kediri menjelaskan, sayembara ini terbuka bagi perorangan maupun tim yang memiliki minat dan kompetensi di bidang arsitektur, desain perkotaan, desain produk, seni rupa, lanskap, pencahayaan, maupun bidang relevan lainnya.
+Dalam ketentuannya, peserta yang mendaftar secara tim terdiri atas maksimal tiga orang, termasuk ketua tim. Setiap peserta wajib menyampaikan satu paket desain yang mencakup dua objek sekaligus, yakni monumen ikon dan lampu hias pedestrian. Peserta diperbolehkan mengirimkan lebih dari satu paket desain dengan jumlah maksimal tiga paket.
+Selain itu, peserta wajib melengkapi formulir identitas, surat pernyataan orisinalitas dan kepatuhan, serta berkas karya sesuai format yang telah ditetapkan dan formatnya bisa diunduh pada laman https://bit.ly/Sayembara_IkonKotaKediri. Salim menegaskan bahwa karya yang diikutsertakan harus orisinal dan tidak melanggar hak cipta, hak desain, maupun hak kekayaan intelektual (HAKI). Karya juga belum pernah dipublikasikan maupun dinyatakan sebagai pemenang dalam sayembara sejenis. Sementara itu, anggota tim juri tidak diperkenankan mengikuti sayembara.
+Adapun tahapan pelaksanaan sayembara dimulai dari pendaftaran dan pengumpulan karya pada 20 November hingga 2 Desember 2026. Selanjutnya, penjurian tahap pertama berlangsung pada 27 November hingga 4 Desember 2026. Tiga peserta terbaik akan diumumkan pada 7 Desember 2026 untuk kemudian mengikuti presentasi dan penjurian tahap kedua pada 10 Desember 2026. Sementara pengumuman pemenang dijadwalkan pada 14 Desember 2026.
+Pemerintah Kota Kediri juga telah menyiapkan apresiasi bagi para pemenang. Juara pertama akan memperoleh uang tunai sebesar Rp 13 juta beserta Piagam Penghargaan Wali Kota Kediri. Juara kedua memperoleh Rp 3 juta dan Piagam Penghargaan Wali Kota Kediri, sedangkan juara ketiga memperoleh Rp 2 juta dan Piagam Penghargaan Wali Kota Kediri. Seluruh proses pendaftaran sayembara ini tidak dipungut biaya atau gratis.
+"Untuk gambaran lokasi penataan, monumen ikon direncanakan berada di ujung utara Jalan Dhoho, tepatnya pada area pedestrian sisi timur. Sementara itu, lampu hias pedestrian akan ditempatkan di sepanjang Jalan Dhoho dengan titik-titik pemasangan yang nantinya ditetapkan oleh Dinas Pekerjaan Umum dan Penataan Ruang (PUPR) Kota Kediri," ucapnya.
+Melalui sayembara ini, Salim berharap dapat menjaring gagasan dan kreativitas masyarakat dalam menghadirkan desain monumen serta elemen pencahayaan yang tidak hanya memiliki nilai estetika, tetapi juga mencerminkan identitas historis dan budaya Kota Kediri. "Kehadiran ikon dan lampu hias tersebut diharapkan dapat memperkuat karakter Jalan Dhoho sebagai salah satu kawasan yang merepresentasikan wajah Kota Kediri," tandasnya.
+Berita Terkait
+Pemkot Kediri Perkuat Kesejahteraan Warga melalui Bantuan Pangan dan Perbaikan Fasilitas Pendidikan serta Kesehatan
+Pemkot Kediri Gelar Rakor Pelayanan Adminduk bagi Penduduk Rentan dan Penduduk Non Permanen
+Pemkot Kediri Gelar Rakor Pelayanan Adminduk bagi Penduduk Rentan dan Penduduk Non Permanen
+Pemkot Kediri Ikuti Asistensi, Monitoring, dan Evaluasi Pasca Demonstrasi oleh Kemendgri
+Pj Wali Kota Kediri Ajak Masyarakat Manfaatkan Program Pemeriksaan Kesehatan Gratis
+×
