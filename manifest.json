@@ -11834,6 +11834,136 @@
       "file_md": "artikel/2026-11-30_pantura_haul-akbar-al-khidmat-kapas-bojonegoro.md",
       "status": "butuh_gambar",
       "catatan": "Kuota Mataraman 4 hanya terisi 2 (Jombang, Tulungagung): situs Madiun Kab/Kota, Trenggalek, Ponorogo, Nganjuk tidak terbaca; Blitar dan Magetan rilis 28-29 Nov terlalu pendek (<200 kata). Satu slot dialihkan ke Pantura (Bojonegoro)."
+    },
+    {
+      "id": "2026-11-30_madura_danrem-084-kdkmp-sumenep-progres-70-persen",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Danrem Minta Pembangunan Koperasi Merah Putih di Sumenep Dikebut",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/progres-kdkmp-di-bawah-70-persen-danrem-pacu-pembangunan"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/4b2e0a7b8ef099a4c4c6785b0d24ecafaa08bfc0.jpg",
+      "tgl_terbit_sumber": "2026-11-29",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Koperasi Merah Putih",
+        "KDKMP Sumenep",
+        "Korem 084/Bhaskara Jaya",
+        "Kodim 0827 Sumenep",
+        "Koperasi Desa"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 234,
+      "file_md": "artikel/2026-11-30_madura_danrem-084-kdkmp-sumenep-progres-70-persen.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-11-30_madura_point-of-view-annuqayah-gusdurian-lestari-alam",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Mahfud MD dan Gusdurian Bahas Iman dan Pelestarian Alam di Annuqayah",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/mahfud-md-inayah-wahid-dan-abd-ala-hadiri-point-of-view-di-universitas-annuqayah"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/335e7f5b433668c51a93b9591b19faca36750110.jpg",
+      "tgl_terbit_sumber": "2026-11-29",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "jelajah",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Universitas Annuqayah",
+        "Jaringan Gusdurian",
+        "Mahfud MD",
+        "Pelestarian Alam",
+        "LBH Tatakrama"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 243,
+      "file_md": "artikel/2026-11-30_madura_point-of-view-annuqayah-gusdurian-lestari-alam.md",
+      "status": "butuh_gambar",
+      "catatan": "Kegiatan Sabtu 28/11, rilis Pemkab Sumenep terbit 29/11."
+    },
+    {
+      "id": "2026-11-30_tapal-kuda_apbd-banyuwangi-2027-disepakati-pad-naik-937-persen",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Banyuwangi",
+      "judul": "APBD Banyuwangi 2027 Disepakati Rp2,89 Triliun, PAD Ditargetkan Naik 9,37 Persen",
+      "url_sumber": [
+        "https://banyuwangikab.go.id/berita/apbd-banyuwangi-2027-disepakati-pad-ditargetkan-naik-9-37-persen-di-tengah-penurunan-dana-transfer"
+      ],
+      "url_foto_sumber": "https://banyuwangikab.go.id/media/berita/thumbnail/thmb_kjvqiqunot_whatsapp-image-2026-11-29-at-202045.jpeg",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Banyuwangi",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "APBD Banyuwangi 2027",
+        "DPRD Banyuwangi",
+        "PAD Banyuwangi",
+        "Dana Transfer",
+        "Ipuk Fiestiandani"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 232,
+      "file_md": "artikel/2026-11-30_tapal-kuda_apbd-banyuwangi-2027-disepakati-pad-naik-937-persen.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-11-30_tapal-kuda_operasi-bibir-sumbing-gratis-rsud-genteng-banyuwangi",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Banyuwangi",
+      "judul": "19 Warga Jalani Operasi Bibir Sumbing Gratis di RSUD Genteng Banyuwangi",
+      "url_sumber": [
+        "https://banyuwangikab.go.id/berita/hari-kesehatan-nasional-banyuwangi-gelar-bakti-sosial-operasi-bibir-sumbing-gratis"
+      ],
+      "url_foto_sumber": "https://banyuwangikab.go.id/media/berita/thumbnail/thmb_vegnyaihs__whatsapp-image-2026-11-29-at-165457.jpeg",
+      "tgl_terbit_sumber": "2026-11-29",
+      "kredit_foto": "Pemkab Banyuwangi",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Operasi Bibir Sumbing",
+        "RSUD Genteng",
+        "Smile Train",
+        "HKN ke-62",
+        "Mujiono"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 236,
+      "file_md": "artikel/2026-11-30_tapal-kuda_operasi-bibir-sumbing-gratis-rsud-genteng-banyuwangi.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-11-30_tapal-kuda_talkshow-kesehatan-mental-pelajar-hkn-banyuwangi",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Banyuwangi",
+      "judul": "Pemkab Banyuwangi Ajak Pelajar Lawan Insecurity dan Jaga Kesehatan Mental",
+      "url_sumber": [
+        "https://banyuwangikab.go.id/berita/peringati-hkn-ke-62-banyuwangi-ajak-generasi-muda-lawan-insecurity-dan-jaga-kesehatan-mental"
+      ],
+      "url_foto_sumber": "https://banyuwangikab.go.id/media/berita/thumbnail/thmb_nyaijjblsf_whatsapp-image-2026-11-29-at-104117.jpeg",
+      "tgl_terbit_sumber": "2026-11-29",
+      "kredit_foto": "Pemkab Banyuwangi",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Kesehatan Mental",
+        "Insecurity",
+        "HKN ke-62",
+        "Pelajar Banyuwangi",
+        "Burnout"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 253,
+      "file_md": "artikel/2026-11-30_tapal-kuda_talkshow-kesehatan-mental-pelajar-hkn-banyuwangi.md",
+      "status": "butuh_gambar",
+      "catatan": "Kuota Tapal Kuda 4 hanya 3 (semua Banyuwangi): situs Jember, Probolinggo, Situbondo, Bondowoso, Lumajang tidak terbaca; rilis Pasuruan yang terbaca di luar rentang 48 jam. Acara 28/11, rilis 29/11."
     }
   ]
 }
