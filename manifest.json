@@ -11167,7 +11167,7 @@
       "jumlah_kata": 265,
       "file_md": "artikel/2026-11-28_surabaya-raya_menteri-pppa-apresiasi-pemkot-mojokerto-kasus-kekerasan-seksual-anak.md",
       "status": "draf",
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "file_jpg": "foto/2026-11-28_surabaya-raya_menteri-pppa-apresiasi-pemkot-mojokerto-kasus-kekerasan-seksual-anak.jpg",
       "ukuran_kb": 96.9,
       "dimensi": "1280x720"
@@ -11772,7 +11772,7 @@
       "jumlah_kata": 236,
       "file_md": "artikel/2026-11-30_pantura_pasar-rakyat-pass-isya-gondang-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang"
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-11-30_pantura_batik-gejabaleng-motif-baru-bojonegoro",
@@ -11798,7 +11798,7 @@
       "jumlah_kata": 236,
       "file_md": "artikel/2026-11-30_pantura_batik-gejabaleng-motif-baru-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang"
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-11-30_pantura_tanam-pohon-perhutani-temayang-bojonegoro",
@@ -11824,7 +11824,7 @@
       "jumlah_kata": 241,
       "file_md": "artikel/2026-11-30_pantura_tanam-pohon-perhutani-temayang-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang"
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-11-30_mataraman_mamamia-kolase-2026-pendopo-jombang",
