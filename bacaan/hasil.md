@@ -1,89 +1,195 @@
-## DAFTAR https://portalberita.lumajangkab.go.id/
+## https://banyuwangikab.go.id/berita/lomba-sholawat-majelis-taklim-wabup-mujiono-ajang-perkuat-ukhuwah-islamiyah
 STATUS 200
-- Agam Abdillah, Pembalap Cilik Lumajang yang Menginspirasi dan Menjaga Etika Berkendara 13 Maret 2025 Lainnya | https://e-gallery.lumajangkab.go.id/main/detail_foto/5227/agam-abdillah-pembalap-cilik-lumajang-yang-menginspirasi-dan-menjaga-etika-berkendara | 
-- Erupsi Beruntun Gunung Semeru, BPBD Lumajang Perketat Pemantauan | https://portalberita.lumajangkab.go.id/main/baca/aXKJfJBp | Erupsi Beruntun Gunung Semeru, BPBD Lumajang Perketat Pemantauan 05 November 2026 | 3587 kali dilihat
-- CCTV hingga Jalur Evakuasi Diperkuat untuk Menjaga Keselamatan Wisatawan Tumpak Sewu | https://portalberita.lumajangkab.go.id/main/baca/aXKJfJBs | CCTV hingga Jalur Evakuasi Diperkuat untuk Menjaga Keselamatan Wisatawan Tumpak Sewu 04 November 2026 | 2854 kali dilihat
-- Dari Desa untuk Desa, PKK Lumajang Tumbuhkan Semangat Berbagi Inovasi | https://portalberita.lumajangkab.go.id/main/baca/aXKJfJdy | Dari Desa untuk Desa, PKK Lumajang Tumbuhkan Semangat Berbagi Inovasi 16 November 2026 | 2652 kali dilihat
-- Lumajang Tempati Peringkat Kesembilan POPDA dan PEPARPEDA Jatim 2026 dengan 25 Medali | https://portalberita.lumajangkab.go.id/main/baca/aXKJfJJr | Lumajang Tempati Peringkat Kesembilan POPDA dan PEPARPEDA Jatim 2026 dengan 25 Medali 09 November 2026 | 2550 kali dilihat
-- Bupati Lumajang Minta Pendaki Patuhi Penutupan Jalur Semeru | https://portalberita.lumajangkab.go.id/main/baca/aXKJfJJx | Bupati Lumajang Minta Pendaki Patuhi Penutupan Jalur Semeru 10 November 2026 | 2466 kali dilihat
+JUDUL: Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah
+TGL_META: 
+OG_IMAGE: https://banyuwangikab.go.id/media/berita/thumbnail/thmb_zrjogpnpae_whatsapp-image-2026-11-30-at-131553.jpeg
+GAMBAR: https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png
+ISI:
+Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah | Berita Banyuwangi 
+ Senin, 30 November 2026 
+Banyuwangi – Ikatan Penyuluh Agama Republik Indonesia (IPARI) Kabupaten Banyuwangi menggelar Lomba Sholawat Majelis Taklim  di Pendopo Sabha Swagata Blambangan, Senin (30/11/2026). Kegiatan ini dalam rangka memperingati Hari Amal Bakti (HAB) Kementerian Agama ke-81.
+Lomba tersebut diikuti sebanyak 300 ibu-ibu yang tergabung dalam 30 kelompok majelis taklim dari berbagai daerah di Banyuwangi. Masing-masing kelompok tersebut mendapatkan kesempatan tampil selama tujuh menit untuk membawakan dua materi sholawat, yakni Sholawat Badar sebagai lagu wajib dan satu sholawat pilihan.
+Wakil Bupati Banyuwangi Mujiono mengapresiasi penyelenggaraan kegiatan tersebut. Menurutnya, lomba sholawat bukan sekadar ajang unjuk kemampuan seni Islami, tetapi juga menjadi ruang positif untuk mempererat kebersamaan dan memperkuat nilai-nilai keagamaan di tengah masyarakat.
+Ia berharap, kegiatan ini dapat menjadi sarana mempererat persaudaraan serta ukhuwah Islamiyah. “Melalui kegiatan seperti ini, kita berharap terbangun kebersamaan, persaudaraan, dan semangat untuk terus menumbuhkan kecintaan kepada Rasulullah SAW melalui lantunan sholawat,” ujar Mujiono.
+Ia juga mendorong agar kegiatan semacam ini bisa digelar untuk kalangan anak muda. Hal ini sebagai salah satu upaya mencetak generasi muda yang agamis, dan berakhlak mulia.
+“Jika anak-anak muda kita punya karakter yang baik, pedoman agamanya kuat, insyaAllah perilakunya akan terjaga. Ini sebagai salah satu upaya menekan kenalan remaja, seperti bullying yang saat ini marak terjadi,” tegasnya.
+Ketua Pengurus Daerah IPARI Banyuwangi Andi Mikoyanto menjelaskan, penampilan setiap kelompok akan dinilai berdasarkan sejumlah aspek, meliputi kualitas vokal, teknik, tajwid, serta penampilan (performance).
+“Dewan juri yang kami hadirkan terdiri atas berbagai unsur, mulai pelatih musik hadrah dan samroh, hingga qori,” ujarnya.
+Dalam kegiatan tersebut, masing-masing kelompok berlomba menampilkan kemampuan terbaiknya di hadapan dewan juri. Seperti majlis taklim Kecamatan Kalipuro yang tampil kompak membawakan sholawat badar. Tampil anggun dalam balutan busana islami bernuansa mauve, majlis taklim ini juga berhasil menarik perhatian para juri dengan kekompakannya dalam musikalitas dan irama yang dibawakan.
+Masing-masing berkompetisi menampilkan kemampuan terbaiknya. Seperti majlis taklim Kecamatan Kalipuro yang tampil kompak membawakan sholawat badar. Tampil anggun dalam balutan busana islami bernuansa mauve, majlis taklim ini juga berhasil menarik perhatian dewan juri dengan kemampuan musikalitas dan irama yang dibawakan. (*)
+Bagikan:
+Pindai QR Code
+×
+Scan dengan kamera HP untuk membuka halaman ini
+ Unduh QR
+Tutup
+Tautan berhasil disalin ke clipboard!
+ Berita Terkait
 
-## DAFTAR https://probolinggokab.go.id/berita/
-STATUS 403 
-
-## DAFTAR https://berita.situbondokab.go.id/
-STATUS 403 
-
-## DAFTAR https://www.jemberkab.go.id/
-STATUS 403 
-
-## DAFTAR https://banyuwangikab.go.id/berita
+## https://banyuwangikab.go.id/berita/umk-banyuwangi-2027-ditetapkan-rp-3-2-juta-naik-7-85-persen
 STATUS 200
-- Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah | https://banyuwangikab.go.id/berita/lomba-sholawat-majelis-taklim-wabup-mujiono-ajang-perkuat-ukhuwah-islamiyah | Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah APBD Banyuwangi 2027 Disepakati, PAD Ditargetkan Naik 9,37 Persen di Tengah Penurunan Dana Transfer Hari Kesehatan Nasional, Banyuwangi Gelar 
-- APBD Banyuwangi 2027 Disepakati, PAD Ditargetkan Naik 9,37 Persen di Tengah Penurunan Dana Transfer | https://banyuwangikab.go.id/berita/apbd-banyuwangi-2027-disepakati-pad-ditargetkan-naik-9-37-persen-di-tengah-penurunan-dana-transfer | Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah APBD Banyuwangi 2027 Disepakati, PAD Ditargetkan Naik 9,37 Persen di Tengah Penurunan Dana Transfer Hari Kesehatan Nasional, Banyuwangi Gelar 
-- Hari Kesehatan Nasional, Banyuwangi Gelar Bakti Sosial Operasi Bibir Sumbing Gratis | https://banyuwangikab.go.id/berita/hari-kesehatan-nasional-banyuwangi-gelar-bakti-sosial-operasi-bibir-sumbing-gratis | Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah APBD Banyuwangi 2027 Disepakati, PAD Ditargetkan Naik 9,37 Persen di Tengah Penurunan Dana Transfer Hari Kesehatan Nasional, Banyuwangi Gelar 
-- Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental | https://banyuwangikab.go.id/berita/peringati-hkn-ke-62-banyuwangi-ajak-generasi-muda-lawan-insecurity-dan-jaga-kesehatan-mental | Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah APBD Banyuwangi 2027 Disepakati, PAD Ditargetkan Naik 9,37 Persen di Tengah Penurunan Dana Transfer Hari Kesehatan Nasional, Banyuwangi Gelar 
-- UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen | https://banyuwangikab.go.id/berita/umk-banyuwangi-2027-ditetapkan-rp-3-2-juta-naik-7-85-persen | Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah APBD Banyuwangi 2027 Disepakati, PAD Ditargetkan Naik 9,37 Persen di Tengah Penurunan Dana Transfer Hari Kesehatan Nasional, Banyuwangi Gelar 
-- Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 1 minggu yang lalu | https://banyuwangikab.go.id/berita/banyuwangi-jadi-pilot-project-tahapan-penyaluran-bansos-digital-satu-rekening-untuk-semua-bantuan | Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 1 minggu yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 4 hari yang lalu Antisipasi Cuaca Ekstrem, Banyuwangi Perkuat Kesiapsiagaan 
-- Antisipasi Cuaca Ekstrem, Banyuwangi Perkuat Kesiapsiagaan B... 4 minggu yang lalu | https://banyuwangikab.go.id/berita/antisipasi-cuaca-ekstrem-banyuwangi-perkuat-kesiapsiagaan-bencana-di-wilayah-rawan | Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 1 minggu yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 4 hari yang lalu Antisipasi Cuaca Ekstrem, Banyuwangi Perkuat Kesiapsiagaan 
-- Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah | https://banyuwangikab.go.id/berita/jadikan-data-sebagai-kompas-pembangunan-banyuwangi-perkuat-satu-data-daerah | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba | https://banyuwangikab.go.id/berita/pemkab-dan-bnnk-banyuwangi-musnahkan-94-gram-sabu-wabup-bersama-perangi-narkoba | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 4 hari yang lalu Tangani Sampah Secara Sirkular, Program Banyuwangi Hijau Telah Jangkau 79 Desa | https://banyuwangikab.go.id/berita/tangani-sampah-secara-sirkular-program-banyuwangi-hijau-telah-jangkau-79-desa | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 5 hari yang lalu Kapal Tanpa Awak Kemenhan Buatan Banyuwangi Diserahkan ke TNI AL | https://banyuwangikab.go.id/berita/kapal-tanpa-awak-kemenhan-buatan-banyuwangi-diserahkan-ke-tni-al | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 6 hari yang lalu Gelar Rembug Disabilitas, Pemkab Banyuwangi Serap Aspirasi soal Beasiswa hingga Kesempatan Kerja | https://banyuwangikab.go.id/berita/gelar-rembug-disabilitas-pemkab-banyuwangi-serap-aspirasi-soal-beasiswa-hingga-kesempatan-kerja | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 6 hari yang lalu Kemendagri Tetapkan Banyuwangi Terbaik III Nasional dalam Pelayanan Administrasi Kependudukan | https://banyuwangikab.go.id/berita/kemendagri-tetapkan-banyuwangi-terbaik-iii-nasional-dalam-pelayanan-administrasi-kependudukan | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Wisata 6 hari yang lalu Masuk Kandidat Lima Besar Desa Wisata Nasional 2026, Desa Bangsring Banyuwangi Jalani Verifikasi Lapangan | https://banyuwangikab.go.id/berita/masuk-kandidat-lima-besar-desa-wisata-nasional-2026-desa-bangsring-banyuwangi-jalani-verifikasi-lapangan | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Berawal dari Bibit Kecil, Mbah Wagirin Sukses Kembangkan Kebun Tanaman Hias Selama 17 Tahun | https://banyuwangikab.go.id/berita/berawal-dari-bibit-kecil-mbah-wagirin-sukses-kembangkan-kebun-tanaman-hias-selama-17-tahun | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Olahraga 1 minggu yang lalu Marak Atraksi Seni Budaya di Banyuwangi, Produksi Alat Musik Tradisional Banjir Pesanan Hingga Luar Negeri | https://banyuwangikab.go.id/berita/marak-atraksi-seni-budaya-di-banyuwangi-produksi-alat-musik-tradisional-banjir-pesanan-hingga-luar-negeri | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu 42 Ribu Pekerja Banyuwangi Terlindungi BPJS Ketenagakerjaan, Ipuk Serahkan Santunan Rp168 Juta untuk Ahli Waris | https://banyuwangikab.go.id/berita/42-ribu-pekerja-banyuwangi-terlindungi-bpjs-ketenagakerjaan-ipuk-serahkan-santunan-rp168-juta-untuk-ahli-waris | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Olahraga 1 minggu yang lalu Ratusan Pelari Berbagai Daerah Ramaikan Banyuwangi Ijen Green Trail Run 2026 | https://banyuwangikab.go.id/berita/ratusan-pelari-berbagai-daerah-ramaikan-banyuwangi-ijen-green-trail-run-2026 | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Olahraga 1 minggu yang lalu Seleksi Porprov Jatim 2027, Banyuwangi Gelar Porkab Diikuti 3.200 Atlet dari 54 Cabor | https://banyuwangikab.go.id/berita/seleksi-porprov-jatim-2027-banyuwangi-gelar-porkab-diikuti-3200-atlet-dari-54-cabor | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Antisipasi Kepadatan Pelabuhan Ketapang saat Nataru, Delaying System Diterapkan Sejak Probolinggo | https://banyuwangikab.go.id/berita/antisipasi-kepadatan-pelabuhan-ketapang-saat-nataru-delaying-system-diterapkan-sejak-probolinggo | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Menko Pangan Zulkifli Hasan Salurkan 6.000 Ton Beras untuk 212 Ribu Warga Banyuwangi | https://banyuwangikab.go.id/berita/menko-pangan-zulkifli-hasan-salurkan-6000-ton-beras-untuk-212-ribu-warga-banyuwangi | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Banyuwangi Raih Juara I Smart Society di Ajang Smart City Forum Kemen Komdigi | https://banyuwangikab.go.id/berita/banyuwangi-raih-juara-i-smart-society-di-ajang-smart-city-forum-kemen-komdigi | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Banyuwangi Dilirik Investasi Pengolahan Sampah Jadi Energi Listrik 15 Mega Watt | https://banyuwangikab.go.id/berita/banyuwangi-dilirik-investasi-pengolahan-sampah-jadi-energi-listrik-15-mega-watt | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Ngantor di Desa, Bupati Ipuk Salurkan Insentif 13.392 Guru Ngaji | https://banyuwangikab.go.id/berita/ngantor-di-desa-bupati-ipuk-salurkan-insentif-13392-guru-ngaji | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Bunga Desa, Bupati Ipuk Dekatkan Layanan Dokter Spesialis hingga Pemeriksaan Gigi ke Warga | https://banyuwangikab.go.id/berita/bunga-desa-bupati-ipuk-dekatkan-layanan-dokter-spesialis-hingga-pemeriksaan-gigi-ke-warga | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Gali dan Serap Aspirasi Petani, Bupati Ipuk Dialog Langsung saat Bunga Desa di Sukonatar | https://banyuwangikab.go.id/berita/gali-dan-serap-aspirasi-petani-bupati-ipuk-dialog-langsung-saat-bunga-desa-di-sukonatar | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
-- Umum 1 minggu yang lalu Ngantor di Desa Gladag, Bupati Ipuk Serahkan 300 Sertifikat Tanah kepada Warga | https://banyuwangikab.go.id/berita/ngantor-di-desa-gladag-bupati-ipuk-serahkan-300-sertifikat-tanah-kepada-warga | Umum 4 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah Umum 4 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba Umum 4 hari yang 
+JUDUL: UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen
+TGL_META: 
+OG_IMAGE: https://banyuwangikab.go.id/media/berita/thumbnail/thmb_kcbidlcurc_whatsapp-image-2026-11-26-at-195151.jpeg
+GAMBAR: https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/logo_bwi_small.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png | https://banyuwangikab.go.id/presentation/b-asset/img/news_page.png
+ISI:
+UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen | Berita Banyuwangi 
+ Jumat, 27 November 2026 
+BANYUWANGI – Upah Minimum Kabupaten (UMK) di Kabupaten Banyuwangi tahun 2027 ditetapkan sebesar Rp 3.223.793, naik 7,85 persen atau Rp 234.648 dibandingkan UMK tahun sebelumnya yang sebesar Rp 2.989.145.
+UMK Banyuwangi 2027 resmi ditetapkan Pemerintah Provinsi Jawa Timur bersamaan dengan kabupaten/kota lainnya berdasarkan Surat Keputusan Gubernur Jawa Timur Nomor 100.3.3.1/778/013/2026 tertanggal 25 November 2026.
+"UMK sesuai dengan apa yang diusulkan, yakni sebesar 7,85 persen lebih tinggi dibandingkan tahun lalu, menjadi Rp 3.223.793," kata Kepala Dinas Tenaga Kerja, Transmigrasi, dan Perindustrian (Disnakertrans) Banyuwangi, Wawan Yadmadi,, Kamis (26/11/2026).
+Rekomendasi usulan penetapan UMK Banyuwangi didasarkan pada hasil rapat Dewan Pengupahan Kabupaten Banyuwangi bersama Disnakertrans, 19 November lalu.
+Penghitungan upah minimum ini menggunakan aturan yang tertuang dalam Peraturan Pemerintah Nomor 49 Tahun 2025 tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 36 Tahun 2021 tentang Pengupahan.
+Selain itu juga menggunakan indek 0,5 sampai dengan 1,0 menggunakan Undang-Undang Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan.
+"Pedoman tersebut mencakup penggunaan data Kebutuhan Hidup Layak (KHL), kondisi ekonomi, dan ketenagakerjaan sebagai dasar dalam proses penetapan upah minimum tahun 2027," terang Wawan.
+UMK Banyuwangi termasuk tinggi di kawasan Sekar Kijang. Lebih tinggi dari Kabupaten Lumajang (Rp 2.746.942,13), Kabupaten Bondowoso (Rp 2.730.000), Kabupaten Situbondo (Rp 2.730.000), dan terpaut tipis dari Kabupaten Jember Rp 3.277.270,34.
+"Kenaikan ini merupakan bentuk komitmen bersama antara pemerintah dan semua unsur, antara lain perusahaan dan pekerja, dalam upaya meningkatkan perlindungan dan kesejahteraan pekerja, sekaligus menjaga daya beli masyarakat di tengah dinamika kebutuhan hidup dan perkembangan ekonomi," kata Wawan.
+Kebijakan pengupahan juga mempertimbangkan keberlangsungan dunia usaha, produktivitas perusahaan, serta iklim investasi yang kondusif.
+Penkab Banyuwangi khususnya akan terus mendorong agar kenaikan UMK ini menjadi momentum untuk membangun hubungan industrial yang harmonis, meningkatkan produktivitas tenaga kerja, dan memperkuat daya saing dunia usaha.
+"Harapan kita, kesejahteraan pekerja semakin meningkat, perusahaan semakin berkembang, investasi semakin tumbuh, dan pada akhirnya semakin banyak lapangan kerja tercipta bagi masyarakat Banyuwangi," ungkapnya.
+Dalam waktu dekat, pihaknya akan segera melakukan sosialisasi terkait kenaikan upah ini kepada sejumlah perusahaan yang ada di Banyuwangi. (*)
+Bagikan:
+Pindai QR Code
+×
+Scan dengan kamera HP untuk membuka halaman ini
+ Unduh QR
+Tutup
+Tautan berhasil disalin ke clipboard!
+ Berita Terkait
 
-## DAFTAR https://bondowosokab.go.id/
+## https://bondowosokab.go.id/berita/ruang-dialog-terbuka-dalam-silaturahmi-media-bersama-bupati-beserta-perangkat-daerah
 STATUS 200
-- Ruang Dialog Terbuka Dalam Silaturahmi Media Bersama Bupati Beserta Perangkat Daerah | https://bondowosokab.go.id/berita/ruang-dialog-terbuka-dalam-silaturahmi-media-bersama-bupati-beserta-perangkat-daerah | 
-- Monitoring Dan Pembinaan 10 Program Pokok PKK Serta Inovasinya | https://bondowosokab.go.id/berita/monitoring-dan-pembinaan-10-program-pokok-pkk-serta-inovasinya | 
-- Penguatan Kelembagaan Posyandu Dengan Makanan Tambahan Cegah Stunting | https://bondowosokab.go.id/berita/penguatan-kelembagaan-posyandu-dengan-makanan-tambahan-cegah-stunting | 
-- Ziarah Dan Tabur Bunga Dalam Rangka HUT Ke-55 KORPRI Oleh Pemkab Bondowoso | https://bondowosokab.go.id/berita/ziarah-dan-tabur-bunga-dalam-rangka-hut-ke-55-korpri-oleh-pemkab-bondowoso | 
-- Fun Bike Bondowoso Berkah Semarakkan Peringatan HUT KORPRI Ke-55 | https://bondowosokab.go.id/berita/fun-bike-bondowoso-berkah-semarakkan-peringatan-hut-korpri-ke-55 | 
-- Gerakan Menanam Pohon Sepenuh Hati, Forkopimda- Perhutani Perkuat Upaya Konservasi Hutan | https://bondowosokab.go.id/berita/gerakan-menanam-pohon-sepenuh-hati-forkopimda-perhutani-perkuat-upaya-konservasi-hutan | 
-- Sosialisasi Jaksa Garda Desa Tahun 2026 | https://bondowosokab.go.id/berita/sosialisasi-jaksa-garda-desa-tahun-2026 | 
-- SIPD | Kementerian Dalam Negeri | https://sipd-ri.kemendagri.go.id | 
-- Sistem Administrasi dan Informasi Desa (SAID) | https://said-v1.bondowosokab.go.id | 
-- Sistem Elektronik Layanan Adminduk Sinergi dengan Instansi Kesehatan (SELASIH) | https://selasih.bondowosokab.go.id | 
-- Sistem Informasi Manajemen Pegawai (SIMPEG) | http://simpeg.bondowosokab.go.id | 
-- Sistem Informasi Presensi Pegawai (SIPP) | https://play.google.com/store/apps/details?id=id.go.bondowosokab.siapp&hl=id | 
-- Sistem Integrasi Kedisiplinan ASN | http://sinka.bondowosokab.go.id | 
-- Pelayanan Publik 15 Aplikasi | https://bondowosokab.go.id/#tab_1 | 
-- Web Dinas & Badan 20 Aplikasi | https://bondowosokab.go.id/#tab_3 | 
-- JDIH (Jaringan Dokumentasi dan Informasi Hukum) | https://jdih.bondowosokab.go.id | 
-- JDIH DPRD (Jaringan Dokumentasi dan Informasi Hukum Dewan Perwakilan Rakyat Daerah) | https://jdihdprd.bondowosokab.go.id | 
-- LPSE Pemerintah Kabupaten Bondowoso | https://lpse.bondowosokab.go.id | 
-- Pejabat Pengelola Informasi dan Dokumentasi (PPID) | https://ppid.bondowosokab.go.id | 
-- Satu Data Bondowoso (SADAB) | https://sadab.bondowosokab.go.id/ | 
-- SIGABAN (Sistem Informasi tangGAp BencANa) | https://play.google.com/store/apps/details?id=id.go.bondowosokab.sigaban&pcampaignid=web_share | 
-- Sistem Informasi Aplikasi Perijinan Online Kabupaten Bondowoso | https://siapo.bondowosokab.go.id/main/login.php | 
-- Survey Kepuasan Masyarakat dan Buku Tamu Digital | https://skmv2.bondowosokab.go.id | 
-- WEBSITE TOURISM BONDOWOSO | https://tourism.bondowosokab.go.id | 
-- BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA | https://bkpsdm.bondowosokab.go.id | 
-- Badan Kesatuan Bangsa dan Politik (BAKESBANGPOL) | https://bakesbangpol.bondowosokab.go.id | 
-- BADAN PENANGGULANGAN BENCANA DAERAH | https://bpbd.bondowosokab.go.id | 
-- BADAN PENGELOLAAN KEUANGAN DAN ASET DAERAH | https://bpkad.bondowosokab.go.id | 
-- Badan Perencanaan Pembangunan Penelitian dan Pengembangan Daerah (BP4D) | https://bp4d.bondowosokab.go.id | 
-- DINAS BINA MARGA, SUMBER DAYA AIR, DAN BINA KONSTRUKSI | https://bsbk.bondowosokab.go.id | 
-- DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL | https://dispendukpencapil.bondowosokab.go.id | 
-- DINAS KOMUNIKASI DAN INFORMATIKA | https://kominfo.bondowosokab.go.id | 
-- DINAS KOPERASI, PERINDUSTRIAN, DAN PERDAGANGAN | https://diskoperindag.bondowosokab.go.id | 
-- DINAS PENANAMAN MODAL,PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA | https://siapo.bondowosokab.go.id/main1/index.php | 
-- Dinas Perpustakaan dan Kearsipan (DISPUSIP) | https://dispusip.bondowosokab.go.id | 
-- DINAS PERTANIAN DAN KETAHANAN PANGAN | https://pertanian.bondowosokab.go.id | 
-- DINAS PERUMAHAN, KAWASAN PERMUKIMAN, CIPTA KARYA, DAN TATA RUANG | https://perkimciptaru.bondowosokab.go.id | 
-- DINAS SOSIAL, PEMBERDAYAAN PEREMPUAN, PERLINDUNGAN ANAK, DAN KELUARGA BERENCANA | https://dinsosp3akb.bondowosokab.go.id | 
-- SATUAN POLISI PAMONG PRAJA | https://satpolpp.bondowosokab.go.id | 
+JUDUL: Ruang Dialog Terbuka Dalam Silaturahmi Media Bersama Bupati Beserta Perangkat Daerah
+TGL_META: 
+OG_IMAGE: https://bondowosokab.go.id/uploads/thumbs/thumbs_182145a807355616cfbb7d92e34cd149.jpg
+GAMBAR: https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/uploads/BERITA/182145a807355616cfbb7d92e34cd149.jpg | https://bondowosokab.go.id/captcha/default?6V0aCtx2 | https://bondowosokab.go.id/uploads/BERITA/200a7296cf2df6eaa0ae0ebc9edd99bd.jpg | https://bondowosokab.go.id/uploads/BERITA/1361671234b52348e2b762dd4d7a8153.jpg | https://bondowosokab.go.id/uploads/BERITA/8a8ccb962d842b05b9c261726d3de4a3.jpg
+ISI:
+Ruang Dialog Terbuka Dalam Silaturahmi Media Bersama Bupati Beserta Perangkat Daerah - Website Resmi Kabupaten Bondowoso
+ Berita 
+Home
+Berita
+ Ruang Dialog Terbuka Dalam Sil... 
+30 November 2026 
+ Berita 
+By. admin kab
+Ruang Dialog Terbuka Dalam Silaturahmi Media Bersama Bupati Beserta Perangkat Daerah
+Dokumentasi klip Tim Multimedia
+Bondowosokab.go.id, BONDOWOSO - 
+Pemerintah Kabupaten (Pemkab) Bondowoso terus berkomitmen membangun komunikasi dua arah yang harmonis serta terbuka dengan seluruh elemen masyarakat, khususnya insan pers. Hal tersebut diwujudkan melalui agenda Silaturahmi Bupati Bondowoso bersama Awak Media yang digelar di Pendopo Raden Bagus Assra, Senin (30/11/2026).
+Kegiatan tersebut dipimpin langsung oleh Bupati Bondowoso, Dr. H. Abdul Hamid Wahid, M.Ag., didampingi Sekretaris Daerah Kabupaten Bondowoso, Dr. H. Fathur Rozi, M.Fil.I. Turut hadir pula seluruh Kepala Perangkat Daerah di lingkungan Pemerintah Kabupaten Bondowoso, sebagai bentuk kesiapan jajaran birokrasi dalam menjalin kolaborasi informasi yang lebih efektif bersama rekan-rekan jurnalis.
+Dalam suasana yang hangat dan penuh keakraban, pertemuan ini menjadi ruang dialog terbuka antara jajaran pimpinan daerah dengan para pekerja media yang bertugas di wilayah Kabupaten Bondowoso. 
+Bupati Abdul Hamid Wahid menyampaikan apresiasi setinggi-tingginya atas peran strategis media massa yang selama ini turut mengawal jalannya roda pemerintahan, menyampaikan capaian pembangunan, serta menjadi jembatan aspirasi antara pemerintah dan masyarakat.
+Bupati menegaskan bahwa pers merupakan mitra strategis pemerintah daerah dalam menciptakan iklim informasi yang sehat, edukatif, dan konstruktif. Menurutnya, kritik maupun saran yang disampaikan melalui pemberitaan merupakan bagian penting dari proses evaluasi untuk memastikan setiap kebijakan publik benar-benar berpihak pada kepentingan masyarakat luas.
+Media memiliki posisi yang sangat vital dalam mendukung percepatan pembangunan daerah. Melalui silaturahmi ini, kami ingin memastikan bahwa ruang komunikasi antara Pemerintah Kabupaten Bondowoso dengan rekan-rekan jurnalis selalu terbuka lebar, tidak ada sekat, dan saling mendukung demi kemajuan Bondowoso.
+Sementara itu, sesi dialog interaktif dimanfaatkan oleh para awak media untuk menyampaikan berbagai pandangan, gagasan, hingga masukan konstruktif secara langsung kepada Bupati dan jajaran kepala perangkat daerah. Salah satu poin utama yang mengemuka dalam forum tersebut adalah dorongan terkait penguatan transparansi dan kemudahan akses dalam penyediaan informasi publik di setiap Organisasi Perangkat Daerah (OPD).
+Para jurnalis berharap agar alur koordinasi serta keterbukaan data terkait program kerja, kebijakan, maupun realisasi pembangunan di masing-masing perangkat daerah dapat berjalan lebih cepat, akurat, dan responsif. Hal ini dinilai penting agar pemberitaan yang disajikan kepada publik memiliki basis data yang valid sekaligus meminimalkan potensi kesimpangsiuran informasi di tengah masyarakat.
+Menanggapi hal tersebut, Bupati bersama Sekretaris Daerah Dr. H. Fathur Rozi, M.Fil.I., menyambut baik seluruh masukan yang disampaikan. Kehadiran seluruh Kepala Perangkat Daerah dalam forum silaturahmi ini sekaligus menjadi momentum penegasan komitmen bersama agar setiap OPD lebih proaktif dalam melayani kebutuhan informasi publik dan menjalin komunikasi yang responsif dengan insan pers.
+Melalui pertemuan ini, Pemerintah Kabupaten Bondowoso berharap sinergitas yang telah terbangun dapat semakin solid ke depannya. Kolaborasi antara keterbukaan birokrasi dan profesionalisme pers diharapkan mampu mendorong terwujudnya tata kelola pemerintahan yang transparan, akuntabel, serta membawa dampak positif bagi kesejahteraan masyarakat Kabupaten Bondowoso.
+Komentar Anda
+0 Komentar
+Tulis Komentar
+Email anda tidak akan di publis. Wajib diisi jika ada tanda 
+*
+
+## https://bondowosokab.go.id/berita/penguatan-kelembagaan-posyandu-dengan-makanan-tambahan-cegah-stunting
+STATUS 200
+JUDUL: Penguatan Kelembagaan Posyandu Dengan Makanan Tambahan Cegah Stunting
+TGL_META: 
+OG_IMAGE: https://bondowosokab.go.id/uploads/thumbs/thumbs_1361671234b52348e2b762dd4d7a8153.jpg
+GAMBAR: https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/uploads/BERITA/1361671234b52348e2b762dd4d7a8153.jpg | https://bondowosokab.go.id/captcha/default?CSQXGii4 | https://bondowosokab.go.id/uploads/BERITA/200a7296cf2df6eaa0ae0ebc9edd99bd.jpg | https://bondowosokab.go.id/uploads/BERITA/1361671234b52348e2b762dd4d7a8153.jpg | https://bondowosokab.go.id/uploads/BERITA/8a8ccb962d842b05b9c261726d3de4a3.jpg
+ISI:
+Penguatan Kelembagaan Posyandu Dengan Makanan Tambahan Cegah Stunting - Website Resmi Kabupaten Bondowoso
+ Berita 
+Home
+Berita
+ Penguatan Kelembagaan Posyandu... 
+30 November 2026 
+ Berita 
+By. admin kab
+Penguatan Kelembagaan Posyandu Dengan Makanan Tambahan Cegah Stunting
+bondowosokab.go.id, BONDOWOSO - 
+Pemerintah Kabupaten (Pemkab) Bondowoso bersama Tim Pembina (TP) Posyandu Provinsi Jawa Timur dan TP Posyandu serta TP PKK Kabupaten Bondowoso menggelar kegiatan Penguatan Kelembagaan Posyandu melalui Pemberdayaan Kader dan Pemberian Makanan Tambahan (PMT) Balita guna mendukung pencegahan dan percepatan penurunan stunting. Kegiatan tersebut dipusatkan di Balai Desa Petung, Kecamatan Curahdami, Kabupaten Bondowoso, Senin, (30/11/2026).
+Acara ini dihadiri langsung oleh Ketua TP Posyandu Provinsi Jawa Timur, Arumi Bachsin, S.E., Ketua TP Posyandu sekaligus Ketua TP PKK Kabupaten Bondowoso Dr. Ny. Hj. Khodijatul Qodriyah, A.P., S.Ag., M.M.Pub., M.Si., serta Sekretaris Daerah Kabupaten Bondowoso Dr. H. Fathur Rozi, M.Fil.I. Turut hadir pula para Kepala Organisasi Perangkat Daerah (OPD) pengampu masing-masing bidang Standar Pelayanan Minimal (SPM), unsur FORKOPIMCAM, perangkat desa, kader Posyandu, serta masyarakat setempat.
+Dalam rangkaian kegiatan ini, penguatan Posyandu diarahkan pada transformasi kelembagaan agar tidak lagi terbatas pada layanan kesehatan semata, melainkan menjadi pusat layanan dan pengaduan masyarakat yang terintegrasi dalam 6 Bidang Standar Pelayanan Minimal (6 SPM), yaitu Kesehatan, Pendidikan, Pekerjaan Umum, Perumahan Rakyat, Ketenteraman, Ketertiban Umum, dan Perlindungan Masyarakat (Trantibumlinmas), dan Sosial.
+Peningkatan kapasitas kader Posyandu dilakukan melalui bimbingan teknis dengan melibatkan OPD pengampu masing-masing bidang SPM. Selain itu, Pemkab Bondowoso juga mulai mengembangkan digitalisasi pencatatan dan pelaporan melalui tautan/sistem Posyandu 6 SPM. Melalui mekanisme ini, kader dapat mencatat berbagai aspirasi, kebutuhan, maupun aduan warga yang masuk ke Posyandu untuk diteruskan melalui Dinas Pemberdayaan Masyarakat dan Desa (DPMD) kepada kepala desa dan OPD terkait sesuai kewenangannya.
+Dalam peninjauan di meja layanan 6 SPM, ditemukan sejumlah catatan dan laporan warga termasuk pada aspek sosial seperti pencocokan data desil/perlindungan sosial agar sesuai dengan kondisi faktual di lapangan yang langsung mendapatkan arahan tindak lanjut serta sosialisasi hingga tingkat RT/RW. Kader berperan penting sebagai garda terdepan dalam menjaring aduan dan informasi warga agar respons pemerintah daerah berjalan lebih cepat, tepat sasaran, dan terkoordinasi.
+Program Pemberian Makanan Tambahan (PMT) balita ditegaskan sebagai bentuk stimulasi gizi dan sarana silaturahmi untuk menghadirkan layanan pemerintah lebih dekat ke keluarga, bukan sebagai pengganti makanan pokok harian yang disiapkan orang tua di rumah.
+Capaian penurunan stunting di Jawa Timur yang berada di angka 14,7% (mendekati target 14% dan menempati posisi kedua terendah secara nasional) serta capaian Kabupaten Bondowoso sebesar 11% berdasarkan SSGI 2024 diapresiasi sebagai modal positif. Ke depan, target penurunan stunting terus didorong secara bertahap hingga menuju 5% pada tahun 2045.
+Keberhasilan pencegahan stunting dan masalah sosial sangat bertumpu pada peran keluarga secara utuh—tidak hanya ibu, tetapi juga keterlibatan ayah/suami, dukungan lingkungan RT/RW, serta kegigihan kader yang melakukan pendekatan jemput bola dan kunjungan rumah, termasuk memantau ibu hamil dengan risiko tinggi atau Kekurangan Energi Kronis (KEK). Edukasi mengenai pentingnya ASI eksklusif selama 6 bulan, pemberian MP-ASI yang tepat, serta pemahaman keluarga terkait kesehatan reproduksi dan KB juga menjadi perhatian dalam interaksi bersama warga.
+Momentum pertemuan ini juga diwarnai refleksi bersama atas keprihatinan mendalam terkait kasus perundungan (bullying) yang terjadi di Kota Malang. Dalam arahannya, ditekankan bahwa lingkungan harus aman, saling menghargai, dan peduli terhadap gejala ketidakwajaran di sekitar.
+Proses pendidikan dan pembinaan masyarakat diharapkan berjalan secara menyeluruh menyentuh aspek intelektual (head), keterampilan (hand), dan hati nurani (heart) serta diperkuat dengan keteladanan dan kepekaan bersama agar tidak terjadi pembiaran maupun normalisasi kekerasan. Pelaporan dini dan pendampingan cepat atas setiap indikasi permasalahan sosial dinilai sangat krusial.
+Sejalan dengan hal tersebut, layanan Posyandu diharapkan terus menjangkau seluruh siklus kehidupan masyarakat mulai dari masa kehamilan, bayi dan balita, usia remaja, hingga lanjut usia. Khusus bagi kelompok remaja, muncul pula gagasan penguatan layanan Posyandu yang menjangkau lingkungan sekolah agar pemeriksaan kesehatan fisik maupun psikis dapat dilakukan secara lebih dekat dan responsif.
+Melalui sinergi antara TP Posyandu Provinsi Jawa Timur, TP Posyandu dan TP PKK Kabupaten Bondowoso, perangkat daerah, pemerintah desa, serta para kader Posyandu, Pemkab Bondowoso berkomitmen terus memperkuat kelembagaan Posyandu sebagai ujung tombak pelayanan publik yang inklusif, responsif, dan berdampak nyata bagi kesejahteraan masyarakat Bondowoso.
+Komentar Anda
+0 Komentar
+Tulis Komentar
+Email anda tidak akan di publis. Wajib diisi jika ada tanda 
+*
+
+## https://bondowosokab.go.id/berita/fun-bike-bondowoso-berkah-semarakkan-peringatan-hut-korpri-ke-55
+STATUS 200
+JUDUL: Fun Bike Bondowoso Berkah Semarakkan Peringatan HUT KORPRI Ke-55
+TGL_META: 
+OG_IMAGE: https://bondowosokab.go.id/uploads/thumbs/thumbs_45793e2c974aadd3887a0469c053988b.jpg
+GAMBAR: https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/uploads/BERITA/45793e2c974aadd3887a0469c053988b.jpg | https://bondowosokab.go.id/captcha/default?PpIqTVjO | https://bondowosokab.go.id/uploads/BERITA/200a7296cf2df6eaa0ae0ebc9edd99bd.jpg | https://bondowosokab.go.id/uploads/BERITA/1361671234b52348e2b762dd4d7a8153.jpg | https://bondowosokab.go.id/uploads/BERITA/8a8ccb962d842b05b9c261726d3de4a3.jpg
+ISI:
+Fun Bike Bondowoso Berkah Semarakkan Peringatan Hut Korpri Ke-55 - Website Resmi Kabupaten Bondowoso
+ Berita 
+Home
+Berita
+ Fun Bike Bondowoso Berkah Sema... 
+29 November 2026 
+ Berita 
+By. admin kab
+Fun Bike Bondowoso Berkah Semarakkan Peringatan HUT KORPRI Ke-55
+Dokumentasi klip Tim Multimedia Diskominfo
+bondowosokab.go.id, BONDOWOSO - 
+Peringatan Hari Ulang Tahun (HUT) ke-55 Korps Pegawai Republik Indonesia (KORPRI) di Kabupaten Bondowoso berlangsung semarak melalui gelaran Funbike Bondowoso Berkah yang dipusatkan di kawasan Alun-alun Bondowoso pada Minggu (29/11/2026).
+Kegiatan olahraga bersepeda bersama ini menyedot antusiasme tinggi dengan jumlah peserta yang diperkirakan mencapai sekitar 1.200 orang.
+Kehadiran peserta tersebut berasal dari berbagai kalangan, mulai dari Wakil Bupati Bondowoso As'ad Yahya Syafi'i, S.E., M.M., Ketua DPRD Kabupaten Bondowoso H. Ahmad Dhafir, para kepala Organisasi Perangkat Daerah (OPD), Aparatur Sipil Negara (ASN) di lingkungan Pemerintah Kabupaten Bondowoso, hingga masyarakat umum.
+Ketua Panitia, Slamet Yantoko, s.Sos., M.M. menjelaskan bahwa angka partisipasi sekitar 1.200 peserta tersebut merujuk pada jumlah kupon yang telah diedarkan oleh panitia kepada masyarakat umum maupun ASN di perangkat daerah Kabupaten Bondowoso. Menurutnya, tingginya jumlah peserta menjadi indikator kuat bahwa kegiatan bersepeda santai ini memperoleh sambutan positif dari warga.
+Panitia menilai keberhasilan Funbike Bondowoso Berkah tidak terlepas dari kolaborasi dan dukungan banyak pihak. Apresiasi disampaikan kepada para sponsor, seluruh peserta, serta elemen masyarakat yang turut berkontribusi menyukseskan jalannya acara. Dukungan juga hadir dari Ketua DPRD, Bupati, dan Wakil Bupati Bondowoso yang memberikan sejumlah hadiah untuk dibagikan kepada masyarakat selama kegiatan berlangsung.
+Di sisi lain, tingginya minat warga membuat tidak seluruh masyarakat yang ingin berpartisipasi dapat terakomodasi. Seluruh kupon yang disediakan panitia sebanyak 1.200 lembar telah tersalurkan habis.
+Pihaknya selaku Ketua Panitia menyampaikan permohonan maaf apabila belum bisa memberikan kesempatan kepada semua masyarakat untuk ikut serta. Kupon yang disediakan sebanyak 1.200 sudah tersalurkan seluruhnya.
+Meski demikian, panitia menaruh harapan besar agar Funbike Bondowoso Berkah dapat terus digelar pada tahun-tahun mendatang dan berkembang menjadi agenda rutin KORPRI Kabupaten Bondowoso. Catatan dan kekurangan pada pelaksanaan tahun ini akan dijadikan bahan evaluasi agar persiapan ke depan dapat dimulai lebih awal, tertata lebih matang, serta mampu menjangkau lebih banyak peserta.
+Ke depan Rencananya kegiatan ini akan menjadi agenda rutin. Apabila ada kekurangan, akan dilakukan evaluasi. Ke depan, persiapannya akan dilakukan lebih panjang agar pelaksanaannya bisa lebih baik," tegasnya. Panitia juga membuka ruang bagi masyarakat untuk menyampaikan saran dan masukan demi perbaikan kegiatan di masa depan.
+Selain mendorong budaya hidup sehat melalui olahraga bersepeda, Funbike Bondowoso Berkah menghadirkan program Kopi Bersedekah sebagai wujud kepedulian sosial. Melalui program ini, masyarakat dapat menikmati sajian kopi secara gratis sekaligus menyalurkan sedekah.
+Penyaluran donasi difasilitasi melalui rekening Badan Amil Zakat Nasional (Baznas) yang informasinya tersedia di outlet maupun tenda khusus yang disiapkan panitia. Inisiatif ini dirancang untuk merangkai aktivitas kebugaran dan rekreasi dengan semangat berbagi kepada sesama.
+Penyajian kopi dalam kegiatan ini juga membawa misi promosi daerah dengan mengangkat identitas Bondowoso sebagai Republik Kopi. Dengan begitu, perayaan HUT ke-55 KORPRI tidak berhenti pada agenda seremonial semata, melainkan menghadirkan dampak nyata melalui penguatan gaya hidup sehat, kedekatan antara ASN dan masyarakat, promosi potensi kopi lokal, serta aksi sosial berkelanjutan.
+Komentar Anda
+0 Komentar
+Tulis Komentar
+Email anda tidak akan di publis. Wajib diisi jika ada tanda 
+*
+
+## https://bondowosokab.go.id/berita/gerakan-menanam-pohon-sepenuh-hati-forkopimda-perhutani-perkuat-upaya-konservasi-hutan
+STATUS 200
+JUDUL: Gerakan Menanam Pohon Sepenuh Hati, Forkopimda- Perhutani Perkuat Upaya Konservasi Hutan
+TGL_META: 
+OG_IMAGE: https://bondowosokab.go.id/uploads/thumbs/thumbs_d28910d4f7aee5e877384b17fb4a816d.jpg
+GAMBAR: https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/frontend/images/logo/LogoPemkab2021.png | https://bondowosokab.go.id/uploads/BERITA/d28910d4f7aee5e877384b17fb4a816d.jpg | https://bondowosokab.go.id/captcha/default?If6X7Gae | https://bondowosokab.go.id/uploads/BERITA/200a7296cf2df6eaa0ae0ebc9edd99bd.jpg | https://bondowosokab.go.id/uploads/BERITA/1361671234b52348e2b762dd4d7a8153.jpg | https://bondowosokab.go.id/uploads/BERITA/8a8ccb962d842b05b9c261726d3de4a3.jpg
+ISI:
+Gerakan Menanam Pohon Sepenuh Hati, Forkopimda- Perhutani Perkuat Upaya Konservasi Hutan - Website Resmi Kabupaten Bondowoso
+ Berita 
+Home
+Berita
+ Gerakan Menanam Pohon Sepenuh... 
+29 November 2026 
+ Berita 
+By. admin kab
+Gerakan Menanam Pohon Sepenuh Hati, Forkopimda- Perhutani Perkuat Upaya Konservasi Hutan
+Dokumentasi klip Tim Multimedia Diskominfo
+bondowosokab.go.id, BONDOWOSO - 
+Pemerintah Kabupaten Bondowoso bersama Forum Komunikasi Pimpinan Daerah (Forkopimda) dan jajaran Perum Perhutani melaksanakan gerakan penanaman pohon secara bersama-sama di kawasan hutan Petak 29.B, Resort Pemangkuan Hutan (RPH) Sukorejo, Kecamatan Sumberwringin, Kabupaten Bondowoso, pada Sabtu (28/11/2026).
+Kegiatan ini menjadi langkah nyata lintas sektor dalam memperkuat upaya konservasi lahan, menjaga keseimbangan ekosistem, serta menekan potensi bencana hidrometeorologi di wilayah dataran tinggi dan sekitarnya.
+Mengusung semangat tema nasional “Menanam Sepenuh Hati, 20 Juta Bibit Pohon untuk Hutan Indonesia”, aksi penghijauan di Sumberwringin ini tidak sekadar seremoni menanam bibit di atas lahan. Gerakan tersebut mencerminkan komitmen kolektif antara pemerintah daerah, unsur Forkopimda, pengelola kawasan hutan, dan masyarakat setempat untuk merawat keberlanjutan lingkungan hidup secara konsisten dan terukur.
+Bupati Bondowoso, Dr. H. Abdul Hamid Wahid, M.Ag., hadir langsung memimpin dan berbaur bersama peserta kegiatan di lapangan. Kehadiran pimpinan daerah bersama jajaran Forkopimda dan Perhutani menegaskan bahwa perlindungan kawasan hutan merupakan tanggung jawab bersama yang membutuhkan sinergi kuat dari hulu hingga hilir, baik dari sisi tata kelola lingkungan maupun pemberdayaan sosial ekonomi warga sekitar hutan.
+Selain penanaman pohon, rangkaian kegiatan di Petak 29.B RPH Sukorejo juga diisi dengan penyerahan bantuan bibit tanaman dan paket sembako kepada perwakilan pesanggem serta anak-anak didik PAUD Tunas Rimba. Penyerahan bibit kepada para pesanggem diharapkan dapat mendukung pola pengelolaan hutan yang produktif sekaligus berkelanjutan, sehingga kelestarian tegakan pohon berjalan seiring dengan kesejahteraan masyarakat penyangga kawasan.
+Sementara itu, penyaluran bantuan kepada siswa PAUD Tunas Rimba membawa pesan edukatif sejak usia dini. Melibatkan lingkungan pendidikan anak usia dini dalam kegiatan bernuansa pelestarian alam menjadi bagian dari penanaman kesadaran ekologis agar generasi muda Bondowoso tumbuh dengan kepedulian tinggi terhadap kebersihan, keanekaragaman hayati, dan kelestarian lingkungan.
+Wilayah Kecamatan Sumberwringin memiliki peran strategis dalam menjaga tata air dan kualitas lingkungan di Kabupaten Bondowoso. Melalui penanaman pohon di Petak 29.B RPH Sukorejo, diharapkan tutupan vegetasi semakin kuat, kualitas resapan air tanah terjaga, serta habitat flora dan fauna lokal memperoleh perlindungan yang lebih baik.
+Melalui gerakan bertema “Menanam Sepenuh Hati, 20 Juta Bibit Pohon untuk Hutan Indonesia”, Pemerintah Kabupaten Bondowoso bersama Forkopimda dan Perhutani mengajak seluruh elemen masyarakat untuk terus merawat setiap pohon yang telah ditanam. Langkah kolaboratif ini diharapkan mampu memulihkan daya dukung lingkungan sekaligus mewariskan alam Bondowoso yang asri, hijau, dan lestari bagi generasi mendatang.
+Komentar Anda
+0 Komentar
+Tulis Komentar
+Email anda tidak akan di publis. Wajib diisi jika ada tanda 
+*
