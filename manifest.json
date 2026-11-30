@@ -12180,6 +12180,84 @@
       "file_md": "artikel/2026-12-01_surabaya-raya_brida-riset-permainan-rakyat-kampung-gerilya.md",
       "status": "butuh_gambar",
       "catatan": ""
+    },
+    {
+      "id": "2026-12-01_surabaya-raya_pasar-murah-31-kecamatan-nataru-surabaya",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Pemkot Surabaya Perkuat Pasar Murah di 31 Kecamatan Jelang Nataru",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/25991/jaga-stabilitas-harga-jelang-natal-dan-tahun-baru-pemkot-surabaya-intensifkan-pasar-murah-di-31-kecamatan"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_25991/blob_1570_0.jpg",
+      "tgl_terbit_sumber": "2026-11-29",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Pasar Murah",
+        "Harga Bahan Pokok",
+        "Nataru 2026",
+        "Dinkopumdag Surabaya",
+        "Satgas Pangan"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 254,
+      "file_md": "artikel/2026-12-01_surabaya-raya_pasar-murah-31-kecamatan-nataru-surabaya.md",
+      "status": "butuh_gambar",
+      "catatan": "Terbit 29 Nov (di luar 24 jam); dipakai karena kuota Surabaya Raya kurang (Gresik dan Sidoarjo tidak terbaca)."
+    },
+    {
+      "id": "2026-12-01_malang-raya_digitalisasi-transaksi-etpd-kabupaten-malang",
+      "wilayah": "Malang Raya",
+      "kabkota": "Kabupaten Malang",
+      "judul": "Wabup Malang Pacu Digitalisasi Transaksi Daerah, Targetkan Peringkat TP2DD Naik",
+      "url_sumber": [
+        "https://malangkab.go.id/Content/detail/perkuat-kemandirian-fiskal-wabup-malang-pacu-akselerasi-digitalisasi-transaksi-daerah-dan-targetkan-kembali-ke-papan-atas-jawa-bali"
+      ],
+      "url_foto_sumber": "",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Malang",
+      "kategori": "ekonomi",
+      "rubrik": "biar-paham",
+      "tag": [
+        "ETPD",
+        "TP2DD",
+        "Digitalisasi Transaksi",
+        "Lathifah Shohib",
+        "Bank Indonesia Malang"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 280,
+      "file_md": "artikel/2026-12-01_malang-raya_digitalisasi-transaksi-etpd-kabupaten-malang.md",
+      "status": "butuh_gambar",
+      "catatan": "Foto utama tidak terbaca dari situs; url_foto_sumber kosong."
+    },
+    {
+      "id": "2026-12-01_malang-raya_sk-pensiun-cpns-bupati-malang",
+      "wilayah": "Malang Raya",
+      "kabkota": "Kabupaten Malang",
+      "judul": "Bupati Malang Serahkan SK Pensiun 20 ASN dan SK Dua CPNS",
+      "url_sumber": [
+        "https://malangkab.go.id/Content/detail/bupati-malang-serahkan-surat-keputusan-sk-pensiun-dan-sk-calon-pegawai-negeri-sipil-cpns-di-lingkungan-pemkab-malang"
+      ],
+      "url_foto_sumber": "",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Malang",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "ASN",
+        "SK Pensiun",
+        "CPNS",
+        "BKPSDM Malang",
+        "Bupati Sanusi"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 229,
+      "file_md": "artikel/2026-12-01_malang-raya_sk-pensiun-cpns-bupati-malang.md",
+      "status": "butuh_gambar",
+      "catatan": "Foto utama tidak terbaca dari situs; url_foto_sumber kosong."
     }
   ]
 }
