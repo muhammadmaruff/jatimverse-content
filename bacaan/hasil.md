@@ -1,415 +1,891 @@
-## https://kedirikota.go.id/p/berita/10114251/peringatan-hut-ke-55-korpri-hut-ke-81-pgri-dan-hari-guru-nasional-pemkot-kediri-perkuat-pelayanan-publik-serta-kualitas-pendidikan
+## https://tubankab.go.id/entry/slug-0690197d3c653f98b6183a6b74297b8d
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: DPRD dan Pemkab Tuban Sepakati Enam Raperda, Tegaskan Regulasi Pemerintahan dan Perlindungan Masyarakat  | Situs Resmi Pemerintah Kabupaten Tuban
 TGL_META: 
 OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55681851694_0571d53dfa_w.jpg | https://live.staticflickr.com/65535/55681766568_3925f16658_w.jpg | https://live.staticflickr.com/65535/55681825079_33fa13a473_w.jpg | https://live.staticflickr.com/65535/55681766573_586f7d5ea0_z.jpg | https://live.staticflickr.com/65535/55680650562_cd90900c52_c.jpg | https://live.staticflickr.com/65535/55681531331_22610ddca3_n.jpg | https://live.staticflickr.com/65535/55682065100_c04fba0858_n.jpg
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-11/1001570914.jpg
 ISI:
-Website Resmi Pemerintah Kota Kediri
+DPRD dan Pemkab Tuban Sepakati Enam Raperda, Tegaskan Regulasi Pemerintahan dan Perlindungan Masyarakat | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
 Beranda
-berita
-Peringatan HUT ke-55 KORPRI, HUT ke-81 PGRI dan Hari…
-Peringatan HUT ke-55 KORPRI, HUT ke-81 PGRI dan Hari Guru Nasional, Pemkot Kediri Perkuat Pelayanan Publik serta Kualitas Pendidikan
- berita | 
- 30/11/2026
-Peningkatan kualitas pelayanan publik dan pendidikan membutuhkan peran berbagai pihak. ASN dituntut memberikan pelayanan yang semakin baik, sementara guru memiliki peran penting dalam membentuk generasi yang berpengetahuan, berkarakter, dan siap menghadapi perkembangan zaman.
-Hal tersebut disampaikan Wali Kota Kediri Vinanda Prameswati saat menjadi inspektur upacara Peringatan HUT ke-55 KORPRI, HUT ke-81 PGRI, dan Hari Guru Nasional Tahun 2026, Senin (30/11/2026). Upacara berlangsung di Halaman Balai Kota Kediri.
-Dalam sambutannya, Mbak Wali menyampaikan terima kasih kepada seluruh ASN, guru, dan tenaga kependidikan atas tugas dan pengabdian yang telah diberikan. Menurutnya, ketiga peringatan tersebut memiliki semangat yang sama, yakni terus bertumbuh, berkarya, dan memberikan manfaat. Saat ini, tantangan pelayanan publik semakin besar. Kebijakan efisiensi anggaran, transformasi digital, serta meningkatnya harapan masyarakat menuntut ASN untuk bekerja lebih cermat, kreatif, dan mampu berkolaborasi.
-Untuk mendukung hal tersebut, Pemerintah Kota Kediri terus mengupayakan pengembangan kompetensi, perlindungan hukum, penghargaan atas prestasi, serta pengembangan karier melalui manajemen talenta ASN. Pemkot Kediri juga telah memfasilitasi pengangkatan lebih dari 2.500 PPPK paruh waktu sebagai bagian dari penataan kepegawaian. Melalui berbagai layanan digital, termasuk Lapor Mbak Wali, masyarakat semakin mudah menyampaikan aspirasi maupun pengaduan. Mbak Wali berharap setiap laporan yang masuk dapat didengar dan ditindaklanjuti dengan baik. "Keberhasilan birokrasi bukan hanya tentang program yang selesai, tetapi tentang persoalan masyarakat yang berhasil kita selesaikan," ujarnya.
-Di bidang pendidikan, Pemkot Kediri juga terus memberikan perhatian terhadap peningkatan kompetensi dan kesejahteraan guru. Upaya tersebut di antaranya melalui peningkatan insentif MAPAN bagi sekitar 4.200 pendidik dan tenaga kependidikan non-ASN sejak tahun lalu, beasiswa MAPAN S1 bagi guru PAUD dengan kuota 102 penerima tahun ini, serta BOSDA MAPAN. Selain itu, berbagai pelatihan peningkatan kompetensi guru juga dilaksanakan melalui kolaborasi dengan PGRI.
-Mbak Wali menilai, peran guru tetap penting di tengah perkembangan teknologi. Kemudahan anak-anak dalam mengakses informasi melalui internet, media sosial, maupun kecerdasan buatan perlu diimbangi dengan pendampingan agar mereka mampu berpikir kritis, memiliki empati, dan memahami nilai-nilai kebaikan.
-"Secanggih apa pun teknologi berkembang, keteladanan dan sentuhan hati seorang guru akan selalu memiliki tempat yang istimewa," tuturnya.
-Sebagai bentuk penghargaan atas dedikasi dan inovasi para pendidik, pada kesempatan tersebut diserahkan Anugerah Guru Prima (AGP) Kota Kediri Tahun 2026 kepada 24 guru dan kepala sekolah berprestasi. Mbak Wali mengapresiasi PGRI melalui Smart Learning and Character Center (SLCC) yang telah memberikan ruang bagi para guru untuk mengembangkan potensi, kreativitas, dan inovasi. Mbak Wali berharap penghargaan tersebut dapat menjadi penyemangat bagi para penerima sekaligus memotivasi guru lainnya untuk terus meningkatkan kualitas pembelajaran.
-Pada kesempatan yang sama, diserahkan beasiswa Insan Unggul BAZNAS Kota Kediri kepada 37 mahasiswa. Masing-masing penerima mendapatkan bantuan sebesar Rp2 juta. Beasiswa ini diharapkan dapat membantu memenuhi kebutuhan pendidikan sekaligus meringankan beban mahasiswa dalam menempuh pendidikan tinggi.
-Mbak Wali menyampaikan terima kasih kepada BAZNAS Kota Kediri, para muzaki, serta ASN yang telah menyalurkan zakat, infak, dan sedekah. Menurutnya, dana yang dihimpun dari kepedulian bersama tersebut dapat memberikan manfaat bagi masyarakat, salah satunya dengan membantu mahasiswa melanjutkan pendidikan. "Semoga beasiswa ini semakin menambah semangat adik-adik mahasiswa untuk belajar, berprestasi, dan kelak memberikan manfaat bagi orang lain. Hari ini kalian menerima kebaikan. Insyaallah, suatu saat nanti kalian juga akan menjadi bagian dari orang-orang yang menghadirkan kebaikan bagi sesama," pesannya.
-Selain penghargaan bagi guru dan beasiswa mahasiswa, dalam kegiatan tersebut juga dilakukan penyerahan BLT dari Dinas Sosial kepada masyarakat penerima bantuan. Penyaluran bantuan ini menjadi salah satu bentuk perhatian pemerintah kepada masyarakat yang membutuhkan.
-Turut hadir Wakil Wali Kota Kediri Qowimuddin, Ketua TP PKK Kota Kediri Faiqoh A.M. Qowimuddin, Sekretaris Daerah Endang Kartika Sari, Forkopimda Plus atau yang mewakili, Kepala Kantor Kementerian Agama Kota Kediri A. Zamroni, para asisten, staf ahli, kepala OPD, jajaran Pemrrintah Kota Kediri, jajaran PGRI, serta tamu undangan lainnya.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Ciptakan Hari-Hari Belajar yang Gembira, Pemkot Kediri Perkuat Pencegahan Kekerasan di Sekolah
-Peringati Hari Anak Nasional ke- 42, Pemkot Kediri Kampanyekan Stop Perundungan dan Perlindungan Hak Anak
-Peringati Hari Keluarga Nasional, Gus Qowim Ajak ASN Perkuat Peran Keluarga
-Halal Bihalal Dengan PGRI Kota Kediri, Gus Qowim Harap Perkuat Persaudaraan dan Tingkatkan Kualitas Pendidikan
-Mbak Wali Pimpin Upacara HUT KORPRI dan Hari Guru Nasional, Tegaskan Integritas dan Transformasi Digital ASN
-×
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Dojo Kodim 0811/Tuban …
+The Sunrise, Lima …
+Bantu Ringankan Beban …
+MAN 1 Tuban Raih …
+Tuban Investment Forum …
+Tasyakuran HUT KORPRI …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+DPRD dan Pemkab Tuban Sepakati Enam Raperda, Tegaskan Regulasi Pemerintahan dan Perlindungan Masyarakat
+Beranda
+Berita
+DPRD dan Pemkab Tuban Sepakati Enam Raperda, Tegaskan Regulasi Pemerintahan dan Perlindungan Masyarakat
+Penandatanganan nota kesepakatan Raperda oleh Bupati Tuban dan DPRD Tuban. (agus)
+DPRD dan Pemkab Tuban Sepakati Enam Raperda, Tegaskan Regulasi Pemerintahan dan Perlindungan Masyarakat
+ 18 November 2026 15:16
+ Yavid
+Kegiatan Bupati dan Wakil Bupati
+, 
+ 460
+Tubankab
+ – Pemerintah Kabupaten Tuban bersama Dewan Perwakilan Rakyat Daerah (DPRD) Kabupaten Tuban menyepakati enam Rancangan Peraturan Daerah (Raperda) dalam Rapat Paripurna yang digelar di Ruang Rapat Paripurna DPRD Kabupaten Tuban, Rabu (18/11). Persetujuan bersama tersebut menjadi langkah strategis dalam menegaskan landasan hukum penyelenggaraan pemerintahan daerah, tata kelola pemerintahan desa, pengelolaan sumber daya kelautan, serta perlindungan masyarakat.
+Enam Raperda yang disepakati terdiri atas empat Raperda usulan eksekutif dan dua Raperda inisiatif DPRD Kabupaten Tuban. Kesepakatan tersebut merupakan hasil pembahasan bersama antara legislatif dan eksekutif melalui panitia khusus serta tim penyusun Raperda.
+Dalam agenda rapat paripurna tersebut, turut hadir Bupati Tuban Aditya Halindra Faridzky, S.E., bersama Wakil Bupati Tuban Drs. Joko Sarwono, Ketua, Wakil Ketua, dan 36 anggota DPRD Kabupaten Tuban, anggota Forum Koordinasi Pimpinan Daerah (Forkopimda), Sekretaris Daerah Kabupaten Tuban, Sekretaris DPRD, pimpinan instansi vertikal, serta pimpinan Organisasi Perangkat Daerah (OPD) Kabupaten Tuban.
+Dalam agenda rapat, Pansus I, II, dan III menyampaikan kesimpulan hasil pembahasan terhadap enam Raperda. Selanjutnya, enam fraksi DPRD, yakni Fraksi Golongan Karya, Fraksi Kebangkitan Bangsa, Fraksi PDI Perjuangan, Fraksi Gerindra, Fraksi NasDem, serta Fraksi Demokrat Amanat Pembangunan, menyampaikan pendapat akhir terhadap empat Raperda usulan eksekutif. Seluruh fraksi menyatakan menerima dan menyetujui keempat Raperda tersebut.
+Adapun empat Raperda usulan eksekutif meliputi Raperda tentang Pemilihan Kepala Desa, Raperda tentang Perangkat Desa, Raperda tentang Perubahan ke-dua atas Peraturan Daerah Nomor 3 Tahun 2016 tentang Badan Permusyawaratan Desa (BPD), serta Raperda tentang Perubahan ke-lima atas Peraturan Daerah Nomor 14 Tahun 2016 tentang Pembentukan dan Susunan Perangkat Daerah.
+Sementara itu, dua Raperda inisiatif DPRD yang turut disepakati adalah Raperda tentang Pemanfaatan dan Pengusahaan Sumber Daya Kelautan serta Raperda tentang Perubahan atas Peraturan Daerah Nomor 9 Tahun 2016 tentang Pengendalian, Pengawasan Peredaran dan Penjualan Minuman Beralkohol.
+Bupati Tuban Aditya Halindra Faridzky menyampaikan bahwa persetujuan bersama enam Raperda tersebut merupakan wujud sinergi dan komitmen antara pemerintah daerah dan DPRD dalam menghadirkan regulasi yang berpihak pada kepentingan masyarakat.
+Menurutnya, sejumlah materi dalam Raperda tersebut memiliki peran penting, mulai dari penguatan tata kelola pemerintahan desa, penataan kelembagaan daerah, hingga perlindungan masyarakat, khususnya nelayan melalui pengaturan pemanfaatan dan pengusahaan sumber daya kelautan.
+“Dalam agenda siang ini kami bersama legislatif, antara eksekutif dan legislatif sudah melakukan persetujuan bersama terhadap enam Raperda. Mulai dari pemerintah desa, perangkat desa, BPD, perubahan nomenklatur, lalu juga berkaitan dengan perlindungan untuk masyarakat kita, khususnya nelayan, serta peraturan berkaitan dengan minuman beralkohol,” ungkap Bupati dua periode ini.
+Mas Lindra—sapaan akrab Bupati Tuban—menambahkan, salah satu materi yang turut mendapatkan perhatian adalah penyempurnaan regulasi mengenai pengendalian dan pengawasan peredaran minuman beralkohol. Dalam perubahan tersebut, lebih dari 50 persen materi peraturan mengalami penyesuaian sebagai upaya memperkuat pengendalian peredarannya di Kabupaten Tuban.
+Mas Lindra berharap seluruh Raperda yang telah disepakati dapat segera ditindaklanjuti sehingga manfaatnya dapat dirasakan masyarakat. Ia juga menegaskan bahwa kesamaan komitmen antara eksekutif dan legislatif menjadi modal penting dalam menjaga kepentingan serta memberikan perlindungan kepada masyarakat Kabupaten Tuban.
+“Alhamdulillah, hari ini sudah tuntas tepat waktu dan insyaallah dalam waktu dekat kita bisa memanfaatkan peraturan daerah ini. Keinginan eksekutif dan legislatif sangat baik untuk benar-benar menjaga perlindungan masyarakat kita di Kabupaten Tuban,” imbuhnya.
+Sementara itu, Wakil Bupati Tuban Drs. Joko Sarwono menyampaikan apresiasi kepada DPRD Kabupaten Tuban melalui panitia khusus serta tim penyusun Raperda eksekutif yang telah menyelesaikan pembahasan dua Raperda inisiatif DPRD dan empat Raperda usulan eksekutif.
+Ia menjelaskan, setelah memperoleh persetujuan bersama, keenam Raperda tersebut selanjutnya akan disampaikan kepada Gubernur Jawa Timur untuk mendapatkan fasilitasi, baik dari aspek tata naskah, materi, maupun substansi peraturan.
+“Hasil fasilitasi tersebut nantinya menjadi dasar penyempurnaan rancangan peraturan daerah sebelum ditetapkan dan diundangkan sesuai ketentuan yang berlaku” jelasnya.
+Wakil Bupati berharap setelah seluruh tahapan selesai, jajaran eksekutif dan legislatif dapat bersama-sama mendukung implementasi peraturan daerah tersebut. Dengan demikian, regulasi yang dihasilkan tidak hanya menjadi landasan hukum penyelenggaraan pemerintahan, tetapi juga mampu memberikan manfaat sebesar-besarnya bagi masyarakat Kabupaten Tuban.
+Rapat paripurna ditutup dengan penandatanganan berita acara persetujuan bersama enam Raperda oleh pihak DPRD Kabupaten Tuban dan Pemerintah Kabupaten Tuban. 
+(miswon/yav)
+ -
+comments powered by 
+Disqus
+Berita Populer
+Agenda
+ Agenda hari ini dan kedepan belum ada
+Pengumuman
+Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban
+Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA)
+Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA)
+TELEPON PENTING
+IRD RSUD dr. R. Koesma
+ 321010
+PMI
+ 321089
+PEMA
 
-## https://kedirikota.go.id/p/berita/10114250/mbak-wali-tekankan-pentingnya-menjaga-kerukunan-di-tengah-keberagama-saat-hadiri-pelantikan-pengurus-dmd-mlki-kota-kediri
+## https://tubankab.go.id/entry/tasyakuran-hut-korpri-dan-dwp-tuban-diisi-santunan-bagi-siswa-slb-bupati-dorong-pemberdayaan-lulusan
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: Tasyakuran HUT KORPRI dan DWP Tuban Diisi Santunan bagi Siswa SLB, Bupati Dorong Pemberdayaan Lulusan  | Situs Resmi Pemerintah Kabupaten Tuban
 TGL_META: 
 OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55682052120_9f11c84d75.jpg | https://live.staticflickr.com/65535/55681649241_7d792ceb8f_w.jpg | https://live.staticflickr.com/65535/55682052080_1b78b87c4b_w.jpg | https://live.staticflickr.com/65535/55681753253_435d8c3d89_c.jpg | https://live.staticflickr.com/65535/55681531331_22610ddca3_n.jpg | https://live.staticflickr.com/65535/55682065100_c04fba0858_n.jpg | https://live.staticflickr.com/65535/55682052120_9f11c84d75_n.jpg
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-11/tasyakuran-1.png
 ISI:
-Website Resmi Pemerintah Kota Kediri
+Tasyakuran HUT KORPRI dan DWP Tuban Diisi Santunan bagi Siswa SLB, Bupati Dorong Pemberdayaan Lulusan | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
 Beranda
-berita
-Mbak Wali Tekankan Pentingnya Menjaga Kerukunan di…
-Mbak Wali Tekankan Pentingnya Menjaga Kerukunan di Tengah Keberagama Saat Hadiri Pelantikan Pengurus DMD MLKI Kota Kediri
- berita | 
- 30/11/2026
-Wali Kota Kediri Vinanda Prameswati menyaksikan pelantikan pengurus Dewan Majelis Daerah (DMD) Majelis Luhur Kepercayaan Indonesia (MLKI) Kota Kediri masa bakti 2025–2030, Senin (30/11/2026), di Ruang Joyoboyo Balai Kota Kediri. Pelantikan pengurus DMD MLKI Kota Kediri dilakukan oleh Presidium MLKI Jawa Timur Oto Bambang.
-Mbak Wali menyampaikan selamat dan sukses kepada seluruh pengurus yang baru dilantik. Harapannya amanah tersebut dapat dijalankan dengan penuh tanggung jawab, membawa semangat baru dalam memperkuat organisasi, serta memberikan manfaat bagi masyarakat. Apresiasi juga disampaikan kepada kepengurusan sebelumnya atas dedikasi dalam menjaga keberlangsungan organisasi, merawat nilai-nilai kepercayaan, dan membangun kerukunan di tengah masyarakat.
-Dalam kesempatan tersebut, Mbak Wali juga mengapresiasi pelaksanaan forum diskusi bertema "Peran Penghayat Kepercayaan dalam Menyukseskan Pembangunan Nasional". Menurutnya, forum tersebut menjadi ruang refleksi bersama mengenai pentingnya keberagaman sekaligus kontribusi masyarakat penghayat kepercayaan dalam pembangunan. Mbak Wali menjelaskan, Indonesia merupakan bangsa yang memiliki keberagaman agama, keyakinan, adat istiadat, dan budaya. Keberagaman tersebut merupakan kekayaan yang perlu dijaga dengan mengedepankan sikap saling menghormati dan menghargai. Seluruh unsur masyarakat, termasuk para penghayat kepercayaan, memiliki peran dalam menjaga nilai-nilai luhur, tradisi, serta kearifan lokal yang menjadi bagian dari kekayaan bangsa.
-"Saya berharap MLKI dapat terus menjadi wadah yang memperkuat komunikasi dan persaudaraan antarpenghayat kepercayaan, sekaligus menjembatani aspirasi masyarakat kepada pemerintah," ungkapnya.
-Lebih lanjut, Mbak Wali menyampaikan bahwa Kota Kediri selama lima tahun berturut-turut berhasil masuk dalam sepuluh besar kota paling toleran di Indonesia. Capaian tersebut patut disyukuri. Namun, yang lebih penting adalah memastikan nilai-nilai toleransi benar-benar dirasakan oleh seluruh masyarakat. Toleransi tidak hanya diwujudkan melalui sikap saling menghargai perbedaan, tetapi juga melalui upaya memastikan setiap warga dapat hidup dengan aman dan nyaman serta memperoleh hak yang setara tanpa diskriminasi. "Termasuk dalam mengakses pelayanan publik, pendidikan, administrasi kependudukan, maupun berpartisipasi dalam kehidupan bermasyarakat. Tentu hal ini menjadi tanggung jawab kita bersama, baik pemerintah maupun seluruh elemen masyarakat," jelasnya.
-Mbak Wali berharap kepengurusan DMD MLKI Kota Kediri yang baru dapat mengembangkan program-program yang memberikan manfaat bagi masyarakat. Di antaranya, memperjuangkan perlindungan hak-hak sipil penghayat kepercayaan, memperkuat kerukunan, mengembangkan pendidikan karakter dan kepedulian sosial, serta melestarikan budaya dan kearifan lokal. "Saya berharap kita dapat saling mendukung dalam menjaga keharmonisan masyarakat, mengembangkan potensi budaya, serta mewujudkan Kota Kediri yang semakin MAPAN," pungkasnya.
-Turut hadir dalam kegiatan ini perwakilan Forkopimda, Asisten Pemerintahan dan Kesejahteraan Rakyat Indun Munawaroh, Kepala Bakesbangpol Roni Yusianto, Presidium MLKI Pusat Naen Soeryono, Presidium MLKI Jawa Timur Oto Bambang, Akademisi Institute for Javanese Islam Research UIN Sayyid Ali Rahmatullah Tulungagung Akhol Firdaus, Ketua FKUB Moh. Salim, Ketua Presidium DMD MLKI Kota Kediri masa bakti 2020–2025 Ki Soetarto, Ketua Presidium DMD MLKI Kota Kediri masa bakti 2025–2030 Ratih Harinsari, serta tamu undangan lainnya.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Pimpin Apel Pagi, Mbak Wali Tekankan Percepatan Program dan Penguatan Koordinasi
-Mbak Wali Serahkan Santunan Anak Yatim, Wujud Syukur Hari Jadi Kota Kediri ke-1.147
-Mbak Wali Tekankan Transparansi dan Akuntabilitas dalam Pelaksanaan Program MERATA
-Mbak Wali Tekankan Validitas Data DTSEN demi Ketepatan Sasaran Program Bantuan Pemerintah
-Mbak Wali Sambut Rombongan HDCI Mojokerto Raya dan Kediri Raya Touring ke Kota Kediri
-×
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Dojo Kodim 0811/Tuban …
+The Sunrise, Lima …
+Bantu Ringankan Beban …
+MAN 1 Tuban Raih …
+Tuban Investment Forum …
+Tasyakuran HUT KORPRI …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+Tasyakuran HUT KORPRI dan DWP Tuban Diisi Santunan bagi Siswa SLB, Bupati Dorong Pemberdayaan Lulusan
+Beranda
+Berita
+Tasyakuran HUT KORPRI dan DWP Tuban Diisi Santunan bagi Siswa SLB, Bupati Dorong Pemberdayaan Lulusan
+Bupati Tuban Aditya Halindra Faridzky menyampaikan sambutan dalam tasyakuran HUT ke-55 KORPRI dan HUT ke-27 DWP Pemkab Tuban. (yavid)
+Tasyakuran HUT KORPRI dan DWP Tuban Diisi Santunan bagi Siswa SLB, Bupati Dorong Pemberdayaan Lulusan
+ 30 November 2026 14:08
+ Yavid
+Kegiatan Bupati dan Wakil Bupati
+, 
+ 65
+Tubankab
+ – Peringatan hari jadi organisasi tidak selalu harus dirayakan dengan kegiatan seremonial. Di Kabupaten Tuban, tasyakuran HUT ke-55 Korps Pegawai Republik Indonesia (KORPRI) dan HUT ke-27 Dharma Wanita Persatuan (DWP) justru diisi dengan kegiatan berbagi bersama siswa berkebutuhan khusus di SLB Jati Wiyata Dharma Tuban, Senin (30/11).
+Sebagai bagian dari kegiatan tersebut, santunan diserahkan kepada perwakilan enam SLB Jati Wiyata Dharma yang tersebar di Kabupaten Tuban, yakni SLB Jati Wiyata Dharma Tuban, Jatirogo, Parengan, Tambakboyo, Rengel, dan Singgahan. Selain santunan, para siswa juga menerima dukungan untuk tabungan dari KORPRI serta perhatian langsung dari Bupati Tuban.
+Kegiatan yang berlangsung di SLB Jati Wiyata Dharma Tuban tersebut dihadiri Bupati Tuban Aditya Halindra Faridzky, S.E., Wakil Bupati Tuban Drs. Joko Sarwono, Sekretaris Daerah Kabupaten Tuban Dr. Ir. Budi Wiyana, M.Si., jajaran kepala organisasi perangkat daerah (OPD) beserta istri yang merupakan anggota DWP, serta pimpinan Bank Jatim Cabang Tuban dan Bank Syariah Indonesia (BSI) Cabang Tuban.
+Dalam sambutannya, Bupati Tuban menyampaikan bahwa peringatan HUT KORPRI dan DWP harus menjadi pengingat bagi setiap anggota organisasi untuk terus menghadirkan manfaat bagi masyarakat. Menurutnya, usia organisasi bukan sekadar hitungan tahun, tetapi juga menjadi momentum untuk mengevaluasi sejauh mana pengabdian telah diwujudkan.
+Sejalan dengan hal tersebut, ia mengapresiasi KORPRI dan DWP yang telah bergandengan tangan dalam kegiatan tersebut. Kolaborasi itu dinilai menjadi contoh bahwa cita-cita dan program sosial tidak dapat dijalankan sendiri, melainkan membutuhkan keterlibatan berbagai pihak.
+“Ini adalah bentuk bagaimana KORPRI bisa terus menunjukkan jati dirinya, yaitu pengabdian dan kebermanfaatan untuk seluruh masyarakat sekitarnya,” ungkapnya.
+Lebih jauh, Mas Lindra—sapaan Bupati Tuban—menilai keberadaan SLB Jati Wiyata Dharma memberikan pelajaran tentang arti kepedulian dan rasa syukur. Karena itu, ia mengajak jajaran pemerintah daerah untuk tidak hanya melihat keterbatasan yang dimiliki para siswa, tetapi juga mengakui kemampuan, keberanian, dan potensi yang mereka tunjukkan.
+Hal tersebut, menurutnya, terlihat dari penampilan para siswa dalam kegiatan tersebut. Bupati mengapresiasi keberanian mereka saat menampilkan kemampuan di hadapan para tamu undangan. Penampilan itu sekaligus menjadi pengingat bahwa setiap anak memiliki kelebihan yang patut dihargai dan diberi ruang untuk berkembang.
+Berangkat dari pemikiran tersebut, orang nomor satu di Tuban itu mendorong agar perhatian kepada siswa SLB tidak berhenti pada pemenuhan kebutuhan selama menempuh pendidikan. Pemerintah daerah bersama KORPRI, DWP, OPD, dan pihak ketiga diharapkan ikut memikirkan masa depan para lulusan, terutama dalam hal kemandirian dan pemberdayaan ekonomi.
+Untuk mewujudkannya, ia menyoroti perlunya program lanjutan setelah siswa menyelesaikan pendidikan di SLB. Bekal keterampilan yang diperoleh selama sekolah perlu dihubungkan dengan kesempatan untuk menghasilkan karya dan memperoleh penghasilan. Salah satu gagasan yang disampaikan adalah membuka akses pemasaran produk hasil keterampilan para lulusan melalui 
+showroom
+ maupun bentuk kerja sama lainnya.
+Atas dasar itu, Mas Lindra meminta OPD terkait ikut mengkaji dan menyiapkan langkah pemberdayaan tersebut. Dengan demikian, pendidikan dan keterampilan yang telah diperoleh para siswa dapat berlanjut pada kesempatan untuk hidup lebih mandiri.
+Selain mendorong keterlibatan OPD, pihaknya juga menyampaikan harapan agar Badan Amil Zakat Nasional (BAZNAS) Kabupaten Tuban dapat menjalankan peran sebagai orang tua asuh bagi anak-anak yang membutuhkan pendampingan. Menurutnya, bantuan yang bersumber dari zakat ASN sebaiknya tidak hanya diberikan dalam bentuk materi, tetapi juga diarahkan untuk mendukung kebutuhan dan masa depan penerima manfaat.
+Senada dengan harapan tersebut, kepada pihak perbankan, Bupati turut mengajak agar program tanggung jawab sosial perusahaan atau 
+corporate social responsibility
+ (CSR) diarahkan pada kegiatan yang memberikan dampak jangka panjang. Bantuan perlu disesuaikan dengan kebutuhan penerima agar benar-benar bermanfaat.
+Di tempat yang sama, Sekretaris Daerah Kabupaten Tuban Budi Wiyana menjelaskan bahwa kegiatan tersebut merupakan bagian dari rangkaian HUT ke-55 KORPRI yang dilaksanakan secara sederhana. Dalam pelaksanaannya, DWP turut dilibatkan agar kedua organisasi dapat menjalankan kegiatan bersama secara praktis dan efektif.
+Lebih lanjut, Budi menyampaikan bahwa kegiatan sosial tersebut juga sejalan dengan arahan Bupati untuk memberikan perhatian kepada penyandang disabilitas, termasuk melalui pengembangan layanan pendidikan SLB di sejumlah kecamatan. Saat ini, layanan SLB Jati Wiyata Dharma telah menjangkau beberapa wilayah di Kabupaten Tuban.
+Menurutnya, perhatian terhadap pendidikan perlu dilanjutkan dengan upaya pemberdayaan setelah para siswa menyelesaikan sekolah. Hal ini penting agar keterampilan yang telah mereka peroleh dapat menjadi bekal untuk menjalani kehidupan secara mandiri.
+“Harapannya, setelah anak-anak menyelesaikan pendidikan di sini, mereka tidak hanya dibekali keterampilan, tetapi juga mendapat dukungan untuk membangun kemandirian,” ujar Budi Wiyana.
+Untuk itu, Pemkab Tuban akan mengupayakan program pemberdayaan bagi para lulusan melalui koordinasi dengan OPD terkait dan kemungkinan melibatkan pihak ketiga. Dengan langkah tersebut, pendidikan yang telah berjalan diharapkan dapat diikuti kesempatan bagi para lulusan untuk mengembangkan keterampilan dan 
 
-## https://kedirikota.go.id/p/berita/10114249/jalan-sehat-lunas-pbb-pemkot-kediri-optimalkan-kemudahan-bayar-pajak-lewat-sapadana
+## https://tubankab.go.id/entry/5-000-pesepeda-meriahkan-healthy-fun-night-ride-kawan-bike-mas-lindra-di-tuban
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: 5.000 Pesepeda Meriahkan Healthy Fun Night Ride Kawan Bike Mas Lindra di Tuban  | Situs Resmi Pemerintah Kabupaten Tuban
 TGL_META: 
 OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55681701729_28e73dbf65_z.jpg | https://live.staticflickr.com/65535/55680528657_b3800449f4_w.jpg | https://live.staticflickr.com/65535/55681644228_b832c262a2_w.jpg | https://live.staticflickr.com/65535/55681946600_905fa0d409_c.jpg | https://live.staticflickr.com/65535/55681531331_22610ddca3_n.jpg | https://live.staticflickr.com/65535/55682065100_c04fba0858_n.jpg | https://live.staticflickr.com/65535/55682052120_9f11c84d75_n.jpg
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-11/kawan-bike-2.png
 ISI:
-Website Resmi Pemerintah Kota Kediri
+5.000 Pesepeda Meriahkan Healthy Fun Night Ride Kawan Bike Mas Lindra di Tuban | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
 Beranda
-berita
-Jalan Sehat Lunas PBB, Pemkot Kediri Optimalkan Kemudahan…
-Jalan Sehat Lunas PBB, Pemkot Kediri Optimalkan Kemudahan Bayar Pajak Lewat Sapadana
- berita | 
- 29/11/2026
-Pajak yang dibayarkan masyarakat memiliki peran penting dalam mendukung pembangunan Kota Kediri. Manfaatnya diwujudkan melalui berbagai program, mulai dari perbaikan infrastruktur, peningkatan fasilitas umum, hingga pelayanan pendidikan dan kesehatan. Hingga saat ini, realisasi Pajak Bumi dan Bangunan (PBB) Kota Kediri mencapai Rp30,46 miliar dari target Rp31 miliar atau sebesar 98,28 persen.
-Sebagai bentuk apresiasi kepada masyarakat yang telah memenuhi kewajiban membayar pajak, Pemerintah Kota Kediri menggelar Jalan Sehat Lunas PBB Tahun 2026. Wali Kota Kediri Vinanda Prameswati memberangkatkan langsung peserta jalan sehat, Minggu (29/11/2026), di Lapangan Semampir. Dalam kegiatan tersebut, Pemkot Kediri juga menghadirkan mobil pelayanan BPPKAD untuk memudahkan masyarakat melakukan pembayaran pajak.
-Dalam sambutannya, Mbak Wali menyampaikan terima kasih dan apresiasi kepada masyarakat yang telah menunjukkan kepedulian serta tanggung jawab dengan membayar PBB. Menurutnya, capaian realisasi pajak tersebut tidak lepas dari partisipasi masyarakat dalam mendukung pembangunan Kota Kediri.
-"Hari ini kita melaksanakan jalan sehat. Dan seperti yang disampaikan Pak Erwin tadi, Alhamdulillah Kelurahan Semampir ini masyarakatnya taat pajak," ujarnya.
-Mbak Wali menjelaskan, pajak yang dibayarkan masyarakat akan kembali dalam bentuk berbagai program pembangunan dan pelayanan publik. Oleh karena itu, kepatuhan membayar pajak menjadi salah satu bentuk kontribusi masyarakat bagi kemajuan Kota Kediri. Hasil pembangunan tersebut diharapkan dapat dirasakan masyarakat melalui fasilitas umum yang semakin baik serta pelayanan pendidikan dan kesehatan yang terus ditingkatkan. "Pajak yang dibayarkan oleh panjenengan semua ini nanti juga akan kembali kepada masyarakat melalui berbagai program yang berdampak dan bermanfaat," jelasnya.
-Untuk memberikan kemudahan kepada masyarakat, Pemkot Kediri juga terus mengembangkan aplikasi Sapadana (Sistem Pembayaran Pajak Daerah Non Tunai). Versi terbaru aplikasi tersebut telah diluncurkan beberapa waktu lalu dan layanannya terus diperluas untuk mengakomodasi pembayaran berbagai jenis pajak daerah. Melalui Sapadana, masyarakat memiliki pilihan pembayaran pajak yang lebih praktis dan mudah diakses tanpa harus selalu datang ke kantor pelayanan. Upaya ini diharapkan semakin memudahkan masyarakat dalam memenuhi kewajiban perpajakannya. "Jadi panjenengan bisa membayar pajak dari rumah melalui aplikasi Sapadana ini. Masyarakat semakin mudah memenuhi kewajiban pajaknya, dengan pilihan pembayaran yang lebih praktis," ungkapnya.
-Sebelum memberangkatkan peserta, Mbak Wali mengajak seluruh masyarakat untuk mengikuti jalan sehat dengan gembira. Serta mengingatkan peserta agar tetap menjaga ketertiban, berhati-hati selama perjalanan, dan mengikuti arahan panitia.
-Turut mendampingi, Sekretaris Daerah Endang Kartika, Asisten Perekonomian dan Pembangunan Eko Lukmono, Plt Kepala BPPKAD Tetuko Erwin, kepala OPD terkait, Camat Kota Agus Suharyanto, Lurah Semampir Merta Ayu, serta tamu undangan lainnya.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Perkuat Pelaksanaan Pengarusutamaan Gender, Pemkot Kediri Optimalkan Peran Pokja dan Focal Point
-Kenalkan Sejarah dan Budaya Sejak Dini, Pemkot Kediri Manfaatkan Museum sebagai Ruang Belajar
-Wujudkan Kota Sehat, Pemkot Kediri Perkuat Partisipasi Masyarakat Lewat MAPAN BESTARI
-Data Akurat, Kebijakan Tepat Sasaran: Pemkot Kediri Matangkan Rencana Aksi Satu Data 2026–2029
-Perkuat Penanganan Stunting, Pemkot Kediri Evaluasi Program Ceria Sapa di Puskesmas
-×
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Dojo Kodim 0811/Tuban …
+The Sunrise, Lima …
+Bantu Ringankan Beban …
+MAN 1 Tuban Raih …
+Tuban Investment Forum …
+Tasyakuran HUT KORPRI …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+5.000 Pesepeda Meriahkan Healthy Fun Night Ride Kawan Bike Mas Lindra di Tuban
+Beranda
+Berita
+5.000 Pesepeda Meriahkan Healthy Fun Night Ride Kawan Bike Mas Lindra di Tuban
+Bupati Tuban Aditya Halindra Faridzky bersama ribuan pesepeda bersiap memulai kegiatan Healthy Fun Night Ride Kawan Bike Mas Lindra di depan Kantor Pemkab Tuban. (agus)
+5.000 Pesepeda Meriahkan Healthy Fun Night Ride Kawan Bike Mas Lindra di Tuban
+ 22 November 2026 06:41
+ Yavid
+Kegiatan Bupati dan Wakil Bupati
+, 
+ 498
+Tubankab
+ – Kabupaten Tuban menjadi titik temu ribuan pesepeda dalam gelaran Kawan Bike Mas Lindra, Sabtu (21/11). Sedikitnya 5.000 pesepeda yang datang dari berbagai wilayah, termasuk luar Kabupaten Tuban, turut memeriahkan 
+Healthy Fun Night Ride
+ yang dikemas dengan hiburan dan beragam layanan kesehatan gratis.
+Mengambil titik start di depan Kantor Pemkab Tuban, Bupati Tuban bersama Forkopimda Tuban dan ribuan pesepeda mulai menyusuri rute yang telah ditentukan. Dengan pengamanan personel gabungan Polresta Tuban, TNI, dan DLHP Tuban, seluruh rombongan dapat mencapai titik finis di Alun-alun Tuban dengan aman.
+Kegiatan yang digelar dalam rangka memperingati Hari Kesehatan Nasional (HKN) ke-62 sekaligus Hari Jadi ke-733 Kabupaten Tuban ini merupakan kolaborasi Pemkab Tuban dengan berbagai pihak terkait. Terbuka untuk umum dan tanpa dipungut biaya, Kawan Bike Mas Lindra menghadirkan pengalaman berolahraga yang dikemas dengan suasana santai dan penuh hiburan. Kegiatan ini sekaligus menjadi ruang pertemuan bagi komunitas pesepeda dan masyarakat untuk membangun kebersamaan melalui gaya hidup sehat.
+Bupati Tuban Aditya Halindra Faridzky mengungkapkan, tingginya antusiasme peserta menjadi indikasi positif atas upaya pemerintah daerah dalam menyosialisasikan pentingnya pola hidup sehat kepada masyarakat. Menurutnya, kegiatan bersepeda bersama ini tidak sekadar menjadi ajang olahraga, tetapi juga dikemas dengan berbagai pengalaman menarik agar pesan-pesan kesehatan tersampaikan secara lebih dekat dan menyenangkan.
+"Alhamdulillah pesertanya sangat luar biasa antusiasmenya. Ini menandakan bagaimana program pemerintah untuk terus menyosialisasikan gaya hidup sehat di Kabupaten Tuban berjalan dengan baik," ungkapnya.
+Mas Lindra menjelaskan, peserta menempuh rute bersepeda sepanjang kurang lebih 12 hingga 15 kilometer. Melalui konsep kegiatan yang dikemas secara menarik, masyarakat dapat menikmati pengalaman berolahraga sekaligus memperoleh edukasi mengenai pentingnya menjaga kesehatan.
+"
+Alhamdulillah
+ semuanya menikmati 
+experience
+ yang dikemas sedemikian rupa untuk melakukan sosialisasi pentingnya hidup sehat di lingkungan masyarakat Kabupaten Tuban," imbuhnya.
+Bupati Tuban menambahkan, Kawan Bike Mas Lindra berpeluang menjadi agenda tahunan di Kabupaten Tuban. Pemerintah daerah akan terus berupaya menghadirkan kegiatan yang lebih modern dan menarik sebagai pendekatan untuk mendekatkan pemerintah dengan masyarakat.
+"
+Insyaallah
+ tidak menutup kemungkinan ini akan menjadi agenda tahunan di Kabupaten Tuban. Kita mengemas dengan hal-hal yang lebih modern dan lebih memudahkan cara pemerintah mendekatkan diri kepada masyarakat dalam sosialisasi semua programnya," jelasnya.
+Melalui Kawan Bike Mas Lindra, Pemkab Tuban berharap semangat hidup sehat tidak berhenti pada kegiatan seremonial, tetapi tumbuh menjadi kebiasaan masyarakat dalam kehidupan sehari-hari. Pemkab Tuban juga berkomitmen untuk terus mendorong budaya hidup sehat melalui kegiatan yang melibatkan partisipasi masyarakat, sekaligus menghadirkan ruang kebersamaan yang positif, terbuka, dan bermanfaat bagi masyarakat luas.
+Rangkaian kegiatan dimulai pukul 16.00 WIB dengan hiburan musik, pertunjukan insan kesehatan, penampilan CGK, donor darah, fisioterapi, serta festival UMKM dan kesehatan. Puncak kegiatan dilanjutkan dengan start gowes.
+Tidak hanya bersepeda bersama, masyarakat juga dapat memanfaatkan berbagai layanan kesehatan yang disediakan secara gratis. Sejumlah hadiah menarik turut menambah semarak kegiatan, di antaranya hadiah utama 10 sepeda listrik serta puluhan hadiah lainnya.
+Besarnya jumlah peserta, termasuk kehadiran pesepeda dari luar Kabupaten Tuban, menunjukkan bahwa kegiatan olahraga dapat menjadi sarana membangun interaksi sosial sekaligus memperkenalkan Kabupaten Tuban melalui kegiatan positif dan inklusif. 
+(ags/yav)
+ -
+comments powered by 
+Disqus
+Berita Populer
+Agenda
+ Agenda hari ini dan kedepan belum ada
+Pengumuman
+Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban
+Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA)
+Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA)
+TELEPON PENTING
+IRD RSUD dr. R. Koesma
+ 321010
+PMI
+ 321089
+PEMADAM
+ (0356) 321016
+UGD RS NU
+ 328299
+UGD RS Muhammadiyah
+ 321334
+POLRES Tuban
+ 321290
+KODIM 0811 Tuban
+ 321200
+TELKOM
+ 108
+PLN
+ 123
+PDAM Tirta Lestari Tuban
+ (0356) 321478
+IGD RS. MEDIKA MULIA
+ (0356) 321222 / 0858 005 719 94
+Apotik Jaga
+ Apotek jaga hari ini dan kedepan belum ada
+Galeri Video
+Desa Digital : Menuju Tuban Smart City
+UPACARA PENGIBARAN BENDERA HUT KE-79 RI DI GOR RANGGA JAYA ANORAGA TUBAN
+MAS LINDRA KUKUHKAN PASKIBRAKA KABUPATEN TUBAN 2024
+PESONA TUBAN
+Launcing Si Mas Ganteng
+Pengunjung
 
-## https://kedirikota.go.id/p/berita/10114247/warga-pesantren-diajak-rutin-berolahraga-melalui-jalan-sehat-2026
+## https://tubankab.go.id/entry/cung-ndhuk-tuban-2026-resmi-terpilih-bupati-mas-lindra-ajak-duta-wisata-promosikan-potensi-daerah-hingga-tingkat-nasional
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: Cung & Ndhuk Tuban 2026 Resmi Terpilih, Bupati Mas Lindra Ajak Duta Wisata Promosikan Potensi Daerah hingga Tingkat Nasional  | Situs Resmi Pemerintah Kabupaten Tuban
 TGL_META: 
 OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55681611973_e5b9fbc973.jpg | https://live.staticflickr.com/65535/55680497177_5704b15e05_w.jpg | https://live.staticflickr.com/65535/55681670404_46c37c8847_w.jpg | https://live.staticflickr.com/65535/55680497182_c5edb03eb1_c.jpg | https://live.staticflickr.com/65535/55681531331_22610ddca3_n.jpg | https://live.staticflickr.com/65535/55682065100_c04fba0858_n.jpg | https://live.staticflickr.com/65535/55682052120_9f11c84d75_n.jpg
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-07/1785034781_cung-ndhuk.png
 ISI:
-Website Resmi Pemerintah Kota Kediri
+Cung & Ndhuk Tuban 2026 Resmi Terpilih, Bupati Mas Lindra Ajak Duta Wisata Promosikan Potensi Daerah hingga Tingkat Nasional | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
 Beranda
-berita
-Warga Pesantren Diajak Rutin Berolahraga melalui Jalan…
-Warga Pesantren Diajak Rutin Berolahraga melalui Jalan Sehat 2026
- berita | 
- 29/11/2026
-Pemerintah Kota Kediri terus mendorong masyarakat untuk membiasakan pola hidup sehat melalui aktivitas olahraga yang mudah dan terjangkau. Salah satunya melalui kegiatan Jalan Sehat 2026 Kecamatan Pesantren dalam rangka memperingati Hari Pahlawan yang berlangsung di Lapangan Kwangkalan, Kelurahan Tempurejo, Minggu (29/11/2026).
-Wali Kota Kediri Vinanda Prameswati memberangkatkan peserta jalan sehat yang diselenggarakan melalui kolaborasi Pemerintah Kota Kediri bersama anggota DPRD Kota Kediri. Kegiatan ini juga melibatkan dukungan unsur kewilayahan dan berbagai pihak, sehingga menjadi ruang kebersamaan antara pemerintah, legislatif, dan masyarakat.
-Dalam sambutannya, Wali Kota Kediri menyampaikan bahwa kegiatan jalan sehat tersebut merupakan pelaksanaan keempat dari kolaborasi Wakil Ketua DPRD Kota Kediri berkolaborasi Pemerintah Kota Kediri. Mbak Wali mengapresiasi sinergi yang terus terjalin dalam menghadirkan kegiatan positif bagi masyarakat, khususnya untuk meningkatkan kesadaran akan pentingnya pola hidup sehat. Menurutnya, manfaat jalan sehat tidak hanya dirasakan saat kegiatan berlangsung, tetapi juga dapat menjadi kebiasaan baik apabila dilakukan secara rutin dalam kehidupan sehari-hari.
-"Jalan sehat ini termasuk olahraga yang murah, sekaligus dampaknya luar biasa. Selain bisa berdampak kepada kesehatan fisik, jalan sehat ini juga bisa berdampak kepada kesehatan mental, apalagi kalau kita rutin melaksanakan jalan sehat," ujarnya.
-Selain mengajak masyarakat menjaga kesehatan, Mbak Wali juga mengapresiasi Lurah Tempurejo yang telah merealisasikan pembangunan jogging track di Lapangan Kwangkalan. Fasilitas tersebut dibangun melalui Program MERATA, yang mendorong pemerataan pembangunan di seluruh wilayah Kota Kediri, termasuk di bidang pendidikan, kesehatan, dan olahraga. Dengan tersedianya jogging track, masyarakat Kelurahan Tempurejo kini memiliki fasilitas tambahan untuk berolahraga. Keberadaan fasilitas ini diharapkan dapat meningkatkan akses masyarakat terhadap sarana olahraga, mendorong aktivitas fisik secara rutin, serta mendukung terwujudnya lingkungan yang lebih sehat dan produktif.
-"Alhamdulillah, Ibu Lurah telah merealisasikan jogging track dan ini adalah salah satu program Pemerintah Kota Kediri, salah satunya adalah Program MERATA. Diharapkan seluruh pembangunan yang ada di kelurahan ini merata, baik berkaitan dengan pembangunan di bidang pendidikan, kesehatan, olahraga, dan lain sebagainya," jelasnya.
-Lebih lanjut, Mbak Wali menegaskan bahwa keberhasilan pembangunan dan pelaksanaan program pemerintah membutuhkan kolaborasi seluruh elemen masyarakat. Melalui kegiatan ini, Mbak Wali berharap terbangun kebersamaan, rasa kekeluargaan, persatuan, dan semangat gotong royong untuk mewujudkan Kota Kediri yang MAPAN (Maju, Agamis, Produktif, Aman, dan Ngangeni). "Saya menyampaikan terima kasih kepada seluruh pihak yang menyelenggarakan kegiatan pada pagi hari ini. Semoga semua kegiatan bisa berjalan dengan lancar dan kita semua diberikan manfaat, salah satunya adalah manfaat sehat serta manfaat bahagia," pungkasnya.
-Turut hadir, Sekretaris Daerah Endang Kartika, Wakil Ketua DPRD sekaligus Ketua DPD Partai Golkar Kota Kediri Sudjono Teguh, Ketua Komisi C DPRD Kota Kediri Agung Purnomo, Asisten Perekonomian dan Pembangunan Eko Lukmono, Ketua DPD LDII Kota Kediri Agung Riyanto, Tiga Pilar Kecamatan Pesantren, Lurah se-Kecamatan Pesantren, dan tamu undangan lainnya.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Mbak Wali Persembahkan Wajah Baru Jalan Stasiun di Penghujung 2025
-Pj Wali Kota Kediri Zanariah Berangkatkan Jalan Sehat Harmoni
-Pj Wali Kota Kediri Zanariah Berangkatkan dan Ikuti Jalan Sehat Hari Koperasi ke-77
-Wali Kota Kediri Berangkatkan Jalan Sehat Santri Sarungan 2023
-Wali Kota Kediri Beri Pesan Atlet NPC Sebelum Berlaga di Peparnas XVI Papua 2021
-×
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Dojo Kodim 0811/Tuban …
+The Sunrise, Lima …
+Bantu Ringankan Beban …
+MAN 1 Tuban Raih …
+Tuban Investment Forum …
+Tasyakuran HUT KORPRI …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+Cung & Ndhuk Tuban 2026 Resmi Terpilih, Bupati Mas Lindra Ajak Duta Wisata Promosikan Potensi Daerah hingga Tingkat Nasional
+Beranda
+Berita
+Cung & Ndhuk Tuban 2026 Resmi Terpilih, Bupati Mas Lindra Ajak Duta Wisata Promosikan Potensi Daerah hingga Tingkat Nasional
+Bupati Tuban Aditya Halindra Faridzky menyerahkan penghargaan kepada Cung dan Ndhuk Tuban 2026 terpilih. (dadang)
+Cung & Ndhuk Tuban 2026 Resmi Terpilih, Bupati Mas Lindra Ajak Duta Wisata Promosikan Potensi Daerah hingga Tingkat Nasional
+ 26 July 2026 08:39
+ Yavid
+Kegiatan Bupati dan Wakil Bupati
+, 
+ 508
+Tubankab
+ – Pemilihan Duta Wisata Cung & Ndhuk Kabupaten Tuban 2026 mencapai puncaknya. Setelah melalui serangkaian seleksi dan pembekalan, 20 finalis tampil pada malam Grand Final di Taman Hutan Kota Abhipraya Tuban, Sabtu (25/7) malam. Kegiatan tersebut sekaligus menjadi penentuan Cung & Ndhuk yang akan mengemban amanah sebagai Duta Wisata Kabupaten Tuban.
+Ajang yang digelar setiap dua tahun sekali tersebut merupakan program Dinas Kebudayaan, Kepemudaan dan Olahraga serta Pariwisata (Disbudporapar) Kabupaten Tuban bekerja sama dengan Paguyuban Cung & Ndhuk Tuban dan didukung berbagai pihak. Pemilihan ini menjadi bagian dari upaya mengenalkan potensi pariwisata, kebudayaan, dan ekonomi kreatif Kabupaten Tuban melalui peran generasi muda.
+Kepala Disbudporapar Kabupaten Tuban, Mohammad Emawan Putra, S.E., M.A.P., menyampaikan bahwa rangkaian Pemilihan Cung & Ndhuk Tuban 2026 telah dimulai sejak Mei 2026 melalui proses pendaftaran. Para peserta kemudian mengikuti prakarantina secara daring dengan pembekalan mengenai 
+personal branding, grooming, dan self-confidence
+.
+Berlanjut ke tahap berikutnya, para peserta mengikuti 
+Preliminary
+ and 
+Talent Show
+ di Atrium Citimall Tuban pada 12 Juli 2026. Sebelum memasuki masa karantina dan malam grand final, para finalis juga mendapat pembekalan khusus dari Bupati Tuban di rumah dinas, kompleks Pendapa Kridha Manunggal.
+Menurut Emawan, seluruh tahapan tersebut tidak sekadar ditujukan untuk memilih putra-putri terbaik sebagai ikon pariwisata. Para finalis juga dibekali wawasan kepariwisataan, kecintaan terhadap budaya daerah, kemampuan komunikasi publik, serta kecakapan memanfaatkan teknologi digital untuk mempromosikan potensi Kabupaten Tuban.
+"Melalui Cung & Ndhuk, kami berharap lahir generasi muda yang mampu menjadi mitra pemerintah dalam memperkenalkan destinasi wisata, melestarikan budaya, serta mengangkat produk ekonomi kreatif Kabupaten Tuban ke tingkat regional maupun nasional," ujarnya.
+Sejalan dengan harapan tersebut, Bupati Tuban, Aditya Halindra Faridzky, S.E., mengatakan penyelenggaraan Cung & Ndhuk tahun ini menunjukkan kolaborasi yang semakin baik antara pemerintah daerah, Paguyuban Cung & Ndhuk Tuban, serta berbagai mitra.
+"Setiap dua tahun sekali Cung & Ndhuk digelar untuk memilih duta wisata Kabupaten Tuban. Tahun ini pelaksanaannya semakin baik karena seluruh pihak berkolaborasi. Paguyuban Cung & Ndhuk bersama pemerintah memiliki semangat yang sama untuk mengenalkan potensi wisata Tuban hingga tingkat provinsi dan nasional," ungkap Mas Lindra.
+Mas Lindra menilai generasi muda memiliki peran penting di tengah upaya setiap daerah mengembangkan sektor pariwisata. Terlebih, anak muda memiliki cara berkomunikasi yang kreatif dan dekat dengan masyarakat serta didukung kemampuan memanfaatkan berbagai platform digital.
+"Anak-anak muda memiliki cara berkomunikasi yang dekat dengan masyarakat. Manfaatkan media digital dan teknologi untuk mengenalkan wisata, budaya, serta potensi Kabupaten Tuban dengan cara yang kreatif, positif, dan membanggakan," pesannya.
+Tak hanya kepada pemenang, Mas Lindra juga memberikan apresiasi kepada seluruh finalis yang telah menunjukkan kemampuan terbaik selama proses seleksi.
+"Selamat kepada Cung & Ndhuk Tuban 2026 yang telah terpilih. Namun saya juga mengucapkan selamat kepada seluruh 20 finalis karena semuanya merupakan putra-putri terbaik Kabupaten Tuban. Terima kasih kepada para orang tua yang telah mendukung putra-putrinya hingga berada di titik ini," tuturnya.
+Bagi mereka yang terpilih, Mas Lindra mengingatkan bahwa penobatan sebagai Cung & Ndhuk justru menjadi awal untuk menjalankan peran sebagai Duta Wisata Kabupaten Tuban. Karena itu, ia meminta para pemenang tidak larut dalam euforia dan tetap menjaga sikap selama menjalankan amanah.
+"Jangan berlebihan dalam euforia. Jalankan amanah dengan sebaik-baiknya, terus belajar, tetap rendah hati, dan selalu menghormati orang tua serta semua pihak yang telah membimbing kalian," tegasnya.
+Di sela malam grand final, suasana semakin semarak saat Bupati Tuban bernyanyi bersama Raka Raki Jawa Timur serta duta wisata dari berbagai kabupaten/kota di Jawa Timur yang hadir sebagai tamu kehormatan. Penampilan tersebut mendapat sambutan hangat dari Forkopimda, undangan, dan masyarakat yang memadati Taman Hutan Kota Abhipraya.
+Puncaknya, dewan juri menetapkan Abdullah Fitim dari SMAN 4 Tuban sebagai Cung Tuban 2026 dan Alexsandria Zelviera dari SMAN 2 Tuban sebagai Ndhuk Tuban 2026.
+Menyusul keduanya, posisi Wakil I Cung Tuban 2026 diraih Fulvian Dante Firja dari SMAN 1 Tuban, sedangkan Wakil I Ndhuk Tuban 2026 diraih Tsany Nadia Zafira dari UPN Veteran Jawa Timur Surabaya. Adapun Wakil II Cung Tuban 2026 diraih M. Sulton Auliak dari SMAN 3 Tuban dan Wakil II Ndhuk Tuban 2026 diraih Aureli Yumna Syahada dari SMAN 1 Tuban.
+Pada jajaran Top 4, terpilih M. Rizki Romadhon dari SMAN 1 Tuban dan Dewi Bunga Anggraeni Pratiwi dari UPN Veteran Jawa Timur Surabaya. Sementara itu, posisi Top 5 diraih Ahmad Marzuki dari SMAN 2 Tuban dan Febriyanti Az-Zahra Wicaksono dari UPN Veteran Jawa Timur Surabaya.
+Untuk kategori atribut, M. Sa'id Husaein Al-Farizy dari Universitas Airlangga Surabaya meraih gelar Cung Berbakat, sedangkan Zahra Bilqiis Hardianingsih dari MAN 1 Tuban dinobatkan sebagai Ndhuk Berbakat. Gelar Cung Favorit diraih M. Arrozak Khakim dari SMAN 2 Tuban, sementara Ndhuk Favorit diberikan kepada Maulidia Aisyah Herliyan Neha dari Universitas Brawijaya Malang.
+Para pemenang tersebut ditentukan oleh dewan juri dari unsur legisla
 
-## https://www.blitarkab.go.id/2026/11/29/bupati-blitar-buka-kontes-ternak-dan-expo-peternakan-2026-dorong-kebangkitan-ekonomi-peternak/
+## https://tubankab.go.id/entry/5-000-peserta-meriahkan-konser-literasi-himpaudi-mas-lindra-tekankan-pentingnya-pendidikan-anak-usia-dini
 STATUS 200
-JUDUL: Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
+JUDUL: 5.000 Peserta Meriahkan Konser Literasi HIMPAUDI, Mas Lindra Tekankan Pentingnya Pendidikan Anak Usia Dini  | Situs Resmi Pemerintah Kabupaten Tuban
 TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/11/IMG-20261129-WA0047-1.jpg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/11/IMG-20261129-WA0047-1.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
+OG_IMAGE: 
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-11/1001571082.jpg
 ISI:
-Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
-Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
-Upload by Web Admin - Minggu, 29 November 2026
-Pemkab Blitar
- – Bupati Blitar Drs. H. Rijanto MM, secara resmi membuka Kontes Kambing Boer, Domba, dan Kambing PE Bupati Blitar Cup serta Expo Peternakan dan Perikanan Tahun 2026 di Pasar Hewan Terpadu Srengat pada Minggu (29/11/2026).
-Dalam sambutannya, Bupati Blitar menyampaikan bahwa Kabupaten Blitar memiliki potensi peternakan yang besar, dengan populasi kambing mencapai 376.456 ekor dan domba sebanyak 21.204 ekor. Potensi tersebut diharapkan dapat terus dikembangkan untuk meningkatkan perekonomian dan kesejahteraan masyarakat.
-Melalui kontes dan expo ini menjadi momentum untuk menggerakkan kembali aktivitas perdagangan ternak, memperluas jejaring usaha, serta meningkatkan kualitas dan daya saing peternak.
-Tak hanya kontes kambing dan domba, kegiatan juga dimeriahkan dengan kontes burung kicau, kontes entog, lomba mewarnai tingkat TK, serta Expo Peternakan dan Perikanan.
-Melalui kegiatan ini, Pemerintah Kabupaten Blitar berharap sektor peternakan dan perikanan semakin berkembang, melahirkan ternak unggul, memperkuat peluang usaha, serta memberikan kontribusi nyata bagi kesejahteraan masyarakat.
-Sejalan dengan tema “Unggul Ternaknya, Maju Usahanya, Sejahtera Bersama Menuju Terwujudnya Kabupaten Blitar Berdaya dan Berjaya”, kegiatan ini diharapkan menjadi salah satu penggerak kemajuan sektor peternakan di Kabupaten Blitar
-Berita Lainnya
-Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
-Bupati Blitar: Menanam Pohon Harus Jadi Budaya, Bukan Seremonial
-Bupati Blitar Ajak Perkuat Komitmen Pelayanan Kesehatan Pada Peringatan HKN ke-62
-Pemkab Blitar Salurkan Bantuan Benih Pertanian di Serang
-Bupati Blitar Resmikan Produksi Obat Herbal di Desa Tapakrejo
+5.000 Peserta Meriahkan Konser Literasi HIMPAUDI, Mas Lindra Tekankan Pentingnya Pendidikan Anak Usia Dini | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
+Beranda
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Dojo Kodim 0811/Tuban …
+The Sunrise, Lima …
+Bantu Ringankan Beban …
+MAN 1 Tuban Raih …
+Tuban Investment Forum …
+Tasyakuran HUT KORPRI …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+5.000 Peserta Meriahkan Konser Literasi HIMPAUDI, Mas Lindra Tekankan Pentingnya Pendidikan Anak Usia Dini
+Beranda
+Berita
+5.000 Peserta Meriahkan Konser Literasi HIMPAUDI, Mas Lindra Tekankan Pentingnya Pendidikan Anak Usia Dini
+Pelaksanaan Konser Literasi di GOR Rangga Jaya Anoraga Tuban. (agus)
+5.000 Peserta Meriahkan Konser Literasi HIMPAUDI, Mas Lindra Tekankan Pentingnya Pendidikan Anak Usia Dini
+ 18 November 2026 15:11
+ Yavid
+Kegiatan Bupati dan Wakil Bupati
+, 
+ 357
+Tubankab
+ – HIMPAUDI kabupaten Tuban menggelar Konser Literasi yang diikuti sekitar 5.000 peserta yang terdiri atas peserta didik PAUD, guru, dan orang tua, Rabu (18/11), di GOR Rangga Jaya Anoraga Tuban. Kegiatan yang dikemas melalui senam bersama menjadi bagian dari peringatan HUT ke-21 HIMPAUDI Kabupaten Tuban sekaligus perayaan Hari Jadi ke-733 Kabupaten Tuban. 
+Kegiatan semakin semarak dengan hadirnya Kak Ria Enes dan Susan turut memeriahkan kegiatan. Pada kesempatan ini, Bupati Tuban bersama Forkopimda Tuban juga meluncurkan buku berjudul "Persahabatan di Hutan Jati Tuban" karya guru yang tergabung di HIMPAUDI Tuban. 
+Dalam kesempatan tersebut, Bupati Tuban, Aditya Halindra Faridzky menyampaikan apresiasi kepada seluruh guru dan tenaga pendidik PAUD yang telah berperan memberikan pendidikan sejak usia dini. Menurutnya, pendidikan PAUD merupakan fondasi penting bagi tumbuh kembang anak sekaligus menjadi fase awal pembentukan karakter.
+"Di fase inilah karakter anak mulai dibentuk, nilai-nilai kebaikan ditanamkan, dan anak mulai belajar mengenal lingkungan serta membangun kebiasaan positif. Karena itu, kami mengucapkan terima kasih kepada seluruh guru dan pendidik yang telah dengan penuh dedikasi mendampingi anak-anak sejak dini,” ungkapnya.
+Bupati yang akrab disapa Mas Lindra tersebut menegaskan bahwa Pemkab Tuban akan terus memberikan perhatian terhadap sektor pendidikan. Pendidikan, lanjutnya, merupakan aset jangka panjang daerah yang memiliki peran strategis dalam menentukan kualitas sumber daya manusia dan kemajuan daerah di masa mendatang.
+Adapun pendidikan yang semakin baik, imbuhnya, diyakini akan mendorong kemajuan daerah sekaligus meningkatkan kesejahteraan masyarakat. Karena itu, upaya peningkatan kualitas pendidikan perlu dilakukan secara berkelanjutan, mulai dari penyediaan sarana prasarana hingga penguatan kualitas pembelajaran.
+Salah satu bentuk dukungan Pemkab Tuban yakni melalui penyaluran alat peraga pendidikan untuk satuan pendidikan. Fasilitas tersebut diharapkan dapat menunjang proses belajar mengajar yang lebih interaktif, kreatif, dan menyenangkan, sehingga anak-anak dapat belajar sesuai tahapan perkembangan mereka.
+Orang nomor satu di Tuban itu menerangkan bahwa Konser Literasi yang digelar HIMPAUDI Kabupaten Tuban menjadi momentum untuk terus bertumbuhnya budaya literasi. Sekaligus menegaskan pentingnya pendidikan anak usia dini sebagai fondasi pembentukan karakter generasi masa depan.
+Mas Lindra juga menitipkan pesan kepada para guru agar senantiasa menjadi teladan bagi anak didik. Di tengah tantangan perkembangan zaman yang semakin kompleks, guru tidak hanya berperan menyampaikan pengetahuan, tetapi juga menjadi contoh dalam sikap, perilaku, dan nilai-nilai kehidupan.
+“Anak-anak belajar bukan hanya dari apa yang disampaikan, tetapi juga dari apa yang mereka lihat. Karena itu, guru harus menjadi teladan yang baik. Mari bersama-sama menciptakan lingkungan pendidikan yang menyenangkan, penuh kasih sayang, dan mampu membentuk anak-anak Tuban menjadi generasi yang berkarakter,” pesannya.
+Melalui Konser Literasi ini, HIMPAUDI Kabupaten Tuban diharapkan semakin memperkuat kolaborasi antara pendidik, orang tua, dan pemerintah dalam mendukung pendidikan anak usia dini. Semangat literasi yang ditanamkan sejak kecil menjadi bekal penting untuk membangun generasi Tuban yang cerdas, kreatif, berkarakter, dan siap menghadapi masa depan. 
+(ags/yav)
+ -
+comments powered by 
+Disqus
+Berita Populer
+Agenda
+ Agenda hari ini dan kedepan belum ada
+Pengumuman
+Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban
+Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA)
+Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA)
+TELEPON PENTING
+IRD RSUD dr. R. Koesma
+ 321010
+PMI
+ 321089
+PEMADAM
+ (0356) 321016
+UGD RS NU
+ 328299
+UGD RS Muhammadiyah
+ 321334
+POLRES Tuban
+ 321290
+KODIM 0811 Tuban
+ 321200
+TELKOM
+ 108
+PLN
+ 123
+PDAM Tirta Lestari Tuban
+ (0356) 321478
+IGD RS. MEDIKA MULIA
+ (0356) 321222 / 0858 005 719 94
+Apotik Jaga
+ Apotek jaga hari ini dan kedepan belum ada
+Galeri Video
+Desa Digital : Menuju Tuban Smart City
+UPACARA PENGIBARAN BENDERA HUT KE-79 RI DI GOR RANGGA JAYA ANORAGA TUBAN
+MAS LINDRA KUKUHKAN PASKIBRAKA KABUPATEN TUBAN 2024
+PESONA TUBAN
+Launcing Si Mas Ganteng
+Pengunjung
 
-## https://kabar.tulungagung.go.id/plt-bupati-tulungagung-dorong-asn-salurkan-zis-melalui-baznas/
+## https://tubankab.go.id/entry/nilai-indeks-kualitas-kebijakan-tuban-naik-20-3-poin-raih-predikat-unggul-dari-lan-ri
 STATUS 200
-JUDUL: Plt. Bupati Tulungagung Dorong ASN Salurkan ZIS Melalui Baznas
+JUDUL: Nilai Indeks Kualitas Kebijakan Tuban Naik 20,3 Poin, Raih Predikat Unggul dari LAN RI  | Situs Resmi Pemerintah Kabupaten Tuban
 TGL_META: 
-OG_IMAGE: https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261130171326_IMG_8258-SAP-Decoration-scaled-e1796041289260-1024x579.jpg
-GAMBAR: https://kabar.tulungagung.go.id/wp-content/uploads/2025/07/cropped-cropped-640px-Lambang-tulungagung.png | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261130171326_IMG_8258-SAP-Decoration-scaled-e1796041289260.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC09466-1-scaled-e1795831163784-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC09466-1-scaled-e1795831163784-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261125203100_IMG_8084-SAP-Decoration-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC_4627-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/25-x-4-m-640x1024.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/03/IMG_1355-1024x256.png
+OG_IMAGE: 
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-11/ikk-1.png
 ISI:
-Plt. Bupati Tulungagung Dorong ASN Salurkan ZIS Melalui Baznas – KABAR TULUNGAGUNG
-Skip to content
-Plt. Bupati Tulungagung Dorong ASN Salurkan ZIS Melalui Baznas
-By 
-Diskominfo
-30 November 2026 
-7:21 pm
-TULUNGAGUNG
- – Pelaksana Tugas (Plt.) Bupati Tulungagung, Ahmad Baharudin, mendorong seluruh aparatur sipil negara (ASN) di lingkungan Pemerintah Kabupaten Tulungagung untuk menyalurkan zakat, infak, dan sedekah (ZIS) melalui Badan Amil Zakat Nasional (Baznas). Langkah tersebut dinilai penting untuk mengoptimalkan penghimpunan dan pengelolaan dana umat agar lebih terkoordinasi, transparan, serta memberikan manfaat yang lebih luas bagi masyarakat.
-Dorongan tersebut disampaikan Ahmad Baharudin saat menghadiri kegiatan Gebyar ZIS (Gerakan Bersama Membayar Zakat, Infak, dan Sedekah) di Pendopo Kongas Arum Kusumaning Bongso Tulungagung, Senin (30/11/2026).
-Dalam kesempatan itu, Ahmad Baharudin menyampaikan bahwa selama ini belum seluruh ASN menyalurkan zakat melalui Baznas. Sebagian di antaranya masih menyalurkan zakat secara langsung kepada penerima manfaat.
-Meski demikian, ia mengimbau agar penyaluran dilakukan melalui lembaga resmi sehingga penghimpunan dan pendistribusiannya dapat dikelola secara lebih optimal.
-“Selama ini memang ada yang menyalurkan melalui Baznas, tetapi ada juga yang langsung kepada penerima manfaat. Kami sarankan disalurkan melalui Baznas agar pengelolaannya lebih maksimal. Kita dorong zakat melalui Baznas,” ujarnya.
-Ia menegaskan, Pemkab Tulungagung akan mendorong peningkatan kesadaran dan kepatuhan ASN dalam menunaikan kewajiban zakat. Perhatian khusus juga diberikan kepada pejabat eselon II dan III agar dapat menjadi contoh bagi ASN lainnya.
-Menurut Ahmad Baharudin, kepala organisasi perangkat daerah (OPD) memiliki peran penting dalam menggerakkan sekaligus memfasilitasi pembayaran ZIS di lingkungan kerja masing-masing.
-“Seluruh ASN muslim diharapkan menunaikan zakat melalui Baznas. Kepala OPD juga harus menjadi pelopor untuk menggerakkan dan memfasilitasi pembayaran ZIS di lingkungan kerjanya masing-masing,” tegasnya.
-Ia menambahkan, ASN yang tertib menunaikan kewajiban zakat akan mendapatkan apresiasi. Sementara itu, pelaksanaan kewajiban tersebut juga akan menjadi bahan evaluasi bagi ASN yang belum menunaikannya.
-Sementara itu, Ketua Baznas Kabupaten Tulungagung, Abdul Wachid, mengungkapkan bahwa potensi zakat dari kalangan ASN di daerah tersebut cukup besar. Dengan jumlah lebih dari 10 ribu ASN, potensi penghimpunan zakat diperkirakan dapat mencapai Rp20 miliar.
-Namun, potensi tersebut belum sepenuhnya tergarap. Saat ini, baru sekitar 30 persen ASN yang menyalurkan zakat melalui Baznas.
-“Potensi zakat ASN di Tulungagung bisa mencapai Rp20 miliar. Namun, selama ini baru sekitar 30 persen yang sudah melalui Baznas. Kami berharap ke depan ada dorongan dari Plt. Bupati agar pembayaran zakat ASN bisa lebih optimal melalui Baznas,” ungkap Wachid.
-Menurutnya, optimalisasi penghimpunan ZIS tidak hanya berorientasi pada peningkatan jumlah dana yang terkumpul, tetapi juga bagaimana dana tersebut dapat dimanfaatkan untuk mendukung pemberdayaan ekonomi masyarakat.
-Ia menjelaskan, Tulungagung memiliki potensi ekonomi yang besar, mulai dari sektor UMKM, pertanian, hingga industri rumah tangga. Potensi tersebut perlu didukung akses permodalan agar masyarakat dapat mengembangkan usaha secara berkelanjutan.
-Sebagai bentuk dukungan, Baznas telah menjalankan sejumlah program pemberdayaan ekonomi. Salah satunya melalui program Mocor, yakni bantuan permodalan tanpa bunga. Hingga saat ini, total bantuan pinjaman yang telah disalurkan di Tulungagung mencapai Rp1,9 miliar.
-Selain itu, Baznas juga memiliki program bantuan permodalan tanpa kewajiban pengembalian bagi kelompok masyarakat tertentu, termasuk peternak, serta bantuan untuk mendukung pembangunan dan kesejahteraan masyarakat.
-“Kami memiliki peran untuk mendorong potensi ekonomi masyarakat. Karena itu, persoalan permodalan menjadi salah satu perhatian. Dana zakat harus bisa dikelola untuk mendukung pertumbuhan ekonomi dan pemberdayaan masyarakat,” jelasnya.
-Wachid juga memaparkan bahwa pada 2025, Kabupaten Tulungagung pernah meraih peringkat pertama indeks zakat tingkat Jawa Timur dan peringkat ketiga tingkat nasional. Namun, dalam perkembangannya, penghimpunan zakat dari kalangan ASN mengalami penurunan.
-Untuk 2026, pihaknya memperkirakan capaian indeks zakat berpotensi mengalami penurunan meskipun tidak terlalu signifikan. Penurunan penghimpunan zakat diperkirakan mencapai sekitar Rp50 juta. Oleh karena itu, dukungan pemerintah daerah dinilai diperlukan untuk meningkatkan kembali capaian penghimpunan ZIS.
-“Kami mohon arahan dan dukungan Pemkab Tulungagung agar zakat ASN bisa disalurkan melalui Baznas. Dengan begitu, penghimpunan lebih terkoordinasi dan manfaatnya bisa dirasakan lebih luas oleh masyarakat,” harapnya.
-Dalam kesempatan tersebut, Wachid turut menyampaikan bahwa Baznas Tulungagung telah menyalurkan dana ZIS sebesar Rp1,527 miliar kepada lebih dari 1.000 penerima manfaat. Penyaluran tersebut antara lain ditujukan untuk mendukung pengembangan usaha masyarakat di berbagai sektor.
-Ia berharap sinergi antara Baznas dan Pemkab Tulungagung semakin kuat sehingga potensi zakat, infak, dan sedekah dapat dihimpun serta disalurkan secara tepat sasaran.
-Melalui optimalisasi penghimpunan ZIS, dana yang terkumpul diharapkan tidak hanya membantu masyarakat yang membutuhkan, tetapi juga mendukung pemberdayaan ekonomi umat melalui berbagai program produktif dan berkelanjutan. (moh/diskominfotulungagung)
-Previous Article
-Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISGITA
-Berita Terkait
- Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISG ... 
-28 November 2026
- 50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Peru ... 
-28 November 2026
- Gerak Jalan Kreasi Napak Tilas Ketandan Bonorowo Semarakkan Hari ... 
-25 November 2026
-Berita Terkait
-1
-PLT Bupati Serahkan Alsintan Untuk Kelompok Tani di Tulungagung
-14 October 2026
-2
-Tangani Dampak Kekeringan, Pemkab Tulungagung Salurkan 6 Truk Tangki Air Bersih ke Wilayah Terdampak
-12 October 2026
-3
-Pemkab Tulungagung Perkuat Sinergi Lintas Sektor untuk Kendalikan Inflasi dan Jaga Ketahanan Pangan
-13 August 2026
-Kategori
-BANTUAN SOSIAL
-(78)
-BERITA RESMI STATISTIK
-(2)
-CPNS PPPK
-(24)
-DINKES
-(6)
-EKONOMI DAN KEUANGAN
-(60)
-FOTO KEGIATAN
-(1076)
-JURNALIS WARGA
-(12)
-KEAGAMAAN
-(101)
-KEBUDAYAAN
-(84)
-KESEHATAN
-(109)
-KETAHANAN PANGAN
-(16)
-OLAHRAGA
-(52)
-PARIWISATA
-(40)
-PEMBANGUNAN & INFRASTRUKTUR
-(16)
-PEMERINTAHAN
-(1312)
-TEKNOLOGI DAN INFORMASI
-(24)
-Tulungagung Update
-(1178)
-UMKM & KOPERASI
-(15)
-error: 
-Content is protected !!
+Nilai Indeks Kualitas Kebijakan Tuban Naik 20,3 Poin, Raih Predikat Unggul dari LAN RI | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
+Beranda
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Dojo Kodim 0811/Tuban …
+The Sunrise, Lima …
+Bantu Ringankan Beban …
+MAN 1 Tuban Raih …
+Tuban Investment Forum …
+Tasyakuran HUT KORPRI …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+Nilai Indeks Kualitas Kebijakan Tuban Naik 20,3 Poin, Raih Predikat Unggul dari LAN RI
+Beranda
+Berita
+Nilai Indeks Kualitas Kebijakan Tuban Naik 20,3 Poin, Raih Predikat Unggul dari LAN RI
+Asisten Perekonomian dan Pembangunan Setda Tuban, Agus Wijaya, menerima penghargaan Indeks Kualitas Kebijakan 2026 dari LAN RI (ist).
+Nilai Indeks Kualitas Kebijakan Tuban Naik 20,3 Poin, Raih Predikat Unggul dari LAN RI
+ 26 November 2026 13:21
+ Yavid
+Kegiatan Pemerintahan
+, 
+ 228
+Tubankab 
+– Kabupaten Tuban meraih predikat Unggul dalam Pengukuran Indeks Kualitas Kebijakan (IKK) Tahun 2026 yang diselenggarakan Lembaga Administrasi Negara (LAN) RI. Nilai yang diperoleh mencapai 91,2, meningkat 20,3 poin dibandingkan tahun sebelumnya yang tercatat sebesar 70,9.
+Predikat tersebut diterima Bupati Tuban Aditya Halindra Faridzky, S.E., yang diwakili Asisten Perekonomian dan Pembangunan Setda Kabupaten Tuban, Agus Wijaya, dalam acara penganugerahan di Platinum Hotel and Convention, Balikpapan, Kalimantan Timur, Kamis (26/11).
+Agus Wijaya menjelaskan, pengukuran IKK dilaksanakan setiap tahun untuk menilai kualitas kebijakan pemerintah, mulai dari tahap perencanaan, pelaksanaan, hingga evaluasi dampaknya terhadap masyarakat. Dalam penilaian tahun ini, nilai 91,00 hingga 100 masuk kategori Unggul. Dengan capaian 91,2, Kabupaten Tuban masuk dalam kelompok 50 instansi penerima kualifikasi tersebut.
+Pada penilaian tahun ini, Pemkab Tuban mengajukan tiga kebijakan sebagai lokus pengukuran. Ketiganya berasal dari perangkat daerah berbeda, yakni Bahtera Kita dari Dinas Kependudukan dan Pencatatan Sipil, TOSS dari Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu, serta Pendekar dari Satuan Polisi Pamong Praja dan Pemadam Kebakaran.
+Berdasarkan hasil penilaian, Bahtera Kita memperoleh nilai 92,6, TOSS 91,8, dan Pendekar 89,3. Ketiga kebijakan tersebut menjadi bagian dari capaian Kabupaten Tuban dalam pengukuran kualitas kebijakan tahun ini.
+Capaian tersebut, imbuh Agus Wijaya, sejalan dengan arahan Bupati Tuban Aditya Halindra Faridzky, S.E., agar setiap perangkat daerah menghadirkan kebijakan yang berorientasi pada kebutuhan masyarakat. Kebijakan pemerintah daerah diharapkan tidak sekadar memenuhi aspek perencanaan dan administrasi, tetapi juga mampu memberikan solusi, kemudahan, serta manfaat nyata bagi masyarakat.
+Lebih lanjut, pihaknya berharap predikat Unggul tersebut menjadi dorongan bagi perangkat daerah untuk terus melahirkan kebijakan yang memberikan manfaat lebih luas.
+“Harapan kami, kebijakan yang telah meraih predikat Unggul ini dapat mendorong lahirnya kebijakan-kebijakan lain yang memberikan solusi dan kemudahan bagi masyarakat. Pada akhirnya, setiap kebijakan harus berdampak pada peningkatan kualitas pelayanan kepada masyarakat,” ujarnya.
+Menurutnya, capaian tersebut bukan menjadi tujuan akhir. Perangkat daerah diharapkan terus mengembangkan kebijakan yang responsif terhadap persoalan masyarakat, sekaligus memastikan pelaksanaannya memberikan dampak positif bagi peningkatan pelayanan publik.
+Dengan capaian IKK tahun 2026 ini, Pemkab Tuban diharapkan dapat terus menjaga kualitas perumusan dan pelaksanaan kebijakan di berbagai sektor, sehingga manfaatnya semakin dirasakan masyarakat. 
+(yav)
+ -
+comments powered by 
+Disqus
+Berita Populer
+Agenda
+ Agenda hari ini dan kedepan belum ada
+Pengumuman
+Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban
+Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA)
+Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA)
+TELEPON PENTING
+IRD RSUD dr. R. Koesma
+ 321010
+PMI
+ 321089
+PEMADAM
+ (0356) 321016
+UGD RS NU
+ 328299
+UGD RS Muhammadiyah
+ 321334
+POLRES Tuban
+ 321290
+KODIM 0811 Tuban
+ 321200
+TELKOM
+ 108
+PLN
+ 123
+PDAM Tirta Lestari Tuban
+ (0356) 321478
+IGD RS. MEDIKA MULIA
+ (0356) 321222 / 0858 005 719 94
+Apotik Jaga
+ Apotek jaga hari ini dan kedepan belum ada
+Galeri Video
+Desa Digital : Menuju Tuban Smart City
+UPACARA PENGIBARAN BENDERA HUT KE-79 RI DI GOR RANGGA JAYA ANORAGA TUBAN
+MAS LINDRA KUKUHKAN PASKIBRAKA KABUPATEN TUBAN 2024
+PESONA TUBAN
+Launcing Si Mas Ganteng
+Pengunjung
 
-## https://kabar.tulungagung.go.id/sirajapatni-gayatri-terpilih-sebagai-ikon-baru-tulungagung/
+## https://tubankab.go.id/entry/mas-lindra-pimpin-musyawarah-di-sidonganti-minta-pemdes-benahi-komunikasi-dan-pelayanan
 STATUS 200
-JUDUL: Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung
+JUDUL: Mas Lindra Pimpin Musyawarah di Sidonganti, Minta Pemdes Benahi Komunikasi dan Pelayanan  | Situs Resmi Pemerintah Kabupaten Tuban
 TGL_META: 
-OG_IMAGE: https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_20261123_220517-SAP-Decoration-1024x681.jpg
-GAMBAR: https://kabar.tulungagung.go.id/wp-content/uploads/2025/07/cropped-cropped-640px-Lambang-tulungagung.png | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_20261123_220517-SAP-Decoration-scaled.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/IMG_3346-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC00281-Ratnoeko-Utomo-150x150.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261130171326_IMG_8258-SAP-Decoration-scaled-e1796041289260-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/DSC09466-1-scaled-e1795831163784-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261125203100_IMG_8084-SAP-Decoration-330x220.jpg | https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/25-x-4-m-640x1024.jpg
+OG_IMAGE: 
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-11/sidonganti-1.png
 ISI:
-Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung – KABAR TULUNGAGUNG
-Skip to content
-Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung
-By 
-Diskominfo
-24 November 2026 
-10:48 am
-TULUNGAGUNG
- – Pemerintah Kabupaten (Pemkab) Tulungagung mulai merumuskan ikon daerah yang diharapkan menjadi representasi identitas, sejarah, budaya, sekaligus kebanggaan masyarakat. Sosok Gayatri Rajapatni menjadi salah satu figur yang mengemuka dalam sarasehan pertimbangan pemilihan ikon daerah yang digelar di Pendopo Kongas Arum Kusumaning Bongso, Senin (23/11/2026).
-Dalam sarasehan tersebut, terdapat empat calon ikon yang menjadi bahan pembahasan, yakni Homo Wajakensis, Gayatri Rajapatni, Reog Kendang, dan Tombak Kiai Upas. Keempatnya dinilai memiliki akar sejarah dan budaya yang kuat serta merepresentasikan kekayaan Kabupaten Tulungagung.
-Plt. Bupati Tulungagung, Ahmad Baharudin, yang membuka kegiatan tersebut menyampaikan bahwa Tulungagung memiliki perjalanan peradaban panjang yang menjadi kekuatan dalam membangun identitas daerah.
-Menurutnya, keberadaan Homo Wajakensis yang dikenal hingga dunia internasional menjadi bukti penting sejarah peradaban manusia di Tulungagung. Selain itu, sosok Gayatri Rajapatni juga memiliki peran besar dalam perjalanan sejarah kerajaan di Nusantara.
-“Peradaban tua zaman purba ditandai fosil Wajakensis yang diakui dunia yang ada di Tulungagung. Juga Ibu Gayatri yang telah memberikan ilmunya kepada para bangsawan dan para raja, sehingga Tulungagung ini penuh sejarah,” ujar Ahmad Baharudin.
-Ia menambahkan, berbagai situs peninggalan sejarah menunjukkan bahwa peradaban di wilayah Tulungagung telah berkembang jauh sebelum masuknya Islam.
-“Tulungagung ini kalau dilihat dari sejarah, ini adalah miniatur Indonesia dan juga disebut gudangnya seni budaya dan ilmu di Indonesia, bahkan Solonya Jawa Timur,” imbuhnya.
-Melalui sarasehan tersebut, Ahmad Baharudin berharap para tokoh budaya, sejarawan, akademisi, dan pemerhati sejarah dapat memberikan pandangan serta pertimbangan secara objektif dalam menentukan ikon daerah.
-Pemkab Tulungagung menginginkan ikon yang dipilih tidak hanya dikenal di tingkat lokal, tetapi juga mampu memperkenalkan dan mengangkat nama Tulungagung di tingkat nasional hingga internasional.
-“Maka dari itu kami hadirkan jenengan semua, nanti dibahas agar ada ikon bagi Kabupaten Tulungagung yang bisa diangkat secara internasional dan nasional untuk menjadi wajah Kabupaten Tulungagung,” jelasnya.
-Ia menegaskan, penentuan ikon daerah perlu mempertimbangkan berbagai aspek, mulai dari nilai sejarah, filosofi, kekuatan identitas, potensi pengembangan, hingga penerimaan masyarakat.
-Ikon yang ditetapkan nantinya diharapkan mampu mencerminkan karakter dan jati diri Tulungagung, sekaligus memiliki landasan historis dan filosofis yang kuat.
-Ahmad Baharudin juga mengajak seluruh peserta sarasehan untuk menyampaikan pandangan secara terbuka dan objektif. Dengan demikian, keputusan yang dihasilkan tidak sekadar menjadi simbol daerah, tetapi juga dapat menumbuhkan rasa memiliki dan kebanggaan masyarakat terhadap Tulungagung.
-Sementara itu, Kepala Dinas Lingkungan Hidup (DLH) Kabupaten Tulungagung, Anang Pratistianto, mengatakan bahwa ikon daerah yang dirumuskan tersebut direncanakan akan diwujudkan dalam bentuk monumen untuk menggantikan monumen yang saat ini telah ada.
-Previous Article
-Plt. Bupati Tulungagung Pimpin Dialog Kinerja, Perkuat Sinkronisasi dan Akselerasi Pembangunan 2027
-Next Article
-Plt Bupati Tulungagung Buka Konsultasi Publik I RDTR Wilayah Perencanaan Ngunut, Besuki,
-dan Sendang
-Berita Terkait
- Plt. Bupati Tulungagung Dorong ASN Salurkan ZIS Melalui Baznas 
-30 November 2026
- Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISG ... 
-28 November 2026
- 50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Peru ... 
-28 November 2026
-Berita Terkait
-1
-PLT Bupati Serahkan Alsintan Untuk Kelompok Tani di Tulungagung
-14 October 2026
-2
-Tangani Dampak Kekeringan, Pemkab Tulungagung Salurkan 6 Truk Tangki Air Bersih ke Wilayah Terdampak
-12 October 2026
-3
-Pemkab Tulungagung Perkuat Sinergi Lintas Sektor untuk Kendalikan Inflasi dan Jaga Ketahanan Pangan
-13 August 2026
-Kategori
-BANTUAN SOSIAL
-(78)
-BERITA RESMI STATISTIK
-(2)
-CPNS PPPK
-(24)
-DINKES
-(6)
-EKONOMI DAN KEUANGAN
-(60)
-FOTO KEGIATAN
-(1076)
-JURNALIS WARGA
-(12)
-KEAGAMAAN
-(101)
-KEBUDAYAAN
-(84)
-KESEHATAN
-(109)
-KETAHANAN PANGAN
-(16)
-OLAHRAGA
-(52)
-PARIWISATA
-(40)
-PEMBANGUNAN & INFRASTRUKTUR
-(16)
-PEMERINTAHAN
-(1312)
-TEKNOLOGI DAN INFORMASI
-(24)
-Tulungagung Update
-(1178)
-UMKM & KOPERASI
-(15)
-error: 
-Content is protected !!
+Mas Lindra Pimpin Musyawarah di Sidonganti, Minta Pemdes Benahi Komunikasi dan Pelayanan | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
+Beranda
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Dojo Kodim 0811/Tuban …
+The Sunrise, Lima …
+Bantu Ringankan Beban …
+MAN 1 Tuban Raih …
+Tuban Investment Forum …
+Tasyakuran HUT KORPRI …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+Mas Lindra Pimpin Musyawarah di Sidonganti, Minta Pemdes Benahi Komunikasi dan Pelayanan
+Beranda
+Berita
+Mas Lindra Pimpin Musyawarah di Sidonganti, Minta Pemdes Benahi Komunikasi dan Pelayanan
+Warga bersama Bupati Tuban dan jajaran Forkopimda menunjukkan komitmen menjaga kebersamaan dan kondusivitas Desa Sidonganti. (fuad)
+Mas Lindra Pimpin Musyawarah di Sidonganti, Minta Pemdes Benahi Komunikasi dan Pelayanan
+ 29 November 2026 16:54
+ Yavid
+Kegiatan Bupati dan Wakil Bupati
+, 
+ 439
+Tubankab 
+– Bupati Tuban Aditya Halindra Faridzky, S.E., bersama Kapolresta Tuban Kombes Pol. Jazuli Dani Iriawan, S.I.K., M.Tr.Opsla., dan Komandan Kodim (Dandim) 0811/Tuban Letkol Czi Joko Waluyo Saputro Utomo, S.Hub., Int., turun langsung menemui warga dan Pemerintah Desa (Pemdes) Sidonganti, Kaecamatan Kerek, Minggu (29/11). Pertemuan yang digelar di Kantor Desa Sidonganti tersebut merupakan tindak lanjut atas insiden perusakan dan pembakaran mobil siaga desa pada Sabtu (28/11) malam.
+Hadir pula dalam kegiatan tersebut Sekretaris Daerah Kabupaten Tuban Dr. Ir. Budi Wiyana, M.Si., Kepala Badan Kesatuan Bangsa dan Politik (Bakesbangpol), Kepala Dinas Sosial, Pemberdayaan Perempuan dan Perlindungan Anak serta Pemberdayaan Masyarakat dan Desa (Dinsos P3A PMD), serta jajaran Forkopimcam Kerek.
+Musyawarah yang dibuka Camat Kerek Nanang Wahyudi, S.STP., dan dipimpin langsung oleh Bupati yang akrab disapa Mas Lindra ini berlangsung terbuka dengan mendengarkan aspirasi masyarakat setempat. Dari hasil dialog tersebut, seluruh pihak sepakat menyelesaikan persoalan secara kekeluargaan melalui musyawarah mufakat, disertai komitmen bersama untuk menjaga kondusivitas wilayah.
+Dalam arahannya, Mas Lindra menyampaikan bahwa kehadiran Forkopimda di tengah masyarakat Sidonganti merupakan wujud tanggung jawab pemerintah sebagai pengayom warga. Ia menilai insiden tersebut dipicu oleh miskomunikasi serta tingginya harapan masyarakat terhadap kualitas pelayanan publik di tingkat desa.
+"Kehadiran kami di sini selain bersilaturahmi, juga ingin mendengar dan mengetahui secara langsung persoalan yang terjadi di Desa Sidonganti. Membangun wilayah membutuhkan sinergi yang kuat dan komunikasi yang luwes antara pemerintah desa, BPD, kecamatan, hingga kabupaten," ujar Mas Lindra.
+Bupati juga mengingatkan bahwa tindakan anarkis bukanlah jalan keluar yang tepat. Terlebih, fasilitas seperti mobil siaga sejatinya diperuntukkan bagi kepentingan dan kebutuhan mendesak warga sendiri. Ia menginstruksikan kepala desa beserta seluruh perangkat dan BPD untuk segera berbenah dan meningkatkan kualitas pelayanan.
+"Musyawarah mufakat dan semangat gotong royong harus selalu kita kedepankan. Saya tegaskan kepada Pak Kades beserta jajaran perangkat desa dan BPD agar memperbaiki pola komunikasi dengan masyarakat. Jadikan kejadian ini sebagai pelajaran berharga dan pastikan menjadi yang terakhir kali terjadi di Desa Sidonganti," tegasnya.
+Senada dengan Bupati, Kapolresta Tuban Kombes Pol. Jazuli Dani Iriawan menekankan bahwa jajaran kepolisian bersama TNI dan Pemkab Tuban sejak awal peristiwa langsung bersinergi melakukan langkah-langkah persuasif di lapangan. Ia mengajak warga untuk menahan diri dan mengutamakan penyelesaian masalah secara bijak demi menjaga ketertiban bersama.
+"Sejak semalam kami terus berkoordinasi dengan Mas Bupati dan Pak Dandim. Kami sepakat mengedepankan musyawarah mufakat agar permasalahan ini tuntas dengan baik. Mari kita jaga kepercayaan ini dan bersama-sama merawat Kabupaten Tuban agar senantiasa kondusif, humanis, dan nyaman," tutur Kapolresta.
+Sementara itu, Komandan Kodim 0811/Tuban Letkol Czi Joko Waluyo Saputro Utomo mengajak seluruh elemen masyarakat dan Pemdes Sidonganti untuk terus memupuk kebersamaan. Menurutnya, komunikasi yang terbuka akan menghindarkan desa dari kerugian yang tidak diinginkan.
+"Mari kita kedepankan musyawarah, karena di situlah solusi terbaik dapat ditemukan. Kami dari jajaran TNI siap mendukung dan membantu masyarakat serta pemerintah desa dalam menjaga keamanan dan kondusivitas wilayah," kata Dandim.
+Merespons arahan pimpinan daerah tersebut, Kepala Desa Sidonganti, Ahmad, menyampaikan terima kasih atas perhatian dan pendampingan langsung dari Bupati beserta jajaran Forkopimda. Ia berkomitmen menjadikan peristiwa ini sebagai bahan evaluasi menyeluruh bagi jajaran pemerintah desa.
+"Kejadian ini menjadi pembelajaran berharga bagi kami untuk terus menjaga komunikasi yang baik dengan warga agar tidak terjadi kesalahpahaman, sekaligus meningkatkan kualitas pelayanan kepada masyarakat Desa Sidonganti," ucap Ahmad.
+Kegiatan mediasi ditutup dengan jabat tangan dan saling memaafkan antara perwakilan masyarakat, Pemdes Sidonganti, Forkopimcam Kerek, serta jajaran Forkopimda Kabupaten Tuban. 
+(fufu/yav)
+ -
+comments powered by 
+Disqus
+Berita Populer
+Agenda
+ Agenda hari ini dan kedepan belum ada
+Pengumuman
+Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban
+Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA)
+Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA)
+TELEPON PENTING
+IRD RSUD dr. R. Koesma
+ 321010
+PMI
+ 321089
+PEMADAM
+ (0356) 321016
+UGD RS NU
+ 328299
+UGD RS Muhammadiyah
+ 321334
+POLRES Tuban
+ 321290
+KODIM 0811 Tuban
+ 321200
+TELKOM
+ 108
+PLN
+ 123
+PDAM Tirta Lestari Tuban
+ (0356) 321478
+IGD RS. MEDIKA MULIA
+ (0356) 321222 / 0858 005 719 94
+Apotik Jaga
+ Apotek jaga hari ini dan kedepan belum ada
+Galeri Video
+Desa Digital : Menuju Tuban Smart City
+UPACARA PENGIBARAN BENDERA HUT KE-79 RI DI GOR RANGGA JAYA ANORAGA TUBAN
+MAS LINDRA KUKUHKAN PASKIBRAKA KABUPATEN TUBAN 2024
+PESONA TUBAN
+Launcing Si Mas Ganteng
+Pengunjung
 
-## https://pacitankab.go.id/nyaman-jiwo-beachrun-pacitan-2026-bidik-1-000-pelari-hadirkan-pengalaman-berlari-di-jalur-pesisir/
+## https://tubankab.go.id/entry/peringati-hlun-2026-mas-lindra-ajak-wujudkan-tuban-ramah-lansia
 STATUS 200
-JUDUL: Nyaman Jiwo Beachrun Pacitan 2026 Bidik 1.000 Pelari, Hadirkan Pengalaman Berlari di Jalur Pesisir
-TGL_META: 2026-10-27T01:23:57.000Z
-OG_IMAGE: https://wp1.pacitankab.go.id/wp-content/uploads/2026/10/SnapInsta.to_862340441_18383971549239048_7275797814682319479_n-1024x683.webp
-GAMBAR: https://pacitankab.go.id/_next/image/?url=%2Fimages%2Flogo-dark.webp&w=1080&q=75 | https://pacitankab.go.id/_next/image/?url=%2Fimages%2Flogo-light.webp&w=1080&q=75 | https://pacitankab.go.id/_next/image/?url=https%3A%2F%2Fwp1.pacitankab.go.id%2Fwp-content%2Fuploads%2F2026%2F10%2FSnapInsta.to_862340441_18383971549239048_7275797814682319479_n-1024x683.webp&w=3840&q=75 | https://wp1.pacitankab.go.id/wp-content/uploads/2026/10/SnapInsta.to_866901460_18383971642239048_3079582812990837550_n.webp | https://wp1.pacitankab.go.id/wp-content/uploads/2026/10/SnapInsta.to_868290380_18383971573239048_951778508136653214_n.webp | https://wp1.pacitankab.go.id/wp-content/uploads/2026/10/SnapInsta.to_866158604_18383971537239048_2026297170803764931_n.webp | https://wp1.pacitankab.go.id/wp-content/uploads/2026/10/SnapInsta.to_869372630_18383971702239048_2504445005428827366_n.webp | https://wp1.pacitankab.go.id/wp-content/uploads/2026/10/SnapInsta.to_866525933_18383971672239048_5409839678119060777_n.webp
+JUDUL: Peringati HLUN 2026, Mas Lindra Ajak Wujudkan Tuban Ramah Lansia  | Situs Resmi Pemerintah Kabupaten Tuban
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-05/1001254151.png
 ISI:
-Nyaman Jiwo Beachrun Pacitan 2026 Bidik 1.000 Pelari, Hadirkan Pengalaman Berlari di Jalur Pesisir — Pemerintah Kabupaten Pacitan
-Lompat ke konten utama
-PACITAN
- – Kabupaten Pacitan bersiap menjadi tuan rumah ajang lari trail bertaraf nasional melalui Nyaman Jiwo Beachrun Pacitan 2026. Digelar pada 20 Desember 2026, event ini menargetkan partisipasi 1.000 pelari dengan menawarkan pengalaman berlari menyusuri lanskap pesisir dan destinasi wisata unggulan Pacitan.
-Mengusung konsep 
-coastal running experience
-, Nyaman Jiwo Beachrun memadukan olahraga lari dengan eksplorasi keindahan alam pesisir. Peserta tidak hanya ditantang menaklukkan lintasan, tetapi juga diajak menikmati karakter pantai, jalur berpasir, kawasan permukiman masyarakat, serta panorama alam yang menjadi daya tarik Pacitan.
-Peluncuran Nyaman Jiwo Beachrun Pacitan 2026 berlangsung di Pendopo Kabupaten Pacitan, Senin (26/10/2026). Kegiatan tersebut dihadiri Bupati Pacitan Indrata Nur Bayuaji, unsur Forum Koordinasi Pimpinan Daerah (Forkopimda), Sekretaris Daerah Pacitan, serta komunitas pelari.
-Event Director Nyaman Jiwo Beachrun, Ingga Swardana, mengatakan ajang ini dirancang untuk memperkenalkan potensi wisata Pacitan melalui perspektif olahraga lari.
-“Meskipun trail running, Nyaman Jiwo Beachrun berbeda. Kami ingin mengenalkan Pacitan, khususnya wisata, dari sudut pandang olahraga lari,” terang Ingga seusai peluncuran.
-Empat Kategori, dari Pelari Trail hingga Keluarga
-Nyaman Jiwo Beachrun Pacitan 2026 menghadirkan empat kategori yang dirancang untuk menjangkau peserta dengan kebutuhan dan pengalaman berlari berbeda.
-Berikut empat kategori yang disiapkan panitia:
-21K:
- Mengambil titik start di Pantai Nyawiji.
-12K:
- Dimulai dari Pantai Karangbolong.
-7K:
- Start dan finis di kawasan Race Central, Pantai Srau.
-Family Run 2K:
- Kategori baru yang dirancang untuk pengalaman berlari bersama keluarga.
-Kehadiran kategori Family Run 2K menjadi salah satu pembeda dalam penyelenggaraan tahun ini. Jika kategori jarak jauh menitikberatkan tantangan fisik dan ketahanan pelari, kategori keluarga lebih mengedepankan kebersamaan dan partisipasi lintas generasi.
-Race Director Nyaman Jiwo Beachrun, Aditya Aji Armanta, menjelaskan bahwa Family Run 2K menggunakan konsep 
-pairing
- antara orang tua dan anak.
-“Berbeda dengan format trail run pada umumnya, Family Run 2K dirancang khusus sebagai pengalaman berlari bersama keluarga dengan konsep pairing antara orang tua dan anak,” ungkap Aditya.
-Konsep tersebut membuka kesempatan bagi keluarga untuk menikmati kegiatan olahraga bersama. Dengan demikian, event ini tidak hanya menyasar komunitas pelari berpengalaman, tetapi juga masyarakat yang ingin merasakan aktivitas olahraga rekreatif.
-Pacitan Kembangkan Potensi Sport Tourism
-Penyelenggaraan Nyaman Jiwo Beachrun menjadi bagian dari pengembangan 
-sport tourism
- atau pariwisata berbasis olahraga di Kabupaten Pacitan.
-Konsep ini menggabungkan aktivitas olahraga dengan potensi destinasi wisata. Pantai dan lanskap pesisir menjadi bagian dari pengalaman peserta selama mengikuti perlombaan.
-Pacitan memiliki karakter alam pesisir yang dapat dikembangkan untuk berbagai kegiatan luar ruang. Melalui event lari, destinasi wisata dapat diperkenalkan kepada peserta dari berbagai daerah dengan cara yang berbeda dari kunjungan wisata konvensional.
-Target 1.000 pelari juga membuka peluang bagi pergerakan ekonomi lokal. Kehadiran peserta dan pendamping berpotensi meningkatkan kebutuhan akomodasi, konsumsi, transportasi, serta layanan pendukung wisata selama kegiatan berlangsung.
-Namun, manfaat tersebut perlu didukung kesiapan penyelenggaraan, pengelolaan lingkungan, keamanan lintasan, serta keterlibatan masyarakat di sekitar kawasan yang dilalui peserta.
-Dengan perencanaan yang baik, kegiatan olahraga berbasis alam dapat menjadi salah satu alternatif untuk memperluas daya tarik wisata Pacitan sekaligus mendorong aktivitas ekonomi masyarakat.
-Atlet Ultra Trail Indonesia Tertarik dengan Panorama Pacitan
-Daya tarik lanskap Pacitan turut menjadi alasan bagi atlet lari jarak jauh untuk mengikuti ajang ini. Salah satunya Rahmat Septianto, atlet ultra trail runner Indonesia yang dikenal dengan julukan “Monster of Endurance” atau Mas Jon.
-Rahmat memastikan diri akan ambil bagian dalam Nyaman Jiwo Beachrun Pacitan 2026. Ia mengaku tertarik dengan panorama alam yang ditawarkan kawasan pesisir Pacitan.
-“Dengan view yang luar biasa membuat saya ingin bergabung di event ini,” ungkap Rahmat.
-Kehadiran atlet tersebut diharapkan menambah daya tarik kompetisi sekaligus memperkuat perhatian komunitas lari terhadap potensi lintasan alam di Pacitan.
-Bagi pelari, karakter jalur pesisir menawarkan pengalaman berbeda dibandingkan lintasan jalan raya. Perpaduan medan, pemandangan pantai, dan suasana alam menjadi bagian dari tantangan sekaligus daya tarik tersendiri.
-Peluncuran Jersey Tandai Dimulainya Promosi Event
-Peluncuran Nyaman Jiwo Beachrun Pacitan 2026 ditandai dengan peluncuran jersey untuk masing-masing kategori. Jersey tersebut menjadi bagian dari identitas visual event sekaligus memperkenalkan karakter setiap kategori kepada calon peserta.
-Dengan target 1.000 pelari dan empat pilihan kategori, Nyaman Jiwo Beachrun diharapkan dapat menjangkau komunitas lari, atlet, keluarga, serta masyarakat yang tertarik pada olahraga dan wisata alam.
-Penyelenggaraan pada 20 Desember 2026 akan menjadi momentum untuk mempertemukan olahraga, pariwisata, dan pengalaman menikmati lanskap pesisir Pacitan.
-Lebih dari sekadar perlombaan, Nyaman Jiwo Beachrun membawa gagasan bahwa destinasi wisata dapat dikenalkan melalui aktivitas yang mengajak pengunjung berinteraksi langsung dengan alam.
-Tantangan berikutnya adalah memastikan pengalaman tersebut berlangsung aman, nyaman, dan tetap memperhatikan kelestarian lingkungan. Dengan begitu, pengembangan sport tourism dapat memberikan manfaat bagi peserta, destinasi wisata, dan masyarakat setempat. 
-(Pemkabpacitan)
-Bagikan:
-WhatsApp
-Facebook
-X
-Berita Terkait
-berita
-19 November 2026
-Kabupaten Pacitan Raih Penghargaan Terbaik Kinerja Pembiayaan UMKM Prima 2026 Dari Gubernur Jatim
-Pemerintah Kabupaten Pacitan meraih penghargaan Terbaik dengan kategori Kinerja Pembiayaan UMKM Prima Tahun 2026. Penghargaan diberikan Gubernur Jawa Timur Khofifah Indar…
-berita
-9 November 2026
-Gelar Bakti sosial Akademi TNI Dan Akpol Bagikan 5000 Sembako
-Mewakili Bupati Pacitan, Sekretaris Daerah (Sekda) Pacitan Heru Wiwoho hadir dalam acara bakti sosial dalam rangka latihan napak tilas rute gerilya Panglima Besar Jenderal…
-berita
-5 November 2026
-POPDA Jatim 2026, 82 Atlet Pacitan Bawa Misi Prestasi dan Harga Diri Daerah
-PACITAN– Sebanyak 82 atlet pelajar Kabupaten Pacitan resmi berangkat menuju Pekan Olahraga Pelajar Daerah (POPDA) Jawa Timur XV Tahun 2026. Bupati Pacitan, Kanjeng Raden…
-Sarana aksesibilitas
-Pengaduan masyarakat
-Akses cepat layanan publik
+Peringati HLUN 2026, Mas Lindra Ajak Wujudkan Tuban Ramah Lansia | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
+Beranda
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Dojo Kodim 0811/Tuban …
+The Sunrise, Lima …
+Bantu Ringankan Beban …
+MAN 1 Tuban Raih …
+Tuban Investment Forum …
+Tasyakuran HUT KORPRI …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+Peringati HLUN 2026, Mas Lindra Ajak Wujudkan Tuban Ramah Lansia
+Beranda
+Berita
+Peringati HLUN 2026, Mas Lindra Ajak Wujudkan Tuban Ramah Lansia
+Bupati Tuban, Aditya Halindra Faridzky, menyapa warga lanjut usia pada kegiatan pelayanan masyarakat di Kabupaten Tuban. (dok. Tubankab)
+Peringati HLUN 2026, Mas Lindra Ajak Wujudkan Tuban Ramah Lansia
+ 29 May 2026 18:39
+ Yavid
+Kegiatan Bupati dan Wakil Bupati
+, 
+ 651
+Tubankab
+ – Pemerintah Kabupaten Tuban terus menunjukkan komitmennya mewujudkan daerah yang ramah bagi lanjut usia (lansia). Komitmen tersebut ditegaskan Bupati Tuban, Aditya Halindra Faridzky, pada momentum peringatan Hari Lanjut Usia Nasional (HLUN) 2026, Jumat (29/5).
+Bupati Tuban yang akrab disapa Mas Lindra menyampaikan apresiasi kepada para lansia yang telah menjadi bagian penting dalam pembangunan daerah. Menurutnya, para lansia merupakan sosok penuh pengalaman, keteladanan, dan semangat hidup yang perlu mendapat perhatian bersama.
+“Para lansia telah memberikan kontribusi besar bagi keluarga, masyarakat, maupun pembangunan daerah. Karena itu, sudah menjadi tanggung jawab bersama untuk menghadirkan lingkungan yang nyaman, sehat, dan membahagiakan bagi para lansia,” ungkapnya.
+Sebagai bentuk komitmen tersebut, Pemkab Tuban terus menghadirkan berbagai ruang terbuka hijau (RTH) yang ramah lansia. Sejumlah fasilitas publik, seperti Alun-Alun Tuban, Tuban Abhipraya, GOR Rangga Jaya Anoraga, hingga RTH di tingkat kecamatan, dirancang agar dapat dimanfaatkan masyarakat lintas usia, termasuk para lansia untuk beraktivitas, bersosialisasi, berjalan santai, hingga mengikuti senam bersama.
+Menurut Mas Lindra, keberadaan ruang publik yang nyaman tidak hanya menjadi sarana rekreasi, tetapi juga mampu mendukung kesehatan fisik maupun mental para lansia agar tetap aktif, produktif, dan bahagia.
+“Ruang terbuka hijau kami hadirkan agar masyarakat, khususnya para lansia, memiliki tempat untuk berkegiatan bersama, menjaga kesehatan, sekaligus mempererat kebersamaan sosial,” tambahnya.
+Selain itu, orang nomor satu di Tuban itu juga mengajak masyarakat memanfaatkan program Cek Kesehatan Gratis. Program tersebut dinilai sangat membantu masyarakat untuk memantau kondisi kesehatan sejak dini sehingga kualitas hidup tetap terjaga.
+“Program cek kesehatan gratis ini sangat baik untuk dimanfaatkan masyarakat, terutama lansia, agar kesehatan tetap terpantau, tubuh tetap bugar, dan kualitas hidup semakin baik,” jelasnya.
+Pada kesempatan tersebut, Mas Lindra juga memohon dukungan, masukan, dan partisipasi aktif masyarakat terhadap berbagai program pembangunan daerah. Ia menegaskan keberhasilan pembangunan tidak dapat dilakukan pemerintah sendiri, melainkan membutuhkan kolaborasi seluruh elemen masyarakat.
+“Kami mohon doa, dukungan, dan masukan dari seluruh masyarakat agar setiap program pemerintah daerah dapat berjalan optimal dan memberikan manfaat nyata bagi masyarakat Tuban,” tuturnya.
+Melalui peringatan HLUN 2026, Pemkab Tuban berharap semangat kepedulian terhadap lansia semakin tumbuh di tengah masyarakat sehingga para lansia dapat menikmati masa tua yang sehat, aktif, mandiri, dan sejahtera. 
+(dadang/yavid)
+ -
+comments powered by 
+Disqus
+Berita Populer
+Agenda
+ Agenda hari ini dan kedepan belum ada
+Pengumuman
+Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban
+Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA)
+Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA)
+TELEPON PENTING
+IRD RSUD dr. R. Koesma
+ 321010
+PMI
+ 321089
+PEMADAM
+ (0356) 321016
+UGD RS NU
+ 328299
+UGD RS Muhammadiyah
+ 321334
+POLRES Tuban
+ 321290
+KODIM 0811 Tuban
+ 321200
+TELKOM
+ 108
+PLN
+ 123
+PDAM Tirta Lestari Tuban
+ (0356) 321478
+IGD RS. MEDIKA MULIA
+ (0356) 321222 / 0858 005 719 94
+Apotik Jaga
+ Apotek jaga hari ini dan kedepan belum ada
+Galeri Video
+Desa Digital : Menuju Tuban Smart City
+UPACARA PENGIBARAN BENDERA HUT KE-79 RI DI GOR RANGGA JAYA ANORAGA TUBAN
+MAS LINDRA KUKUHKAN PASKIBRAKA KABUPATEN TUBAN 2024
+PESONA TUBAN
+Launcing Si Mas Ganteng
+Pengunjung
