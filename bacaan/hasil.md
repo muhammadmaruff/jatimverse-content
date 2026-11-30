@@ -1,150 +1,125 @@
-## https://www.surabaya.go.id/id/berita/25994/surabaya-holiday-super-sale-2026-resmi-dibuka-diskon-akhir-tahun-hadir-di-berbagai-sektor-usaha
-STATUS 200
-JUDUL: Surabaya Holiday Super Sale 2026 Resmi Dibuka, Diskon Akhir Tahun Hadir di Berbagai Sektor Usaha<!-- --> - Pemerintah Kota Surabaya
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_25994/blob_6839_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
-ISI:
-Surabaya Holiday Super Sale 2026 Resmi Dibuka, Diskon Akhir Tahun Hadir di Berbagai Sektor Usaha<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-Surabaya Holiday Super Sale 2026 Resmi Dibuka, Diskon Akhir Tahun Hadir di Berbagai Sektor Usaha
-Senin, 30 November 2026 | 1 hari yang lalu
-Pemerintah Kota (Pemkot) Surabaya resmi membuka program Surabaya Holiday Super Sale (SHSS) 2026 di Pakuwon City Mall, Minggu (29/11/2026) malam. Memasuki tahun kedua penyelenggaraan, program yang berlangsung selama 1–31 Desember 2026 ini kembali melibatkan berbagai sektor usaha, mulai dari pusat perbelanjaan, hotel, restoran, kafe, wellness dan spa, kesehatan, destinasi wisata, transportasi, travel agent hingga sektor ritel.
-Melalui program tersebut, masyarakat dapat menikmati beragam penawaran dan potongan harga selama momentum libur Natal dan Tahun Baru (Nataru). Tak hanya menjadi kesempatan bagi masyarakat untuk berbelanja dan berwisata, SHSS juga diharapkan mampu mendorong perputaran ekonomi serta meningkatkan aktivitas pelaku usaha lokal di Kota Pahlawan.
-Asisten II Bidang Perekonomian dan Pembangunan Pemkot Surabaya, Syamsul Hariadi, mengatakan SHSS merupakan bentuk kolaborasi untuk menghadirkan pengalaman berlibur sekaligus berbelanja bagi masyarakat dan wisatawan. Program ini juga menjadi salah satu upaya meningkatkan daya tarik Surabaya sebagai destinasi wisata dan belanja.
-Menurutnya, SHSS tidak sekadar menghadirkan promosi dan potongan harga, tetapi juga menjadi momentum untuk menggerakkan perekonomian daerah dengan melibatkan berbagai pelaku usaha.
-“Ini bukan hanya pesta belanja, tetapi juga bentuk komitmen kita untuk terus menggerakkan ekonomi lokal, memberdayakan pelaku usaha, sekaligus memperkuat posisi Surabaya sebagai salah satu tujuan wisata dan belanja di Indonesia,” kata Syamsul, Senin (30/11/2026).
-Ia mengajak masyarakat Surabaya maupun wisatawan dari luar daerah untuk memanfaatkan program tersebut dengan menikmati berbagai pilihan wisata, kuliner, hingga berbelanja bersama keluarga.
-Syamsul berharap penyelenggaraan SHSS dapat terus berlanjut pada tahun-tahun mendatang dan memberikan dampak terhadap pertumbuhan ekonomi Kota Surabaya. Ia juga mengingatkan masyarakat bahwa periode promosi dan diskon baru dimulai pada 1 Desember 2026.
-“Harapannya, program ini bisa berkelanjutan hingga tahun-tahun berikutnya dan semakin membangkitkan perputaran ekonomi di Surabaya. Kami mengajak masyarakat untuk bersabar karena berbagai penawaran diskon baru dimulai Selasa, 1 Desember hingga 31 Desember 2026. Jangan sampai terlewat,” ujarnya.
-Sementara itu, Kepala Dinas Kebudayaan, Kepemudaan dan Olahraga serta Pariwisata (Disbudporapar) Kota Surabaya, Herry Purwadi, menjelaskan konsep SHSS tahun ini secara umum masih melanjutkan penyelenggaraan sebelumnya. Mengingat baru memasuki tahun kedua, Pemkot Surabaya masih berupaya memperluas pengenalan program agar semakin dikenal masyarakat.
-“Tahun ini, partisipasi pelaku usaha semakin luas, mulai dari pusat perbelanjaan, hotel, restoran, kafe, wellness dan spa, kesehatan, destinasi wisata, transportasi, travel agent hingga sektor ritel. Berbagai sektor tersebut turut ambil bagian untuk memeriahkan SHSS 2026,” kata Herry.
-Herry menjelaskan, setiap peserta memiliki keleluasaan untuk menentukan bentuk promosi, kegiatan, maupun besaran diskon yang ditawarkan. Dengan demikian, masyarakat berpeluang mendapatkan beragam pilihan pengalaman dan penawaran selama periode SHSS.
-“Promosi SHSS juga kami perluas hingga ke luar Surabaya, selain promosi melalui media luar ruang dan media sosial, kami juga melakukan promosi pada belasan radio luar kota seperti Jakarta hingga Balikpapan dan Banjarmasin. Kami juga mendorong para peserta, khususnya dari sektor transportasi, untuk ikut aktif mengenalkan program ini agar semakin banyak masyarakat luar daerah yang tertarik berkunjung ke Surabaya,” jelasnya.
-Di sisi lain, pelaku UMKM lokal juga mendapat ruang untuk terlibat. Salah satunya melalui fasilitas dan tenant yang disediakan Surabaya Kriya Gallery (SKG) serta sejumlah pengelola lainnya.
-Herry berharap SHSS dapat berkembang menjadi agenda tahunan yang memberikan manfaat lebih luas bagi perekonomian Kota Pahlawan. Cakupannya tidak hanya terbatas pada sektor pariwisata dan perdagangan, tetapi juga berpotensi mendukung penyelenggaraan berbagai kegiatan dan pertemuan atau meeting, incentive, convention, and exhibition(MICE).
-“Momentum libur akhir tahun, Natal dan Tahun Baru ini perlu dimanfaatkan bersama. Kami berharap SHSS semakin berkembang sebagai agenda tahunan kota yang melibatkan pelaku ekonomi lokal dari berbagai sektor, sehingga kontribusinya terhadap perputaran ekonomi Surabaya semakin besar,” pungkasnya. (*)
-BERITA LAINNYA
-lihat semua
+## https://gresikkab.go.id/detail-berita/peringati-hkn-ke-62-pemkab-gresik-perkuat-akses-layanan-kesehatan-bagi-masyarakat
+STATUS 403 
 
-## https://www.surabaya.go.id/id/berita/25993/sambut-hari-ibu-pemkot-surabaya-bekali-ojol-perempuan-keterampilan-merias
-STATUS 200
-JUDUL: Sambut Hari Ibu, Pemkot Surabaya Bekali Ojol Perempuan Keterampilan Merias<!-- --> - Pemerintah Kota Surabaya
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_25993/blob_8660_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
-ISI:
-Sambut Hari Ibu, Pemkot Surabaya Bekali Ojol Perempuan Keterampilan Merias<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-Sambut Hari Ibu, Pemkot Surabaya Bekali Ojol Perempuan Keterampilan Merias
-Senin, 30 November 2026 | 1 hari yang lalu
-Pemerintah Kota (Pemkot) Surabaya memberikan pelatihan tata rias atau make up artist (MUA) kepada 25 pengemudi ojek online (ojol) perempuan di Ruang Prisma Balai Pemuda, Senin (30/11/2026). Kegiatan yang digelar dalam rangka menyambut Hari Ibu tersebut menjadi salah satu upaya Pemkot Surabaya memberdayakan perempuan melalui pembekalan keterampilan tambahan yang berpotensi membuka peluang usaha dan sumber penghasilan di luar pekerjaan sebagai pengemudi ojol.
-Pelatihan yang berkolaborasi dengan Viva Cosmetics ini menyasar ojol perempuan yang memiliki minat di bidang tata rias, khususnya pemula. Selain mendapatkan materi dan praktik merias, setiap peserta juga memperoleh dua set perlengkapan make up beserta alat rias untuk menunjang latihan secara mandiri setelah pelatihan.
-Kepala Dinas Pemberdayaan Perempuan, Perlindungan Anak, Pengendalian Penduduk, dan Keluarga Berencana (DP3APPKB) Kota Surabaya, Ida Widyawati, mengatakan pelatihan tersebut bertujuan membuka alternatif pekerjaan dan sumber pendapatan bagi perempuan yang selama ini banyak menghabiskan waktu di jalan.
-“Harapannya, mereka tidak hanya mengandalkan penghasilan dari ojol. Kalau punya kemampuan merias, misalnya ada warga yang membutuhkan jasa rias sederhana untuk menghadiri acara, mereka bisa menawarkan jasanya. Jadi, ada peluang pendapatan lain yang bisa dikembangkan,” kata Ida.
-Menurutnya, keterampilan merias dapat dikembangkan menjadi usaha jasa yang fleksibel, seperti melayani kebutuhan rias sederhana untuk menghadiri undangan, acara keluarga, maupun kegiatan lainnya. Dengan demikian, peserta memiliki kesempatan untuk memperoleh penghasilan tambahan tanpa harus meninggalkan pekerjaan utama sebagai pengemudi ojol.
-Untuk mendukung keberlanjutan program, Ida menyebut pelatihan kali ini merupakan tahap awal yang dapat dilanjutkan dengan pendalaman keterampilan hingga sertifikasi. DP3APPKB juga telah berkoordinasi dengan Dinas Perindustrian dan Tenaga Kerja (Disperinaker) agar peserta yang berminat bisa mengikuti pelatihan lanjutan dan memperoleh sertifikat kompetensi.
-“Kalau nanti sudah mengikuti pelatihan lanjutan dan mendapatkan sertifikasi, mereka bisa mengembangkan keterampilannya secara lebih profesional, misalnya bekerja di salon atau membuka jasa tata rias sendiri. Bagi peserta yang memiliki potensi dan ingin merintis usaha, kami juga sudah berkomunikasi dengan Baznas agar bisa difasilitasi bantuan modal,” jelasnya.
-Ida menambahkan, pemberdayaan ojol perempuan melalui pelatihan keterampilan bukan kali pertama dilakukan Pemkot Surabaya. Sebelumnya, mereka juga mendapatkan pelatihan cuci sepatu hingga bela diri. Ke depan, Pemkot turut mempertimbangkan pelatihan memasak bagi perempuan yang memiliki minat di bidang kuliner agar dapat merintis usaha makanan dari rumah.
-Upaya tersebut sekaligus menjadi bagian dari perlindungan terhadap perempuan yang bekerja sebagai pengemudi ojol. Sebab, pekerjaan ini mengharuskan mereka beraktivitas di jalan dalam waktu lama, bahkan hingga malam hari.
-“Melalui pelatihan ini, kami juga ingin memberikan perlindungan kepada ojol perempuan. Sebab, pekerjaan mereka mengharuskan berada di jalan dalam waktu cukup lama, bahkan hingga malam hari. Dengan memiliki keterampilan lain, mereka punya alternatif untuk mendapatkan penghasilan tanpa harus terus-menerus bekerja di jalan,” imbuhnya.
-Ia mencontohkan, DP3APPKB pernah bertemu dengan pengemudi ojol perempuan berusia sekitar 60 tahun yang masih harus bekerja di jalan untuk memenuhi kebutuhan ekonomi keluarganya. Perempuan tersebut mengaku menjadi tulang punggung ekonomi keluarga.
-“Waktu bertemu beliau, saya teringat bahwa ada perempuan yang harus terus bekerja di jalan karena menjadi pejuang ekonomi keluarga. Kondisi seperti ini yang ingin kami perhatikan. Kami berharap mereka memiliki keterampilan lain yang bisa memberikan penghasilan, tetapi dengan aktivitas yang lebih aman dan waktu bersama keluarga yang tetap terjaga,” tuturnya.
-Sementara itu, Koordinator Ojol Perempuan Surabaya, Yuniawati, mengapresiasi kesempatan pelatihan yang diberikan Pemkot Surabaya. Sebanyak 25 peserta dari berbagai komunitas ojol perempuan mengikuti kegiatan tersebut dengan antusias.
-Ia mengatakan, pelatihan tata rias menjadi bekal berharga, terutama bagi pengemudi perempuan berusia senior yang membutuhkan alternatif kegiatan produktif di luar pekerjaan di jalan.
-“Usia kami juga terus bertambah, saya sendiri sudah 51 tahun. Tentu ke depan kami membutuhkan keterampilan lain yang bisa membantu perekonomian keluarga tanpa harus terus-menerus bekerja di jalan. Karena itu, pelatihan seperti ini sangat penting,” kata Yuniawati.
-Mbok Mah, sapaan akrabnya, berharap program pemberdayaan tersebut dapat terus berlanjut dengan menghadirkan beragam jenis pelatihan yang sesuai dengan minat dan kemampuan ojol perempuan.
-Ia juga menyampaikan terima kasih kepada Wali Kota Surabaya Eri Cahyadi beserta jajaran Pemkot Surabaya yang telah memberikan ruang bagi ojol perempuan untuk mengembangkan keterampilan.
-“Kami mengucapkan terima kasih kepada Bapak Eri Cahyadi dan seluruh jajaran Pemkot Surabaya atas pelatihan dan pembinaan yang diberikan. Harapannya, ojol perempuan Surabaya semakin maju, berdaya, dan bisa meningkatkan taraf hidup melalui keterampilan yang kami miliki,” pungkasnya. (*)
-BERITA LAINNYA
-lihat semua
+## https://gresikkab.go.id/detail-berita/lantik-32-pejabat-bupati-gresik-fandi-akhmad-yani-tekankan-integritas-dan-peningkatan-pelayanan-publik
+STATUS 403 
 
-## https://www.surabaya.go.id/id/berita/25992/brida-surabaya-riset-ekosistem-permainan-rakyat-petakan-potensi-dari-kampung-hingga-pesisir
-STATUS 200
-JUDUL: BRIDA Surabaya Riset Ekosistem Permainan Rakyat, Petakan Potensi dari Kampung hingga Pesisir<!-- --> - Pemerintah Kota Surabaya
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_25992/blob_3930_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
-ISI:
-BRIDA Surabaya Riset Ekosistem Permainan Rakyat, Petakan Potensi dari Kampung hingga Pesisir<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-BRIDA Surabaya Riset Ekosistem Permainan Rakyat, Petakan Potensi dari Kampung hingga Pesisir
-Senin, 30 November 2026 | 1 hari yang lalu
-Pemerintah Kota (Pemkot) Surabaya melalui Badan Riset dan Inovasi Daerah (BRIDA) mengkaji potensi pengembangan ekosistem permainan rakyat di sejumlah kawasan. Riset ini dilakukan untuk merumuskan strategi revitalisasi permainan tradisional yang tidak hanya menjaga warisan budaya, tetapi juga membuka peluang pengembangan ekonomi kreatif berbasis masyarakat.
-Ekosistem permainan rakyat tidak bisa dibangun oleh satu atau dua pihak saja. Dibutuhkan kolaborasi berbagai elemen, mulai dari pemerintah, komunitas, sekolah, hingga masyarakat. Upaya membangun kolaborasi tersebut menjadi salah satu landasan BRIDA untuk meneliti lebih jauh kondisi dan potensi permainan rakyat di Kota Pahlawan.
-Melalui riset berjudul Aktivasi Ruang Tematik Berbasis Ekonomi Kreatif: Strategi Revitalisasi Ekosistem Permainan Rakyat di Kota Surabaya, BRIDA melibatkan berbagai komunitas, perangkat daerah (PD), sekolah, dan masyarakat di sejumlah wilayah penelitian. Salah satunya melalui kegiatan Kampung Gerilya di Kelurahan Lakarsantri.
-Kepala BRIDA Surabaya, Agus Imam Sonhaji mengatakan, riset tersebut bertujuan memetakan kondisi eksisting sekaligus mengidentifikasi peluang dan tantangan dalam mengembangkan inovasi permainan rakyat ke depan.
-“Salah satu luaran riset ini nanti adalah model inovasi, apa dan bagaimana strategi pengembangan dolanan rakyat di Surabaya. Nah, kalau itu tercapai, selanjutnya akan dikomunikasikan kepada OPD-OPD terkait untuk tindak lanjutnya,” kata Agus, Minggu (29/11/2026).
-Kampung Gerilya berlangsung pada 27–29 November 2026 di lahan sebelah Kantor Kelurahan Lakarsantri. Antusiasme masyarakat terlihat sejak hari pertama dengan kehadiran sekitar 1.100 pengunjung dari berbagai usia. Mereka bergantian mencoba permainan rakyat yang disediakan secara gratis. Bahkan, hingga pukul 22.30 WIB, anak-anak dan remaja masih antusias bermain.
-Agus menjelaskan, terdapat empat lokasi yang ditetapkan sebagai lokasi utama penelitian, yakni Lakarsantri, kawasan Surabaya Kota Lama, Peneleh/Plampitan, dan Kebun Raya Mangrove. Keempatnya dipilih karena memiliki karakteristik wilayah yang berbeda sehingga dapat memberikan gambaran beragam mengenai kebutuhan dan peluang pengembangan ruang permainan rakyat.
-Lakarsantri, yang berada di wilayah Surabaya Barat dan berbatasan langsung dengan kawasan luar kota, memiliki ketersediaan lahan bermain yang relatif lebih luas. Sebaliknya, kawasan Peneleh/Plampitan merepresentasikan lingkungan permukiman padat di pusat kota dengan keterbatasan ruang bermain.
-“Sedangkan Kebun Raya Mangrove itu di pesisir timur, potensial karena lahannya ada dan luas, dan sudah jadi tempat ekowisata. Kita ingin tahu. Model dan strategi pengembangan itu mungkin ya tidak tunggal, melainkan sesuai karakter wilayah masing-masing,” ujarnya.
-Sementara itu, Ridho Saipul, warga Lakarsantri yang juga menjadi bagian dari tim peneliti BRIDA, menjelaskan bahwa penyelenggaraan Kampung Gerilya menjadi salah satu metode observasi untuk melihat secara langsung interaksi masyarakat dengan permainan rakyat.
-“Kami sudah menyiapkan instrumen pengamatan, seperti berapa lama mereka bertahan dalam memainkan satu alat, apakah inisiatif sendiri ataukah diarahkan, dan lain sebagainya,” kata pria yang juga Ketua Komite Permainan dan Olahraga Tradisional Indonesia (KPOTI) Jawa Timur ini.
-Cak Ipul, sapaan akrabnya, menilai keberlanjutan menjadi aspek penting dalam membangun ekosistem permainan rakyat. Menurutnya, pengembangan tidak cukup hanya dengan menghadirkan kegiatan sesaat, tetapi perlu didukung sumber daya manusia, program yang berkesinambungan, dan pembiayaan.
-“Hipotesisnya itu, kalau mau keberlanjutan ya harus ada orang, program, dan anggaran. Tiga itu,” ujarnya.
-Dalam Kampung Gerilya, lanjut Cak Ipul, hipotesis tersebut diwujudkan melalui keterlibatan puluhan stan UMKM dan pelapak. Mereka menawarkan beragam produk dan layanan, mulai dari kuliner tradisional, produk kriya berupa alat-alat permainan, hingga jasa fasilitator permainan rakyat.
-“Kami menggandeng banyak komunitas, di antaranya Kampung Dolanan, juga komunitas-komunitas literasi dan penggerak kampung tematik lainnya,” tandansya.
-Sebagai diketahui, aktivitas pengunjung juga tidak berhenti pada permainan tradisional. Setelah bermain, mereka berbelanja makanan dan minuman di lapak UMKM, mencoba kegiatan melukis, menangkap ikan, hingga bermain tamiya. Pertunjukan seni tradisional Jaranan turut menjadi daya tarik yang menghidupkan suasana kegiatan.
-Selain permainan bebas, rangkaian acara juga diisi berbagai perlombaan yang melibatkan warga, serta pertunjukan barongsai. (*)
-BERITA LAINNYA
-lihat semua
+## https://gresikkab.go.id/detail-berita/bahas-persiapan-umk-2027-bupati-gresik-dorong-penguatan-koordinasi-dengan-serikat-buruh
+STATUS 403 
 
-## https://www.surabaya.go.id/id/berita/25991/jaga-stabilitas-harga-jelang-natal-dan-tahun-baru-pemkot-surabaya-intensifkan-pasar-murah-di-31-kecamatan
+## https://gresikkab.go.id/detail-berita/pemkab-gresik-terima-kunjungan-komisi-vii-dpr-ri-bahas-pengembangan-ekosistem-kendaraan-listrik
+STATUS 403 
+
+## https://gresikkab.go.id/detail-berita/pemkab-gresik-bentuk-forum-hrd-untuk-perluas-kesempatan-kerja-tenaga-lokal
+STATUS 403 
+
+## https://bag-umum.malangkab.go.id/berita/pemkab-malang-gelar-tasyakuran-hari-jadi-ke-1266-kabupaten-malang-dan-hut-ke-55-korpri-tahun-2026
 STATUS 200
-JUDUL: Jaga Stabilitas Harga Jelang Natal dan Tahun Baru, Pemkot Surabaya Intensifkan Pasar Murah di 31 Kecamatan<!-- --> - Pemerintah Kota Surabaya
+JUDUL: Pemkab Malang Gelar Tasyakuran Hari Jadi ke-1266 Kabupaten Malang dan HUT ke-55 Korpri Tahun 2026 - Bagian Umum
 TGL_META: 
 OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_25991/blob_1570_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
+GAMBAR: http://bag-umum.malangkab.go.id/images/logo.webp | http://bag-umum.malangkab.go.id/images/logo.webp | https://web-admin.malangkab.go.id/5//uploads/artikel/1795849347_518a24da73cc7b73706a.jpeg | https://web-admin.malangkab.go.id/5/uploads/artikel/1795849347_1ff916317b417e6d339d.jpeg | https://web-admin.malangkab.go.id/5/uploads/artikel/1795849347_ef074ae87fd1ba5889af.jpeg | https://web-admin.malangkab.go.id/5/uploads/artikel/1795849347_059abc5ac134f75c34fa.jpeg | https://web-admin.malangkab.go.id/5/uploads/artikel/1795849347_38cca5fa1fbc916b785b.jpeg | https://web-admin.malangkab.go.id/5/uploads/artikel/1795849347_e16b075c029d6eba0a41.jpeg
 ISI:
-Jaga Stabilitas Harga Jelang Natal dan Tahun Baru, Pemkot Surabaya Intensifkan Pasar Murah di 31 Kecamatan<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-Jaga Stabilitas Harga Jelang Natal dan Tahun Baru, Pemkot Surabaya Intensifkan Pasar Murah di 31 Kecamatan
-Minggu, 29 November 2026 | 2 hari yang lalu
-Pemerintah Kota (Pemkot) Surabaya memperkuat upaya menjaga stabilitas harga dan ketersediaan bahan pokok penting (bapokting) menjelang Natal 2026 dan Tahun Baru 2027 (Nataru). Upaya tersebut dilakukan melalui pasar murah serentak di 31 kecamatan, pemantauan perkembangan harga sejumlah komoditas, serta koordinasi dengan Perum Bulog untuk memastikan pasokan beras tetap aman.
-Kepala Bidang (Kabid) Distribusi Perdagangan Dinas Koperasi Usaha Kecil dan Menengah dan Perdagangan (Dinkopumdag) Kota Surabaya, Yanuar Hermawan, mengatakan bahwa kenaikan harga sejumlah komoditas dipengaruhi beberapa faktor. Di antaranya kondisi cuaca ekstrem dalam beberapa bulan terakhir, penyesuaian harga bahan bakar minyak (BBM), serta meningkatnya permintaan masyarakat menjelang hari besar keagamaan dan pergantian tahun.
-Menurutnya, Pemkot Surabaya terus melakukan intervensi melalui program pasar murah untuk membantu masyarakat mendapatkan kebutuhan pokok dengan harga terjangkau. Hingga November 2026, kegiatan tersebut telah dilaksanakan empat kali secara serentak di 31 kecamatan dan akan kembali digelar pada Desember mendatang.
-"Pasar murah ini kami hadirkan untuk membantu masyarakat, terutama kelompok menengah ke bawah, agar tetap bisa mendapatkan bahan pokok dengan harga terjangkau. Lokasinya juga kami tentukan berdasarkan kebutuhan dan kondisi wilayah, khususnya daerah yang mengalami kenaikan harga relatif lebih tinggi," kata Wawan sapaan akrabnya, Minggu (29/11/2026).
-Dalam kegiatan tersebut, masyarakat dapat membeli sejumlah kebutuhan pokok, seperti beras, minyak goreng, telur, serta komoditas hortikultura berupa cabai dan bawang. Pemkot Surabaya juga menggelar pasar murah hingga empat kali dalam sepekan di sejumlah lokasi prioritas untuk memperluas jangkauan intervensi.
-"Pasar murah ini juga melibatkan Bulog dan distributor swasta. Namun, kami tetap menetapkan batas harga jual agar seluruh komoditas yang disediakan tidak melebihi ketentuan. Dengan begitu, masyarakat bisa mendapatkan kebutuhan pokok dengan harga yang terjangkau dan relatif sama di setiap lokasi," jelasnya.
-Di sisi lain, pemantauan harga terus dilakukan terhadap berbagai komoditas pangan. Berdasarkan data Oktober hingga November 2026, bawang merah dan cabai rawit tercatat mengalami kenaikan harga dan menjadi perhatian pemerintah
-Pergerakan harga bawang merah dan cabai rawit tetap menjadi perhatian Pemkot Surabaya menjelang Nataru. Berdasarkan pemantauan Oktober hingga November 2026, harga bawang merah tercatat bergerak dari Rp34.471 menjadi Rp37.412 per kilogram, sedangkan cabai rawit dari Rp68.421 menjadi Rp72.000 per kilogram. Pemkot terus memantau perkembangan tersebut agar kenaikan harga dapat terkendali dan kebutuhan masyarakat tetap terpenuhi.
-Upaya menjaga stabilitas harga juga diperkuat melalui pengawasan distribusi bersama Satgas Pangan dari kepolisian, baik di tingkat Polrestabes maupun Polda. Langkah ini dilakukan untuk memastikan perdagangan berjalan sesuai ketentuan, sekaligus mencegah praktik penjualan di atas harga eceran tertinggi (HET) maupun penimbunan barang yang dapat mengganggu pasokan dan merugikan masyarakat.
-"Kami tidak hanya memastikan stok tersedia, tetapi juga memperhatikan distribusinya. Bersama Satgas Pangan, kami melakukan pengawasan agar tidak ada pihak yang memanfaatkan momentum kenaikan permintaan dengan menjual barang jauh di atas ketentuan atau melakukan penimbunan," ujarnya.
-Wawan menambahkan, upaya menjaga stabilitas harga juga membutuhkan peran serta masyarakat dalam berbelanja secara bijak. Ia mengimbau warga tidak melakukan pembelian secara berlebihan atau panic buying, mengingat ketersediaan stok bahan pokok di Surabaya hingga saat ini masih dalam kondisi aman.
-Masyarakat juga disarankan mengatur waktu belanja dengan membeli kebutuhan yang tahan lama lebih awal, sementara bahan pangan yang mudah rusak dapat dibeli mendekati waktu penggunaan. Dengan begitu, kebutuhan rumah tangga tetap terpenuhi tanpa memicu lonjakan permintaan dalam waktu bersamaan.
-"Kami berharap masyarakat tidak perlu khawatir ataupun melakukan pembelian berlebihan. Stok hingga saat ini masih aman. Belanja juga bisa diatur secara bertahap, misalnya kebutuhan yang tahan lama dibeli lebih awal, sedangkan bahan yang mudah rusak bisa dibeli mendekati hari pelaksanaan," pungkasnya. (*)
-BERITA LAINNYA
-lihat semua
+Pemkab Malang Gelar Tasyakuran Hari Jadi ke-1266 Kabupaten Malang dan HUT ke-55 Korpri Tahun 2026 - Bagian Umum
+ Browser Anda tidak mendukung pemutar audio.
+ Reset
+Beranda
+>
+Berita
+>
+Pemkab Malang Gelar Tasyakuran Hari Jadi ke-1266 Kabupaten Malang dan HUT ke-55 Korpri Tahun 2026
+ Pemkab Malang Gelar Tasyakuran Hari Jadi ke-1266 Kabupaten Malang dan HUT ke-55 Korpri Tahun 2026 
+ 28 November 2026   |  
+ BERITA 
+Bagikan:
+MALANG - Wakil Bupati Malang, Dra. Hj. Lathifah Shohib, didampingi Sekretaris Daerah Kabupaten Malang, Dr. Ir. Budiar, M.Si., menghadiri Tasyakuran dalam rangka Peringatan Hari Jadi ke-1266 Kabupaten Malang sekaligus HUT ke-55 Korps Pegawai Republik Indonesia (Korpri) Tahun 2026. Kegiatan yang digelar usai Upacara Peringatan Hari Jadi Kabupaten Malang tersebut turut dihadiri jajaran Kepala Perangkat Daerah dan Camat se-Kabupaten Malang, Sabtu (28/11) pagi.
+Tasyakuran berlangsung khidmat dan penuh rasa syukur sebagai wujud ungkapan terima kasih atas perjalanan panjang Kabupaten Malang yang telah mencapai usia ke-1266 tahun. Momentum ini sekaligus menjadi sarana mempererat silaturahmi serta memperkuat kebersamaan seluruh elemen pemerintah daerah, khususnya keluarga besar Korpri Kabupaten Malang.
+Kegiatan tasyakuran juga diisi dengan tausiyah yang disampaikan oleh Prof. Dr. KH. Ahmad Mujayyid, M.A. Dalam tausiyahnya, beliau mengajak seluruh hadirin untuk senantiasa bersyukur, menjaga kebersamaan, serta menjadikan pertambahan usia sebagai momentum untuk melakukan introspeksi dan meningkatkan kualitas pengabdian.
+Peringatan Hari Jadi ke-1266 Kabupaten Malang dan HUT ke-55 Korpri Tahun 2026 diharapkan menjadi momentum untuk semakin memperkuat semangat persatuan, meningkatkan profesionalisme aparatur sipil negara, serta mengoptimalkan pelayanan kepada masyarakat demi mewujudkan Kabupaten Malang yang semakin maju, berdaya saing, dan sejahtera. 
+(prokopim/dhe)
+ Berita
+ Lainnya
+ 22 October 24, 06:10 
+ Hari Santri Nasional Tahun 2024 "Menyambung Juang, Merengkuh Masa Depan" 
+ Baca Selengkapnya
+ 16 October 24, 07:25 
+ Hari Pangan Sedunia 2024: Saatnya Bertindak untuk Masa Depan yang Lebih Baik 
+ Baca Selengkapnya
+ 07 October 24, 03:44 
+ Tingkatkan Transparansi, Informasi Layanan Kesiapan Rapat dan Kegiatan Kini Lebih Mudah Diakses 
+ Baca Selengkapnya
+ 01 October 24, 08:08 
+ Bagian Umum Setda Kabupaten Malang Apresiasi Kinerja Pegawai Kontrak melalui Arahan Khusus 
+ Baca Selengkapnya
+ 01 October 24, 07:52 
+ Selamat Hari Batik Nasional 2 Oktober 2024! 
+ Baca Selengkapnya
+ 01 October 24, 06:43 
+ Hari Kesaktian Pancasila Tahun 2024: Makna Mendalam di Balik Lima Prinsip Bangsa 
+ Baca Selengkapnya
+ 16 September 24, 11:38 
+ Selamat Memperingati Maulid Nabi Muhammad SAW 1445 H. 
+ Baca Selengkapnya
+ 11 September 24, 08:24 
+ Percantik Armada, Bagian Umum Setda Perbarui Cat Bus Karyawan 
+ Baca Selengkapnya
+ ×
+ ❮
+ ❯
+
+## https://dprd.malangkab.go.id/berita/kabupaten-malang-raih-peringkat-terbaik-pertama-penyelenggaraan-nama-rupabumi-jawa-timur-2026-wabup-malang-terima-penghargaan-dari-gubernur-jawa-timur
+STATUS 200
+JUDUL: Kabupaten Malang Raih Peringkat Terbaik Pertama Penyelenggaraan Nama Rupabumi Jawa Timur 2026, Wabup Malang Terima Penghargaan dari Gubernur Jawa Timur - DPRD Kabupaten Malang
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: http://dprd.malangkab.go.id/images/logo.webp | http://dprd.malangkab.go.id/images/logo.webp | https://web-admin.malangkab.go.id/5//uploads/artikel/1794295616_e09959b89a1bf37170c0.jpg | https://web-admin.malangkab.go.id/5/uploads/artikel/1796014275_52f0102fde17df617d22.jpg | https://web-admin.malangkab.go.id/5/uploads/artikel/1796009874_0801e088265dafb3ef6a.jpg | https://web-admin.malangkab.go.id/5/uploads/artikel/1796007217_2695b8dbc86176c7c571.png | https://web-admin.malangkab.go.id/5/uploads/artikel/1795966942_9796828a072fb634f8d9.jpg | https://web-admin.malangkab.go.id/5/uploads/artikel/1795921754_44929f511a30dadf421b.jpg
+ISI:
+Kabupaten Malang Raih Peringkat Terbaik Pertama Penyelenggaraan Nama Rupabumi Jawa Timur 2026, Wabup Malang Terima Penghargaan dari Gubernur Jawa Timur - DPRD Kabupaten Malang
+ Browser Anda tidak mendukung pemutar audio.
+ Reset
+Beranda
+>
+Berita
+>
+Kabupaten Malang Raih Peringkat Terbaik Pertama Penyelenggaraan Nama Rupabumi Jawa Timur 2026, Wabup Malang Terima Penghargaan dari Gubernur Jawa Timur
+ Kabupaten Malang Raih Peringkat Terbaik Pertama Penyelenggaraan Nama Rupabumi Jawa Timur 2026, Wabup Malang Terima Penghargaan dari Gubernur Jawa Timur 
+ 10 November 2026   |  
+ BERITA 
+Bagikan:
+SURABAYA
+ – Komitmen Pemerintah Kabupaten Malang dalam memperkuat tata kelola administrasi kewilayahan dan pelestarian identitas geografis daerah kembali menorehkan prestasi membanggakan. Kabupaten Malang berhasil meraih Terbaik Pertama dalam Penyelenggaraan Nama Rupabumi Tingkat Provinsi Jawa Timur Tahun 2026.
+Penghargaan bergengsi tersebut diterima langsung oleh Wakil Bupati Malang, Dra. Hj. Lathifah Shohib, yang hadir mewakili Bupati Malang, Drs. H. M. Sanusi, M.M., dari Gubernur Jawa Timur, Khofifah Indar Parawansa, dalam acara yang berlangsung di Lapangan Tugu Pahlawan, Surabaya, Selasa (10/11) pagi.
+Capaian ini menjadi bukti keseriusan Pemerintah Kabupaten Malang dalam mewujudkan tertib administrasi kewilayahan melalui penyelenggaraan nama rupabumi yang akurat, terstandar, dan dapat dipertanggungjawabkan. Lebih dari sekadar pencapaian administratif, pengelolaan nama rupabumi memiliki arti penting dalam menjaga identitas, sejarah, budaya, serta karakteristik geografis suatu wilayah.
+Nama rupabumi merupakan bagian penting dari identitas daerah yang harus dijaga keberadaan dan keakuratannya. Penamaan unsur geografis, baik berupa nama desa, sungai, gunung, bukit, dan berbagai unsur geografis lainnya, membutuhkan pendataan serta pengelolaan yang sistematis agar tidak terjadi kekeliruan maupun perbedaan penyebutan.
+Keberhasilan meraih peringkat terbaik pertama ini sekaligus menjadi motivasi bagi Pemkab Malang untuk terus meningkatkan kualitas penyelenggaraan nama rupabumi, termasuk memperkuat koordinasi lintas perangkat daerah serta menjaga konsistensi data kewilayahan sesuai ketentuan yang berlaku.
+Melalui prestasi ini, Pemerintah Kabupaten Malang menegaskan komitmennya untuk terus menghadirkan tata kelola pemerintahan yang tertib, akurat, dan berkelanjutan. Sebab, identitas geografis bukan sekadar penanda lokasi, melainkan juga bagian dari warisan sejarah dan kekayaan budaya yang menjadi jati diri suatu daerah. 
+(prokopim/day)
+ Berita
+ Lainnya
+ 12 November 24, 08:27 
+ MEMBANGUN SEMANGAT NASIONALISME DALAM RANGKA MENCEGAH BERKEMBANGNYA FAHAM RADIKALISME DI MASYARAKAT 
+ Baca Selengkapnya
+ 11 November 24, 05:35 
+ PERAN KADER PKK DALAM MEMBENTUK KARAKTER DAN TUMBUH KEMBANG ANAK YANG OPTIMAL 
+ Baca Selengkapnya
+ 08 November 24, 02:58 
+ Dewan Dorong Kesadaran Politik Generasi Muda 
+ Baca Selengkapnya
+ 06 November 24, 12:02 
+ Akuntabilitas APBD Desa: BPD sebagai Mitra Utama Pemerintah Desa Dalam Pengawasan
+ Baca Selengkapnya
+ 06 November 24, 12:01 
+ Komisi II Bahas Raperda APBD Kabupaten Malang Tahun 2025 Bersama Perangkat Daerah 
+ Baca Selengkapnya
+ 06 November 24, 12:00 
+ RAPAT KERJA KOMISI II BERSAMA BANK JATIM 
+ Baca Selengkapnya
+ 06 November 24, 09:34 
+ BAHAS PROGRAM PEMBENTUKAN PERDA TAHUN 2025, DEWAN KOORDINASI BERSAMA TIM RAPERDA PEMKAB MALANG 
+ Baca Selengkapnya
+ 05 November 24, 10:51 
+ DPRD PERDALAM TUGAS FUNGSI MELALUI KAJIAN 
+ Baca Selengkapnya
+ ×
+ ❮
+ ❯
