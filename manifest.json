@@ -12440,6 +12440,84 @@
       "file_md": "artikel/2026-12-01_pantura_sidonganti-kerek-musyawarah-mobil-siaga-desa.md",
       "status": "butuh_gambar",
       "catatan": "Terbit 29 Nov (di luar 24 jam); dipakai karena kuota Pantura kurang. Foto utama tidak terbaca; url_foto_sumber kosong."
+    },
+    {
+      "id": "2026-12-01_madura_sekolah-rakyat-sumenep-31-medali",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Siswa Sekolah Rakyat Sumenep Raih 31 Medali di Tiga Kompetisi Akademik",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/sekolah-rakyat-sumenep-buktikan-kualitas-19-siswa-dan-1-guru-borong-31-medali"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/4efae04086c79ec871d97c97a802eb8c18a27718.jpg",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "jelajah",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Sekolah Rakyat",
+        "SRT 49 Sumenep",
+        "Olimpiade Sigma Sains",
+        "IMSSLC 2026",
+        "Prestasi Pelajar"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 228,
+      "file_md": "artikel/2026-12-01_madura_sekolah-rakyat-sumenep-31-medali.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-01_madura_bansos-tahap-iv-pkh-bpnt-perlinsos-pragaan",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Bansos Tahap IV PKH dan BPNT Cair Bertahap, Nominal Sebagian Penerima Berubah",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/pendamping-pkh-pragaan-singgung-bansos-tahap-iv-pkh-dan-bpnt-cair-bertahap"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/733f1a6a6cfa414eff5a706dcc6fb55f2ceeeaa5.jpg",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Bansos Tahap IV",
+        "PKH",
+        "BPNT",
+        "Perlinsos",
+        "Kecamatan Pragaan"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 225,
+      "file_md": "artikel/2026-12-01_madura_bansos-tahap-iv-pkh-bpnt-perlinsos-pragaan.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-01_tapal-kuda_hut-korpri-ke-55-asn-berprestasi-kabupaten-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Pemkab Pasuruan Beri Penghargaan 15 ASN Berprestasi pada HUT KORPRI",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/hut-ke-55-korpri-pemkab-pasuruan-apresiasi-15-asn-berprestasi"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/hut-ke-55-korpri-pemkab-pasuruan-apresiasi-15-asn-berprestasi/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "HUT KORPRI",
+        "ASN Berprestasi",
+        "Sekda Pasuruan",
+        "RSUD Bangil",
+        "Pelayanan Publik"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 228,
+      "file_md": "artikel/2026-12-01_tapal-kuda_hut-korpri-ke-55-asn-berprestasi-kabupaten-pasuruan.md",
+      "status": "butuh_gambar",
+      "catatan": ""
     }
   ]
 }
