@@ -12258,6 +12258,110 @@
       "file_md": "artikel/2026-12-01_malang-raya_sk-pensiun-cpns-bupati-malang.md",
       "status": "butuh_gambar",
       "catatan": "Foto utama tidak terbaca dari situs; url_foto_sumber kosong."
+    },
+    {
+      "id": "2026-12-01_mataraman_perda-trantibumlinmas-disepakati-jombang",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Pemkab dan DPRD Jombang Sepakati Raperda Trantibumlinmas Jadi Perda",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/perda-trantibumlinmas-resmi-disepakati-pemkab-dan-dprd-jombang-perkuat-pelindungan-warga-dan-iklim-investasi-26355"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/11/5e12dc8e-ac21-4b7c-8c1f-f92cfccf8bd3.jpg",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "Perda Trantibumlinmas",
+        "DPRD Jombang",
+        "Satpol PP",
+        "Satlinmas",
+        "Bupati Warsubi"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 218,
+      "file_md": "artikel/2026-12-01_mataraman_perda-trantibumlinmas-disepakati-jombang.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-01_mataraman_gebyar-zis-asn-baznas-tulungagung",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Tulungagung",
+      "judul": "Plt Bupati Tulungagung Dorong ASN Salurkan Zakat Lewat Baznas",
+      "url_sumber": [
+        "https://kabar.tulungagung.go.id/plt-bupati-tulungagung-dorong-asn-salurkan-zis-melalui-baznas/"
+      ],
+      "url_foto_sumber": "https://kabar.tulungagung.go.id/wp-content/uploads/2026/11/20261130171326_IMG_8258-SAP-Decoration-scaled-e1796041289260.jpg",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Tulungagung",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Baznas Tulungagung",
+        "Zakat ASN",
+        "Gebyar ZIS",
+        "Ahmad Baharudin",
+        "Pemberdayaan Ekonomi"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 217,
+      "file_md": "artikel/2026-12-01_mataraman_gebyar-zis-asn-baznas-tulungagung.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-01_mataraman_hut-korpri-pgri-hgn-2026-kota-kediri",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Wali Kota Kediri: Pelayanan Publik dan Mutu Guru Harus Terus Naik",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114251/peringatan-hut-ke-55-korpri-hut-ke-81-pgri-dan-hari-guru-nasional-pemkot-kediri-perkuat-pelayanan-publik-serta-kualitas-pendidikan"
+      ],
+      "url_foto_sumber": "",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "HUT KORPRI",
+        "HUT PGRI",
+        "Hari Guru Nasional",
+        "Vinanda Prameswati",
+        "Anugerah Guru Prima"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 235,
+      "file_md": "artikel/2026-12-01_mataraman_hut-korpri-pgri-hgn-2026-kota-kediri.md",
+      "status": "butuh_gambar",
+      "catatan": "Foto utama tidak terbaca dari situs; url_foto_sumber kosong."
+    },
+    {
+      "id": "2026-12-01_mataraman_jalan-sehat-lunas-pbb-sapadana-kota-kediri",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Realisasi PBB Kota Kediri Capai 98,28 Persen, Pemkot Dorong Bayar Lewat Sapadana",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114249/jalan-sehat-lunas-pbb-pemkot-kediri-optimalkan-kemudahan-bayar-pajak-lewat-sapadana"
+      ],
+      "url_foto_sumber": "",
+      "tgl_terbit_sumber": "2026-11-29",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "PBB Kota Kediri",
+        "Sapadana",
+        "Pajak Daerah",
+        "BPPKAD Kediri",
+        "Jalan Sehat Lunas PBB"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 210,
+      "file_md": "artikel/2026-12-01_mataraman_jalan-sehat-lunas-pbb-sapadana-kota-kediri.md",
+      "status": "butuh_gambar",
+      "catatan": "Terbit 29 Nov (di luar 24 jam); dipakai karena kuota Mataraman/Pantura kurang. Foto utama tidak terbaca; url_foto_sumber kosong."
     }
   ]
 }
