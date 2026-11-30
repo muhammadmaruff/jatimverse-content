@@ -12362,6 +12362,84 @@
       "file_md": "artikel/2026-12-01_mataraman_jalan-sehat-lunas-pbb-sapadana-kota-kediri.md",
       "status": "butuh_gambar",
       "catatan": "Terbit 29 Nov (di luar 24 jam); dipakai karena kuota Mataraman/Pantura kurang. Foto utama tidak terbaca; url_foto_sumber kosong."
+    },
+    {
+      "id": "2026-12-01_pantura_tasyakuran-korpri-dwp-slb-tuban",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Tuban",
+      "judul": "Tasyakuran HUT KORPRI dan DWP Tuban Diisi Santunan bagi Siswa SLB",
+      "url_sumber": [
+        "https://tubankab.go.id/entry/tasyakuran-hut-korpri-dan-dwp-tuban-diisi-santunan-bagi-siswa-slb-bupati-dorong-pemberdayaan-lulusan"
+      ],
+      "url_foto_sumber": "",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Tuban",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "KORPRI Tuban",
+        "Dharma Wanita Persatuan",
+        "SLB Jati Wiyata Dharma",
+        "Bupati Mas Lindra",
+        "Pemberdayaan Disabilitas"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 239,
+      "file_md": "artikel/2026-12-01_pantura_tasyakuran-korpri-dwp-slb-tuban.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-01_pantura_man-1-tuban-procommit-v16-its",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Tuban",
+      "judul": "Siswa MAN 1 Tuban Raih Juara Robot dan Peringkat Ketiga Procommit V16 ITS",
+      "url_sumber": [
+        "https://tubankab.go.id/entry/man-1-tuban-raih-peringkat-ketiga-procommit-v16-its-surabaya-siswa-borong-prestasi"
+      ],
+      "url_foto_sumber": "",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkab Tuban",
+      "kategori": "jelajah",
+      "rubrik": "suara-arek",
+      "tag": [
+        "MAN 1 Tuban",
+        "Procommit V16",
+        "ITS Surabaya",
+        "Smart Robot Project",
+        "Prodistik"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 205,
+      "file_md": "artikel/2026-12-01_pantura_man-1-tuban-procommit-v16-its.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-01_pantura_sidonganti-kerek-musyawarah-mobil-siaga-desa",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Tuban",
+      "judul": "Bupati Tuban Temui Warga Sidonganti Usai Perusakan Mobil Siaga Desa",
+      "url_sumber": [
+        "https://tubankab.go.id/entry/mas-lindra-pimpin-musyawarah-di-sidonganti-minta-pemdes-benahi-komunikasi-dan-pelayanan"
+      ],
+      "url_foto_sumber": "",
+      "tgl_terbit_sumber": "2026-11-29",
+      "kredit_foto": "Pemkab Tuban",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Desa Sidonganti",
+        "Kecamatan Kerek",
+        "Mobil Siaga Desa",
+        "Forkopimda Tuban",
+        "Musyawarah Mufakat"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 222,
+      "file_md": "artikel/2026-12-01_pantura_sidonganti-kerek-musyawarah-mobil-siaga-desa.md",
+      "status": "butuh_gambar",
+      "catatan": "Terbit 29 Nov (di luar 24 jam); dipakai karena kuota Pantura kurang. Foto utama tidak terbaca; url_foto_sumber kosong."
     }
   ]
 }
