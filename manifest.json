@@ -12102,6 +12102,84 @@
       "catatan_wp": "",
       "sidik_meta": "f7648987ba164d3d2972ca37e373597ac788ac2e",
       "tgl_tayang": "2026-12-01T01:33+07:00"
+    },
+    {
+      "id": "2026-12-01_surabaya-raya_surabaya-holiday-super-sale-2026",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Surabaya Holiday Super Sale 2026 Dibuka, Diskon Berlaku 1–31 Desember",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/25994/surabaya-holiday-super-sale-2026-resmi-dibuka-diskon-akhir-tahun-hadir-di-berbagai-sektor-usaha"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_25994/blob_6839_0.jpg",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Surabaya Holiday Super Sale",
+        "Nataru 2026",
+        "Disbudporapar Surabaya",
+        "Pariwisata",
+        "Pelaku Usaha Lokal"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 275,
+      "file_md": "artikel/2026-12-01_surabaya-raya_surabaya-holiday-super-sale-2026.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-01_surabaya-raya_ojol-perempuan-pelatihan-rias-surabaya",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Pemkot Surabaya Latih 25 Ojol Perempuan Jadi Penata Rias",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/25993/sambut-hari-ibu-pemkot-surabaya-bekali-ojol-perempuan-keterampilan-merias"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_25993/blob_8660_0.jpg",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Ojol Perempuan",
+        "Pelatihan Tata Rias",
+        "DP3APPKB Surabaya",
+        "Hari Ibu",
+        "Pemberdayaan Perempuan"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 260,
+      "file_md": "artikel/2026-12-01_surabaya-raya_ojol-perempuan-pelatihan-rias-surabaya.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-01_surabaya-raya_brida-riset-permainan-rakyat-kampung-gerilya",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "BRIDA Surabaya Riset Ekosistem Permainan Rakyat di Empat Kawasan",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/25992/brida-surabaya-riset-ekosistem-permainan-rakyat-petakan-potensi-dari-kampung-hingga-pesisir"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_25992/blob_3930_0.jpg",
+      "tgl_terbit_sumber": "2026-11-30",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "jelajah",
+      "rubrik": "jelajah-jatim",
+      "tag": [
+        "Permainan Rakyat",
+        "BRIDA Surabaya",
+        "Kampung Gerilya",
+        "Lakarsantri",
+        "Ekonomi Kreatif"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 251,
+      "file_md": "artikel/2026-12-01_surabaya-raya_brida-riset-permainan-rakyat-kampung-gerilya.md",
+      "status": "butuh_gambar",
+      "catatan": ""
     }
   ]
 }
