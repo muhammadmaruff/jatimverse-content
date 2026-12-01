@@ -12632,6 +12632,162 @@
       "file_jpg": "foto/2026-12-01_tapal-kuda_silaturahmi-bupati-bondowoso-insan-pers.jpg",
       "ukuran_kb": 98.6,
       "dimensi": "1280x720"
+    },
+    {
+      "id": "2026-12-02_surabaya-raya_mikrobus-listrik-feeder-wira-wiri",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "14 Mikrobus Listrik Baru Layani Feeder Wira Wiri SIER–Kota Lama",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26001/14-mikrobus-listrik-baru-layani-rute-feeder-wira-wiri-sier-kota-lama-surabaya"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26001/blob_2992_0.jpg",
+      "tgl_terbit_sumber": "2026-12-01",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "ekonomi",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Wira Wiri Suroboyo",
+        "Mikrobus Listrik",
+        "Dishub Surabaya",
+        "Transportasi Umum",
+        "Zero Emisi"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 280,
+      "file_md": "artikel/2026-12-02_surabaya-raya_mikrobus-listrik-feeder-wira-wiri.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-02_surabaya-raya_sidak-tiga-taman-surabaya",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Pemkot Surabaya Sidak Tiga Taman, Wali Kota Minta Penindakan Tegas",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/25998/pemkot-surabaya-gelar-sidak-gabungan-di-tiga-taman-wali-kota-eri-instruksikan-penindakan-tegas"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_25998/blob_3669_0.jpg",
+      "tgl_terbit_sumber": "2026-12-01",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Taman Bungkul",
+        "Taman Apsari",
+        "Taman Prestasi",
+        "Satpol PP Surabaya",
+        "Parkir Nontunai"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 315,
+      "file_md": "artikel/2026-12-02_surabaya-raya_sidak-tiga-taman-surabaya.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-02_surabaya-raya_beasiswa-rusia-baznas-surabaya",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Pemkot dan Baznas Surabaya Bantu Dua Pelajar Kuliah ke Rusia",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/25997/nyaris-gagal-berangkat-karena-biaya-pemkot-baznas-antar-dua-pelajar-surabaya-kuliah-ke-rusia"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_25997/blob_6521_0.jpg",
+      "tgl_terbit_sumber": "2026-12-01",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Baznas Surabaya",
+        "Beasiswa",
+        "Tomsk State University",
+        "Pendidikan Tinggi",
+        "Eri Cahyadi"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 282,
+      "file_md": "artikel/2026-12-02_surabaya-raya_beasiswa-rusia-baznas-surabaya.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-02_surabaya-raya_wisuda-soth-selantang-surabaya",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "8.000 Lulusan SOTH dan Selantang Surabaya Diwisuda",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26000/pemkot-surabaya-gelar-wisuda-8-000-lulusan-soth-dan-selantang-2026"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26000/blob_4607_0.jpg",
+      "tgl_terbit_sumber": "2026-12-01",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "SOTH",
+        "Selantang",
+        "TP PKK Surabaya",
+        "Parenting",
+        "Lansia"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 218,
+      "file_md": "artikel/2026-12-02_surabaya-raya_wisuda-soth-selantang-surabaya.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-02_surabaya-raya_dtsen-karang-taruna-dinsos-surabaya",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Dinsos Surabaya Libatkan Karang Taruna Mutakhirkan Data DTSEN",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/25996/dinsos-surabaya-gandeng-karang-taruna-mutakhirkan-dtsen"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_25996/blob_5491_0.jpg",
+      "tgl_terbit_sumber": "2026-12-01",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "DTSEN",
+        "Karang Taruna",
+        "Dinsos Surabaya",
+        "Data Sosial",
+        "Muskel"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 206,
+      "file_md": "artikel/2026-12-02_surabaya-raya_dtsen-karang-taruna-dinsos-surabaya.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-02_surabaya-raya_korpri-award-eri-cahyadi",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Wali Kota Eri Cahyadi Terima KORPRI Award 2026",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/25999/apresiasi-atas-dedikasi-dan-inovasi-pelayanan-publik-wali-kota-eri-terima-korpri-award-2026"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_25999/blob_2422_0.jpg",
+      "tgl_terbit_sumber": "2026-12-01",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "KORPRI Award",
+        "HUT KORPRI ke-55",
+        "Eri Cahyadi",
+        "BKPSDM Surabaya",
+        "ASN"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 226,
+      "file_md": "artikel/2026-12-02_surabaya-raya_korpri-award-eri-cahyadi.md",
+      "status": "butuh_gambar",
+      "catatan": ""
     }
   ]
 }
