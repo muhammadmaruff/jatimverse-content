@@ -1,396 +1,26 @@
-## https://www.jombangkab.go.id/berita/wakil-bupati-jombang-sambut-kunjungan-menteri-pkp-dukung-program-presiden-pembangunan-3-juta-rumah-26381
+## https://bojonegorokab.go.id/berita/10264/wakil-bupati-bojonegoro-cek-langsung-pembangunan-alun-alun-pastikan-proyek-tepat-waktu-dan-sesuai-standar-kualitas
 STATUS 200
-JUDUL: Wakil Bupati Jombang Sambut Kunjungan Menteri PKP, Dukung Program Presiden Pembangunan 3 Juta Rumah - Pemerintah Kabupaten Jombang
+JUDUL: Wakil Bupati Bojonegoro Cek Langsung Pembangunan Alun-alun, Pastikan Proyek Tepat Waktu dan Sesuai Standar Kualitas
 TGL_META: 
-OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/12/5f2ad6b3-a3cc-4598-8467-401814f469d5.jpg
-GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/12/5f2ad6b3-a3cc-4598-8467-401814f469d5.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/99206e82-1af6-4bce-875e-86f632b18595.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
-ISI:
-Wakil Bupati Jombang Sambut Kunjungan Menteri PKP, Dukung Program Presiden Pembangunan 3 Juta Rumah - Pemerintah Kabupaten Jombang
-Beranda
-/
-Berita
-/
-Detail
-Detail Berita
-Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
- Kembali ke daftar berita
-Kabupaten
-Wakil Bupati Jombang Sambut Kunjungan Menteri PKP, Dukung Program Presiden Pembangunan 3 Juta Rumah
-Wakil Bupati Jombang Salmanudin, S.Ag., M.Pd., menyambut kunjungan kerja Menteri Perumahan dan Kawasan Permukiman (PKP) Republik Indonesia, Maruarar Sirait, di Ruang Bung Tomo, Sekretariat Daerah Kabupaten Jombang, Selasa (1/12/2026), usai dari Desa Mundusewu, Kecamatan Bareng.
- 1 Desember 2026
- Pemerintah Kabupaten Jombang
- 11 views
-#Menteri PKP Maruarar Sirait
-#Menteri Haji dan Umrah Republik Indonesia Mochamad Irfan Yus...
-#Jombang Maju dan Sejahtera Untuk Semua
-JOMBANGKAB – Wakil Bupati Jombang Salmanudin, S.Ag., M.Pd., menyambut kunjungan kerja Menteri Perumahan dan Kawasan Permukiman (PKP) Republik Indonesia, Maruarar Sirait, di Ruang Bung Tomo, Sekretariat Daerah Kabupaten Jombang, Selasa (1/12/2026) sore, usai dari Desa Mundusewu, Kecamatan Bareng.
-Tampak hadir bersama Menteri PKP Maruarar Sirait diantaranya Menteri Haji dan Umrah Republik Indonesia Mochamad Irfan Yusuf (Gus Irfan) dan Sekretaris Daerah Provinsi Jawa Timur Adhy Karyono.
-Dalam kesempatan tersebut, Wakil Bupati menyampaikan apresiasi atas dukungan Kementerian PKP dalam meningkatkan kualitas hunian masyarakat Kabupaten Jombang. Pemerintah Kabupaten Jombang siap mendukung program prioritas Presiden Prabowo yang salah satunya yaitu percepatan penyaluran Kredit Usaha Rakyat (KUR) Perumahan dan Kredit Pemilikan Rumah (KPR) Subsidi.
-Pemerintah Kabupaten Jombang berkomitmen mendukung Asta Cita Presiden Republik Indonesia dan Program Pembangunan 3 Juta Rumah. Pemkab Jombang siap menyelaraskan program pembangunan daerah dengan kebijakan pemerintah pusat di bidang perumahan dan kawasan permukiman. 
-Menteri PKP Maruarar Sirait siap membantu merealisasikan program KPR Subsidi di Jombang dengan kuota sesuai permintaan Pemkab Jombang. Sebagai informasi, Kementerian PKP tahun 2026 menyediakan kuota untuk Kabupaten Jombang sebanyak 2000 unit rumah subsidi, dan terserap 750 unit. Untuk selanjutnya, Pemkab Kombang siap menerima kuota lebih. "Kami siap untuk 5000 unit rumah,” jawab Wakil Bupati Jombang.
-Menteri PKP Maruarar Sirait berharap program ini dapat mensejahterakan masyarakat Jombang melalui potensi industri dan pekerjaan di bidang perumahan, seperti industri genteng, bata merah, dan kusen.
-Menteri PKP Maruarar Sirait optimis anak muda Jombang dapat sukses berkarya melalui industri perumahan dan permukiman. "Didik anak muda terbaik Jombang, sehingga dapat berhasil menjadi pengusaha di industri permukiman, " jelas Menteri PKP Maruarar Sirait. 
- “Saya atas nama pemerintah mengucapkan terima kasih atas dukungan semua pihak, karena kita tidak bisa bekerja sendirian. Masih banyak PR kita di Jombang. Mari kita bergandengan tangan demi harapan dan kemuliaan masyarakat Kabupaten Jombang,” pungkasnya.
-↑
-
-## https://www.nganjukkab.go.id/detail-kabar/peringati-hari-aids-sedunia-dokter-spesialis-rsd-nganjuk-luruskan-mitos-hiv
-STATUS 200
-JUDUL: Peringati Hari AIDS Sedunia, Dokter Spesialis RSD Nganjuk Luruskan Mitos HIV
-TGL_META: 2026-12-01T00:00:00+07:00
-OG_IMAGE: https://www.nganjukkab.go.id/upload_file/news_image/67845e6ca4228e909ca6dd7af5c1c1fd.jpg
-GAMBAR: https://www.nganjukkab.go.id/assets/img/logoping.png | https://www.nganjukkab.go.id/upload_file/news_image/67845e6ca4228e909ca6dd7af5c1c1fd.jpg | https://www.nganjukkab.go.id/upload_file/news_image/303af7517e585eb9b3e4ec95be2445a1.jpg | https://www.nganjukkab.go.id/upload_file/news_image/804918306d4bfbf0bc63568142023231.jpg | https://www.nganjukkab.go.id/upload_file/news_image/194a69fe037a06aaf737bbf256fa0b95.jpg | https://www.nganjukkab.go.id/upload_file/news_image/92b52782a1527f1f18ae41fa901394fe.jpg | https://www.nganjukkab.go.id/assets/frontend/images/log.png
-ISI:
-Peringati Hari AIDS Sedunia, Dokter Spesialis RSD Nganjuk Luruskan Mitos HIV - Pemerintah Kabupaten Nganjuk
- Jl. Basuki Rahmat No. 1, Nganjuk
- (0358) 321001
-|
-Font:
-A-
-A
-A+
-A++
-Audio
-Aksesibilitas
-|
- Masuk OPD
- Kesra
- Kesehatan
- Peringati Hari AIDS Sedunia, Dokter Spesialis RSD Nganjuk Luruskan Mitos HIV
- Cegah Penularan HIV/AIDS, Dokter RSD Nganjuk Tekankan Prinsip ABCDE
- Chusnia
- 01 December 2026
-• 13:15 WIB
- 45 kali dibaca
-Bagikan:
- Dengarkan Berita Ini
- Audio SPBE • Bahasa Indonesia
- Klik tombol putar untuk mendengarkan artikel warta ini
-~4 mnt dengar
-Kecepatan:
-0.8x
-1x
-1.2x
-1.5x
-Nganjuk,
-PING
- – Memperingati Hari AIDS Sedunia yang jatuh setiap tanggal 1
-Desember, masyarakat Kabupaten Nganjuk diajak untuk memperkuat kepedulian
-bersama dalam memutus rantai penularan HIV sekaligus menghapus diskriminasi
-terhadap orang dengan HIV/AIDS (ODHIV). Edukasi kesehatan tersebut dikupas
-tuntas dalam program dialog interaktif 
-Dinamika Pagi
- di 105,3 Radio
-Suara Anjuk Ladang (RSAL FM), Selasa (1/12/2026). 
-Acara ini
-menghadirkan Dokter Spesialis Penyakit Dalam Rumah Sakit Daerah (RSD) Nganjuk,
-dr. Kys, Sp.PD, dengan dipandu oleh penyiar Reni Kristi. Dialog interaktif ini
-mengusung tema global peringatan Hari AIDS Sedunia 2026, yakni 
-"Mengakhiri
-AIDS Dimulai dengan Akses: Kenali, Cegah, dan Rangkul Tanpa Stigma"
-. 
-dr. Kys
-meluruskan pemahaman mendasar di masyarakat bahwa HIV dan AIDS merupakan dua
-kondisi yang berbeda namun saling berkaitan erat. HIV (
-Human
-Immunodeficiency Virus
-) adalah virus yang menyerang sel darah putih
-(limfosit CD4) dan melemahkan sistem kekebalan tubuh, sedangkan AIDS (
-Acquired
-Immunodeficiency Syndrome
-) merupakan tahap lanjut infeksi akibat tidak
-tertangani dengan baik hingga memicu beragam penyakit infeksi penyerta. 
-"Pada fase
-awal setelah terinfeksi atau masa periode jendela (
-window period
-),
-pengidap HIV kerap tampak sehat seperti biasa tanpa keluhan fisik spesifik.
-Padahal, deteksi dini sangat krusial. Begitu hasil tes terkonfirmasi positif
-dan pasien rutin mengonsumsi obat Antiretroviral (ARV) seumur hidup,
-perkembangan virus dapat ditekan hingga titik tidak terdeteksi (
-undetectable
-),
-sehingga ODHIV tetap bisa hidup sehat, produktif bekerja, dan mencegah risiko
-masuk ke tahap AIDS," jelas dr. Kys. 
-Terkait cara
-penularan, dr. Kys menegaskan bahwa virus HIV tidak bertahan lama di luar tubuh
-manusia dan hanya menular melalui pertukaran cairan tubuh tertentu—yakni darah,
-cairan sperma, cairan vagina, serta penularan dari ibu hamil positif HIV kepada
-bayinya. Ia mematahkan berbagai mitos menyesatkan di masyarakat, dengan
-memastikan bahwa HIV 
-tidak menular
- melalui jabat tangan, pelukan,
-penggunaan alat makan bersama, pemakaian toilet dan kolam renang umum,
-batuk/bersin, gigitan nyamuk, maupun penggunaan alat cukur rambut yang telah
-terpapar udara luar. 
-Sebagai langkah
-proteksi diri, masyarakat diimbau menerapkan prinsip pencegahan 
-ABCDE
-,
-yakni 
-Abstinence
- (tidak melakukan hubungan seksual berisiko sebelum
-menikah), 
-Be Faithful
- (setia pada satu pasangan sah), 
-Condom
-(menggunakan pengaman secara konsisten pada hubungan berisiko), 
-No Drugs
-(menjauhi narkoba terutama jarum suntik bergantian), serta 
-Education
-(aktif mencari edukasi medis yang benar dan konseling kesehatan pranikah). 
-Bagi warga yang
-memiliki riwayat kontak berisiko atau ingin mengetahui status kesehatannya,
-Pemerintah Kabupaten Nganjuk menjamin kemudahan akses tes HIV sukarela dan
-layanan pengobatan ARV secara gratis dengan kerahasiaan identitas yang terjaga
-ketat. Layanan tersebut tersedia di 4 rumah sakit rujukan di Nganjuk (termasuk
-RSD Nganjuk dan RSD Kertosono) serta 18 Puskesmas yang telah ditunjuk Dinas
-Kesehatan. 
-Menutup
-perbincangan, dr. Kys mengajak seluruh elemen keluarga dan masyarakat untuk
-merangkul ODHIV tanpa prasangka buruk. Stigma sosial dan pengucilan justru
-membuat pengidap takut memeriksakan diri maupun mengakses pengobatan, padahal
-kunci pengendalian epidemi adalah menjauhi virusnya dan merangkul orangnya
-dengan dukungan penuh. 
- Topik Terkait:
- #kesehatan
- #rsudnganjuk
-Menemukan informasi ini bermanfaat?
-Bantu sebarkan berita resmi Pemkab Nganjuk kepada rekan dan masyarakat.
- WhatsApp
- Facebook
-Menu Aksesibilitas Disabilitas
-Sesuaikan kenyamanan visual membaca Anda (Alt + A)
-Ukuran Font (Text Scaling):
-90%
-100%
-115%
-130%
-Mode Kontras Tinggi
-Meningkatkan ketajaman teks & garis tepi visual
- Aktifkan
-Font Ramah Disleksia
-Jarak huruf & tinggi baris lebih longgar dan mudah dibaca
- Aktifkan
-Sorot Tautan & Tombol
-Garis bawah tebal & outline fokus jelas saat bernavigasi
- Aktifkan
-Mode Monokrom (Grayscale)
-Menghilangkan warna untuk akomodasi buta warna
- Aktifkan
-Audio Narator Tunanetra
-TTS Suara
-Membacakan teks & navigasi dengan suara berbahasa Indonesia (Alt + S)
- Aktifkan
- Reset ke Standar
- Terapkan & Tutup
-Audio Narator
-Matikan
-Siap membaca (Sentuh teks atau gunakan Tab)
-Baca Halaman
-Jeda
-Stop
-Matikan Audio
-
-## https://www.nganjukkab.go.id/detail-kabar/libatkan-1600-peserta-nganjuk-paud-fest-2026-jadi-ruang-kreativitas-dan-apresiasi-anak-usia-dini
-STATUS 200
-JUDUL: Libatkan 1.600 Peserta, Nganjuk PAUD FEST 2026 Jadi Ruang Kreativitas dan Apresiasi Anak Usia Dini
-TGL_META: 2026-11-30T00:00:00+07:00
-OG_IMAGE: https://www.nganjukkab.go.id/upload_file/news_image/804918306d4bfbf0bc63568142023231.jpg
-GAMBAR: https://www.nganjukkab.go.id/assets/img/logoping.png | https://www.nganjukkab.go.id/upload_file/news_image/804918306d4bfbf0bc63568142023231.jpg | https://nganjukkab.go.id/upload_file/news_image/editor_18fc2c1148d0abf05f2267cd5b3ee215.jpg | https://nganjukkab.go.id/upload_file/news_image/editor_9df83127f9fb211b0cbec84c6ea5e65d.jpg | https://nganjukkab.go.id/upload_file/news_image/editor_bfe12330c84a45efdeb508a4028cb969.jpg | https://www.nganjukkab.go.id/upload_file/news_image/67845e6ca4228e909ca6dd7af5c1c1fd.jpg | https://www.nganjukkab.go.id/upload_file/news_image/303af7517e585eb9b3e4ec95be2445a1.jpg | https://www.nganjukkab.go.id/upload_file/news_image/194a69fe037a06aaf737bbf256fa0b95.jpg
-ISI:
-Libatkan 1.600 Peserta, Nganjuk PAUD FEST 2026 Jadi Ruang Kreativitas dan Apresiasi Anak Usia Dini - Pemerintah Kabupaten Nganjuk
- Jl. Basuki Rahmat No. 1, Nganjuk
- (0358) 321001
-|
-Font:
-A-
-A
-A+
-A++
-Audio
-Aksesibilitas
-|
- Masuk OPD
- Kesra
- Pendidikan
- Libatkan 1.600 Peserta, Nganjuk PAUD FEST 2026 Jadi Ruang Kreativitas dan Apresiasi Anak Usia Dini
- Dinas Pendidikan Nganjuk dorong pengembangan bakat, keberanian berekspresi, kolaborasi dan pembelajaran PAUD yang menyenangkan.
- Chusnia
- 30 November 2026
-• 14:06 WIB
- 78 kali dibaca
-Bagikan:
- Dengarkan Berita Ini
- Audio SPBE • Bahasa Indonesia
- Klik tombol putar untuk mendengarkan artikel warta ini
-~6 mnt dengar
-Kecepatan:
-0.8x
-1x
-1.2x
-1.5x
-Nganjuk,
-PING
- – Sebanyak 1.600 peserta meramaikan Nganjuk PAUD FEST 2026 yang
-diselenggarakan Dinas Pendidikan Kabupaten Nganjuk di Gedung Juang 45 Nganjuk,
-Senin (30/11/2026). Mengusung tema “Tumbuh Ceria, Belajar Bahagia, Mewujudkan
-PAUD Berkualitas untuk Anak Nganjuk yang Hebat”, kegiatan ini menjadi ruang
-bagi anak-anak usia dini untuk mengekspresikan kreativitas, mengembangkan
-potensi serta memperoleh pengalaman belajar melalui kegiatan yang menyenangkan.
-Nganjuk PAUD
-FEST 2026 dibuka langsung oleh Bupati Nganjuk Marhaen Djumadi. Turut hadir
-Ketua TP PKK Kabupaten Nganjuk, Wakil Bupati Nganjuk, Ketua GOW Nganjuk, Dandim
-0810/Nganjuk, Sekretaris Daerah Kabupaten Nganjuk, Ketua Dharma Wanita
-Persatuan Nganjuk, Kepala Dinas Pendidikan Nganjuk serta undangan lainnya.
-Kehadiran jajaran pemerintah daerah, organisasi perempuan dan pemangku
-kepentingan pendidikan menunjukkan dukungan terhadap upaya pengembangan layanan
-pendidikan anak usia dini di Kabupaten Nganjuk.
-Dalam
-laporannya, Kepala Dinas Pendidikan Kabupaten Nganjuk Puguh Harnoto
-menyampaikan bahwa pendidikan anak usia dini merupakan fondasi penting dalam
-membangun sumber daya manusia yang berkualitas. Pada fase ini, anak mengalami
-perkembangan yang pesat, mulai dari aspek fisik, motorik, bahasa, sosial,
-emosional hingga nilai agama dan budi pekerti. Karena itu, diperlukan berbagai
-kegiatan yang dapat mendukung proses tumbuh kembang anak secara menyeluruh,
-sekaligus memberikan kesempatan untuk mengenali dan mengembangkan potensi yang
-dimiliki.
-Puguh
-menjelaskan bahwa penyelenggaraan PAUD FEST 2026 merupakan salah satu upaya
-untuk menghadirkan ruang ekspresi, apresiasi dan aktualisasi bagi anak usia
-dini, pendidik serta satuan pendidikan. Kegiatan ini dirancang tidak hanya
-sebagai ajang menampilkan kemampuan anak, tetapi juga sebagai sarana memperkuat
-proses pembelajaran yang kreatif, rekreatif dan menyenangkan. Melalui kegiatan
-yang sesuai dengan karakteristik usia anak, pengalaman belajar diharapkan dapat
-berlangsung lebih bermakna dan mendorong perkembangan berbagai aspek kemampuan
-mereka.
-“PAUD merupakan
-pondasi penting dalam membangun sumber daya manusia yang berkualitas. Pada masa
-usia ini, anak mengalami pertumbuhan dan perkembangan yang sangat pesat.
-Sejalan dengan itu, diperlukan kegiatan yang mampu memberikan ruang ekspresi,
-apresiasi dan aktualisasi potensi anak sekaligus meningkatkan kreativitas dan
-kompetensi pendidikan anak usia dini,” ungkap Puguh dalam laporannya.
-Ia menyebutkan,
-PAUD FEST 2026 diikuti sebanyak 1.600 peserta yang terdiri atas peserta didik,
-pendidik, tenaga kependidikan, pendamping dan unsur terkait lainnya. Besarnya
-keterlibatan peserta menjadi gambaran partisipasi berbagai pihak dalam
-mendukung pendidikan anak usia dini, sekaligus memperkuat keterhubungan antara
-lembaga pendidikan, keluarga dan lingkungan yang berperan dalam tumbuh kembang
-anak.
-Melalui kegiatan
-ini, Dinas Pendidikan berharap bakat, minat, kreativitas dan potensi peserta
-didik PAUD dapat terfasilitasi melalui beragam aktivitas edukatif dan
-rekreatif. Anak-anak diberikan ruang untuk menunjukkan kemampuan, mencoba
-pengalaman baru serta belajar tampil dalam lingkungan yang mendukung. Proses
-tersebut diharapkan dapat membantu mereka mengenali potensi diri, membangun
-rasa percaya diri dan mengembangkan keberanian untuk berpartisipasi dalam
-berbagai kegiatan.
-Selain
-pengembangan kreativitas, PAUD FEST juga diarahkan untuk meningkatkan kemampuan
-anak dalam berekspresi, berkomunikasi dan berkolaborasi. Interaksi dalam
-kegiatan bersama menjadi bagian dari pengalaman belajar yang dapat mengenalkan
-anak pada pentingnya berbagi, menghargai teman, bekerja sama dan memahami
-aturan. Kompetensi tersebut merupakan bekal dasar yang diperlukan dalam
-membangun keterampilan sosial sekaligus mempersiapkan anak menghadapi tahap
-pendidikan selanjutnya.
-Puguh juga
-berharap kegiatan ini dapat memperkuat kolaborasi antara satuan pendidikan,
-orang tua, organisasi mitra dan pemerintah daerah dalam mendukung
-penyelenggaraan PAUD. Kualitas pendidikan anak usia dini tidak hanya ditentukan
-oleh proses pembelajaran di lembaga, tetapi juga oleh keterlibatan keluarga dan
-dukungan lingkungan. Sinergi yang terbangun diharapkan mampu menghadirkan
-praktik pendidikan yang semakin kreatif, inovatif, inklusif serta adaptif
-terhadap perkembangan zaman.
-Sementara itu, dalam
-sambutannya, Bupati Marhaen Djumadi turut memberikan apresiasi terhadap
-penyelenggaraan PAUD FEST sebagai ruang tumbuh bagi anak-anak Nganjuk. Ia
-mengingatkan agar pendidikan usia dini lebih menekankan pembentukan karakter,
-komunikasi, kemandirian dan aktivitas bermain yang edukatif, sehingga anak
-dapat belajar tanpa kehilangan keceriaan. Pesan tersebut sejalan dengan tema
-kegiatan yang menempatkan kebahagiaan dalam belajar sebagai bagian penting dari
-upaya mewujudkan PAUD berkualitas.
-Pada kesempatan
-itu, Bupati juga menyambut kehadiran Miss Cleo, seorang native speaker atau
-penutur asli bahasa Inggris yang diperkenalkan dalam kegiatan tersebut. Ia
-menyampaikan bahwa Nganjuk juga akan menjadi tuan rumah kegiatan KKN
-internasional yang melibatkan sekitar 300 mahasiswa dari luar negeri. Kehadiran
-program-program tersebut diharapkan dapat memperluas pengalaman, wawasan dan
-interaksi masyarakat Nganjuk dengan berbagai lingkungan serta perspektif yang
-berbeda, meskipun pengembangan pendidikan anak usia dini tetap menjadi fokus
-utama PAUD FEST.
-Melalui Nganjuk
-PAUD FEST 2026, Dinas Pendidikan Kabupaten Nganjuk berharap terwujudnya
-penyelenggaraan pendidikan anak usia dini yang semakin berkualitas dengan
-memberikan ruang bagi pengembangan potensi, kreativitas dan karakter anak.
-Kegiatan ini diharapkan tidak berhenti sebagai agenda tahunan, tetapi menjadi
-bagian dari penguatan ekosistem pendidikan yang melibatkan pendidik, orang tua,
-lembaga pendidikan dan pemerintah daerah dalam menyiapkan generasi Nganjuk yang
-ceria, percaya diri, mandiri serta hebat di masa depan.
- Topik Terkait:
- #dispendik
- #pendidikan
-Menemukan informasi ini bermanfaat?
-Bantu sebarkan berita resmi Pemkab Nganjuk kepada rekan dan masyarakat.
- WhatsApp
- Facebook
-Menu Aksesibilitas Disabilitas
-Sesuaikan kenyamanan visual membaca Anda (Alt + A)
-Ukuran Font (Te
-
-## https://kedirikota.go.id/p/berita/10114248/tak-sekadar-adu-strategi-turnamen-catur-cepat-piala-wali-kota-kediri-dorong-prestasi-dan-geliat-ekonomi
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55681935245_4877fe2f13.jpg | https://live.staticflickr.com/65535/55681636298_4fab967f1a_z.jpg | https://live.staticflickr.com/65535/55681636293_10278c010a.jpg | https://live.staticflickr.com/65535/55681698239_3e726a41ae_c.jpg | https://live.staticflickr.com/65535/55681531331_22610ddca3_n.jpg | https://live.staticflickr.com/65535/55683438631_d3f449c460_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796043170.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Tak Sekadar Adu Strategi, Turnamen Catur Cepat Piala…
-Tak Sekadar Adu Strategi, Turnamen Catur Cepat Piala Wali Kota Kediri Dorong Prestasi dan Geliat Ekonomi
- berita | 
- 29/11/2026
-Sebanyak 330 pecatur mengikuti Open Turnamen Catur Cepat Piala Wali Kota Kediri yang diselenggarakan Persatuan Wartawan Indonesia (PWI) Kediri Raya di Sport Center UIN Syekh Wasil Kediri, Minggu (29/11/2026). Turnamen yang telah memasuki penyelenggaraan keenam ini diikuti peserta dari berbagai daerah dan terbagi dalam empat kategori, yakni umum, U-17, U-13, dan U-9.
-Pembukaan turnamen dilakukan Wakil Wali Kota Kediri Qowimuddin Thoha yang ditandai dengan langkah pertama di atas papan catur. Menariknya, gelaran kali ini juga menghadirkan Master Internasional Arif Abdul Hafiz dari Jawa Barat yang beradu strategi melawan atlet Kota Kediri, AS Syahsyah Syakish Thirof.
-Gus Qowim mengapresiasi konsistensi PWI Kediri Raya dalam menyelenggarakan turnamen catur hingga enam kali. Menurutnya, jumlah peserta yang terus bertambah, termasuk kehadiran pecatur dari luar daerah, menunjukkan perkembangan positif turnamen tersebut. Kegiatan ini sekaligus menjadi wadah untuk mengembangkan olahraga catur dan menjaring bibit atlet potensial Kota Kediri.
-"Harapannya, turnamen seperti ini terus digalakkan untuk menyiapkan bibit-bibit atlet Kota Kediri agar bisa berkembang dan berkiprah tidak hanya di tingkat kota, tetapi juga provinsi, nasional, bahkan internasional," tuturnya.
-Selain mendukung pembinaan olahraga, Gus Qowim menuturkan bahwa dengan adanya penyelenggaraan berbagai event di Kota Kediri juga memberikan dampak positif bagi perekonomian masyarakat. Seperti event turnamen catur ini, kehadiran peserta dari luar Kota Kediri khususnya dari kategori usia dini yang biasanya didampingi keluarga, turut membuka peluang bagi pelaku UMKM dan sektor usaha lainnya di Kota Kediri.
-Lebih lanjut, Gus Qowim menyebut turnamen ini menjadi salah satu bagian dari persiapan menuju Pekan Olahraga Provinsi (Porprov) Jawa Timur 2029. Melalui kompetisi yang berkelanjutan, potensi atlet dapat dipetakan dan dibina secara lebih serius. Kesiapan penyelenggara dalam menggelar event juga menjadi pengalaman penting untuk mendukung kesiapan Kota Kediri apabila dipercaya menjadi tuan rumah Porprov Jatim 2029.
-Hadir pula Ketua PWI Kediri Raya Bambang Iswahyoedhi, Ketua Umum KONI Kota Kediri Eko Agus Koko, Ketua Harian Percasi Kota Kediri Syamsul Bahri, Camat Kota Agus Suharyanto, serta tamu undangan lainnya.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Turnamen Sepak Bola Wali Kota Cup U-12, Mbak Wali Dukung Penjaringan Bibit Atlet Sejak Dini
-Pisah Sambut Kepala Kejaksaan Negeri Kota Kediri, Mbak Wali Apresiasi Kinerja dan Perkuat Sinergi
-Harapan Tumbuh dari Warung ZMart, Mbak Wali dan BAZNAS Kota Kediri Dorong Kemandirian Ekonomi Warga
-Buka Turnamen Catur Nasional Kajari Cup 2025, Gus Qowim Dorong Lahirnya Pecatur Berprestasi
-Pimpin Apel Pagi, Mbak Wali : Kota Kediri Kondusif, Pemulihan Ekonomi Jadi Fokus Utama
-×
-
-## https://bojonegorokab.go.id/berita/10260/penerapan-ktr-berdampak-bojonegoro-jadi-daerah-percontohan-dan-angka-prevalensi-perokok-turun
-STATUS 200
-JUDUL: Penerapan KTR Berdampak, Bojonegoro Jadi Daerah Percontohan dan  Angka Prevalensi Perokok Turun
-TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/rVWzcqwJcgN5Mwqg.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/rVWzcqwJcgN5Mwqg.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/insentif-1.png
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/w8YtkXlLpqkkyiG2.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/w8YtkXlLpqkkyiG2.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-01-at-204513.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
 ISI:
 Situs Resmi Pemkab Bojonegoro
-Penerapan KTR Berdampak, Bojonegoro Jadi Daerah Percontohan dan  Angka Prevalensi Perokok Turun
-Penerapan KTR Berdampak, Bojonegoro Jadi Daerah Percontohan dan  Angka Prevalensi Perokok Turun
+Wakil Bupati Bojonegoro Cek Langsung Pembangunan Alun-alun, Pastikan Proyek Tepat Waktu dan Sesuai Standar Kualitas
+Wakil Bupati Bojonegoro Cek Langsung Pembangunan Alun-alun, Pastikan Proyek Tepat Waktu dan Sesuai Standar Kualitas
 Redaksi
 01 Dec 2026
-94 dilihat
- Penerapan KTR Berdampak, Bojonegoro Jadi Daerah Percontohan dan  Angka Prevalensi Perokok Turun
-Bojonegorokab.go.id – Penerapan Kawasan Tanpa Rokok (KTR) di Kabupaten Bojonegoro menunjukkan tren positif terhadap pengendalian prevalensi merokok. Berdasarkan data Badan Pusat Statistik (BPS) dan Aplikasi Sehat Indonesiaku (ASIK) melalui pemeriksaan Cek Kesehatan Gratis (CKG), prevalensi perokok dewasa di Bojonegoro menunjukkan tren penurunan sebesar minus 1,91 persen, dengan capaian skor prevalensi mencapai 100 persen.
-Capaian tersebut turut mengantarkan Kabupaten Bojonegoro menjadi salah satu dari 11 kabupaten/kota percontohan implementasi KTR yang menerima penghargaan kategori “Dampak Paling Nyata pada Penurunan Prevalensi Rokok” dari Kementerian Dalam Negeri, Pusat Kajian Jaminan Sosial Universitas Indonesia (PKJS-UI), dan Komite Nasional Pengendalian Tembakau. Penghargaan diserahkan dalam rangkaian Rapat Koordinasi Nasional Produk Hukum Daerah Kementerian Dalam Negeri RI di Jakarta, Senin (23/11/2026) lalu.
-Kepala Dinas Kesehatan (Dinkes) Kabupaten Bojonegoro, Ninik Susmiati, menjelaskan bahwa capaian tersebut didukung pelaksanaan pemeriksaan CKG secara masif di 28 kecamatan. Data hasil pemeriksaan menjadi salah satu dasar untuk melihat perkembangan prevalensi perokok dewasa sekaligus mengevaluasi dampak kebijakan pengendalian rokok di daerah.
-“Penurunan prevalensi perokok dewasa dengan tren sebesar minus1,91 persen ini menjadi salah satu indikator dampak penerapan Kawasan Tanpa Rokok di Bojonegoro. Capaian tersebut tidak terlepas dari upaya bersama dalam memperkuat kebijakan dan edukasi kesehatan kepada masyarakat,” jelasnya.
-Salah satu langkah konkret yang dilakukan Pemkab Bojonegoro adalah menerbitkan Peraturan Daerah Nomor 15 Tahun 2025 tentang Kawasan Tanpa Rokok sebagai tindak lanjut Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan. Regulasi tersebut mengatur larangan merokok, memproduksi, menjual, mengiklankan, dan mempromosikan produk rokok di kawasan yang telah ditetapkan sebagai KTR.
-Dalam proses penyusunannya, Pemkab Bojonegoro juga melibatkan berbagai pihak melalui Focus Group Discussion (FGD) pada 30 Oktober 2025. Kegiatan tersebut melibatkan DPRD, Dinas Kesehatan, serta perwakilan koperasi dan serikat pekerja rokok untuk membahas substansi kebijakan sekaligus memberikan pemahaman mengenai dampak rokok bagi kesehatan.
-Penerapan KTR juga memperhatikan kondisi sosial dan ekonomi masyarakat. Kebijakan tersebut bukan berarti melarang masyarakat merokok sepenuhnya, melainkan mengatur tempat dan aktivitas merokok agar tidak mengganggu hak masyarakat untuk memperoleh lingkungan yang sehat. Karena itu, pengelola kawasan diwajibkan memasang tanda larangan merokok dan menyediakan tempat khusus merokok sesuai ketentuan yang berlaku.
-Selain melalui regulasi, edukasi kepada masyarakat terus diperkuat. Salah satunya melalui workshop optimalisasi KTR dan edukasi rokok elektronik atau vape yang diselenggarakan Tim Penggerak PKK Kabupaten Bojonegoro pada 1 Oktober 2026. Kegiatan ini menjadi bagian dari upaya meningkatkan pemahaman masyarakat mengenai bahaya rokok konvensional maupun rokok elektronik.
-Ke depan, Dinas Kesehatan Kabupaten Bojonegoro akan memperkuat implementasi KTR melalui sejumlah langkah. Di antaranya penyusunan Peraturan Kepala Daerah (Perkada) sebagai aturan teknis pelaksanaan Perda KTR, pengembangan sistem pengaduan masyarakat yang terintegrasi untuk melaporkan pelanggaran, serta penguatan layanan Upaya Berhenti Merokok (UBM) di fasilitas pelayanan kesehatan.
-Selain itu, monitoring dan evaluasi kepatuhan KTR secara berkala di seluruh tatanan juga akan ditingkatkan. Dukungan pendanaan melalui sumber pembiayaan daerah dan integrasi program lintas perangkat daerah turut menjadi perhatian untuk menjamin keberlanjutan pelaksanaan kebijakan tersebut.
-“Harapannya, penerapan Kawasan Tanpa Rokok tidak hanya menjadi pemenuhan regulasi, tetapi juga membangun kesadaran dan partisipasi masyarakat dalam menciptakan lingkungan yang sehat. Dengan dukungan seluruh pihak, upaya pengendalian prevalensi merokok di Bojonegoro dapat terus diperkuat,” pungkasnya.[zul/nn]
+47 dilihat
+ Wakil Bupati Bojonegoro Cek Langsung Pembangunan Alun-alun, Pastikan Proyek Tepat Waktu dan Sesuai Standar Kualitas
+Bojonegorokab.go.id – Pembangunan alun-alun Bojonegoro menjadi perhatian serius Pemerintah Kabupaten Bojonegoro. Memasuki tahap akhir pengerjaan, Wakil Bupati Nurul Azizah turun langsung melakukan survei dan pengawasan Jumat (27/11/2026) guna memastikan progres pekerjaan berjalan sesuai target.
+Wakil Bupati mengecek langsung sejumlah bagian pekerjaan, mulai dari fasilitas bangunan hingga penataan kawasan. Pengawasan dilakukan untuk memastikan seluruh pekerjaan dapat diselesaikan tepat waktu tanpa mengesampingkan kualitas dan mutu pembangunan.
+Ia menegaskan, percepatan pekerjaan harus segera dilakukan oleh seluruh pelaksana. Karena waktu yang semakin terbatas menuntut adanya keseriusan, kedisiplinan, serta tanggung jawab dalam menyelesaikan setiap tahapan pembangunan.
+“Dengan sisa waktu kurang dari tiga minggu, tidak ada lagi ruang untuk bersantai atau menunda pekerjaan. Sesuai instruksi Bapak Bupati, pembangunan harus segera diselesaikan tepat waktu dengan tetap mengutamakan kualitas dan mutu pekerjaan,” tegasnya.
+Wakil Bupati meminta seluruh pelaksana proyek bekerja lebih ekstra. Jika diperlukan, penambahan jam kerja atau lembur harus dilakukan sebagai langkah percepatan. Namun, percepatan tersebut tetap harus memperhatikan standar kualitas sehingga hasil pembangunan benar-benar sesuai dengan perencanaan.
+“Seluruh pelaksana wajib bekerja ekstra. Lakukan lembur jika diperlukan, tingkatkan percepatan pekerjaan, dan pastikan setiap detail pembangunan sesuai standar kualitas. Jangan sampai mengejar waktu, tetapi justru mengabaikan mutu pekerjaan,” imbuhnya.
+Ia juga mengingatkan bahwa keterlambatan penyelesaian pekerjaan memiliki konsekuensi. Apabila hingga batas waktu yang telah ditentukan pembangunan tidak dapat dituntaskan, pemutusan kontrak menjadi salah satu konsekuensi yang harus dihadapi pelaksana.
+“Tidak ada kompromi untuk keterlambatan dan tidak ada toleransi untuk mengabaikan kualitas. Alun-Alun Bojonegoro harus segera rampung, bukan sekadar selesai secara fisik, tetapi juga harus berkualitas dan memberikan manfaat bagi masyarakat,” tandasnya.
+Melalui pengawasan langsung ini, Pemkab Bojonegoro berharap seluruh pihak yang terlibat semakin meningkatkan kinerja dan tanggung jawabnya. Alun-Alun Bojonegoro diharapkan menjadi ruang publik yang nyaman, representatif, serta memberikan manfaat bagi masyarakat, sekaligus menjadi salah satu wajah kebanggaan Kabupaten Bojonegoro.[fif/nn]
 Pencarian
 Kontak Kami
 Pemerintah Kabupaten Bojonegoro
@@ -469,32 +99,127 @@ Program Aladin
 ×
 Penataan Pasar Tradisional
 
-## https://bojonegorokab.go.id/berita/10262/bojonegoro-raih-predikat-kabupaten-sehat-tingkat-jawa-timur-hasil-kolaborasi-lintas-sektor
+## https://bojonegorokab.go.id/berita/10263/pemkab-bojonegoro-beri-apresiasi-13-perusahaan-dalam-pelaksanaan-tsp-tingkatkan-sinergi-membangun-daerah
 STATUS 200
-JUDUL: Bojonegoro Raih Predikat Kabupaten Sehat Tingkat Jawa Timur, Hasil Kolaborasi Lintas Sektor
+JUDUL: Pemkab Bojonegoro Beri Apresiasi 13 Perusahaan dalam Pelaksanaan TSP, Tingkatkan Sinergi Membangun Daerah
 TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/XMfGpvxtmeMv6JkS.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/XMfGpvxtmeMv6JkS.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/insentif-1.png
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/t8DpuU6MSTcAJlwp.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/t8DpuU6MSTcAJlwp.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-01-at-155901.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
 ISI:
 Situs Resmi Pemkab Bojonegoro
-Bojonegoro Raih Predikat Kabupaten Sehat Tingkat Jawa Timur, Hasil Kolaborasi Lintas Sektor
-Bojonegoro Raih Predikat Kabupaten Sehat Tingkat Jawa Timur, Hasil Kolaborasi Lintas Sektor
+Pemkab Bojonegoro Beri Apresiasi 13 Perusahaan dalam Pelaksanaan TSP, Tingkatkan Sinergi Membangun Daerah
+Pemkab Bojonegoro Beri Apresiasi 13 Perusahaan dalam Pelaksanaan TSP, Tingkatkan Sinergi Membangun Daerah
 Redaksi
 01 Dec 2026
-34 dilihat
- Bojonegoro Raih Predikat Kabupaten Sehat Tingkat Jawa Timur, Hasil Kolaborasi Lintas Sektor
-Bojonegorokab.go.id – Upaya meningkatkan derajat kesehatan masyarakat terus dilakukan Pemkab Bojonegoro. Terutama dalam penguatan lingkungan yang sehat, pembinaan lintas sektor, hingga pemenuhan tenaga kesehatan di fasilitas pelayanan kesehatan. Langkah nyata inipun membawa Kabupaten Bojonegoro menerima penghargaan dari Gubernur Jawa Timur pada Senin (23/11/2026) di Batu.
-Dua penghargaan yang diterima meliputi Pembinaan Kabupaten/Kota Sehat (KKS) dan Kabupaten Terbaik dalam Upaya Pemenuhan Sumber Daya Manusia (SDM) Kesehatan di Fasilitas Pelayanan Kesehatan (Fasyankes). Penghargaan tersebut diserahkan oleh Kepala Dinas Kesehatan Provinsi Jawa Timur.
-Dalam penilaian Kabupaten/Kota Sehat, terdapat sejumlah indikator yang menjadi perhatian, mulai dari penguatan kelembagaan Forum Kabupaten/Kota Sehat (FKKS) hingga pemenuhan sembilan tatanan kehidupan masyarakat.
-Sembilan tatanan tersebut meliputi kehidupan masyarakat sehat dan mandiri, permukiman dan fasilitas umum, satuan pendidikan, pasar, perkantoran dan perindustrian, pariwisata, transportasi dan tertib lalu lintas, perlindungan sosial, serta penanggulangan bencana.
-Sejumlah capaian penilaian di antaranya perlindungan sosial sebesar 92,31 persen, satuan pendidikan 90,91 persen, kehidupan masyarakat sehat dan mandiri 85,34 persen, serta transportasi dan tertib lalu lintas sebesar 84,09 persen.
-Kepala Dinas Kesehatan Kabupaten Bojonegoro, Ninik Susmiati, menjelaskan bahwa pencapaian Kabupaten/Kota Sehat tidak terlepas dari keterlibatan berbagai perangkat daerah, pemerintah kecamatan, desa, serta partisipasi masyarakat.
-Menurutnya, pembinaan dilakukan secara berkelanjutan melalui penguatan Forum Kabupaten/Kota Sehat (FKKS), pendampingan Pokja Desa Sehat, serta monitoring dan evaluasi sembilan tatanan. Kolaborasi lintas sektor tersebut menjadi bagian penting dalam mewujudkan lingkungan yang sehat dan meningkatkan kualitas hidup masyarakat.
-Untuk mendukung capaian tersebut, pembinaan dilakukan melalui penguatan peran FKKS dalam mengoordinasikan program di tingkat kecamatan, membina dan mendampingi Pokja Desa Sehat, menghimpun laporan desa, serta menyusun administrasi dan data dukung.
-Selain itu, Pokja Desa Sehat juga didorong untuk meningkatkan partisipasi masyarakat, melaksanakan program sesuai sembilan tatanan, serta mengembangkan inovasi desa yang mendukung peningkatan kualitas hidup masyarakat.
-Upaya lainnya dilakukan melalui monitoring dan evaluasi secara rutin setiap semester terhadap capaian indikator sembilan tatanan. Hasil evaluasi tersebut kemudian dilaporkan kepada Bupati serta menjadi bahan koordinasi dan kolaborasi antarorganisasi perangkat daerah (OPD).
-Pelaksanaan program Kabupaten/Kota Sehat melibatkan berbagai perangkat daerah dan pemangku kepentingan sesuai bidang masing-masing. Kolaborasi ini menjadi bagian penting untuk memastikan pembangunan kesehatan tidak hanya berfokus pada pelayanan medis, tetapi juga mencakup lingkungan, pendidikan, sosial, dan berbagai aspek kehidupan masyarakat.
-Sementara itu, penghargaan Kabupaten Terbaik dalam Upaya Pemenuhan SDM Kesehatan di Fasyankes menjadi bentuk apresiasi atas upaya pemenuhan tenaga kesehatan dalam mendukung pelayanan kesehatan kepada masyarakat.[zul/nn]
+57 dilihat
+ Pemkab Bojonegoro Beri Apresiasi 13 Perusahaan dalam Pelaksanaan TSP, Tingkatkan Sinergi Membangun Daerah
+Bojonegorokab.go.id - Pemerintah Kabupaten Bojonegoro memberikan apresiasi terhadap 13 perusahaan dalam pelaksanaan Tanggung Jawab Sosial dan Lingkungan Perusahaan (TSP) di Kabupaten Bojonegoro. Kegiatan digelar di Griya Dharma Kusuma, Selasa (1/12/2026) dirangkai dengan pengukuhan Forum Pelaksana TSP periode 2026 – 2030 yang beranggotakan 30 perusahaan.
+Bupati Bojonegoro Setyo Wahono yang diwakili Sekretaris Daerah Edi Susanto menyampaikan sambutan secara tertulis. Pemberian apresiasi hari ini merupakan bentuk pengakuan dan ungkapan terima kasih Pemerintah Kabupaten Bojonegoro atas komitmen, kepedulian dan kontribusi perusahaan dalam mendukung pembangunan daerah. 
+“Saya menyampaikan selamat dan apresiasi setinggi-tingginya terhadap 13 perusahaan yang telah melaksanakan program Tanggung Jawab Sosial dan Lingkungan Perusahaan serta menyampaikan laporan pelaksanaannya kepada Pemerintah Kabupaten Bojonegoro. Terima kasih atas partisipasi dan kontribusi nyata yang telah diberikan melalui berbagai program yang bermanfaat bagi masyarakat,” ungkapnya.
+Harapannya, apresiasi ini menjadi penyemangat bagi perusahaan penerima untuk terus meningkatkan kualitas dan keberlanjutan TSP. Praktek baik yang telah dilakukan juga diharapkan dapat menjadi inspirasi bagi perusahaan lainnya. Bagi perusahaan yang telah melaksanakan TSP namun belum menyampaikan laporan kepada Pemerintah Kabupaten Bojonegoro, berharap momentum ini menjadi motivasi untuk turut melaporkan pelaksanaan program TSP ke depannya sehingga kontribusi dunia usaha dapat terdata dan terkoordinasi dengan lebih baik.
+Pembangunan daerah, lanjutnya, merupakan tanggung jawab bersama. Semakin banyak perusahaan yang berpartisipasi dan bersinergi dengan pemerintah daerah semakin besar pula pengoptimalan potensi kontribusi untuk meningkatkan kesejahteraan masyarakat. Sinergi antara pemerintah daerah, perusahaan dan seluruh pemangku kepentingan termasuk Forum Tanggung Jawab Sosial dan Lingkungan Perusahaan di Kabupaten Bojonegoro perlu terus diperkuat. 
+“Kedepan saya berharap pelaksanakan Tanggung Jawab Sosial dan Lingkungan Perusahaan semakin selaras dengan prioritas pembangunan daerah tepat sasaran, berkualitas, memberikan dampak nyata serta berkelanjutan bagi masyarakat Kabupaten Bojonegoro,” ujarnya.
+Pihaknya juga menyampaikan selamat kepada Forum Pelaksana TSP yang telah dikukuhkan. Harapannya, forum ini dapat menjalankan peran secara optimal sebagai wadah koordinasi, komunikasi dan kolaborasi antara pemerintah daerah dan perusahaan. Keberadaan forum ini diharapkan mampu memperkuat sinergi menyelaraskan program serta mendorong semakin luasnya partisipasi perusahaan dalam pelaksanaan TSP di Kabupaten Bojonegoro.
+Bupati, yang dalam hal ini diwakilkan Sekda Bojonegoro Edi Susanto, menyampaikan empat poin penguatan pelaksanaan TSP di Kabupaten Bojonegoro. Di antaranya:
+1. Meningkatkan keselarasan program Tanggung Jawab Sosial dan Lingkungan Perusahaan dengan prioritas pembangunan daerah. 
+2. Memperkuat koordinasi dan kolaborasi antara pemerintah daerah dan perusahaan. 
+3. Meningkatkan kualitas perencanaan, pelaksanaan dan pelaporan kegiatan Tanggung Jawab Sosial dan Lingkungan Perusahaan
+4. Mendorong keberlanjutan dan dampak program bagi masyarakat. 
+Pemerintah Kabupaten Bojonegoro senantiasa terbuka untuk memperkuat kemitraan dengan dunia usaha demi mendukung pembangunan daerah yang berkelanjutan.
+Sementara itu, Kepala Bappeda Kabupaten Bojonegoro Helmy Elisabeth menjelaskan tujuan pemberian apresiasi pelaksanaan TSP. Pertama, mendorong partisipasi dunia usaha di dalam pelaksanaan program TSP. Hal ini bentuk pemenuhan kewajiban perusahaan sesuai amanah peraturan perundangan-perundangan yang berlak. Selain itu, mendorong kepatuhan dunia usaha dalam menyampaikan laporan pelaksanaan program TSP serta sebagai bentuk transparansi dan akuntabilitas pelaksanaan Tanggung Jawab Sosial dan Lingkungan Perusahaan. Kedua, membangun budaya pelaksanaan TSP yang sinergis dan berkelanjutan.
+“Kami meyakini perusahaan yang ada di Kabupaten Bojonegoro yang beroperasi memiliki komitmen untuk melaksanakan TSP secara transparan dan terdokumentasikan dengan baik. Bappeda selaku sekretariat tim fasilitasi, memandang bahwa setiap kontribusi yang sudah dilaksanakan oleh perusahaan yang ada di Kabupaten Bojonegoro ini dapat terinventarisasi dan terdokumentasikan dengan baik,” ujarnya.
+Laporan ini menjadi penting untuk mengidentifikasi kebutuhan masyarakat yang belum terakomodir. Serta memperluas ruang-ruang kolaborasi perusahaan dengan Pemerintah Kabupaten Bojonegoro. Terpenting, menyelaraskan dan mensinergikan program TSP dari masing-masing perusahaan dengan program-program yang telah direncanakan oleh Pemerintah Kabupaten Bojonegoro.
+Ketua Forum Tanggung Jawab Sosial dan Lingkungan Perusahaan (TSP) di Kabupaten Bojonegoro M. Kundori optimis Bojonegoro sangat potensial menjadi barometer tata kelola CSR secara nasional mengingat perusahaan di Kabupaten Bojonegoro termasuk komplit dan aktif. “Ini momentum kebersamaan kita mampu menunjukkan sinergitas dan kolaborasi,” ujarnya.
+Penyerahan piagam penghargaan apresiasi pada 13 perusahaan yang telah berkontribusi dengan kriteria ‘Melaporkan Pelaksanaan TSP maupun PPM ke Pemkab Bojonegoro’ yaitu PT Pertamina EP Cepu Zona 12 Jambaran Tiung Biru, EXXON Mobil Cepu, PT Pertamina EP Sukowati, PT. BPR Bojonegoro, PT. ADS Bojonegoro, Perumda Tirta Buana, PT. Putra Terang Jaya, PT. Dirga dan Dhipa Java Indonesia, Sinar Surya Tembakau, Hotel dan Resto Griya MCM, BPJS Kesehatan Cabang Bojonegoro, Bank Jatim Bojonegoro, dan PT. Bojonegoro Bangun Sarana. [cs/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 12.796
+Hari ini : 581
+Bulan ini : 12.762
+Tahun ini : 2.914.454
+Total : 35.874.310
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+
+## https://bojonegorokab.go.id/berita/10257/pemkab-bojonegoro-terima-kunjungan-ki-jatim-monev-keterbukaan-informasi-publik
+STATUS 200
+JUDUL: Pemkab Bojonegoro Terima Kunjungan KI Jatim, Monev Keterbukaan Informasi Publik
+TGL_META: 
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/1mWmKrsVj6BC6rVl.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/1mWmKrsVj6BC6rVl.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-30-at-204638.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
+ISI:
+Situs Resmi Pemkab Bojonegoro
+Pemkab Bojonegoro Terima Kunjungan KI Jatim, Monev Keterbukaan Informasi Publik
+Pemkab Bojonegoro Terima Kunjungan KI Jatim, Monev Keterbukaan Informasi Publik
+Redaksi
+30 Nov 2026
+46 dilihat
+ Pemkab Bojonegoro Terima Kunjungan KI Jatim, Monev Keterbukaan Informasi Publik
+Bojonegorokab.go.id – Pemerintah Kabupaten (Pemkab) Bojonegoro menerima kunjungan (visitasi) Monitoring dan Evaluasi (Monev) Keterbukaan Informasi Publik (KIP) Tahun 2026 dari Komisi Informasi (KI) Provinsi Jawa Timur, Senin (30/11/2026). Kegiatan di Command Center Gedung PIP ini merupakan bagian dari penilaian komitmen badan publik dalam menyediakan layanan informasi yang transparan dan akuntabel.
+Hadir dalam kegiatan tersebut Asisten Administrasi Umum Sekretariat Daerah Kabupaten Bojonegoro Machmuddin, Kepala Dinas Komunikasi dan Informatika (Kominfo) Kabupaten Bojonegoro Arif Afandy, jajaran Pejabat Pengelola Informasi dan Dokumentasi (PPID) Utama, serta perwakilan tim monev dari Komisi Informasi Provinsi Jawa Timur.
+Ketua Bidang Penyelesaian Sengketa Informasi Publik Komisi Informasi (KI) Provinsi Jawa Timur mengatakan, Elis Yusniyawati mengapresiasi langkah-langkah yang telah dilakukan Pemkab Bojonegoro. Ia menekankan dinamika keterbukaan informasi saat ini, pemerintah kabupaten dituntut untuk terus berinovasi dengan tetap berpegang pada acuan regulasi dan dasar hukum yang kuat.
+Ia juga memberikan sejumlah catatan strategis terkait penyusunan Daftar Informasi Publik (DIP) dan Daftar Informasi yang Dikecualikan (DIK). Penyusunan DIK memang memiliki tantangan tersendiri karena memuat rincian detail termasuk uji konsekuensi dan kajian hukumnya.
+"Namun minimal sudah ada penetapan terlebih dahulu, kemudian proses penyusunannya dapat dicicil mulai dari yang paling memungkinkan untuk dikerjakan lebih dulu. Selain itu kehadiran dan komitmen para pemangku kebijakan yang menyempatkan waktu pada forum juga memiliki nilai tambah dan apresiasi tersendiri," ujarnya.
+Selain penguatan regulasi dan tata kelola PPID, pihaknya juga mendorong Dinas Kominfo Kabupaten Bojonegoro untuk meningkatan kapasitas masyarakat melalui dua fokus utama dalam Kerangka Acuan Kerja (KAK), yakni:
+1. Literasi Publik: Memastikan masyarakat terliterasi dengan baik sehingga hak publik untuk tahu dapat terpenuhi secara mudah melalui layanan Kominfo dan PPID.
+2. Literasi Digital: Memperluas kemampuan masyarakat dalam mengakses seluruh data dan layanan pemerintahan secara serba digital.
+"Tahun ini merupakan tahun kedua bagi Dinas Kominfo Bojonegoro dalam memperkuat legitimasi dan tata kelola layanan informasi publik," ujarnya.
+Asisten III Setda Bojonegoro Machmuddin menyoroti pentingnya pemahaman di tingkat perangkat daerah hingga pemerintah desa dalam membedakan antara Daftar Informasi yang Dikecualikan (DIK) dengan Daftar Informasi Publik (DIP) yang dapat dipublikasikan. Menurutnya, Dinas Kominfo berperan sebagai sumber dan pengelola data yang memfasilitasi keterbukaan tersebut.
+"Perlu dibedakan mana yang dapat dijadikan sebagai informasi publik," katanya.
+Kepala Dinas Komunikasi dan Informatika Kabupaten Bojonegoro Arif Afandy mengatakan, tim sudah melakukan pembenahan tata kelola PPID, inovasi layanan, serta penguatan literasi, Pemerintah Kabupaten Bojonegoro menargetkan capaian nilai sebesar 92,00 pada Monev Keterbukaan Informasi Publik Tahun 2026 ini.
+"Pemerintah Kabupaten Bojonegoro menjadi badan publik pertama (pionir) yang dicanangkan sebagai Zona Informatif (ZI) pada 2025. Kita pertama dan satu-satunya ZI di tahun 2025," imbuhnya.
+Selanjutnya tim monev bergeser ke Desa Campurrejo, Kecamatan Bojonegoro dan Desa Bareng, Kecamatan Sekar.  [cs/nn]
 Pencarian
 Kontak Kami
 Pemerintah Kabupaten Bojonegoro
@@ -573,38 +298,62 @@ Program Aladin
 ×
 Penataan Pasar Tradisional
 
-## https://portal.lamongankab.go.id/posting/65844
+## https://bojonegorokab.go.id/berita/10259/hadiri-pass-ashar-di-padangan-wabup-bojonegoro-beberkan-program-kesejahteraan-di-berbagai-bidang
 STATUS 200
-JUDUL: Bus Sekolah Gratis untuk Disabilitas | Portal Berita Pemerintah Kabupaten Lamongan
+JUDUL: Hadiri PASS ASHAR di Padangan, Wabup Bojonegoro Beberkan Program Kesejahteraan di Berbagai Bidang
 TGL_META: 
-OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a68f30ab25b3309feb0132d6218145c5.png
-GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a68f30ab25b3309feb0132d6218145c5.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/eeb602ea15e1a3bed87a401ad6e50615.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/26793b1396fd9ac57f50ee4b069ddc19.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/33a7d0f5dcdbd3b1ba16cf3d0093e212.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/22b6f2a88b32709640100b14b1205f0d.jpg | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/60e2af2a9a584939e4d7683ea83a953a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91795b527c137fa610d5ea5b5c2183a7.png
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/A4EiK2hK2vf89Raq.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/A4EiK2hK2vf89Raq.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-30-at-211943.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
 ISI:
-Bus Sekolah Gratis untuk Disabilitas | Portal Berita Pemerintah Kabupaten Lamongan
- Bus Sekolah Gratis untuk Disabilitas 
+Situs Resmi Pemkab Bojonegoro
+Hadiri PASS ASHAR di Padangan, Wabup Bojonegoro Beberkan Program Kesejahteraan di Berbagai Bidang
+Hadiri PASS ASHAR di Padangan, Wabup Bojonegoro Beberkan Program Kesejahteraan di Berbagai Bidang
+Redaksi
+30 Nov 2026
+141 dilihat
+ Hadiri PASS ASHAR di Padangan, Wabup Bojonegoro Beberkan Program Kesejahteraan di Berbagai Bidang Bojonegorokab.go.id – Pasar Setelah Sholat Ashar atau PASS ASHAR dirangkai dengan pengajian kebangsaan digelar di Masjid Kamaludin, Desa Ngradin, Kecamatan Padangan, Senin (30/11/2026). Kegiatan Pemkab Bojonegoro ini menjadi salah satu upaya memperkuat nilai-nilai kebangsaan sekaligus mendorong aktivitas ekonomi masyarakat. Wakil Bupati Bojonegoro Nurul Azizah hadir dalam kegiatan tersebut. Hadir pula Kepala Dinas Kesehatan Ninik Susmiati, Kepala Satpol PP Laila Noeraini, Kepala Dinas Ketahanan Pangan dan Pertanian Zaenal Fanani, Kepala Dinas Perdagangan, Koperasi dan Usaha Mikro Moh. Ahmadi, serta Kepala Bakesbangpol Bojonegoro Amir Syahid.. Dalam kesempatan tersebut, Wakil Bupati menyerahkan insentif kepada sejumlah petugas keagamaan dan pengurus masjid di wilayah Kecamatan Padangan. Ini sebagai bentuk perhatian pemerintah daerah terhadap peran para petugas keagamaan yang selama ini turut berkontribusi dalam kegiatan keagamaan dan pelayanan masyarakat. Dalam sambutannya, Nurul Azizah menyampaikan adanya penurunan APBD Bojonegoro. Ini berdampak pada pelaksanaan pembangunan. Sehingga, apabila masyarakat merasakan adanya pengurangan pembangunan dibandingkan tahun-tahun sebelumnya, hal tersebut dikarenakan ketersediaan anggaran daerah. Meski demikian, Pemkab tetap berupaya meningkatkan pelayanan kepada masyarakat, khususnya di bidang kesehatan. Sejumlah fasilitas dan layanan kesehatan terus dikembangkan, termasuk pelayanan jantung di RSUD Dr. R. Sosodoro Djatikoesoemo serta rencana layanan cuci darah gratis melalui lima rumah sakit milik pemerintah daerah. “Layanan cuci darah ini kita siapkan melalui lima rumah sakit milik pemerintah daerah. Harapannya, masyarakat yang membutuhkan hemodialisa secara rutin bisa mendapatkan pelayanan dengan lebih mudah dan tidak terbebani biaya pengobatan,” lanjunya. Khusus di RSUD Dr. R. Sosodoro Djatikoesoemo, saat ini telah tersedia 40 unit mesin hemodialisa untuk melayani ratusan pasien gagal ginjal yang membutuhkan terapi rutin. Jumlah pasien yang dilayani mencapai 347 orang per November 2026. Pelayanan dilakukan secara bergantian dalam tiga shift, mulai pagi hingga malam hari. Menurut Nurul Azizah, peningkatan fasilitas dan akses pelayanan kesehatan tersebut menjadi salah satu upaya memastikan masyarakat tetap mendapatkan layanan kesehatan yang baik. Selain peningkatan pelayanan kesehatan, Wakil Bupati juga menyampaikan upaya pemerintah daerah dalam mendukung perekonomian masyarakat, khususnya pelaku usaha mikro, melalui program SINGA MIKRO (Subsidi Bunga untuk Usaha Mikro). Program ini, pinjaman hingga Rp5 juta dapat diajukan tanpa jaminan atau agunan. Peminjam juga tidak dibebani pembayaran bunga karena bunga pinjaman tersebut dibayarkan oleh Pemerintah Kabupaten Bojonegoro melalui skema subsidi. “Sebenarnya pinjaman tersebut tetap ada bunganya, tetapi bunganya dibayarkan oleh pemerintah daerah melalui program subsidi,” jelasnya. Di akhir sambutannya, Nurul Azizah juga menyampaikan bahwa Kabupaten Bojonegoro sebentar lagi akan memiliki rumah sakit jiwa sendiri. Saat ini, pembangunan gedung rumah sakit tersebut telah berjalan dan progres pengerjaannya disebut sudah mencapai sekitar 90 persen. Dengan hadirnya fasilitas tersebut, masyarakat Bojonegoro nantinya diharapkan dapat memperoleh pelayanan kesehatan jiwa di daerah sendiri tanpa harus pergi ke luar daerah. “Jadi nanti warga Bojonegoro kalau ada yang mengalami gangguan jiwa, nggak perlu ke Pak Pur ataupun ke Rumah Sakit Jiwa Menur,” ungkap Nurul Azizah. Melalui kegiatan Pengajian Kebangsaan dan PASS ASHAR ini, pemerintah daerah tidak hanya menyampaikan pesan keagamaan dan kebangsaan, tetapi juga memperkenalkan berbagai program pelayanan publik, peningkatan kesehatan, serta pemberdayaan ekonomi yang diharapkan dapat dirasakan langsung manfaatnya oleh masyarakat.[*]
+Bojonegorokab.go.id – Pasar Setelah Sholat Ashar atau PASS ASHAR dirangkai dengan pengajian kebangsaan digelar di Masjid Kamaludin, Desa Ngradin, Kecamatan Padangan, Senin (30/11/2026). Kegiatan Pemkab Bojonegoro ini menjadi salah satu upaya memperkuat nilai-nilai kebangsaan sekaligus mendorong aktivitas ekonomi masyarakat.
+Wakil Bupati Bojonegoro Nurul Azizah hadir dalam kegiatan tersebut. Hadir pula Kepala Dinas Kesehatan Ninik Susmiati, Kepala Satpol PP Laila Noeraini, Kepala Dinas Ketahanan Pangan dan Pertanian Zaenal Fanani, Kepala Dinas Perdagangan, Koperasi dan Usaha Mikro Moh. Ahmadi, serta Kepala Bakesbangpol Bojonegoro Amir Syahid..
+Dalam kesempatan tersebut, Wakil Bupati menyerahkan insentif kepada sejumlah petugas keagamaan dan pengurus masjid di wilayah Kecamatan Padangan. Ini sebagai bentuk perhatian pemerintah daerah terhadap peran para petugas keagamaan yang selama ini turut berkontribusi dalam kegiatan keagamaan dan pelayanan masyarakat.
+Dalam sambutannya, Nurul Azizah menyampaikan adanya penurunan APBD Bojonegoro. Ini berdampak pada pelaksanaan pembangunan. Sehingga, apabila masyarakat merasakan adanya pengurangan pembangunan dibandingkan tahun-tahun sebelumnya, hal tersebut dikarenakan ketersediaan anggaran daerah.
+Meski demikian, Pemkab tetap berupaya meningkatkan pelayanan kepada masyarakat, khususnya di bidang kesehatan. Sejumlah fasilitas dan layanan kesehatan terus dikembangkan, termasuk pelayanan jantung di RSUD Dr. R. Sosodoro Djatikoesoemo serta rencana layanan cuci darah gratis melalui lima rumah sakit milik pemerintah daerah.
+“Layanan cuci darah ini kita siapkan melalui lima rumah sakit milik pemerintah daerah. Harapannya, masyarakat yang membutuhkan hemodialisa secara rutin bisa mendapatkan pelayanan dengan lebih mudah dan tidak terbebani biaya pengobatan,” lanjunya.
+Khusus di RSUD Dr. R. Sosodoro Djatikoesoemo, saat ini telah tersedia 40 unit mesin hemodialisa untuk melayani ratusan pasien gagal ginjal yang membutuhkan terapi rutin. Jumlah pasien yang dilayani mencapai 347 orang per November 2026. Pelayanan dilakukan secara bergantian dalam tiga shift, mulai pagi hingga malam hari.
+Menurut Nurul Azizah, peningkatan fasilitas dan akses pelayanan kesehatan tersebut menjadi salah satu upaya memastikan masyarakat tetap mendapatkan layanan kesehatan yang baik.
+Selain peningkatan pelayanan kesehatan, Wakil Bupati juga menyampaikan upaya pemerintah daerah dalam mendukung perekonomian masyarakat, khususnya pelaku usaha mikro, melalui program SINGA MIKRO (Subsidi Bunga untuk Usaha Mikro).
+Program ini, pinjaman hingga Rp5 juta dapat diajukan tanpa jaminan atau agunan. Peminjam juga tidak dibebani pembayaran bunga karena bunga pinjaman tersebut dibayarkan oleh Pemerintah Kabupaten Bojonegoro melalui skema subsidi.
+“Sebenarnya pinjaman tersebut teta
+
+## https://portal.lamongankab.go.id/posting/65911
+STATUS 200
+JUDUL: KORPRI Tidak Boleh Mager! | Portal Berita Pemerintah Kabupaten Lamongan
+TGL_META: 
+OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/eeb602ea15e1a3bed87a401ad6e50615.png
+GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/eeb602ea15e1a3bed87a401ad6e50615.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/26793b1396fd9ac57f50ee4b069ddc19.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a68f30ab25b3309feb0132d6218145c5.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/33a7d0f5dcdbd3b1ba16cf3d0093e212.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/22b6f2a88b32709640100b14b1205f0d.jpg | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/60e2af2a9a584939e4d7683ea83a953a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91795b527c137fa610d5ea5b5c2183a7.png
+ISI:
+KORPRI Tidak Boleh Mager! | Portal Berita Pemerintah Kabupaten Lamongan
+ KORPRI Tidak Boleh Mager! 
 berita
-Senin, 30 November 2026
-149x dilihat
-Kesempatan memperoleh pendidikan yang layak harus dapat dirasakan oleh semua anak, tanpa terkecuali. Sebagai bentuk komitmen menghadirkan layanan pendidikan yang lebih baik dan inklusif,  pemerintah pusat memberikan hibah penyediaan 1 unit bus sekolah gratis, yang oleh Pemerintah Kabupaten Lamongan kemudian bus sekolah ini diperuntukkan bagi penyandang disabilitas, sebagai salah satu upaya untuk memberikan kemudahan akses transportasi menuju sekolah.
-"Jadi bus ini adalah hibah dari pemerintah pusat, mudah-mudahan ke depan kita juga nanti akan terus mendapatkan hibah itu maupun akan kita dampingi dengan bus yang nanti kita siapkan. Sementara satu bus ini kita gunakan untuk para difabel untuk 2 SLB dan salah satunya di kecamatan Tikung," terang Bupati Lamongan Yuhronur Efendi.
-Diresmikan oleh Bupati Yes dalam momen upacara peringatan Hari Guru Nasional, HUT Ke-55 KORPRI, juga HUT Ke-81 PGRI tahun 2026 pada Senin (30/11) di depan Pendopo Lokatantra, bus sekolah gratis ini mulai dioperasionalkan dengan rute dari Mantup menuju Kota Lamongan. Melayani dua sekolah sebagai tujuan utama, yakni SLB Ma'arif Tikung dan SLB Negeri Lamongan.
-Keberadaan bus sekolah gratis ini diharapkan dapat membantu peserta didik penyandang disabilitas lebih mudah, aman, dan nyaman dalam menjalani aktivitas pendidikan. Selain meringankan beban transportasi keluarga, fasilitas tersebut juga menjadi wujud perhatian pemerintah terhadap kebutuhan anak-anak berkebutuhan khusus.
-Melalui layanan ini, Pemerintah Kabupaten Lamongan terus mendorong terwujudnya lingkungan pendidikan yang ramah bagi seluruh peserta didik. Tidak hanya menyediakan akses pendidikan, tetapi juga memastikan setiap anak mendapatkan kesempatan yang setara untuk tumbuh dan berkembang.
+Selasa, 01 Desember 2026
+57x dilihat
+Semangat kebersamaan dan pola hidup sehat menjadi pesan utama dalam peringatan Hari Ulang Tahun (HUT) ke-55 Korps Pegawai Republik Indonesia (KORPRI) Tahun 2026 di Kabupaten Lamongan. Melalui Pekan Olahraga KORPRI, seluruh Aparatur Sipil Negara (ASN) diajak untuk tidak hanya produktif dalam bekerja, tetapi juga aktif bergerak dan membudayakan olahraga.
+Bupati Lamongan Yuhronur Efendi saat mrmbuka pelaksanaan PORKORPRI di GOR Lamongan pada Selasa (1/12), menyampaikan bahwa Pekan Olahraga KORPRI bukan sekadar ajang pertandingan untuk mencari juara. Lebih dari itu, kegiatan tersebut menjadi sarana mempererat silaturahmi, saling mengenal, sekaligus membangun sinergitas dan solidaritas antarangggota KORPRI di Kabupaten Lamongan.
+Pak Yes juga menegaskan bahwa KORPRI tidak boleh hanya berorientasi pada aktivitas pekerjaan di lingkungan perkantoran. Anggota KORPRI harus senantiasa bergerak, menjaga kebugaran, serta menjadi contoh bagi masyarakat dalam membudayakan olahraga.
+"KORPRI tidak hanya kerja, kerja, kerja tapi juga harus gerak, gerak, gerak. Tidak boleh ada KORPRI yang Mager, apa Mager? Malas bergerak. Selanjutnya kita harapkan semua anggota KORPRI menjadi patriot untuk menggerakan masyarakat untuk cinta olahraga dan memasyarakatkan olahraga," pesan Pak Yes.
+Sementara itu, Ketua Panitia Erwin Sulistya Pambudi dalam laporannya menyampaikan bahwa pelaksanaan Pekan Olahraga KORPRI tahun ini berlangsung meriah. Kegiatan tersebut diselenggarakan sebagai upaya menjaga kebugaran ASN sekaligus mempererat kebersamaan antarpegawai di lingkungan Pemerintah Kabupaten Lamongan.
+"Pekan Olahraga KORPRI berlangsung dari tanggal 1 hingga 4 Desember. Cabor yang dilombakan yakni futsal, bulu tangkis, tenis meja, tarik tambang, catur, dan gobak sodor. Tahun ini PORKORPRI dikuti sebanyak 62 kontingen yang berasal dari 34 OPD, 26 kecamatan, dan 2 BUMD, dengan total peserta mencapai 1.423 atlet ASN, yang terdiri atas 913 atlet outra dan 510 atlet putri yang tergabung dalam 291 tim dan peserta perorangan," terangnya.
  Topik Terkait: 
- 100% Pelayanan Publik Berkualitas 
- Hari Guru Nasional 
+ Aparatur Sipil Negara (ASN) 
  KORPRI 
- Pelayanan Publik 
- Pendidikan 
- Persatuan Guru Republik Indonesia (PGRI) 
- Transportasi 
+ Lamongan Sehat 
+ Olahraga 
  Bagikan Posting Ini 
 Sebarkan informasi ini melalui platform:
 Posting Lainnya
- Berita • 01 Desember 2026 
-KORPRI Tidak Boleh Mager!
  Berita • 30 November 2026 
 Dedikasi Panjang Berbuah Apresiasi
+ Berita • 30 November 2026 
+Bus Sekolah Gratis untuk Disabilitas
  Berita • 29 November 2026 
 Saatnya Gali Potensi dan Unjuk Prestasi di Lamongan Heroes Cup 2026
  Berita • 29 November 2026 
@@ -638,40 +387,41 @@ PEMERINTAH KABUPATEN LAMONGAN
  +628113021708 
  © 2026 Pemerintah Kabupaten Lamongan
 
-## https://portal.lamongankab.go.id/posting/65838
+## https://portal.lamongankab.go.id/posting/65894
 STATUS 200
-JUDUL: Siaga Layani Warga, 474 MoHat Jadi Penggerak Lamongan Sehat | Portal Berita Pemerintah Kabupaten Lamongan
+JUDUL: Dedikasi Panjang Berbuah Apresiasi | Portal Berita Pemerintah Kabupaten Lamongan
 TGL_META: 
-OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/22b6f2a88b32709640100b14b1205f0d.jpg
-GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/22b6f2a88b32709640100b14b1205f0d.jpg | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/eeb602ea15e1a3bed87a401ad6e50615.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/26793b1396fd9ac57f50ee4b069ddc19.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a68f30ab25b3309feb0132d6218145c5.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/33a7d0f5dcdbd3b1ba16cf3d0093e212.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/60e2af2a9a584939e4d7683ea83a953a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91795b527c137fa610d5ea5b5c2183a7.png
+OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/26793b1396fd9ac57f50ee4b069ddc19.png
+GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/26793b1396fd9ac57f50ee4b069ddc19.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/eeb602ea15e1a3bed87a401ad6e50615.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a68f30ab25b3309feb0132d6218145c5.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/33a7d0f5dcdbd3b1ba16cf3d0093e212.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/22b6f2a88b32709640100b14b1205f0d.jpg | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/60e2af2a9a584939e4d7683ea83a953a.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91795b527c137fa610d5ea5b5c2183a7.png
 ISI:
-Siaga Layani Warga, 474 MoHat Jadi Penggerak Lamongan Sehat | Portal Berita Pemerintah Kabupaten Lamongan
- Siaga Layani Warga, 474 MoHat Jadi Penggerak Lamongan Sehat 
+Dedikasi Panjang Berbuah Apresiasi | Portal Berita Pemerintah Kabupaten Lamongan
+ Dedikasi Panjang Berbuah Apresiasi 
 berita
-Minggu, 29 November 2026
-106x dilihat
-Pelayanan kesehatan yang mudah dijangkau menjadi salah satu kebutuhan penting masyarakat. Untuk mendukung hal tersebut, 474 unit Mobil Sehat (MoHat) tetap aktif membantu mobilitas warga dalam memperoleh layanan kesehatan. Kehadirannya tidak hanya membantu mobilitas warga menuju fasilitas kesehatan, tetapi juga menjadi wujud kepedulian dan dukungan akan terwujudnya Lamongan Sehat.
-Komitmen tersebut turut diperkuat, salah satunya melalui Silaturahmi Komunitas Mobil Sehat Lamongan ke-7 Tahun 2026, Minggu (29/
-11) di Sendang Sreto, Modo. Hadir secara langsung, Wakil Bupati Lamongan Dirham Akbar Aksara menyampaikan apresiasi atas dedikasi seluruh anggota komunitas yang selama ini turut membantu pelayanan kesehatan masyarakat di Kota Soto.
-“Mobil Sehat bukan sekadar kendaraan operasional, melainkan simbol kepedulian pemerintah yang hadir di tengah masyarakat. Di balik kemudinya, ada tanggung jawab besar dan niat mulia untuk menyelamatkan sesama,” tutur Mas Dirham sapaan akrabnya.
-Dijelaskan oleh Mas Dirham, keberadaan 474 unit MoHat turut mendukung capaian program Lamongan Sehat. Yangmana bisa dilihat dari indeks kesehatan Kabupaten Lamongan menunjukkan peningkatan, dari 0,847 pada 2024 menjadi 0,852 pada 2025.
-Selain penguatan akses pelayanan kesehatan, Pemkab Lamongan juga memberikan perhatian kepada para pengemudi Mobil Sehat. Aspirasi mengenai perlindungan BPJS Ketenagakerjaan yang disampaikan Ketua Komunitas Mobil Sehat pada tahun sebelumnya telah direalisasikan pada 2026.
-Hingga awal November 2026, Pemkab Lamongan telah menyalurkan kepesertaan BPJS Ketenagakerjaan kepada 58 ribu pekerja rentan. Penerima manfaat tersebut mencakup petani, pengemudi ojek daring, hingga pengemudi Mobil Sehat.
-Menutup sambutannya, Mas Dirham menyampaikan terima kasih kepada seluruh anggota Komunitas Mobil Sehat Lamongan yang telah mengambil bagian dalam mendukung pelayanan kesehatan masyarakat. Ia berharap semangat kebersamaan dan kepedulian tersebut terus terjaga sehingga keberadaan MoHat semakin memberikan manfaat bagi masyarakat Lamongan.
+Senin, 30 November 2026
+58x dilihat
+Dedikasi dan pengabdian panjang dalam membangun daerah serta menghadirkan pelayanan terbaik bagi masyarakat mengantarkan Bupati Lamongan Yuhronur Efendi meraih penghargaan Lifetime Achievement KORPRI Award 2026. Penghargaan ini menjadi bentuk apresiasi atas rekam jejak pengabdian, kepemimpinan, dan komitmen nyata dalam menghadirkan pelayanan publik yang berkualitas dan pembangunan yang berdampak nyata bagi masyarakat.
+Penghargaan bergengsi dari Dewan Pengurus Korps Pegawai Republik Indonesia (KORPRI) Nasional tersebut diserahkan dalam rangkaian Malam Keakraban dan Penganugerahan KORPRI Award 2026, Senin (30/11), di Auditorium Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), Jakarta Pusat, oleh Ketua Umum Dewan Pengurus KORPRI yang juga Kepala Badan Kepegawaian Nasional Republik Indonesia Zudan Arif Fakhrulloh.
+Berdasarkan hasil penilaian Dewan Juri KORPRI Award 2026, Bupati Yes dinilai layak menerima penghargaan tertinggi tersebut atas dedikasi tanpa pamrih, karya nyata yang menginspirasi, terobosan inovasi birokrasi, kolaborasi lintas sektor, serta komitmen dalam menghadirkan pelayanan publik yang berkualitas.
+"Ada Pak Yuhronur gak? Ini Sekda dan Bupati hebat, terima kasih!" Ujar Zudan Arif Fakhrulloh.
+Penghargaan 
+Lifetime Achievement
+ bukan sekadar pengakuan atas perjalanan panjang pengabdian, tetapi juga menjadi pengingat bahwa keberhasilan pembangunan daerah membutuhkan komitmen, integritas, dan kerja bersama. Kepemimpinan yang humanis serta semangat melayani menjadi bagian penting dalam mendorong pemerintahan yang semakin responsif terhadap kebutuhan masyarakat.
+Melalui penganugerahan KORPRI Award 2026 yang mengusung tema '55 Tahun KORPRI Bergerak, Berkarya, Wujudkan Asta Cita', diharapkan dapat semakin memotivasi seluruh Aparatur Sipil Negara (ASN) untuk terus meningkatkan profesionalisme, menghadirkan inovasi, dan memberikan pelayanan yang berdampak langsung bagi masyarakat.
  Topik Terkait: 
- Kesehatan 
- Lamongan Sehat 
+ Aparatur Sipil Negara (ASN) 
+ KORPRI 
+ Penghargaan 
  Bagikan Posting Ini 
 Sebarkan informasi ini melalui platform:
 Posting Lainnya
  Berita • 01 Desember 2026 
 KORPRI Tidak Boleh Mager!
  Berita • 30 November 2026 
-Dedikasi Panjang Berbuah Apresiasi
- Berita • 30 November 2026 
 Bus Sekolah Gratis untuk Disabilitas
  Berita • 29 November 2026 
 Saatnya Gali Potensi dan Unjuk Prestasi di Lamongan Heroes Cup 2026
+ Berita • 29 November 2026 
+Siaga Layani Warga, 474 MoHat Jadi Penggerak Lamongan Sehat
  Berita • 29 November 2026 
 Bukan Sekadar Napak Tilas, Ini Cara Mengenal Lebih Dekat Sosok Kadet Soewoko
  Berita • 29 November 2026 
@@ -700,3 +450,89 @@ PEMERINTAH KABUPATEN LAMONGAN
  diskominfo@lamongankab.go.id 
  +628113021708 
  © 2026 Pemerintah Kabupaten Lamongan
+
+## https://www.jombangkab.go.id/berita/daftar-peraih-penghargaan-jombang-bureaucracy-award-2026-ini-inovasi-terbaiknya-26379
+STATUS 200
+JUDUL: Daftar Peraih Penghargaan Jombang Bureaucracy Award 2026, Ini Inovasi Terbaiknya - Pemerintah Kabupaten Jombang
+TGL_META: 
+OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/12/b5d04fea-2794-4e75-bc57-39882961cbfb.jpg
+GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/12/b5d04fea-2794-4e75-bc57-39882961cbfb.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/92a20a89-9042-4162-ae7d-626f9e96e735.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/cf85fa8d-cf6e-4cfe-b49a-f51b944c96a3.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/dd8ca2bb-5829-4e16-87e7-c7c9a6b56f02.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/874e6cd3-b94e-4f70-a28a-0c6160ecbf3b.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
+ISI:
+Daftar Peraih Penghargaan Jombang Bureaucracy Award 2026, Ini Inovasi Terbaiknya - Pemerintah Kabupaten Jombang
+Beranda
+/
+Berita
+/
+Detail
+Detail Berita
+Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
+ Kembali ke daftar berita
+Kabupaten
+Daftar Peraih Penghargaan Jombang Bureaucracy Award 2026, Ini Inovasi Terbaiknya
+Pemerintah Kabupaten Jombang menyelenggarakan 7th Annual Jombang Bureaucracy Award (JBA) Tahun 2026 bertempat di Pendopo Kabupaten Jombang, Selasa (1/12/2026). Penyelenggaraan ajang tahunan ini menjadi momentum strategis untuk mengapresiasi berbagai capaian kinerja sekaligus meneguhkan komitmen bersama dalam membangun tata kelola Reformasi Birokrasi yang responsif, adaptif, dan berintegritas di lingkungan Pemerintah Kabupaten Jombang.
+ 1 Desember 2026
+ Pemerintah Kabupaten Jombang
+ 80 views
+#7th Annual Jombang Bureaucracy Award 2026
+#ASN BerAKHLAK
+#Berorientasi Pelayanan
+#Akuntabel
+#Kompeten
+#Harmonis
+#Loyal
+#Adaptif
+#Kolaboratif
+#Jombang Maju dan Sejahtera Untuk Semua
+JOMBANGKAB – Pemerintah Kabupaten Jombang menyelenggarakan 7th Annual Jombang Bureaucracy Award (JBA) Tahun 2026 bertempat di Pendopo Kabupaten Jombang, Selasa (1/12/2026). Penyelenggaraan ajang tahunan ini menjadi momentum strategis untuk mengapresiasi berbagai capaian kinerja sekaligus meneguhkan komitmen bersama dalam membangun tata kelola Reformasi Birokrasi yang responsif, adaptif, dan berintegritas di lingkungan Pemerintah Kabupaten Jombang.
+Sebagai wujud percepatan transformasi budaya kerja aparatur, pada momentum tersebut Pemerintah Kabupaten Jombang melaksanakan penyematan PIN kepada 20 orang Agen Perubahan Angkatan 3. Para Agen Perubahan tersebut merupakan aparatur terpilih berdasarkan usulan Kepala Perangkat Daerah yang telah melalui tahapan seleksi ketat untuk menjadi motor penggerak perubahan serta teladan dalam menginternalisasikan nilai-nilai dasar ASN BerAKHLAK (Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, dan Kolaboratif).
+Prosesi penyematan dilakukan secara simbolis kepada perwakilan Agen Perubahan, Muhammad Aan Wahid Ardiansyah, A.Md.Ak. dari Badan Pendapatan Daerah, oleh Wakil Bupati Jombang, Salmanudin, S.Ag., M.Pd.
+Dalam arahannya, Wakil Bupati Jombang, Salmanudin, S.Ag., M.Pd., yang hadir mewakili Bupati Jombang, Warsubi, S.H., M.Si., menegaskan bahwa pelaksanaan Reformasi Birokrasi merupakan sebuah keniscayaan di tengah dinamika tuntutan masyarakat yang terus berkembang. Gus Wabup menggarisbawahi bahwa tantangan terbesar dalam proses transformasi kerap bersumber dari resistensi internal, baik yang muncul secara sadar maupun tidak. Oleh karena itu, diperlukan keterbukaan pola pikir serta sinergi seluruh jajaran guna mewujudkan birokrasi yang lincah, responsif, dan adaptif.
+"Menurut Islam, birokrasi adalah pengelolaan organisasi dan administrasi yang dilaksanakan semaksimal mungkin untuk kemaslahatan masyarakat, dan itu pasti bernilai ibadah," tutur Gus Wabup Salmanudin.
+Membacakan pesan Bupati Jombang, Gus Wabup turut mengingatkan agar seluruh jajaran tidak cepat berpuas diri atas penghargaan yang diraih. "Jadikan capaian ini sebagai motivasi untuk terus berbenah. Reformasi birokrasi tidak boleh berhenti pada pemenuhan checklist administratif maupun pencapaian nilai indeks, yang lebih penting adalah menghasilkan perbaikan nyata dalam pelayanan publik," tandasnya.
+Guna memperkuat kapasitas sumber daya manusia aparatur, dalam acara tersebut juga diisi dengan pemaparan materi oleh Kepala Kantor Regional II Badan Kepegawaian Negara (BKN), Soni Sultana, S.Kom., M.M.S.I., dengan topik "Menakar Kinerja ASN melalui Manajemen Talenta untuk Mendukung Implementasi Sistem Merit dalam Kerangka Pelaksanaan Reformasi Birokrasi".
+Pada puncak acara, Pemerintah Kabupaten Jombang menganugerahkan penghargaan kepada perangkat daerah dan unit layanan berprestasi sepanjang tahun 2026 di berbagai kategori. Pada penilaian Indeks Inovasi Perangkat Daerah (IIPD) Kabupaten Jombang Tahun 2026 kategori Badan dan Dinas, Juara Pertama diraih oleh Dinas Lingkungan Hidup melalui inovasi JOMBANG RESIK (Reduksi Sampah Mulai dari Kita), diikuti Badan Kepegawaian dan Pengembangan Sumber Daya Manusia sebagai Juara Kedua dengan inovasi UDAMAS (Update Data Mandiri ASN Jombang), serta RSUD Ploso sebagai Juara Ketiga melalui inovasi SITAROBMANIS Versi 2.0 (Sistem Antar Obat Aman dan Gratis).
+Selanjutnya, pada kategori Kecamatan, Juara Pertama diraih oleh Kecamatan Bandarkedungmulyo melalui inovasi CAK WAMBI GRES (Cetak Administrasi Kependudukan Wajib Antar Sampai Rumah Gratis dan Siip), Juara Kedua diraih Kecamatan Ngusikan dengan inovasi DDMS (Digital Document Management System) Surat Keluar dan Masuk, dan Juara Ketiga diraih Kecamatan Kabuh melalui inovasi Mall Mini Pelayanan Publik.
+Sementara pada kategori Puskesmas, Juara Pertama diraih oleh Puskesmas Mojowarno melalui inovasi PUSAKA IBU (Puskesmas Sayang Anak dan Ibu), disusul Puskesmas Japanan Mojowarno sebagai Juara Kedua dengan inovasi SAPI TUWA (Satu Pendamping Satu Jiwa), serta Puskesmas Perak sebagai Juara Ketiga melalui inovasi KUMBANG DI TAMAN (Kunjungan Rumah Balita Gangguan Tumbuh Kembang dengan Intervensi Tambahan Makanan Sesuai PMBA).
+Apresiasi juga diberikan kepada unit penyelenggara pelayanan publik dengan predikat Kategori A atau Sangat Berkualitas, yang diraih oleh Dinas Ketahanan Pangan dan Perikanan untuk kelompok Perangkat Daerah dengan nilai 9,88; Puskesmas Mojowarno untuk kelompok Puskesmas dengan nilai 9,91; serta Sanggar Kegiatan Belajar Gudo untuk kelompok Satuan Pendidikan dengan nilai 8,69.
+Di bidang akuntabilitas kinerja, penghargaan Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah (SAKIP) Terbaik Tahun 2026 dengan nilai 81,90 atau kategori A (Memuaskan) diraih oleh Kecamatan Mojowarno, sedangkan predikat Best Achievement SAKIP Perangkat Daerah diraih oleh RSUD Ploso dengan nilai 80,20 atau kategori A (Memuaskan). Adapun pada bidang Reformasi Birokrasi, predikat Implementasi Reformasi Birokrasi Terbaik Tahun 2026 dengan nilai 91,45 atau kategori A (Memuaskan) berhasil diraih oleh Dinas Lingkungan Hidup, sementara predikat Best Achievement Reformasi Birokrasi Perangkat Daerah diraih oleh Kecamatan Megaluh dengan nilai 80,92 atau kategori A- (Memuaskan dengan Catatan).
+Pada kesempatan tersebut, Pemerintah Kabupaten Jombang juga mendapatkan Piagam Penghargaan dari Kanreg II BKN "Atas Capaian Instansi di wilayah kerja katnreg II BKN dengan predikat Zero BTS (Berkas Tidak Sesuai) Pada Usul Kenaikan Pangkat Periode Catur Wulan 3 (September- Desember 2026). 
+Melalui penyelenggaraan 7th Annual Jombang Bureaucracy Award 2026 ini, Pemerintah Kabupaten Jombang berharap seluruh perangkat daerah terus terpacu untuk menghadirkan inovasi berkelanjutan dan meningkatkan kualitas pelayanan kepada masyarakat.
+↑
+
+## https://www.jombangkab.go.id/berita/gus-wabup-salmanudin-dampingi-menteri-pkp-serahkan-sertipikat-tanah-gratis-bagi-penerima-bedah-rumah-di-jombang-26380
+STATUS 200
+JUDUL: Gus Wabup Salmanudin Dampingi Menteri PKP Serahkan Sertipikat Tanah Gratis bagi Penerima Bedah Rumah di Jombang - Pemerintah Kabupaten Jombang
+TGL_META: 
+OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/12/8423fa87-bae6-4777-be77-fc349ee20ee4.jpg
+GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/12/8423fa87-bae6-4777-be77-fc349ee20ee4.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/38883a12-e8f6-44c9-997c-3727bd0dbb91.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/1334fe55-268c-4486-a9af-796aabb330a5.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
+ISI:
+Gus Wabup Salmanudin Dampingi Menteri PKP Serahkan Sertipikat Tanah Gratis bagi Penerima Bedah Rumah di Jombang - Pemerintah Kabupaten Jombang
+Beranda
+/
+Berita
+/
+Detail
+Detail Berita
+Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
+ Kembali ke daftar berita
+Kabupaten
+Gus Wabup Salmanudin Dampingi Menteri PKP Serahkan Sertipikat Tanah Gratis bagi Penerima Bedah Rumah di Jombang
+Menteri Perumahan dan Kawasan Permukiman (PKP), Maruarar Sirait, menyerahkan sertipikat tanah gratis kepada penerima manfaat Program Bedah Rumah di Desa Mundusewu, Kecamatan Bareng, Kabupaten Jombang, Jawa Timur, Selasa (1/12/2026).
+ 1 Desember 2026
+ Pemerintah Kabupaten Jombang
+ 8 views
+#Menteri Perumahan dan Kawasan Permukiman (PKP)
+#Sertipikat Gratis
+#Bedah Rumah
+#kolaborasi
+#Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional...
+#Jombang Maju dan Sejahtera Untuk Semua
+JOMBANGKAB— Menteri Perumahan dan Kawasan Permukiman (PKP), Maruarar Sirait, menyerahkan sertipikat tanah gratis kepada penerima manfaat Program Bedah Rumah di Desa Mundusewu, Kecamatan Bareng, Kabupaten Jombang, Jawa Timur, Selasa (1/12/2026). 
+Langkah ini memperkuat kehadiran negara dalam meningkatkan kesejahteraan masyarakat berpenghasilan rendah (MBR) melalui hunian layak dan kepastian hukum lahan.
+Kunjungan kerja di Jombang turut dihadiri Menteri Haji dan Umrah Mochamad Irfan Yusuf serta Sekretaris Daerah Provinsi Jawa Timur Adhy Karyono. Rombongan disambut Wakil Bupati Jombang Salmanudin Yazid, Sekretaris Daerah Kabupaten Jombang Agus Purnomo, dan jajaran kepala organisasi perangkat daerah (OPD) setempat.
+Penerima manfaat Program Bedah Rumah kini memperoleh sertipikat tanah gratis hasil kolaborasi Kementerian PKP dan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (ATR/BPN). Program ini menyasar MBR yang telah menguasai atau memiliki tanah namun belum mengantongi sertipikat resmi.
+Warga penerima manfaat merasakan langsung dampak positif dari sinergi bantuan tersebut diantaranya Nurdayanti (33): Ibu rumah tangga yang telah menetap selama 21 tahun ini sebelumnya hanya memegang surat tanah. Ia memperoleh informasi program dari pemerintah desa dan bersyukur rumahnya telah layak huni sekaligus memiliki sertipikat tanah gratis. Serta Evi (41): Asisten rumah tangga yang tinggal di rumahnya sejak kecil ini juga menyambut baik kepastian hukum atas lahannya setelah mengetahui informasi pendaftaran melalui pemerintah desa.
+Pemerintah mengalokasikan kuota program sertipikasi gratis bagi satu juta MBR. Warga yang mengajukan perlu menyiapkan Dokumen identitas diri (KTP dan Kartu Keluarga), SPPT PBB, Alas hak atau dokumen pendukung penguasaan tanah. Berkas yang masuk akan diperiksa dan diverifikasi oleh kantor pertanahan, termasuk peninjauan batas serta kondisi bidang tanah di lapangan.
+Selain perbaikan rumah dan legalitas tanah, Kementerian PKP berkolaborasi dengan PT Permodalan Nasional Madani (PNM) untuk memperkuat ekonomi keluarga. Melalui skema PNM Mekaar yang menyasar perempuan prasejahtera pelaku usaha ultra mikro, bunga pembiayaan diturunkan dari 24 persen menjadi 8 persen.
+Maruarar Sirait menegaskan bahwa perbaikan fisik rumah harus berjalan beriringan dengan kepastian hak atas tanah dan akses permodalan usaha. Hunian yang layak diharapkan berfungsi ganda sebagai tempat tinggal nyaman sekaligus ruang produktif untuk mendorong kemandirian ekonomi keluarga MBR.
+↑
