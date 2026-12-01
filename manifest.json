@@ -11632,7 +11632,7 @@
       "jumlah_kata": 214,
       "file_md": "artikel/2026-11-30_surabaya-raya_bssn-keamanan-aplikasi-pemkot-mojokerto.md",
       "status": "draf",
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "file_jpg": "foto/2026-11-30_surabaya-raya_bssn-keamanan-aplikasi-pemkot-mojokerto.jpg",
       "ukuran_kb": 99.7,
       "dimensi": "1280x720"
@@ -11924,7 +11924,7 @@
       "jumlah_kata": 237,
       "file_md": "artikel/2026-11-30_pantura_haul-akbar-al-khidmat-kapas-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang"
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-11-30_madura_danrem-084-kdkmp-sumenep-progres-70-persen",
@@ -12126,8 +12126,11 @@
       "tanda_48j": false,
       "jumlah_kata": 275,
       "file_md": "artikel/2026-12-01_surabaya-raya_surabaya-holiday-super-sale-2026.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_surabaya-raya_surabaya-holiday-super-sale-2026.jpg",
+      "ukuran_kb": 95.5,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_surabaya-raya_ojol-perempuan-pelatihan-rias-surabaya",
@@ -12152,8 +12155,11 @@
       "tanda_48j": false,
       "jumlah_kata": 260,
       "file_md": "artikel/2026-12-01_surabaya-raya_ojol-perempuan-pelatihan-rias-surabaya.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_surabaya-raya_ojol-perempuan-pelatihan-rias-surabaya.jpg",
+      "ukuran_kb": 97.3,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_surabaya-raya_brida-riset-permainan-rakyat-kampung-gerilya",
@@ -12178,8 +12184,11 @@
       "tanda_48j": false,
       "jumlah_kata": 251,
       "file_md": "artikel/2026-12-01_surabaya-raya_brida-riset-permainan-rakyat-kampung-gerilya.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_surabaya-raya_brida-riset-permainan-rakyat-kampung-gerilya.jpg",
+      "ukuran_kb": 98.6,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_surabaya-raya_pasar-murah-31-kecamatan-nataru-surabaya",
@@ -12204,8 +12213,11 @@
       "tanda_48j": true,
       "jumlah_kata": 254,
       "file_md": "artikel/2026-12-01_surabaya-raya_pasar-murah-31-kecamatan-nataru-surabaya.md",
-      "status": "butuh_gambar",
-      "catatan": "Terbit 29 Nov (di luar 24 jam); dipakai karena kuota Surabaya Raya kurang (Gresik dan Sidoarjo tidak terbaca)."
+      "status": "draf",
+      "catatan": "foto ganda dengan 2026-11-12_surabaya-raya_pasar-murah-gpm-bangkingan-lakarsantri-surabaya; di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_surabaya-raya_pasar-murah-31-kecamatan-nataru-surabaya.jpg",
+      "ukuran_kb": 98.2,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_malang-raya_digitalisasi-transaksi-etpd-kabupaten-malang",
@@ -12231,7 +12243,7 @@
       "jumlah_kata": 280,
       "file_md": "artikel/2026-12-01_malang-raya_digitalisasi-transaksi-etpd-kabupaten-malang.md",
       "status": "butuh_gambar",
-      "catatan": "Foto utama tidak terbaca dari situs; url_foto_sumber kosong."
+      "catatan": "judul > ~70 karakter; jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-01_malang-raya_sk-pensiun-cpns-bupati-malang",
@@ -12257,7 +12269,7 @@
       "jumlah_kata": 229,
       "file_md": "artikel/2026-12-01_malang-raya_sk-pensiun-cpns-bupati-malang.md",
       "status": "butuh_gambar",
-      "catatan": "Foto utama tidak terbaca dari situs; url_foto_sumber kosong."
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-01_mataraman_perda-trantibumlinmas-disepakati-jombang",
@@ -12282,8 +12294,11 @@
       "tanda_48j": false,
       "jumlah_kata": 218,
       "file_md": "artikel/2026-12-01_mataraman_perda-trantibumlinmas-disepakati-jombang.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_mataraman_perda-trantibumlinmas-disepakati-jombang.jpg",
+      "ukuran_kb": 88.7,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_mataraman_gebyar-zis-asn-baznas-tulungagung",
@@ -12308,8 +12323,11 @@
       "tanda_48j": false,
       "jumlah_kata": 217,
       "file_md": "artikel/2026-12-01_mataraman_gebyar-zis-asn-baznas-tulungagung.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_mataraman_gebyar-zis-asn-baznas-tulungagung.jpg",
+      "ukuran_kb": 96.8,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_mataraman_hut-korpri-pgri-hgn-2026-kota-kediri",
@@ -12335,7 +12353,7 @@
       "jumlah_kata": 235,
       "file_md": "artikel/2026-12-01_mataraman_hut-korpri-pgri-hgn-2026-kota-kediri.md",
       "status": "butuh_gambar",
-      "catatan": "Foto utama tidak terbaca dari situs; url_foto_sumber kosong."
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-01_mataraman_jalan-sehat-lunas-pbb-sapadana-kota-kediri",
@@ -12361,7 +12379,7 @@
       "jumlah_kata": 210,
       "file_md": "artikel/2026-12-01_mataraman_jalan-sehat-lunas-pbb-sapadana-kota-kediri.md",
       "status": "butuh_gambar",
-      "catatan": "Terbit 29 Nov (di luar 24 jam); dipakai karena kuota Mataraman/Pantura kurang. Foto utama tidak terbaca; url_foto_sumber kosong."
+      "catatan": "judul > ~70 karakter; jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-01_pantura_tasyakuran-korpri-dwp-slb-tuban",
@@ -12387,7 +12405,7 @@
       "jumlah_kata": 239,
       "file_md": "artikel/2026-12-01_pantura_tasyakuran-korpri-dwp-slb-tuban.md",
       "status": "butuh_gambar",
-      "catatan": ""
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-01_pantura_man-1-tuban-procommit-v16-its",
@@ -12413,7 +12431,7 @@
       "jumlah_kata": 205,
       "file_md": "artikel/2026-12-01_pantura_man-1-tuban-procommit-v16-its.md",
       "status": "butuh_gambar",
-      "catatan": ""
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-01_pantura_sidonganti-kerek-musyawarah-mobil-siaga-desa",
@@ -12439,7 +12457,7 @@
       "jumlah_kata": 222,
       "file_md": "artikel/2026-12-01_pantura_sidonganti-kerek-musyawarah-mobil-siaga-desa.md",
       "status": "butuh_gambar",
-      "catatan": "Terbit 29 Nov (di luar 24 jam); dipakai karena kuota Pantura kurang. Foto utama tidak terbaca; url_foto_sumber kosong."
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-01_madura_sekolah-rakyat-sumenep-31-medali",
@@ -12464,8 +12482,11 @@
       "tanda_48j": false,
       "jumlah_kata": 228,
       "file_md": "artikel/2026-12-01_madura_sekolah-rakyat-sumenep-31-medali.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_madura_sekolah-rakyat-sumenep-31-medali.jpg",
+      "ukuran_kb": 97.6,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_madura_bansos-tahap-iv-pkh-bpnt-perlinsos-pragaan",
@@ -12490,8 +12511,11 @@
       "tanda_48j": false,
       "jumlah_kata": 225,
       "file_md": "artikel/2026-12-01_madura_bansos-tahap-iv-pkh-bpnt-perlinsos-pragaan.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_madura_bansos-tahap-iv-pkh-bpnt-perlinsos-pragaan.jpg",
+      "ukuran_kb": 96.7,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_tapal-kuda_hut-korpri-ke-55-asn-berprestasi-kabupaten-pasuruan",
@@ -12516,8 +12540,11 @@
       "tanda_48j": false,
       "jumlah_kata": 228,
       "file_md": "artikel/2026-12-01_tapal-kuda_hut-korpri-ke-55-asn-berprestasi-kabupaten-pasuruan.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_tapal-kuda_hut-korpri-ke-55-asn-berprestasi-kabupaten-pasuruan.jpg",
+      "ukuran_kb": 97.2,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_tapal-kuda_posyandu-6-spm-pmt-balita-bondowoso",
@@ -12542,8 +12569,11 @@
       "tanda_48j": false,
       "jumlah_kata": 252,
       "file_md": "artikel/2026-12-01_tapal-kuda_posyandu-6-spm-pmt-balita-bondowoso.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_tapal-kuda_posyandu-6-spm-pmt-balita-bondowoso.jpg",
+      "ukuran_kb": 94.4,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_tapal-kuda_lomba-sholawat-majelis-taklim-ipari-banyuwangi",
@@ -12568,8 +12598,11 @@
       "tanda_48j": false,
       "jumlah_kata": 210,
       "file_md": "artikel/2026-12-01_tapal-kuda_lomba-sholawat-majelis-taklim-ipari-banyuwangi.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_tapal-kuda_lomba-sholawat-majelis-taklim-ipari-banyuwangi.jpg",
+      "ukuran_kb": 98.3,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-01_tapal-kuda_silaturahmi-bupati-bondowoso-insan-pers",
@@ -12594,8 +12627,11 @@
       "tanda_48j": false,
       "jumlah_kata": 223,
       "file_md": "artikel/2026-12-01_tapal-kuda_silaturahmi-bupati-bondowoso-insan-pers.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "draf",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
+      "file_jpg": "foto/2026-12-01_tapal-kuda_silaturahmi-bupati-bondowoso-insan-pers.jpg",
+      "ukuran_kb": 98.6,
+      "dimensi": "1280x720"
     }
   ]
 }
