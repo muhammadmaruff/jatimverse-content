@@ -13515,6 +13515,58 @@
       "file_md": "artikel/2026-12-03_madura_gerakan-pangan-murah-nataru-sumenep.md",
       "status": "butuh_gambar",
       "catatan": ""
+    },
+    {
+      "id": "2026-12-03_tapal-kuda_verval-175-gerai-kdkmp-kabupaten-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "175 Gerai Koperasi Merah Putih Pasuruan Layak dengan Catatan",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/verval-selesai-diskoperindag-tegaskan-ratusan-kdmp-di-kabupaten-pasuruan-siap-beroperasi-meski-ditemukan-catatan-pernaikan"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/verval-selesai-diskoperindag-tegaskan-ratusan-kdmp-di-kabupaten-pasuruan-siap-beroperasi-meski-ditemukan-catatan-pernaikan/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-02",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Koperasi Desa Merah Putih",
+        "KDKMP",
+        "Diskoperindag Pasuruan",
+        "Verifikasi dan Validasi",
+        "KDMP Wonokerto"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 231,
+      "file_md": "artikel/2026-12-03_tapal-kuda_verval-175-gerai-kdkmp-kabupaten-pasuruan.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-03_madura_best-call-taker-silapor-112-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Diskominfo Sumenep Beri Penghargaan Best Call Taker SiLaPoR 112",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/apresiasi-dedikasi-petugas-kepala-diskominfo-sumenep-berikan-penghargaan-best-call-taker-silapor-112"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/4e7578b2249550cf39c239e6b6a6d160c374a415.jpg",
+      "tgl_terbit_sumber": "2026-12-01",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "SiLaPoR 112",
+        "Call Center 112",
+        "Diskominfo Sumenep",
+        "Layanan Darurat",
+        "Best Call Taker"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 230,
+      "file_md": "artikel/2026-12-03_madura_best-call-taker-silapor-112-sumenep.md",
+      "status": "butuh_gambar",
+      "catatan": "Rentang 48 jam (kuota Madura tak terpenuhi dari rilis 24 jam); terbit 01-12-2026."
     }
   ]
 }
