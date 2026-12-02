@@ -1,184 +1,67 @@
-## https://www.blitarkab.go.id/2026/12/02/bupati-blitar-pimpin-upacara-hut-ke-55-korpri-dan-hut-ke-81-pgri/
+## DAFTAR https://banyuwangikab.go.id/berita
 STATUS 200
-JUDUL: Bupati Blitar Pimpin Upacara HUT ke-55 KORPRI dan HUT ke-81 PGRI
-TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261202-WA0065.jpg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261202-WA0065.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261202-WA0068-1024x682.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261202-WA0066-1024x682.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
-ISI:
-Bupati Blitar Pimpin Upacara HUT ke-55 KORPRI dan HUT ke-81 PGRI
-Bupati Blitar Pimpin Upacara HUT ke-55 KORPRI dan HUT ke-81 PGRI
-Upload by Web Admin - Rabu, 02 Desember 2026
-Pemkab Blitar
- – Bupati Blitar Drs. H. Rijanto, MM., bertindak sebagai Inspektur Upacara pada Peringatan Hari Ulang Tahun (HUT) ke-55 Korps Pegawai Republik Indonesia (KORPRI) dan HUT ke-81 Persatuan Guru Republik Indonesia (PGRI) Tahun 2026. Upacara berlangsung di Alun-Alun Kanigoro, Rabu (2/12/2026).
-Kegiatan tersebut turut dihadiri Wakil Bupati Blitar H. Beky Herdihansah, jajaran Forkopimda Kabupaten Blitar, Sekretaris Daerah, Ketua TP PKK Kabupaten Blitar, serta sejumlah pejabat di lingkungan Pemerintah Kabupaten Blitar.
-Mengusung tema “55 Tahun KORPRI Bergerak, Berkarya, Wujudkan Asta Cita”, momentum ini menjadi ajakan bagi ASN untuk meningkatkan inovasi, integritas, dan kualitas pelayanan publik. Pada kesempatan tersebut, Bupati Blitar juga menerima KORPRI Award 2026 kategori Lifetime Achievement sebagai apresiasi atas dedikasi dan pengabdiannya.
-Mengusung tema “55 Tahun KORPRI Bergerak, Berkarya, Wujudkan Asta Cita”, momentum ini menjadi ajakan bagi ASN untuk meningkatkan inovasi, integritas, dan kualitas pelayanan publik. Kegiatan dilanjutkan dengan penyerahan penghargaan kepada anggota KORPRI dan PGRI berprestasi serta para pemenang lomba desa, penyerahan SK ASN yang Purna Tugas serta dilanjudkan dengan Tasyakuran. Diharapkan, momentum ini semakin memperkuat sinergi ASN dan insan pendidikan dalam mendukung pembangunan Kabupaten Blitar yang berdaya dan berjaya.
-Berita Lainnya
-Wakil Bupati Blitar Buka Jalan Cor Desa Pacuh, Dorong Pemerataan Pembangunan Infrastruktur
-Bupati Blitar Pimpin Upacara HUT ke-55 KORPRI dan HUT ke-81 PGRI
-Bupati Blitar Buka Kontes Ternak dan Expo Peternakan 2026, Dorong Kebangkitan Ekonomi Peternak
-Bupati Blitar: Menanam Pohon Harus Jadi Budaya, Bukan Seremonial
-Bupati Blitar Ajak Perkuat Komitmen Pelayanan Kesehatan Pada Peringatan HKN ke-62
+- Lantik Lurah Baru, Bupati Ipuk: Jaga Kebersihan Wilayah Dan Urus Anak Putus Sekolah | https://banyuwangikab.go.id/berita/lantik-lurah-baru-bupati-ipuk-jaga-kebersihan-wilayah-dan-urus-anak-putus-sekolah | Lantik Lurah Baru, Bupati Ipuk: Jaga Kebersihan Wilayah Dan Urus Anak Putus Sekolah Peringati HKN ke-62, Bupati Ipuk Tekankan Layanan Kesehatan Inklusif dan Merata Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perk
+- Peringati HKN ke-62, Bupati Ipuk Tekankan Layanan Kesehatan Inklusif dan Merata | https://banyuwangikab.go.id/berita/peringati-hkn-ke-62-bupati-ipuk-tekankan-layanan-kesehatan-inklusif-dan-merata | Lantik Lurah Baru, Bupati Ipuk: Jaga Kebersihan Wilayah Dan Urus Anak Putus Sekolah Peringati HKN ke-62, Bupati Ipuk Tekankan Layanan Kesehatan Inklusif dan Merata Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perk
+- Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah | https://banyuwangikab.go.id/berita/lomba-sholawat-majelis-taklim-wabup-mujiono-ajang-perkuat-ukhuwah-islamiyah | Lantik Lurah Baru, Bupati Ipuk: Jaga Kebersihan Wilayah Dan Urus Anak Putus Sekolah Peringati HKN ke-62, Bupati Ipuk Tekankan Layanan Kesehatan Inklusif dan Merata Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perk
+- APBD Banyuwangi 2027 Disepakati, PAD Ditargetkan Naik 9,37 Persen di Tengah Penurunan Dana Transfer | https://banyuwangikab.go.id/berita/apbd-banyuwangi-2027-disepakati-pad-ditargetkan-naik-9-37-persen-di-tengah-penurunan-dana-transfer | Lantik Lurah Baru, Bupati Ipuk: Jaga Kebersihan Wilayah Dan Urus Anak Putus Sekolah Peringati HKN ke-62, Bupati Ipuk Tekankan Layanan Kesehatan Inklusif dan Merata Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perk
+- Hari Kesehatan Nasional, Banyuwangi Gelar Bakti Sosial Operasi Bibir Sumbing Gratis | https://banyuwangikab.go.id/berita/hari-kesehatan-nasional-banyuwangi-gelar-bakti-sosial-operasi-bibir-sumbing-gratis | Lantik Lurah Baru, Bupati Ipuk: Jaga Kebersihan Wilayah Dan Urus Anak Putus Sekolah Peringati HKN ke-62, Bupati Ipuk Tekankan Layanan Kesehatan Inklusif dan Merata Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perk
+- Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 2 minggu yang lalu | https://banyuwangikab.go.id/berita/banyuwangi-jadi-pilot-project-tahapan-penyaluran-bansos-digital-satu-rekening-untuk-semua-bantuan | Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 2 minggu yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 6 hari yang lalu Kemiskinan Banyuwangi Terus Menyusut, 5 Tahun Turun Dari 8,
+- UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 6 hari yang lalu | https://banyuwangikab.go.id/berita/umk-banyuwangi-2027-ditetapkan-rp-3-2-juta-naik-7-85-persen | Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 2 minggu yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 6 hari yang lalu Kemiskinan Banyuwangi Terus Menyusut, 5 Tahun Turun Dari 8,
+- Kemiskinan Banyuwangi Terus Menyusut, 5 Tahun Turun Dari 8,0... 4 minggu yang lalu | https://banyuwangikab.go.id/berita/kemiskinan-banyuwangi-terus-menyusut-5-tahun-turun-dari-8-07-jadi-5-6-persen | Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 2 minggu yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 6 hari yang lalu Kemiskinan Banyuwangi Terus Menyusut, 5 Tahun Turun Dari 8,
+- Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental | https://banyuwangikab.go.id/berita/peringati-hkn-ke-62-banyuwangi-ajak-generasi-muda-lawan-insecurity-dan-jaga-kesehatan-mental | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 6 hari yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah | https://banyuwangikab.go.id/berita/jadikan-data-sebagai-kompas-pembangunan-banyuwangi-perkuat-satu-data-daerah | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 6 hari yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba | https://banyuwangikab.go.id/berita/pemkab-dan-bnnk-banyuwangi-musnahkan-94-gram-sabu-wabup-bersama-perangi-narkoba | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 6 hari yang lalu Tangani Sampah Secara Sirkular, Program Banyuwangi Hijau Telah Jangkau 79 Desa | https://banyuwangikab.go.id/berita/tangani-sampah-secara-sirkular-program-banyuwangi-hijau-telah-jangkau-79-desa | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Kapal Tanpa Awak Kemenhan Buatan Banyuwangi Diserahkan ke TNI AL | https://banyuwangikab.go.id/berita/kapal-tanpa-awak-kemenhan-buatan-banyuwangi-diserahkan-ke-tni-al | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Gelar Rembug Disabilitas, Pemkab Banyuwangi Serap Aspirasi soal Beasiswa hingga Kesempatan Kerja | https://banyuwangikab.go.id/berita/gelar-rembug-disabilitas-pemkab-banyuwangi-serap-aspirasi-soal-beasiswa-hingga-kesempatan-kerja | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Kemendagri Tetapkan Banyuwangi Terbaik III Nasional dalam Pelayanan Administrasi Kependudukan | https://banyuwangikab.go.id/berita/kemendagri-tetapkan-banyuwangi-terbaik-iii-nasional-dalam-pelayanan-administrasi-kependudukan | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Wisata 1 minggu yang lalu Masuk Kandidat Lima Besar Desa Wisata Nasional 2026, Desa Bangsring Banyuwangi Jalani Verifikasi Lapangan | https://banyuwangikab.go.id/berita/masuk-kandidat-lima-besar-desa-wisata-nasional-2026-desa-bangsring-banyuwangi-jalani-verifikasi-lapangan | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Berawal dari Bibit Kecil, Mbah Wagirin Sukses Kembangkan Kebun Tanaman Hias Selama 17 Tahun | https://banyuwangikab.go.id/berita/berawal-dari-bibit-kecil-mbah-wagirin-sukses-kembangkan-kebun-tanaman-hias-selama-17-tahun | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Olahraga 1 minggu yang lalu Marak Atraksi Seni Budaya di Banyuwangi, Produksi Alat Musik Tradisional Banjir Pesanan Hingga Luar Negeri | https://banyuwangikab.go.id/berita/marak-atraksi-seni-budaya-di-banyuwangi-produksi-alat-musik-tradisional-banjir-pesanan-hingga-luar-negeri | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu 42 Ribu Pekerja Banyuwangi Terlindungi BPJS Ketenagakerjaan, Ipuk Serahkan Santunan Rp168 Juta untuk Ahli Waris | https://banyuwangikab.go.id/berita/42-ribu-pekerja-banyuwangi-terlindungi-bpjs-ketenagakerjaan-ipuk-serahkan-santunan-rp168-juta-untuk-ahli-waris | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Olahraga 1 minggu yang lalu Ratusan Pelari Berbagai Daerah Ramaikan Banyuwangi Ijen Green Trail Run 2026 | https://banyuwangikab.go.id/berita/ratusan-pelari-berbagai-daerah-ramaikan-banyuwangi-ijen-green-trail-run-2026 | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Olahraga 1 minggu yang lalu Seleksi Porprov Jatim 2027, Banyuwangi Gelar Porkab Diikuti 3.200 Atlet dari 54 Cabor | https://banyuwangikab.go.id/berita/seleksi-porprov-jatim-2027-banyuwangi-gelar-porkab-diikuti-3200-atlet-dari-54-cabor | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Antisipasi Kepadatan Pelabuhan Ketapang saat Nataru, Delaying System Diterapkan Sejak Probolinggo | https://banyuwangikab.go.id/berita/antisipasi-kepadatan-pelabuhan-ketapang-saat-nataru-delaying-system-diterapkan-sejak-probolinggo | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Menko Pangan Zulkifli Hasan Salurkan 6.000 Ton Beras untuk 212 Ribu Warga Banyuwangi | https://banyuwangikab.go.id/berita/menko-pangan-zulkifli-hasan-salurkan-6000-ton-beras-untuk-212-ribu-warga-banyuwangi | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Banyuwangi Raih Juara I Smart Society di Ajang Smart City Forum Kemen Komdigi | https://banyuwangikab.go.id/berita/banyuwangi-raih-juara-i-smart-society-di-ajang-smart-city-forum-kemen-komdigi | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Banyuwangi Dilirik Investasi Pengolahan Sampah Jadi Energi Listrik 15 Mega Watt | https://banyuwangikab.go.id/berita/banyuwangi-dilirik-investasi-pengolahan-sampah-jadi-energi-listrik-15-mega-watt | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Ngantor di Desa, Bupati Ipuk Salurkan Insentif 13.392 Guru Ngaji | https://banyuwangikab.go.id/berita/ngantor-di-desa-bupati-ipuk-salurkan-insentif-13392-guru-ngaji | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
+- Umum 1 minggu yang lalu Bunga Desa, Bupati Ipuk Dekatkan Layanan Dokter Spesialis hingga Pemeriksaan Gigi ke Warga | https://banyuwangikab.go.id/berita/bunga-desa-bupati-ipuk-dekatkan-layanan-dokter-spesialis-hingga-pemeriksaan-gigi-ke-warga | Pendidikan 3 hari yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental Umum 6 hari yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen Umum 6 hari yan
 
-## https://kedirikota.go.id/p/berita/10114263/wujudkan-lingkungan-pendidikan-kondusif-mbak-wali-tekankan-pppk-paruh-waktu-disdik-harus-responsif
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg | https://live.staticflickr.com/65535/55685611850_44188d515d_w.jpg | https://live.staticflickr.com/65535/55685209526_191162a863_c.jpg | https://live.staticflickr.com/65535/55685388534_4969693594_n.jpg | https://live.staticflickr.com/65535/55685322043_d941afc46f_n.jpg | https://live.staticflickr.com/65535/55683438631_d3f449c460_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796043170.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Wujudkan Lingkungan Pendidikan Kondusif, Mbak Wali…
-Wujudkan Lingkungan Pendidikan Kondusif, Mbak Wali Tekankan PPPK Paruh Waktu Disdik Harus Responsif
- berita | 
- 01/12/2026
-?Wali Kota Kediri Vinanda Prameswati memimpin apel Pembinaan Mentalitas, Disiplin Kerja, dan Wawasan Kebangsaan bagi PPPK Paruh Waktu Dinas Pendidikan Kota Kediri di Brigif 16/Wira Yudha, Selasa (1/12/2026). Kegiatan ini bertujuan meningkatkan kedisiplinan, pengetahuan, keterampilan, dan etos kerja aparatur sebagai bekal memberikan pelayanan pendidikan yang responsif dan berkualitas.
-?Dalam arahannya, Mbak Wali menyampaikan bahwa peningkatan kapasitas ini diharapkan dapat mendukung terciptanya lingkungan pendidikan yang aman, nyaman, dan kondusif. Terlebih, sebagian besar peserta merupakan tenaga pendidik yang berinteraksi langsung dengan para siswa.
-?Menurutnya, tuntutan masyarakat terhadap pelayanan publik saat ini sangat tinggi. Karena itu, aparatur diharapkan mampu memberikan pelayanan yang mudah, cepat, dan responsif. Termasuk ketika terdapat murid yang bermasalah, guru diharapkan segera bersikap responsif serta menjalin hubungan yang baik dengan orang tua. "Dengan adanya peningkatan kapasitas ini diharapkan para ASN, khususnya PPPK Paruh Waktu, bisa memenuhi kebutuhan masyarakat kita," ujarnya.
-?Mbak Wali menjelaskan, pembinaan yang menggandeng unsur militer ini bertujuan meningkatkan kedisiplinan peserta. Selain itu, kegiatan ini juga berkolaborasi dengan organisasi perangkat daerah (OPD) terkait agar peserta dapat memahami tugas dan tanggung jawab masing-masing sekaligus meningkatkan keterampilannya.
-?Pembinaan berlangsung selama tiga hari, mulai 30 November hingga 2 Desember 2026, dengan total 540 peserta yang terdiri dari tenaga pendidik dan kependidikan jenjang TK, SD, dan SMP negeri. Pada hari pertama, kegiatan diikuti guru PPPK Paruh Waktu. Hari kedua diikuti guru dan tenaga non-guru, sedangkan hari ketiga dikhususkan bagi tenaga non-guru PPPK Paruh Waktu.
-?Hadir dalam kegiatan tersebut Danbrigif 16/Wira Yudha Kolonel Inf Muhammad Sujoko, Asisten Pemerintahan dan Kesejahteraan Rakyat Indun Munawaroh, Asisten Perekonomian dan Pembangunan Eko Lukmono, Kepala Dinas Pendidikan Kota Kediri Mandung Sulaksono, serta para PPPK Paruh Waktu.
-?Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Bekali 70 Calon Paskibraka, Mbak Wali Tekankan Kekompakan, Disiplin, dan Cinta Tanah Air
-Opening Training Raya HMI Nasional di Kediri, Mbak Wali Tekankan Kolaborasi Pemuda Bangun Daerah
-Serahkan SK Kenaikan Pangkat, Mbak Wali Tekankan Pentingnya Komunikasi dan Kerja Sama ASN
-Serahkan SK Kenaikan Pangkat 76 ASN, Mbak Wali Tekankan Pelayanan Optimal di Bulan Ramadan
-Dukung Kediri City Tourism, Mbak Wali Serahkan 200 Becak Listrik Bantuan Presiden Prabowo Subianto
-×
+## DAFTAR https://probolinggokab.go.id/
+STATUS 403 
 
-## https://kedirikota.go.id/p/berita/10114252/asah-ketrampilan-pelaku-usaha-pemkot-kediri-gelar-pelatihan-kuliner-tradisional
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796043589.jpg | https://live.staticflickr.com/65535/55685388534_4969693594_n.jpg | https://live.staticflickr.com/65535/55685322043_d941afc46f_n.jpg | https://live.staticflickr.com/65535/55683438631_d3f449c460_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796043170.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796043338.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796043589.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Asah Ketrampilan pelaku usaha, Pemkot Kediri Gelar…
-Asah Ketrampilan pelaku usaha, Pemkot Kediri Gelar Pelatihan Kuliner Tradisional
- berita | 
- 30/11/2026
- Sebagai upaya meningkatkan keterampilan dan mengembangkan potensi usaha di bidang kuliner, Pemerintah Kota Kediri melalui Dinas Perdagangan dan Perindustrian (Disperdagin) menggelar pelatihan kuliner tradisional, Senin (30/11) di Aula Kelurahan Banjarmlati. 
-Pelatihan kuliner tradisional ini menjadi salah satu dari enam jenis pelatihan yang diselenggarakan Disperdagin meliputi pelatihan Desain Komunikasi Visual (DKV), Make Up Artist (MUA), diversifikasi kriya, tour guide, serta pelatihan ekspor. Penjaringan peserta dilakukan secara _online_ melalui link pendaftaran sultan.kedirikota.go.id yang telah dibuka sejak tanggal 10 November 2026. Adapun persyaratannya yakni berusia 18-55 tahun, berKTP dan memiliki usaha di Kota Kediri, memiliki Nomor Induk Berusaha dan mengisi surat kesediaan mengikuti pelatihan. 
-Kepala Disperdagin Kota Kediri Bagus Alit mengatakan, pelatihan ini bersumber dari dana DBHCHT dan diikuti 35 peserta yang sebelummya telah lolos tahap verifikasi, seleksi dan survei lapangan. Mereka akan mengikuti pelatihan kuliner tradisional selama 10 hari yang diisi dengan teori dan praktik. Di hari terakhir, peserta juga akan mengikuti uji kompetensi oleh Badan Nasional Sertifikasi Profesi (BNSP). 
-Bagus mengatakan selain meningkatkan kemampuan di bidang kuliner, melalui pelatihan ini para peserta juga dibekali pengetahuan mulai dari teknik pengolahan makanan, variasi menu, cara penyajian, pengemasan produk yang lebih menarik dan pengetahuan mengenai keamanan pangan dan perizinan Pangan Industri Rumah Tangga (PIRT). "Kita harapkan kuliner di Kota Kediri ini kualitasnya semakin bagus sehingga banyak diminati masyarakat. Tentu saja ini akan berpengaruh pada pendapatan atau omzet pelaku usaha dan perekonomian di Kota Kediri," jelasnya. 
-Di tengah berkembangnya tren makanan modern dan kuliner dari berbagai negara, Bagus mengaku pelatihan makanan tradisional ini dipilih karena memiliki pangsa pasar sendiri. "Kuliner tradisional ini masih memiliki banyak peminat, melalui pelatihan ini pelaku usaha terus didorong untuk terus berinovasi sehingga bisa bersaing dengan kuliner modern," tuturnya.
-Dalam kesempatan tersebut, Bagus juga menekankan pentingnya membangun jejaring dengan sesama pelaku usaha. Dengan saling berbagi pengalaman dan informasi, para peserta diharapkan dapat saling mendukung dalam mengembangkan usahanya. Selain itu, para pelaku usaha juga dituntut untuk bisa memanfaatkan media sosial sebagai sarana memperluas pemasaran dan menarik minat konsumen.
-"Persaingan di bidang kuliner ini cukup ketat. Untuk itu Bapak/Ibu harus konsistensi dalam menjaga kualitas produk, pelayanan serta kemampuan berinovasi agar usaha panjenengan dapat bertahan dan berkembang," pesannya.
-Salah satu peserta, Septina Diastuti, warga Kelurahan Ngronggo menuturkan alasannya mengikuti pelatihan tersebut. Ia mengaku tertarik mengikuti pelatihan karena ingin menambah pengetahuan dan pengalaman dalam bidang kuliner. Sebelumnya, Ia telah memiliki usaha makanan berupa terang bulan mini yang dititipkan di kantin- kantin sekolah.
-Septina juga menceritakan proses pendaftaran yang menurutnya cukup mudah. Ia berharap kegiatan pelatihan seperti ini dapat lebih sering diselenggarakan sehingga semakin banyak pelaku usaha yang memperoleh kesempatan untuk meningkatkan keterampilan. "Pelatihan ini menjadi kesempatan saya untuk mempelajari teknik serta berbagai tips mengolah makanan tradisional agar kemampuan dan variasi produk yang saya miliki semakin berkembang. Semoga ilmu yang saya dapatkan nantinya dapat menjadi bekal untuk mengembangkan usaha, meningkatkan kualitas produk, serta memperluas jangkauan pemasaran," harapnya.
-Berita Terkait
-a Cetak Desainer Grafis Profesional, Pemkot Kediri Beri Pelatihan DKV Pada 16 Warga
-Tingkatkan Kompetensi ASN, Pemkot Kediri Gelar Pelatihan dan Uji Kompetensi PBJ Level 1
-Data Akurat, Kebijakan Tepat Sasaran: Pemkot Kediri Matangkan Rencana Aksi Satu Data 2026–2029
-Perkuat Penanganan Stunting, Pemkot Kediri Evaluasi Program Ceria Sapa di Puskesmas
-Tingkatkan Kualitas Komunikasi Publik, Diskominfo Kota Kediri Gelar Bimtek Pengelolaan Media Sosial 2026
-×
+## DAFTAR https://web.situbondokab.go.id/berita
+STATUS 403 
 
-## https://bojonegorokab.go.id/berita/10266/gubernur-jatim-tanam-pohon-dan-tebar-benih-ikan-di-sman-3-bojonegoro
+## DAFTAR https://berita.situbondokab.go.id/
+STATUS 403 
+
+## DAFTAR https://www.jemberkab.go.id/category/berita-terbaru/
+STATUS 403 
+
+## DAFTAR https://bondowosokab.go.id/
+STATUS 0 GAGAL: ConnectTimeout: HTTPSConnectionPool(host='bondowosokab.go.id', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='bondowosokab.go.id', port=443) a
+
+## DAFTAR https://pasuruankota.go.id/
 STATUS 200
-JUDUL: Gubernur Jatim Tanam Pohon dan Tebar Benih Ikan di SMAN 3 Bojonegoro
-TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/rT2E4AyUf3tneXti.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/rT2E4AyUf3tneXti.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-02-at-122441.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
-ISI:
-Situs Resmi Pemkab Bojonegoro
-Gubernur Jatim Tanam Pohon dan Tebar Benih Ikan di SMAN 3 Bojonegoro
-Gubernur Jatim Tanam Pohon dan Tebar Benih Ikan di SMAN 3 Bojonegoro
-Redaksi
-02 Dec 2026
-151 dilihat
- Gubernur Jatim Tanam Pohon dan Tebar Benih Ikan di SMAN 3 Bojonegoro
-Bojonegorokab.go.id – Gubernur Jawa Timur Khofifah Indar Parawansa bersama Bupati Bojonegoro Setyo Wahono dan Wakil Bupati Nurul Azizah melakukan penanaman bibit tanaman produktif dan penebaran benih ikan di SMAN 3 Bojonegoro, Selasa (01/12/2026). Kegiatan ini menjadi bagian dari praktik ketahanan pangan yang telah berjalan di lingkungan sekolah melalui program SIKAP (Sekolah Inovatif Ketahanan Pangan).
-Dalam kegiatan tersebut, Gubernur bersama Bupati dan Wakil Bupati menanam bibit buah mangga, jambu, dan kelengkeng. Selain itu, sebanyak 5.000 benih ikan juga ditebar di kolam sekolah, terdiri dari jenis nila, tombro, dan jambal.
-Kepala SMAN 3 Bojonegoro, Tri Herwidyatmono, menjelaskan bahwa penanaman tanaman produktif dan pemeliharaan ikan sebenarnya sudah menjadi bagian dari aktivitas sekolah. Melalui program SIKAP, sekolah memanfaatkan lahan yang tersedia untuk mengembangkan tanaman pangan dan budidaya ikan sebagai sarana pembelajaran sekaligus mendukung ketahanan pangan.
-Pemilihan tanaman buah didasarkan pada hasilnya yang dapat dikonsumsi, bisa dipanen, serta relatif mudah dirawat oleh siswa. Sementara jenis ikan nila, tombro, dan jambal dipilih karena memiliki daya tahan yang baik, mudah dipelihara, dan dapat menjadi sumber protein untuk mendukung pemenuhan gizi.
-"Tanaman yang dipilih adalah tanaman produktif yang hasilnya bisa dimakan dan bermanfaat bagi warga sekolah. Begitu juga ikan, selain mudah dipelihara, nantinya bisa menjadi sumber protein," jelasnya.
-Ia menambahkan, siswa telah terlibat aktif dalam menjaga lingkungan sekolah sebelum kegiatan bersama Gubernur Jawa Timur tersebut. Melalui piket SIKAP, siswa secara bergiliran merawat dan menyiram tanaman serta memberikan pakan ikan di kolam sekolah.
-Keterlibatan tersebut akan terus dilanjutkan, termasuk untuk merawat bibit tanaman dan benih ikan yang ditanam serta ditebar bersama Gubernur. Pelaksanaannya didampingi guru pendamping SIKAP dengan pembagian tanggung jawab kepada masing-masing kelas.
-Untuk menjaga keberlanjutan, sekolah juga menerapkan jadwal rutin piket SIKAP yang terintegrasi dengan piket harian dan kegiatan Jumat Bersih. Siswa turut dilibatkan dalam pencatatan pertumbuhan tanaman agar proses perawatan dapat dipantau hingga masa panen.
-"Jadi, tidak berhenti pada kegiatan seremonial saja. Tanaman dan ikan ini benar-benar dirawat dan dipantau pertumbuhannya oleh siswa sampai nantinya bisa dipanen dan memberikan manfaat," ungkapnya.
-Menurut Tri, melalui kegiatan SIKAP, sekolah ingin memberikan pengalaman belajar secara langsung kepada siswa. Mereka tidak hanya mempelajari teori, tetapi juga praktik menanam, merawat, hingga memanen dan mengelola hasilnya.
-Nilai kemandirian pangan, tanggung jawab, dan gotong royong juga menjadi hal yang ditanamkan. Ia berharap kebiasaan tersebut dapat diterapkan siswa di lingkungan keluarga masing-masing, salah satunya dengan memanfaatkan pekarangan rumah untuk menanam tanaman produktif maupun memelihara ikan.[zul/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 9.124
-Hari ini : 718
-Bulan ini : 21.321
-Tahun ini : 2.923.013
-Total : 35.882.824
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
+- https://pasuruankota.go.id/file/uploads/2023/10/short-1.mp4 | https://pasuruankota.go.id/file/uploads/2023/10/short-1.mp4 | 
+- Wali Kota Cup Tenis Meja Semarakkan Hari Santri 2026 | https://pasuruankota.go.id/2026/11/29/wali-kota-cup-tenis-meja-semarakkan-hari-santri-2026/ | fittriyah 29 November 2026 64 Wali Kota Cup Tenis Meja Semarakkan Hari Santri 2026 Pasuruan – Semarak peringatan Hari Santri Nasional Tahun 2026 di Kota Pasuruan semakin meriah dengan digelarnya Kejuaraan Tenis Meja Wali
+- Terima Anugerah Dwija Praja Nugraha, Mas Adi Komitmen Memajukan Pendidikan di Kota Pasuruan | https://pasuruankota.go.id/2026/11/28/terima-anugerah-dwija-praja-nugraha-mas-adi-komitmen-memajukan-pendidikan-di-kota-pasuruan/ | 28 November 2026 Terima Anugerah Dwija Praja Nugraha, Mas Adi Komitmen Memajukan Pendidikan di Kota Pasuruan
+- Dorong Produktivitas Usaha Perikanan, Mas Adi Serahkan Bantuan Modal Usaha dari DBHCHT 2026 | https://pasuruankota.go.id/2026/11/27/dorong-produktivitas-usaha-perikanan-mas-adi-serahkan-bantuan-modal-usaha-dari-dbhcht-2026/ | 27 November 2026 Dorong Produktivitas Usaha Perikanan, Mas Adi Serahkan Bantuan Modal Usaha dari DBHCHT 2026
+- Pemkot Pasuruan Siapkan Strategi Akselerasi Ekonomi Daerah | https://pasuruankota.go.id/2026/11/24/pemkot-pasuruan-siapkan-strategi-akselerasi-ekonomi-daerah/ | 24 November 2026 Pemkot Pasuruan Siapkan Strategi Akselerasi Ekonomi Daerah
+- Enam Fraksi DPRD Sampaikan Pandangan Umum atas Raperda APBD Kota Pasuruan Tahun 2027 | https://pasuruankota.go.id/2026/11/21/enam-fraksi-dprd-sampaikan-pandangan-umum-atas-raperda-apbd-kota-pasuruan-tahun-2027/ | 21 November 2026 Enam Fraksi DPRD Sampaikan Pandangan Umum atas Raperda APBD Kota Pasuruan Tahun 2027
+- Andrianto Tekankan Pentingnya Tata Kelola Data demi Wujudkan Kebijakan yang Tepat Sasaran | https://pasuruankota.go.id/2026/07/23/andrianto-tekankan-pentingnya-tata-kelola-data-demi-wujudkan-kebijakan-yang-tepat-sasaran/ | 23 Juli 2026 1,006 Andrianto Tekankan Pentingnya Tata Kelola Data demi Wujudkan Kebijakan yang Tepat Sasaran Pasuruan – Kepala Dinas Komunikasi, Informatika, dan Statistik (Diskominfotik) Kota Pasuruan, Andrianto,…
+- Digitalisasi Layanan Publik : Bagaimana Pemkot Pasuruan Membuka Akses Informasi untuk Warga | https://pasuruankota.go.id/2025/10/16/digitalisasi-layanan-publik-bagaimana-pemkot-pasuruan-membuka-akses-informasi-untuk-warga/ | 16 Oktober 2025 6,306 Digitalisasi Layanan Publik : Bagaimana Pemkot Pasuruan Membuka Akses Informasi untuk Warga Pasuruan Kota Anugrah- Disebuah sudut kantor pelayanan publik Kota Pasuruan, seorang pemudi…
+- Pastikan Takjil dijual Aman, Dinas Kesehatan Melakukan Pembinaan dan Pengawasan Keamanan Pangan | https://pasuruankota.go.id/2025/03/15/pastikan-takjil-dijual-aman-dinas-kesehatan-melakukan-pembinaan-dan-pengawasan-keamanan-pangan/ | 15 Maret 2025 5,721 Pastikan Takjil dijual Aman, Dinas Kesehatan Melakukan Pembinaan dan Pengawasan Keamanan Pangan Pasuruan Kota Madinah. Bulan suci Ramadan membawa berkah bagi pedagang khususnya penjual…
+- Diskominfotik-USAID IUWASH Tangguh Sosialisasikan E-Sambat dan SP4N Lapor! Wadah Mengadu Soal Air Minum, Sanitasi dan Sumber Daya Air | https://pasuruankota.go.id/2024/10/28/diskominfotik-usaid-iuwash-tangguh-sosialisasikan-e-sambat-dan-sp4n-lapor-wadah-mengadu-soal-air-minum-sanitasi-dan-sumber-daya-air/ | 28 Oktober 2024 5,397 Diskominfotik-USAID IUWASH Tangguh Sosialisasikan E-Sambat dan SP4N Lapor! Wadah Mengadu Soal Air Minum, Sanitasi dan Sumber Daya Air pengelolaan air minum, sanitasi, dan sumber daya air, Dinas Komu
+- Sekda Kota Pasuruan Hadiri Peletakan KBN di Kelurahaan Tambaan Kota Pasuruan | https://pasuruankota.go.id/2024/07/30/sekda-kota-pasuruan-hadiri-peletakan-kbn-di-kelurahaan-tambaan-kota-pasuruan/ | 30 Juli 2024 4,514 Sekda Kota Pasuruan Hadiri Peletakan KBN di Kelurahaan Tambaan Kota Pasuruan Pasuruan Kota Madinah. Sekretaris Daerah Kota Pasuruan, Rudiyanto, AP., MM menghadiri peletakan…
+- Tingkatkan Kreativitas dan Produktifitas Produk UMKM Kota Pasuruan, Dekranasda Gelar Rakerda | https://pasuruankota.go.id/2024/07/15/tingkatkan-kreativitas-dan-produktifitas-produk-umkm-kota-pasuruan-dekranasda-gelar-rakerda/ | 15 Juli 2024 4,993 Tingkatkan Kreativitas dan Produktifitas Produk UMKM Kota Pasuruan, Dekranasda Gelar Rakerda Sebagai upaya untuk meningkatkan kreativitas dan produktivitas produk-produk UMKM Kota Pasuruan, Dewan…
+- Nikmati Rasa Manis dan Gurihnya Pengganti Lauk Pauk Dengan “Abon Handayani” | https://pasuruankota.go.id/2024/02/20/nikmati-rasa-manis-dan-gurihnya-pengganti-lauk-pauk-dengan-abon-handayani/ | 20 Februari 2024 Nikmati Rasa Manis dan Gurihnya Pengganti Lauk Pauk Dengan “Abon Handayani” Pasuruan Kota Madinah. Berbekal ketekunan dan keuletan, Titik Siwi Handayani, yang beralamat di Perum. Tambakyudan Makmur Blok 
+- Kembang Goyang Hasil Produksi Warga Sekargadung Pemasarannya Jangkau Luar Kota | https://pasuruankota.go.id/2024/02/16/kembang-goyang-hasil-produksi-warga-sekargadung-pemasarannya-jangkau-luar-kota/ | 16 Februari 2024 Kembang Goyang Hasil Produksi Warga Sekargadung Pemasarannya Jangkau Luar Kota lah satu home industri Kembang Goyang yang berlokasi di jalan Sekar Gadung, Kelurahan Sekargadung Kecamatan Purworejo Kota P
+- Nikmati Chiffon Cake Ala Luar Negeri | https://pasuruankota.go.id/2022/09/15/nikmati-chiffon-cake-ala-luar-negeri/ | 15 September 2022 Nikmati Chiffon Cake Ala Luar Negeri Menikmati teh atau kopi disaat santai kurang lengkap tanpa adanya kudapan. Chiffon cake by marie bisa menjadi pilihan para pecinta…
+- Ngupang, Cara Makan Kupang dengan Cara Berbeda | https://pasuruankota.go.id/2022/07/18/ngupang-cara-makan-kupang-dengan-cara-berbeda/ | 18 Juli 2022 Ngupang, Cara Makan Kupang dengan Cara Berbeda Pasuruan Kota Madinah. Ngupang merupakan produk olahan kupang terbaru, jika biasanya kupang dinikmati sebagai lontong kupang. Ini berbeda, kalian bisa…
+- Kipli Java Corndog, Mozarellanya Narik Banget | https://pasuruankota.go.id/2022/06/27/kipli-java-corndog-mozarellanya-narik-banget/ | 27 Juni 2022 Kipli Java Corndog, Mozarellanya Narik Banget Pemkot Pasuruan Support UMKM. Kipli Java Corndog merupakan umkm yag bergerak di bidang kuliner . Kipli Java Corndog berlokasi di…
+- Alun-ALun Kota Pasuruan Hari Ini | https://pasuruankota.go.id/2023/02/08/alun-alun-kota-pasuruan-hari-ini/ | 
+- Praonan Ing Kuto Pasuruan | https://pasuruankota.go.id/2022/05/27/praonan-ing-kuto-pasuruan/ | 
+- Mari Bersatu Padu Budayakan Anti Korupsi | https://pasuruankota.go.id/2021/11/29/mari-bersatu-padu-budayakan-anti-korupsi/ | 
