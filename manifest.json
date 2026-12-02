@@ -13437,6 +13437,84 @@
       "file_md": "artikel/2026-12-03_pantura_khofifah-tanam-pohon-tebar-ikan-sman-3-bojonegoro.md",
       "status": "butuh_gambar",
       "catatan": ""
+    },
+    {
+      "id": "2026-12-03_tapal-kuda_ipuk-lantik-13-lurah-banyuwangi",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Banyuwangi",
+      "judul": "Bupati Ipuk Lantik 13 Lurah, Minta Fokus Kebersihan dan Anak Putus Sekolah",
+      "url_sumber": [
+        "https://banyuwangikab.go.id/berita/lantik-lurah-baru-bupati-ipuk-jaga-kebersihan-wilayah-dan-urus-anak-putus-sekolah"
+      ],
+      "url_foto_sumber": "https://banyuwangikab.go.id/media/berita/thumbnail/thmb_ngknsgtrjr_whatsapp-image-2026-12-02-at-135343.jpeg",
+      "tgl_terbit_sumber": "2026-12-02",
+      "kredit_foto": "Pemkab Banyuwangi",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Pelantikan Lurah",
+        "Ipuk Fiestiandani",
+        "Anak Putus Sekolah",
+        "Pelayanan Publik",
+        "Pemkab Banyuwangi"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 248,
+      "file_md": "artikel/2026-12-03_tapal-kuda_ipuk-lantik-13-lurah-banyuwangi.md",
+      "status": "butuh_gambar",
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-03_tapal-kuda_hkn-ke-62-layanan-kesehatan-inklusif-banyuwangi",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Banyuwangi",
+      "judul": "Ipuk Tekankan Layanan Kesehatan Inklusif pada HKN ke-62 Banyuwangi",
+      "url_sumber": [
+        "https://banyuwangikab.go.id/berita/peringati-hkn-ke-62-bupati-ipuk-tekankan-layanan-kesehatan-inklusif-dan-merata"
+      ],
+      "url_foto_sumber": "https://banyuwangikab.go.id/media/berita/thumbnail/thmb_abdtobtkqr_whatsapp-image-2026-12-01-at-100529.jpeg",
+      "tgl_terbit_sumber": "2026-12-01",
+      "kredit_foto": "Pemkab Banyuwangi",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Hari Kesehatan Nasional",
+        "Layanan Kesehatan Inklusif",
+        "Ipuk Fiestiandani",
+        "Puskesmas",
+        "Banyuwangi"
+      ],
+      "tanda_48j": true,
+      "jumlah_kata": 245,
+      "file_md": "artikel/2026-12-03_tapal-kuda_hkn-ke-62-layanan-kesehatan-inklusif-banyuwangi.md",
+      "status": "butuh_gambar",
+      "catatan": "Rentang 48 jam (kuota Tapal Kuda tak terpenuhi dari rilis 24 jam); terbit 1 Desember 2026."
+    },
+    {
+      "id": "2026-12-03_madura_gerakan-pangan-murah-nataru-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Pemkab Sumenep Gelar Gerakan Pangan Murah Dua Kali Jelang Nataru",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/pemkab-sumenep-gelar-gerakan-pangan-murah-serentak-nasional-hingga-dua-kali"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/b678e673bc76ebb3bdb99cd1eed3786bbf6aa3c6.jpg",
+      "tgl_terbit_sumber": "2026-12-02",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Gerakan Pangan Murah",
+        "Nataru",
+        "Harga Pangan",
+        "DKPP Sumenep",
+        "Beras SPHP"
+      ],
+      "tanda_48j": false,
+      "jumlah_kata": 213,
+      "file_md": "artikel/2026-12-03_madura_gerakan-pangan-murah-nataru-sumenep.md",
+      "status": "butuh_gambar",
+      "catatan": ""
     }
   ]
 }
