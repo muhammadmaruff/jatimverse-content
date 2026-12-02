@@ -12024,7 +12024,7 @@
       "jumlah_kata": 232,
       "file_md": "artikel/2026-11-30_tapal-kuda_apbd-banyuwangi-2027-disepakati-pad-naik-937-persen.md",
       "status": "draf",
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "file_jpg": "foto/2026-11-30_tapal-kuda_apbd-banyuwangi-2027-disepakati-pad-naik-937-persen.jpg",
       "ukuran_kb": 97.4,
       "dimensi": "1280x720"
@@ -12880,7 +12880,7 @@
       "jumlah_kata": 258,
       "file_md": "artikel/2026-12-02_mataraman_menteri-pkp-jombang-sertipikat-bedah-rumah.md",
       "status": "draf",
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "file_jpg": "foto/2026-12-02_mataraman_menteri-pkp-jombang-sertipikat-bedah-rumah.jpg",
       "ukuran_kb": 92.8,
       "dimensi": "1280x720"
@@ -12983,7 +12983,7 @@
       "jumlah_kata": 201,
       "file_md": "artikel/2026-12-02_pantura_apresiasi-13-perusahaan-tsp-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang"
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-02_pantura_porkorpri-lamongan-2026",
@@ -13083,7 +13083,7 @@
       "jumlah_kata": 216,
       "file_md": "artikel/2026-12-02_madura_bansos-rp694-miliar-dinsos-sumenep.md",
       "status": "draf",
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "file_jpg": "foto/2026-12-02_madura_bansos-rp694-miliar-dinsos-sumenep.jpg",
       "ukuran_kb": 97.6,
       "dimensi": "1280x720"
@@ -13148,8 +13148,19 @@
       "tanda_48j": false,
       "jumlah_kata": 277,
       "file_md": "artikel/2026-12-03_surabaya-raya_apresiasi-paud-bermutu-2026-surabaya.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_surabaya-raya_apresiasi-paud-bermutu-2026-surabaya.jpg",
+      "ukuran_kb": 96.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 2715,
+      "wp_post_id": 2716,
+      "wp_url": "https://jatimverse.id/?p=2716",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:28:46+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "3c9844ff9bcd1dc6de0d1f5911633f14a9b75148",
+      "tgl_tayang": "2026-12-03T06:13+07:00"
     },
     {
       "id": "2026-12-03_surabaya-raya_cegah-bullying-sejak-paud-surabaya",
@@ -13174,8 +13185,19 @@
       "tanda_48j": false,
       "jumlah_kata": 263,
       "file_md": "artikel/2026-12-03_surabaya-raya_cegah-bullying-sejak-paud-surabaya.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_surabaya-raya_cegah-bullying-sejak-paud-surabaya.jpg",
+      "ukuran_kb": 94.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2717,
+      "wp_post_id": 2718,
+      "wp_url": "https://jatimverse.id/?p=2718",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:28:53+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "9025c19d5d21bcb2061189acc2639e3b7b331861",
+      "tgl_tayang": "2026-12-03T06:58+07:00"
     },
     {
       "id": "2026-12-03_surabaya-raya_ketua-rt-tegalsari-diberhentikan-pungli",
@@ -13200,8 +13222,19 @@
       "tanda_48j": false,
       "jumlah_kata": 232,
       "file_md": "artikel/2026-12-03_surabaya-raya_ketua-rt-tegalsari-diberhentikan-pungli.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_surabaya-raya_ketua-rt-tegalsari-diberhentikan-pungli.jpg",
+      "ukuran_kb": 99.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2719,
+      "wp_post_id": 2720,
+      "wp_url": "https://jatimverse.id/?p=2720",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:29:00+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "5594f6e3297979e3663d9a3e642b99c3643cf842",
+      "tgl_tayang": "2026-12-03T07:43+07:00"
     },
     {
       "id": "2026-12-03_surabaya-raya_bimtek-lppd-2026-surabaya-rapor-kinerja",
@@ -13227,8 +13260,19 @@
       "tanda_48j": false,
       "jumlah_kata": 260,
       "file_md": "artikel/2026-12-03_surabaya-raya_bimtek-lppd-2026-surabaya-rapor-kinerja.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_surabaya-raya_bimtek-lppd-2026-surabaya-rapor-kinerja.jpg",
+      "ukuran_kb": 93.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 2721,
+      "wp_post_id": 2722,
+      "wp_url": "https://jatimverse.id/?p=2722",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:29:06+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "40aa6c6f8ed6deb21c8b00b8c88bff094064bba6",
+      "tgl_tayang": "2026-12-03T08:28+07:00"
     },
     {
       "id": "2026-12-03_surabaya-raya_wisuda-kelas-kemangi-6402-surabaya",
@@ -13253,8 +13297,19 @@
       "tanda_48j": false,
       "jumlah_kata": 244,
       "file_md": "artikel/2026-12-03_surabaya-raya_wisuda-kelas-kemangi-6402-surabaya.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_surabaya-raya_wisuda-kelas-kemangi-6402-surabaya.jpg",
+      "ukuran_kb": 96.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 2723,
+      "wp_post_id": 2724,
+      "wp_url": "https://jatimverse.id/?p=2724",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:29:13+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "9ea87bbaae3bfa3e86e4ffb720513754090f3bf3",
+      "tgl_tayang": "2026-12-03T09:13+07:00"
     },
     {
       "id": "2026-12-03_pantura_sembilan-sekolah-adiwiyata-bojonegoro-2026",
@@ -13280,7 +13335,7 @@
       "jumlah_kata": 229,
       "file_md": "artikel/2026-12-03_pantura_sembilan-sekolah-adiwiyata-bojonegoro-2026.md",
       "status": "butuh_gambar",
-      "catatan": ""
+      "catatan": "jpg hilang"
     },
     {
       "id": "2026-12-03_pantura_bea-cukai-bojonegoro-musnahkan-rokok-ilegal",
@@ -13306,7 +13361,7 @@
       "jumlah_kata": 279,
       "file_md": "artikel/2026-12-03_pantura_bea-cukai-bojonegoro-musnahkan-rokok-ilegal.md",
       "status": "butuh_gambar",
-      "catatan": "Rilis dimuat di portal Pemkab Bojonegoro (bojonegorokab.go.id)."
+      "catatan": "jpg hilang"
     },
     {
       "id": "2026-12-03_pantura_fgd-cegah-perundungan-sekolah-bojonegoro",
@@ -13332,7 +13387,7 @@
       "jumlah_kata": 253,
       "file_md": "artikel/2026-12-03_pantura_fgd-cegah-perundungan-sekolah-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": ""
+      "catatan": "jpg hilang"
     },
     {
       "id": "2026-12-03_mataraman_puting-beliung-bagor-wilangan-nganjuk",
@@ -13357,8 +13412,19 @@
       "tanda_48j": false,
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-03_mataraman_puting-beliung-bagor-wilangan-nganjuk.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_mataraman_puting-beliung-bagor-wilangan-nganjuk.jpg",
+      "ukuran_kb": 98.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 2725,
+      "wp_post_id": 2726,
+      "wp_url": "https://jatimverse.id/?p=2726",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:29:23+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "24a75460dffaa20ed8e7b380302b3b3369c8e3a3",
+      "tgl_tayang": "2026-12-03T09:58+07:00"
     },
     {
       "id": "2026-12-03_mataraman_pppk-paruh-waktu-disdik-kota-kediri-dibina",
@@ -13384,7 +13450,7 @@
       "jumlah_kata": 236,
       "file_md": "artikel/2026-12-03_mataraman_pppk-paruh-waktu-disdik-kota-kediri-dibina.md",
       "status": "butuh_gambar",
-      "catatan": "Rentang 48 jam (kuota Mataraman tak terpenuhi dari rilis 24 jam); terbit 01/12/2026."
+      "catatan": "jpg hilang"
     },
     {
       "id": "2026-12-03_mataraman_mapan-bestari-kelurahan-rejomulyo-kota-kediri",
@@ -13410,7 +13476,7 @@
       "jumlah_kata": 232,
       "file_md": "artikel/2026-12-03_mataraman_mapan-bestari-kelurahan-rejomulyo-kota-kediri.md",
       "status": "butuh_gambar",
-      "catatan": "Rentang 48 jam (kuota Mataraman tak terpenuhi dari rilis 24 jam); terbit 01/12/2026."
+      "catatan": "jpg hilang"
     },
     {
       "id": "2026-12-03_pantura_khofifah-tanam-pohon-tebar-ikan-sman-3-bojonegoro",
@@ -13436,7 +13502,7 @@
       "jumlah_kata": 241,
       "file_md": "artikel/2026-12-03_pantura_khofifah-tanam-pohon-tebar-ikan-sman-3-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": ""
+      "catatan": "jpg hilang"
     },
     {
       "id": "2026-12-03_tapal-kuda_ipuk-lantik-13-lurah-banyuwangi",
@@ -13461,8 +13527,19 @@
       "tanda_48j": false,
       "jumlah_kata": 248,
       "file_md": "artikel/2026-12-03_tapal-kuda_ipuk-lantik-13-lurah-banyuwangi.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_tapal-kuda_ipuk-lantik-13-lurah-banyuwangi.jpg",
+      "ukuran_kb": 99.3,
+      "dimensi": "1280x720",
+      "wp_media_id": 2727,
+      "wp_post_id": 2728,
+      "wp_url": "https://jatimverse.id/?p=2728",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:29:33+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0b6ae2f73a0bb35ae3910f17266cd4eede51e070",
+      "tgl_tayang": "2026-12-03T10:43+07:00"
     },
     {
       "id": "2026-12-03_tapal-kuda_hkn-ke-62-layanan-kesehatan-inklusif-banyuwangi",
@@ -13487,8 +13564,19 @@
       "tanda_48j": true,
       "jumlah_kata": 245,
       "file_md": "artikel/2026-12-03_tapal-kuda_hkn-ke-62-layanan-kesehatan-inklusif-banyuwangi.md",
-      "status": "butuh_gambar",
-      "catatan": "Rentang 48 jam (kuota Tapal Kuda tak terpenuhi dari rilis 24 jam); terbit 1 Desember 2026."
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_tapal-kuda_hkn-ke-62-layanan-kesehatan-inklusif-banyuwangi.jpg",
+      "ukuran_kb": 89.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 2729,
+      "wp_post_id": 2730,
+      "wp_url": "https://jatimverse.id/?p=2730",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:29:38+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "7dcfd4316daa4914610cfd237ae05e7da2bed65b",
+      "tgl_tayang": "2026-12-03T11:28+07:00"
     },
     {
       "id": "2026-12-03_madura_gerakan-pangan-murah-nataru-sumenep",
@@ -13513,8 +13601,19 @@
       "tanda_48j": false,
       "jumlah_kata": 213,
       "file_md": "artikel/2026-12-03_madura_gerakan-pangan-murah-nataru-sumenep.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_madura_gerakan-pangan-murah-nataru-sumenep.jpg",
+      "ukuran_kb": 98.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2731,
+      "wp_post_id": 2732,
+      "wp_url": "https://jatimverse.id/?p=2732",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:29:47+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "70994bfe53dda92ba12ff3e82bc63fb2fadba6c6",
+      "tgl_tayang": "2026-12-03T12:13+07:00"
     },
     {
       "id": "2026-12-03_tapal-kuda_verval-175-gerai-kdkmp-kabupaten-pasuruan",
@@ -13539,8 +13638,19 @@
       "tanda_48j": false,
       "jumlah_kata": 231,
       "file_md": "artikel/2026-12-03_tapal-kuda_verval-175-gerai-kdkmp-kabupaten-pasuruan.md",
-      "status": "butuh_gambar",
-      "catatan": ""
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_tapal-kuda_verval-175-gerai-kdkmp-kabupaten-pasuruan.jpg",
+      "ukuran_kb": 99.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2733,
+      "wp_post_id": 2734,
+      "wp_url": "https://jatimverse.id/?p=2734",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:29:55+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0112933562daaa702cca1171d02d85f9fe01ae58",
+      "tgl_tayang": "2026-12-03T12:58+07:00"
     },
     {
       "id": "2026-12-03_madura_best-call-taker-silapor-112-sumenep",
@@ -13565,8 +13675,19 @@
       "tanda_48j": true,
       "jumlah_kata": 230,
       "file_md": "artikel/2026-12-03_madura_best-call-taker-silapor-112-sumenep.md",
-      "status": "butuh_gambar",
-      "catatan": "Rentang 48 jam (kuota Madura tak terpenuhi dari rilis 24 jam); terbit 01-12-2026."
+      "status": "lengkap",
+      "catatan": "",
+      "file_jpg": "foto/2026-12-03_madura_best-call-taker-silapor-112-sumenep.jpg",
+      "ukuran_kb": 95.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 2735,
+      "wp_post_id": 2736,
+      "wp_url": "https://jatimverse.id/?p=2736",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-03T05:30:03+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "7f4e9404000898148d65a16d3c57938c02c7b4ab",
+      "tgl_tayang": "2026-12-03T13:43+07:00"
     }
   ]
 }
