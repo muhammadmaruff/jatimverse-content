@@ -1,109 +1,97 @@
-## https://www.surabaya.go.id/id/berita/26010/wali-kota-eri-siapkan-bonus-rp-10-juta-untuk-atlet-perempuan-surabaya-target-juara-umum-porwaprov-ii-jatim
-STATUS 200
-JUDUL: Wali Kota Eri Siapkan Bonus Rp10 Juta untuk Atlet Perempuan Surabaya, Target Juara Umum Porwaprov II Jatim<!-- --> - Pemerintah Kota Surabaya
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_26010/blob_2054_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
-ISI:
-Wali Kota Eri Siapkan Bonus Rp10 Juta untuk Atlet Perempuan Surabaya, Target Juara Umum Porwaprov II Jatim<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-Wali Kota Eri Siapkan Bonus Rp10 Juta untuk Atlet Perempuan Surabaya, Target Juara Umum Porwaprov II Jatim
-Kamis, 3 Desember 2026 | 1 hari yang lalu
-Sebanyak 110 atlet perempuan Kota Surabaya bersiap unjuk kemampuan dalam Pekan Olahraga Wanita Provinsi (Porwaprov) II Jawa Timur 2026. Tak sekadar mengirimkan kontingen di seluruh cabang olahraga (cabor) yang dipertandingkan, Pemerintah Kota (Pemkot) Surabaya juga menyiapkan bonus hingga Rp10 juta bagi atlet yang berhasil membawa pulang medali emas.
-Wali Kota Surabaya Eri Cahyadi bersama Ketua Persatuan Wanita Olahraga Seluruh Indonesia (Perwosi) Surabaya, Rini Indriyani, secara simbolis melepas kontingen Kota Surabaya di ajang Porwaprov II Jawa Timur 2026, di GOR Pancasila, Kamis (3/12/2026). Sebanyak 135 orang yang terdiri dari 110 atlet dan 25 pelatih akan memperkuat Surabaya dalam sembilan cabang olahraga pada 4–6 Desember 2026 di Surabaya dan Malang.
-Kesembilan cabor tersebut meliputi atletik, renang, karate, bulu tangkis, tenis meja, voli indoor, padel, woodball, dan paralayang. Masing-masing memiliki tantangan tersendiri, mulai dari adu kecepatan dan ketangkasan, kekompakan tim, hingga ketepatan strategi dan konsentrasi.
-Wali Kota Eri mengatakan, Pemkot Surabaya menargetkan seluruh cabang olahraga (cabor) mampu menyumbangkan medali emas untuk membawa pulang gelar juara umum. Sebagai bentuk dukungan dan apresiasi atas perjuangan atlet, Pemkot Surabaya juga menyiapkan apresiasi bagi atlet yang berhasil menorehkan prestasi.
-"Peraih medali emas mendapatkan bonus Rp10 juta, perak Rp7 juta, dan perunggu Rp5 juta untuk setiap atlet. Semoga apresiasi ini semakin memotivasi para atlet untuk memberikan kemampuan terbaiknya," kata Wali Kota Eri.
-Tidak hanya menyiapkan bonus, Wali Kota Eri juga mengajak masyarakat untuk ikut memberikan dukungan langsung kepada para atlet. Sebab, sebagian besar pertandingan berlangsung di Surabaya, sementara cabang olahraga paralayang digelar di Malang Selatan.
-"Insyaallah kita akan mengerahkan suporter dari Kota Surabaya sebanyak-banyaknya untuk memberikan dukungan kepada atlet agar semakin bersemangat dalam bertanding. Saya yakin seluruh cabang olahraga memiliki peluang untuk menyumbangkan prestasi bagi Surabaya," ujarnya.
-Wali Kota Eri optimistis kontingen Surabaya mampu bersaing dan menjadi juara umum. Terlebih, Kota Pahlawan sebelumnya berhasil menjadi juara umum dalam ajang Pekan Olahraga Provinsi (Porprov) dan Pekan Olahraga Pelajar Daerah (Popda).
-Menurutnya, prestasi tersebut harus terus dijaga melalui pembinaan yang berkelanjutan, termasuk memperluas kesempatan bagi atlet perempuan untuk mengembangkan kemampuan sejak usia dini. Dalam kontingen kali ini, atlet yang bertanding memiliki rentang usia mulai dari sembilan hingga 45 tahun.
-"Kami ingin memastikan regenerasi atlet terus berjalan. Sebab, mencari dan mencetak atlet perempuan bukan perkara mudah. Karena itu, Perwosi memiliki tugas untuk melahirkan atlet-atlet baru yang bisa mengharumkan nama Kota Surabaya," jelasnya.
-Sementara itu, Ketua Perwosi Surabaya Rini Indriyani mengatakan, pembinaan atlet perempuan dilakukan melalui kolaborasi dengan Dinas Kebudayaan, Kepemudaan dan Olahraga serta Pariwisata (Disbudporapar), Dinas Pendidikan (Dispendik), serta Komite Olahraga Nasional Indonesia (KONI).
-"Kami melihat banyak anak yang memiliki potensi dan kemampuan di bidang olahraga, tetapi belum mendapatkan fasilitas serta pembinaan yang memadai. Karena itu, melalui Dinas Pendidikan, kami melakukan penjaringan terhadap anak-anak yang memiliki potensi di masing-masing sekolah. Selanjutnya, mereka dibina dan dilatih melalui kolaborasi dengan KONI agar siap melanjutkan ke jenjang kompetisi yang lebih tinggi," kata Bunda Rini.
-Ia menambahkan, regenerasi atlet juga didukung keterlibatan mantan atlet senior yang kini dapat mengambil peran sebagai pembina maupun pelatih bagi atlet muda. Dengan demikian, pengalaman para atlet sebelumnya dapat diteruskan kepada generasi berikutnya.
-Bunda Rini berharap para atlet tidak hanya mengejar kemenangan, tetapi juga membawa nilai sportivitas dalam setiap pertandingan. Atlet yang berhasil meraih medali diharapkan tetap rendah hati dan memiliki empati, sedangkan mereka yang belum berhasil diminta tidak mudah menyerah.
-"Ketika menang, mereka harus tetap rendah hati, memiliki empati kepada atlet lain, dan tidak menjadi sombong. Sebaliknya, ketika mengalami kekalahan, jangan sampai patah semangat. Mereka harus terus berjuang dan berlatih agar suatu saat bisa menjadi pemenang dengan cara yang baik dan menjunjung tinggi sportivitas," pungkasnya. (*)
-BERITA LAINNYA
-lihat semua
+## DAFTAR https://mojokertokab.go.id/list-berita
+STATUS 0 GAGAL: ReadTimeout: HTTPSConnectionPool(host='mojokertokab.go.id', port=443): Read timed out. (read timeout=20)
 
-## https://www.surabaya.go.id/id/berita/26011/respons-kilat-7-menit-bawa-layanan-112-surabaya-jadi-yang-terbaik-di-indonesia
-STATUS 200
-JUDUL: Respons Kilat 7 Menit Bawa Layanan 112 Surabaya Jadi yang Terbaik di Indonesia<!-- --> - Pemerintah Kota Surabaya
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_26011/blob_3580_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
-ISI:
-Respons Kilat 7 Menit Bawa Layanan 112 Surabaya Jadi yang Terbaik di Indonesia<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-Respons Kilat 7 Menit Bawa Layanan 112 Surabaya Jadi yang Terbaik di Indonesia
-Kamis, 3 Desember 2026 | 1 hari yang lalu
-Layanan panggilan kedaruratan 112 milik Pemerintah Kota (Pemkot) Surabaya meraih prestasi tingkat nasional setelah dinobatkan menjadi layanan terbaik se-Indonesia oleh Kementerian Komunikasi dan Digital (Komdigi). Penghargaan tersebut diterima langsung oleh Kepala Badan Penanggulangan Bencana Daerah (BPBD) Kota Surabaya, Irvan Widyanto, mewakili Wali Kota Surabaya Eri Cahyadi, dalam gelaran Digital Infrastructure Work Achievement Vibrant Expression (Digiwave) 2026 yang diselenggarakan Direktorat Jenderal Infrastruktur Digital Kementerian Komdigi di Jakarta, Kamis (3/12/2026).
-Irvan Widyanto yang juga menjabat sebagai Kasatgas Kampung Pancasila mengungkapkan bahwa capaian ini terasa istimewa karena proses penilaian dilakukan secara independen tanpa melalui seremoni khusus atau pemberitahuan terlebih dahulu."Dilakukan penilaian mandiri secara independen oleh mereka. Jadi tidak ada istilah pamitan lalu seremoni simbolis atau apa, tetapi langsung dinilai," ujar Irvan usai menerima penghargaan.
-Menurut Irvan, tim penilai menggunakan sejumlah indikator utama untuk mengukur kualitas layanan hingga kecepatan respon. “Pertama, mereka melakukan penilaian sejauh mana call center 112 dimanfaatkan warga, yang terlihat dari data lalu lintas panggilan masuk,” ujar Irvan.
-Ia menjelaskan bahwa selama periode Januari hingga Oktober 2026, layanan kedaruratan 112 Surabaya tercatat menerima sebanyak 165.919 laporan dari masyarakat. Angka trafik panggilan tersebut menjadi salah satu bukti nyata tingkat pemanfaatan layanan oleh warga sekaligus bahan evaluasi penyelenggara.
-Indikator kedua yang menjadi penilaian, ujar Irvan indikator adalah sistem pencatatan laporan masuk dan keluar. Artinya, Pemkot Surabaya memiliki sistem aplikasi pencatatan mulai saat laporan masuk (open ticket) hingga penanganan selesai (close ticket). “Seluruh alurnya terekam sehingga tindak lanjut setiap aduan dapat dimonitor dengan jelas,” ujarnya.
-Kemudian, indikator ketiga ialah waktu tanggap layanan 112 Surabaya yang dinilai paling cepat di tingkat nasional untuk kategori skala kota besar.
-“Kecepatan kita dalam menangani aduan berada di kisaran 7 menit, bahkan untuk layanan Dinas Pemadam Kebakaran dan Penyelamatan (DPKP) bisa dipacu sekitar 6,5 menit atas instruksi Wali Kota Eri Cahyadi,” terangnya.
-Selain itu, Irvan menambahkan bahwa pemanfaatan kanal media sosial dan command center 112 sebagai rujukan informasi mitigasi dan peringatan dini bagi warga, juga turut dipantau dalam penilaian.
-“Seperti informasi yang sering kami bagikan, misalnya terkait truk terguling, kemacetan atau rekayasa jalur yang perlu dihindari. Itu menjadi penilaian bagaimana kami memanfaatkan media sosial sebagai salah satu rujukan informasi masyarakat,” paparnya.
-Irvan menjelaskan bahwa dalam menjaga response time tetap di kisaran 7 menit tidak terlepas dari koordinasi lintas Perangkat Daerah (PD) di ruang kendali 112. Petugas yang bertugas sebagai kolektor aduan di 112 dibekali kemampuan penanganan kedaruratan lintas sektor, tidak terbatas pada tupoksi PD asalnya.
-“Sebagai contoh, petugas yang berasal dari   Dinas Sumber Daya Air dan Bina Marga (DSDABM) tetap mampu melakukan penilaian awal atau triase ketika menerima laporan darurat medis, maupun mengoordinasikan penanganan kebakaran langsung ke posko terdekat tanpa harus sekadar melempar panggilan,” terang Irvan.
-Di balik penghargaan tersebut, Irvan mengakui masih ada tantangan kapasitas saat volume laporan melonjak bersamaan. Dengan 19 line yang tersedia saat ini, potensi antrean panggilan menjadi perhatian yang terus diupayakan peningkatannya.
-Untuk menjawab kebutuhan warga saat jalur telepon padat, Pemkot Surabaya menyiapkan inovasi integrasi layanan WhatsApp di nomor 081131112112.
-“Warga yang sedang menunggu giliran telepon atau memilih melapor lewat pesan bisa langsung mengirim chat WA dengan pola respons yang sama,” ujar Irvan.
-Terkait inovasi, layanan 112 juga memperluas pendekatan jemput bola dengan menjalin kerja sama bersama media agar laporan pandangan mata dan informasi peristiwa dari masyarakat dapat segera terhubung dan ditindaklanjuti lebih awal.
-“Kami berharap warga Surabaya dapat memanfaatkan layanan darurat secara bijak dan tepat sasaran. Kami juga mengimbau bagi masyarakat yang melihat situasi darurat di hadapannya, dapat langsung menghubungi 112 atau mengirimkan pesan WhatsApp ke 081131112112 tanpa 
-biaya,” pungkasnya. (*)
-BERITA LAINNYA
-lihat semua
+## DAFTAR https://gresikkab.go.id/index.php/detail-berita
+STATUS 403 
 
-## https://www.surabaya.go.id/id/berita/26012/sikat-pool-liar-dan-truk-tempelan-dishub-surabaya-perkuat-aturan-lewat-raperda-transportasi
+## DAFTAR https://portal.lamongankab.go.id/
 STATUS 200
-JUDUL: Sikat Pool Liar dan Truk Tempelan, Dishub Surabaya Perkuat Aturan Lewat Raperda Transportasi<!-- --> - Pemerintah Kota Surabaya
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://www.surabaya.go.id/images/icon/nav-prev yellow.svg | https://surabaya.go.id/uploads/images/posts/post_26012/blob_1444_0.jpg | https://www.surabaya.go.id/images/icon/nav-view all.svg | https://www.surabaya.go.id/images/icon/nav-prev green.svg | https://www.surabaya.go.id/images/icon/nav-next green.svg
-ISI:
-Sikat Pool Liar dan Truk Tempelan, Dishub Surabaya Perkuat Aturan Lewat Raperda Transportasi<!-- --> - Pemerintah Kota Surabaya
-Accessibility Tools
-Increase Text
-Decrease Text
-Grayscale
-Negative Contrast
-Links Underline
-Text to Speech
-Reset
-BERITA
-Sikat Pool Liar dan Truk Tempelan, Dishub Surabaya Perkuat Aturan Lewat Raperda Transportasi
-Kamis, 3 Desember 2026 | 1 hari yang lalu
-Dinas Perhubungan (Dishub) Kota Surabaya tengah mengkaji pengaturan kendaraan tempelan dan truk kontainer berukuran 20 feet maupun 40 feet untuk dimasukkan ke dalam Rancangan Peraturan Daerah (Raperda) Transportasi. Langkah ini disampaikan Kepala Dishub Kota Surabaya, Trio Wahyu Bowo, dalam pembahasan Raperda Transportasi pada pekan lalu. 
-Trio menegaskan, penyusunan aturan tersebut tetap mengacu pada regulasi yang lebih tinggi, yakni Undang-Undang Nomor 22 Tahun 2009 tentang Lalu Lintas dan Angkutan Jalan, termasuk rencana penertiban pool kendaraan dan pengaturan mengenai kendaraan yang tidak sesuai peruntukan.
-"Kami tidak mungkin bertentangan dengan undang-undang tentang lalu lintas dan angkutan jalan. Kewenangan pemerintah daerah harus mengacu pada undang-undang yang lebih tinggi, yaitu Undang-Undang 22 Tahun 2009," kata Trio, Kamis (3/12/2026).
-Trio menjelaskan, kewenangan penindakan Dishub Surabaya terbatas apabila berada di kawasan khusus pelabuhan, meski demikian pihaknya terus berkoordinasi erat dengan Polres Pelabuhan Tanjung Perak. Adapun penindakan terkait kelengkapan surat kendaraan seperti STNK dan SIM, ia menyampaikan, bahwa itu tetap menjadi ranah kepolisian.
-Di lapangan, lanjut dia, Dishub Surabaya telah melakukan sejumlah penindakan, mulai dari menghalau pool truk yang beroperasi di kawasan Jalan Nilam, khususnya di wilayah Perak Barat dan Perak Timur. Petugas bahkan tidak segan mengambil tindakan tegas berupa penggembosan ban truk yang melanggar.
-"Kalau posisinya truk itu bermuatan kami gembosi, mereka bisa tertahan 3 hari karena harus mengosongkan muatannya dulu, baru diisi tekanan anginnya, lalu dimuat lagi agar bisa jalan," jelasnya.
-Selain penertiban di jalan, Dishub Surabaya berkoordinasi dengan perangkat daerah (PD) di wilayah Kecamatan Pabean Cantikan untuk mendatangi depo-depo kontainer guna mengatur jam kedatangan kendaraan. Pengaturan ini dilakukan agar antrean truk tidak mengganggu pengguna jalan lain maupun memicu kemacetan.
-“Kami sering melakukan penindakan ini, bahkan melalui kewilayahan kami gabung dengan Kecamatan Pabean Cantikan. Dengan kita masukkan ke Perda Transportasi ini, pasti akan kami pertimbangkan untuk pool kendaraan kami tertibkan,” terangnya.
-Terkait akses Pelabuhan Teluk Lamong yang dikelola Pelindo, Trio menyebut pihaknya telah melakukan koordinasi serta menyempurnakan akses exit tol dan gerbang tol. Sementara itu, Pemkot juga menyiapkan jalan tembusan 
-Outer East Ring Road
- (OERR) dari sisi Teluk Lamong menuju pusat kota melalui jalur utara, akan tetapi sebagian ruasnya masih dalam tahap pembangunan. 
-Trio berharap, pembangunan akses jalan tersebut bisa segera selesai sehingga dapat memecah kemacetan di tengah kota ke depannya. “Kami koordinasi erat, dan menyempurnakan exit tol hingga gerbang tolnya dengan Pelindo. Ini tinggal OERR-nya saja yang sedang dalam tahap pembangunan,” pungkasnya. (*)
-BERITA LAINNYA
-lihat semua
+- KORPRI Tidak Boleh Mager! | https://portal.lamongankab.go.id/posting/65911 | KORPRI Tidak Boleh Mager! Selasa, 01 Desember 2026
+- Pangkas Biaya Tani Cabai dan Melon hingga 50 Persen | https://portal.lamongankab.go.id/posting/66035 | Pangkas Biaya Tani Cabai dan Melon hingga 50 Persen Senin, 30 November 2026
+- Dedikasi Panjang Berbuah Apresiasi | https://portal.lamongankab.go.id/posting/65894 | Dedikasi Panjang Berbuah Apresiasi Senin, 30 November 2026
+- Bus Sekolah Gratis untuk Disabilitas | https://portal.lamongankab.go.id/posting/65844 | Bus Sekolah Gratis untuk Disabilitas Senin, 30 November 2026
+- Saatnya Gali Potensi dan Unjuk Prestasi di Lamongan Heroes Cup 2026 | https://portal.lamongankab.go.id/posting/65839 | Minggu, 29 November 2026 Saatnya Gali Potensi dan Unjuk Prestasi di Lamongan Heroes Cup 2026
+- Siaga Layani Warga, 474 MoHat Jadi Penggerak Lamongan Sehat | https://portal.lamongankab.go.id/posting/65838 | Minggu, 29 November 2026 Siaga Layani Warga, 474 MoHat Jadi Penggerak Lamongan Sehat
+- Bukan Sekadar Napak Tilas, Ini Cara Mengenal Lebih Dekat Sosok Kadet Soewoko | https://portal.lamongankab.go.id/posting/65814 | Minggu, 29 November 2026 Bukan Sekadar Napak Tilas, Ini Cara Mengenal Lebih Dekat Sosok Kadet Soewoko
+- Bersiap Jadi Generasi Pembawa Perubahan | https://portal.lamongankab.go.id/posting/65808 | Minggu, 29 November 2026 Bersiap Jadi Generasi Pembawa Perubahan
+- Melanjutkan Pengabdian Untuk Kemaslahatan Umat | https://portal.lamongankab.go.id/posting/65807 | Minggu, 29 November 2026 Melanjutkan Pengabdian Untuk Kemaslahatan Umat
+- KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA | https://portal.lamongankab.go.id/posting/62381 | 
+- LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 | https://portal.lamongankab.go.id/posting/62379 | 
+- JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI | https://portal.lamongankab.go.id/posting/62375 | 
+- PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETNIS DI LAMONGAN | https://portal.lamongankab.go.id/posting/62373 | 
+- PERUBAHAN APBD 2026 FOKUS KEBUTUHAN PRIORITAS | https://portal.lamongankab.go.id/posting/62369 | 
+- Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital | https://portal.lamongankab.go.id/posting/63047 | 
+- [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 | https://portal.lamongankab.go.id/posting/63105 | 
+- [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI HUT KE-81 RI | KABUPATEN LAMONGAN | https://portal.lamongankab.go.id/posting/59675 | 
+- [LIVE ] UPACARA PENURUNAN BENDERA MERAH PUTIH HUT KE-81 | https://portal.lamongankab.go.id/posting/59667 | 
+- [LIVE] Pengukuhan Hafidz Hafidzah | https://portal.lamongankab.go.id/posting/54785 | 
+- Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan | https://portal.lamongankab.go.id/posting/56120 | 
+- Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelolaan Pengaduan Pelayanan Publik | https://portal.lamongankab.go.id/posting/54997 | 
+- Pengumuman Resmi Logo Hari Jadi Lamongan (HJL) ke-457 Tahun 2026 | https://portal.lamongankab.go.id/posting/49273 | 
+- Peringatan Keamanan Siber: Domain Spoofing yang Mengatasnamakan Organisasi Perangkat Daerah Pemerintah Kabupaten Lamongan | https://portal.lamongankab.go.id/posting/39839 | 
+- Pengumuman Seleksi Penerimaan Calon Anggota Komisaris PT BPR Bank Daerah Lamongan (Perseroda) Periode Tahun 2025-2030 | https://portal.lamongankab.go.id/posting/37288 | 
+
+## DAFTAR https://tubankab.go.id/
+STATUS 200
+
+
+## DAFTAR https://kabar.tulungagung.go.id/feed/
+STATUS 0 GAGAL: ConnectTimeout: HTTPSConnectionPool(host='kabar.tulungagung.go.id', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='kabar.tulungagung.go.i
+
+## DAFTAR https://www.bojonegorokab.go.id/berita
+STATUS 200
+- Sukses Tingkatkan Kinerja Peternakan, Disnakkan Bojonegoro Raih Tiga Penghargaan Tingkat Jatim 2026 | https://bojonegorokab.go.id/berita/10273/sukses-tingkatkan-kinerja-peternakan-disnakkan-bojonegoro-raih-tiga-penghargaan-tingkat-jatim-2026 | 03 Dec 2026 Sukses Tingkatkan Kinerja Peternakan, Disnakkan Bojonegoro Raih Tiga Penghargaan Tingkat Jatim 2026 Bojonegorokab.go.id – Dinas Peternakan dan Perikanan (Disnak...
+- Tak Sekadar Laporan Jumlah, Wabup Bojonegoro Tekankan Pemanfaatan CKG untuk Hindari Risiko Penyakit | https://bojonegorokab.go.id/berita/10276/tak-sekadar-laporan-jumlah-wabup-bojonegoro-tekankan-pemanfaatan-ckg-untuk-hindari-risiko-penyakit | 03 Dec 2026 Tak Sekadar Laporan Jumlah, Wabup Bojonegoro Tekankan Pemanfaatan CKG untuk Hindari Risiko Penyakit Bojonegorokab.go.id – Kesadaran masyarakat melakukan pemerik...
+- Tingkatkan Kompetensi, 18 Wartawan Bojonegoro Ikuti UKW Bersama Lembaga Pers Dr. Soetomo | https://bojonegorokab.go.id/berita/10275/tingkatkan-kompetensi-18-wartawan-bojonegoro-ikuti-ukw-bersama-lembaga-pers-dr-soetomo | 03 Dec 2026 Tingkatkan Kompetensi, 18 Wartawan Bojonegoro Ikuti UKW Bersama Lembaga Pers Dr. Soetomo Bojonegorokab.go.id - Sebanyak 18 wartawan di Kabupaten Bojo...
+- Rayakan HUT Ke-27, DWP Bojonegoro Terus Berkomitmen Wujudkan Keluarga yang Kuat | https://bojonegorokab.go.id/berita/10270/rayakan-hut-ke-27-dwp-bojonegoro-terus-berkomitmen-wujudkan-keluarga-yang-kuat | 03 Dec 2026 Rayakan HUT Ke-27, DWP Bojonegoro Terus Berkomitmen Wujudkan Keluarga yang Kuat Bojonegorokab.go.id – Peran penting perempuan dalam membentu...
+- Inovatif Bidang Pendidikan, Febty Nugraha Ningrum Raih Penghargaan Bunda PAUD Inspiratif 2026 | https://bojonegorokab.go.id/berita/10272/inovatif-bidang-pendidikan-febty-nugraha-ningrum-raih-penghargaan-bunda-paud-inspiratif-2026 | 03 Dec 2026 Inovatif Bidang Pendidikan, Febty Nugraha Ningrum Raih Penghargaan Bunda PAUD Inspiratif 2026 Bojonegorokab.go.id – Kepedulian terhadap pendidikan anak us...
+- Tim Gabungan Gelar Operasi Pemberantasan Rokok Ilegal, Sisir 24 Titik di Wilayah Kecamatan Bubulan | https://bojonegorokab.go.id/berita/10274/tim-gabungan-gelar-operasi-pemberantasan-rokok-ilegal-sisir-24-titik-di-wilayah-kecamatan-bubulan | 03 Dec 2026 Tim Gabungan Gelar Operasi Pemberantasan Rokok Ilegal, Sisir 24 Titik di Wilayah Kecamatan Bubulan Bojonegorokab.go.id – Satuan Polisi Pamong Praja (Satpol PP)...
+- DWP Bojonegoro Terus Perkuat Peran Perempuan di Masyarakat, Kolaborasi dengan Para Stakeholder | https://bojonegorokab.go.id/berita/10271/dwp-bojonegoro-terus-perkuat-peran-perempuan-di-masyarakat-kolaborasi-dengan-para-stakeholder | 03 Dec 2026 DWP Bojonegoro Terus Perkuat Peran Perempuan di Masyarakat, Kolaborasi dengan Para Stakeholder Bojonegorokab.go.id – Dharma Wanita Persatuan (DWP) Kabupate...
+- Bojonegoro Raih Penghargaan dari Menko Bidang Perekonomian dalam Percepatan dan Perluasan Digitalisasi Daerah | https://bojonegorokab.go.id/berita/10277/bojonegoro-raih-penghargaan-dari-menko-bidang-perekonomian-dalam-percepatan-dan-perluasan-digitalisasi-daerah | 03 Dec 2026 Bojonegoro Raih Penghargaan dari Menko Bidang Perekonomian dalam Percepatan dan Perluasan Digitalisasi Daerah Bojonegorokab.go.id – Kabupaten Bojonegoro meraih penghargaan Terbaik I dari Menteri Ko...
+- pemkab@bojonegorokab.go.id | mailto:pemkab@bojonegorokab.go.id | Email pemkab@bojonegorokab.go.id dinkominfo@bojonegorokab.go.id
+- dinkominfo@bojonegorokab.go.id | mailto:dinkominfo@bojonegorokab.go.id | Email pemkab@bojonegorokab.go.id dinkominfo@bojonegorokab.go.id
+- Revisi PERBUP 35 Tahun 2015 | javascript:void(0); | 
+
+## DAFTAR https://www.banyuwangikab.go.id/berita
+STATUS 0 GAGAL: ConnectionError: HTTPSConnectionPool(host='www.banyuwangikab.go.id', port=443): Max retries exceeded with url: /berita (Caused by NewConnectionError("HTTPSConnection(host='www.banyuwangikab.go.
+
+## DAFTAR https://www.jemberkab.go.id/
+STATUS 403 
+
+## DAFTAR https://kedirikab.go.id/
+STATUS 200
+- AYO MANFAATKAN APLIKASI KESATU | https://kedirikab.go.id/detailhighlight/ayo-manfaatkan-aplikasi-kesat | AYO MANFAATKAN APLIKASI KESATU Urus izin usaha nggak perlu ribet lagi! Sekarang semua layanan perizinan & non perizinan DPMPTSP Kab. Kediri udah ada dalam 1 aplikasi KESATU - Kediri Satu Pintu Semua bisa diakses dari HP 
+- Petikan Putusan Pengadilan Nomor 134/Pid.B/2026/PN | https://kedirikab.go.id/detailhighlight/petikan-putusan-pengadilan-nomor-134pidb2026pn-gpr-an-terpidana-mgiono-als-gentong-bin-slamet | Petikan Putusan Pengadilan Nomor 134/Pid.B/2026/PN Petikan Putusan Pengadilan Nomor 134/Pid.B/2026/PN
+- Rekapitulasi Aduan Masyarakat Halo Masbup 2.0 Edisi Juli 2026 | https://kedirikab.go.id/detailhighlight/rekapitulasi-aduan-masyarakat-halo-masbup-20-edisi-juli-2026 | Rekapitulasi Aduan Masyarakat Halo Masbup 2.0 Edisi Juli 2026 Penasaran nggak sih apa saja yang jadi fokus perhatian warga di bulan Juli ? Yuk, intip Laporan Aduan Masyarakat melalui Aplikasi Halo Masbup 2.0 edisi bulan 
+- Rekapitulasi Aduan Masyarakat Halo Masbup 2.0 Edisi Juni 2026 | https://kedirikab.go.id/detailhighlight/rekapitulasi-aduan-masyarakat-halo-masbup-20-edisi-juni-2026 | Rekapitulasi Aduan Masyarakat Halo Masbup 2.0 Edisi Juni 2026 Partisipasi masyarakat dalam menyampaikan aspirasi, pengaduan, dan masukan terus menunjukkan hasil yang positif. Selama bulan Juni 2026, tercatat 242 aduan ma
+- Rekapitulasi Pelaksanaan Rencana Aksi Tindak Lanjut Hasil Survei Penilaian Integritas (SPI) | https://kedirikab.go.id/detailhighlight/rekapitulasi-pelaksanaan-rencana-aksi-tindak-lanjut-hasil-survei-penilaian-integritas-spi | Rekapitulasi Pelaksanaan Rencana Aksi Tindak Lanjut Hasil Survei Penilaian Integritas (SPI) Pemerintah Kabupaten Kediri beserta jajarannya dengan dikoordinasikan oleh inspektorat berhasil menuntaskan seluruh Rencana Aksi
+- Sambut Sensus Ekonomi 2026 | https://kedirikab.go.id/detailhighlight/sambut-sensus-ekonomi-2026 | Sambut Sensus Ekonomi 2026 Mari mengenal lebih dekat Sensus Ekonomi 2026 (SE2026). SE2026 akan dilaksanakan BPS pada 1 Mei - 31 Agustus 2026. Mari bersama Mencatat Ekonomi Indonesia! #SE2026
+- Pemerintah Kabupaten Kediri | https://kedirikab.go.id/detailhighlight/pemerintah-kabupaten-kediri | Pemerintah Kabupaten Kediri Alamat : Jalan Soekarno Hatta Nomor 1, Kecamatan Ngasem, Kabupaten Kediri Hubungi Kami : (0354) 696714 Email : [email protected] Waktu Pelayanan : Senin - Kamis : 07.15 - 15.30 | Jumat : 07.00
+- Daftar Informasi di Kecualikan Tahun 2026 | https://kedirikab.go.id/detailhighlight/daftar-informasi-di-kecualikan-tahun-2026 | Daftar Informasi di Kecualikan Tahun 2026 Daftar Informasi yang Dikecualikan Tahun 2026 memuat informasi yang telah ditetapkan sebagai informasi yang dikecualikan dari akses publik sesuai dengan ketentuan peraturan perun
+- Laporan Aduan Masyarakat Aplikasi Hao Masbup Edisi Agustus 2026 | https://kedirikab.go.id/detailhighlight/laporan-aduan-masyarakat-aplikasi-hao-masbup-edisi-agustus-2026 | Laporan Aduan Masyarakat Aplikasi Hao Masbup Edisi Agustus 2026 Penasaran nggak sih apa saja yang jadi fokus perhatian warga di bulan Agustus? Yuk, intip Rekap Laporan Aduan Masyarakat melalui Aplikasi Halo Masbup 2.0 ed
+- Puskesmas Plosoklaten Raih Penghargaan Puskesmas Terbaik Capaian CKG Anak Balita 2026 | https://kedirikab.go.id/detailhighlight/puskesmas-plosoklaten-raih-penghargaan-puskesmas-terbaik-capaian-ckg-anak-balita-2026 | Puskesmas Plosoklaten Raih Penghargaan Puskesmas Terbaik Capaian CKG Anak Balita 2026 Kabupaten Kediri – Puskesmas Plosoklaten berhasil meraih penghargaan sebagai Puskesmas Terbaik kategori Capaian CKG Anak Balita Tahun 
+- Mas Dhito Ingin SMA Dharma Wanita Boarding School Tetap Jadi Solusi Bagi Anak Desil 1 dan 2 | https://kedirikab.go.id/detailberita/mas-dhito-ingin-sma-dharma-wanita-boarding-school-tetap-jadi-solusi-bagi-anak-desil-1-dan-2 | 01/12/2026 17:08 Mas Dhito Ingin SMA Dharma Wanita Boarding School Tetap Jadi Solusi Bagi Anak Desil 1 dan 2
+- Mas Dhito Berikan Motivasi Riska Jelang Kejurnas Boccia di Jakarta | https://kedirikab.go.id/detailberita/mas-dhito-berikan-motivasi-riska-jelang-kejurnas-boccia-di-jakarta | 01/12/2026 15:27 Mas Dhito Berikan Motivasi Riska Jelang Kejurnas Boccia di Jakarta
+- HUT Korpri ke-55, Pemkab Kediri Ingatkan ASN Berikan Pelayanan Terbaik kepada Masyarakat | https://kedirikab.go.id/detailberita/hut-korpri-ke-55-pemkab-kediri-ingatkan-asn-berikan-pelayanan-terbaik-kepada-masyarakat | 01/12/2026 13:27 HUT Korpri ke-55, Pemkab Kediri Ingatkan ASN Berikan Pelayanan Terbaik kepada Masyarakat
+- Hasil Seleksi Administrasi Terbuka Pengisian Jabatan Direktur Utama dan Anggota Komisaris | https://kedirikab.go.id/detailberita/hasil-seleksi-administrasi-terbuka-pengisian-jabatan-direktur-utama-dan-anggota-komisaris | 30/11/2026 21:48 Hasil Seleksi Administrasi Terbuka Pengisian Jabatan Direktur Utama dan Anggota Komisaris
+- Mas Dhito berharap Kabupaten Kediri Kembali Amankan Juara Berkuda di Porprov | https://kedirikab.go.id/detailberita/mas-dhito-berharap-kabupaten-kediri-kembali-amankan-juara-berkuda-di-porprov | 29/11/2026 16:35 Mas Dhito berharap Kabupaten Kediri Kembali Amankan Juara Berkuda di Porprov
+
+## DAFTAR https://madiunkab.go.id/
+STATUS 403 
+
+## DAFTAR https://www.probolinggokab.go.id/
+STATUS 0 GAGAL: ConnectionError: HTTPSConnectionPool(host='www.probolinggokab.go.id', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.probolinggokab.go.id'
+
+## DAFTAR https://www.lumajangkab.go.id/
+STATUS 523 
+
+## DAFTAR https://www.situbondokab.go.id/
+STATUS 200
+
+
+## DAFTAR https://bangkalankab.go.id/berita
+STATUS 403 
+
+## DAFTAR https://sampangkab.go.id/
+STATUS 200
+
