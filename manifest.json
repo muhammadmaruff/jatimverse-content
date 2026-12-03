@@ -13688,6 +13688,110 @@
       "catatan_wp": "",
       "sidik_meta": "7f4e9404000898148d65a16d3c57938c02c7b4ab",
       "tgl_tayang": "2026-12-03T13:43+07:00"
+    },
+    {
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "kredit_foto": "Pemkot Surabaya",
+      "tanda_48j": false,
+      "id": "2026-12-04_surabaya-raya_bonus-atlet-porwaprov-surabaya",
+      "judul": "Surabaya Siapkan Bonus Rp10 Juta untuk Atlet Perempuan di Porwaprov II",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26010/wali-kota-eri-siapkan-bonus-rp-10-juta-untuk-atlet-perempuan-surabaya-target-juara-umum-porwaprov-ii-jatim"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26010/blob_2054_0.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "bola",
+      "rubrik": "derbi-jatim",
+      "tag": [
+        "Porwaprov II Jatim 2026",
+        "Perwosi Surabaya",
+        "Atlet Perempuan",
+        "Eri Cahyadi",
+        "Bonus Atlet"
+      ],
+      "file_md": "artikel/2026-12-04_surabaya-raya_bonus-atlet-porwaprov-surabaya.md",
+      "jumlah_kata": 308,
+      "catatan": "",
+      "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "kredit_foto": "Pemkot Surabaya",
+      "tanda_48j": false,
+      "id": "2026-12-04_surabaya-raya_layanan-112-surabaya-terbaik-nasional",
+      "judul": "Layanan 112 Surabaya Dinobatkan Terbaik se-Indonesia oleh Komdigi",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26011/respons-kilat-7-menit-bawa-layanan-112-surabaya-jadi-yang-terbaik-di-indonesia"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26011/blob_3580_0.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Layanan 112",
+        "BPBD Surabaya",
+        "Komdigi",
+        "Digiwave 2026",
+        "Call Center Darurat"
+      ],
+      "file_md": "artikel/2026-12-04_surabaya-raya_layanan-112-surabaya-terbaik-nasional.md",
+      "jumlah_kata": 312,
+      "catatan": "",
+      "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "kredit_foto": "Pemkot Surabaya",
+      "tanda_48j": false,
+      "id": "2026-12-04_surabaya-raya_raperda-transportasi-pool-truk-surabaya",
+      "judul": "Dishub Surabaya Kaji Aturan Pool Liar dan Truk Tempelan di Raperda",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26012/sikat-pool-liar-dan-truk-tempelan-dishub-surabaya-perkuat-aturan-lewat-raperda-transportasi"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26012/blob_1444_0.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Raperda Transportasi",
+        "Dishub Surabaya",
+        "Truk Kontainer",
+        "Pool Liar",
+        "Pelabuhan Tanjung Perak"
+      ],
+      "file_md": "artikel/2026-12-04_surabaya-raya_raperda-transportasi-pool-truk-surabaya.md",
+      "jumlah_kata": 299,
+      "catatan": "",
+      "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "kredit_foto": "Pemkot Surabaya",
+      "tanda_48j": false,
+      "id": "2026-12-04_surabaya-raya_puspaga-cegah-perundungan-keluarga-surabaya",
+      "judul": "DP3APPKB Surabaya Libatkan Keluarga dan Warga Cegah Perundungan Anak",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26009/cegah-anak-jadi-korban-atau-pelaku-bullying-pemkot-surabaya-libatkan-orang-tua-hingga-lingkungan"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26009/blob_3030_0.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Perundungan Anak",
+        "PUSPAGA Surabaya",
+        "DP3APPKB Surabaya",
+        "SIAP PPAK",
+        "Sekolah Orang Tua Hebat"
+      ],
+      "catatan": "Tema perundungan sama dengan paket 2026-12-03 (ID 26003), tetapi sudut dan narasumber berbeda (DP3APPKB, layanan PUSPAGA). Kuota Malang Raya dialihkan ke Surabaya Raya karena situs Malang tidak terbaca.",
+      "file_md": "artikel/2026-12-04_surabaya-raya_puspaga-cegah-perundungan-keluarga-surabaya.md",
+      "jumlah_kata": 307,
+      "status": "butuh_gambar"
     }
   ]
 }
