@@ -13792,6 +13792,162 @@
       "file_md": "artikel/2026-12-04_surabaya-raya_puspaga-cegah-perundungan-keluarga-surabaya.md",
       "jumlah_kata": 307,
       "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "kredit_foto": "Pemkab Jombang",
+      "tanda_48j": false,
+      "id": "2026-12-04_mataraman_hari-disabilitas-internasional-slb-kesamben-jombang",
+      "judul": "Jombang Peringati Hari Disabilitas Internasional di Kesamben",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/puncak-hari-disabilitas-internasional-2026-di-kesamben-jadi-momentum-penguatan-hak-dan-potensi-peserta-didik-slb-26438"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/80b55819-d90e-428e-8c28-1f029e1043e6.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Hari Disabilitas Internasional",
+        "SLB Jombang",
+        "Salmanudin",
+        "Kesamben",
+        "Inklusivitas"
+      ],
+      "file_md": "artikel/2026-12-04_mataraman_hari-disabilitas-internasional-slb-kesamben-jombang.md",
+      "jumlah_kata": 271,
+      "catatan": "",
+      "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Ponorogo",
+      "kredit_foto": "Pemkab Ponorogo",
+      "tanda_48j": false,
+      "id": "2026-12-04_mataraman_hlm-tpid-harga-pangan-nontunai-ponorogo",
+      "judul": "Ponorogo Redam Harga Pangan dan Dorong Pajak Nontunai Mulai 2027",
+      "url_sumber": [
+        "https://ponorogo.go.id/2026/12/03/redam-gejolak-harga-pangan-dan-genjot-transaksi-nontunai-pemkab-ponorogo-galang-lintas-sektor/"
+      ],
+      "url_foto_sumber": "https://ponorogo.go.id/wp-content/uploads/2026/12/Redam-Gejolak-Harga-Pangan-dan-Genjot-Transaksi-Nontunai-Pemkab-Ponorogo-Galang-Lintas-Sektor-1-1170x694.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "TPID Ponorogo",
+        "Inflasi Daerah",
+        "Harga Pangan",
+        "QRIS",
+        "TP2DD"
+      ],
+      "file_md": "artikel/2026-12-04_mataraman_hlm-tpid-harga-pangan-nontunai-ponorogo.md",
+      "jumlah_kata": 310,
+      "catatan": "",
+      "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Ponorogo",
+      "kredit_foto": "Pemkab Ponorogo",
+      "tanda_48j": true,
+      "id": "2026-12-04_mataraman_indeks-pembangunan-statistik-ponorogo",
+      "judul": "Indeks Pembangunan Statistik Ponorogo Naik Jadi 3,03 pada 2025",
+      "url_sumber": [
+        "https://ponorogo.go.id/2026/12/02/indeks-pembangunan-statistik-ponorogo-naik-drastis-kominfo-mainkan-peran-selaku-wali-data/"
+      ],
+      "url_foto_sumber": "https://ponorogo.go.id/wp-content/uploads/2026/12/Indeks-Pembangunan-Statistik-Ponorogo-Naik-Drastis-Kominfo-Mainkan-Peran-Selaku-Wali-Data-3-1170x694.jpg",
+      "tgl_terbit_sumber": "2026-12-02",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Statistik Sektoral",
+        "Satu Data Indonesia",
+        "Kominfo Ponorogo",
+        "BPS Ponorogo",
+        "Nilai Tukar Petani"
+      ],
+      "catatan": "Terbit 2 Des 2026 pukul 20.48 WIB, di luar 24 jam; memakai rentang 48 jam karena kuota Mataraman sulit terpenuhi (banyak situs tak terbaca).",
+      "file_md": "artikel/2026-12-04_mataraman_indeks-pembangunan-statistik-ponorogo.md",
+      "jumlah_kata": 264,
+      "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "tanda_48j": false,
+      "id": "2026-12-04_pantura_evaluasi-ckg-asn-bojonegoro",
+      "judul": "Wabup Bojonegoro: 1.922 ASN Belum Manfaatkan Cek Kesehatan Gratis",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10276/tak-sekadar-laporan-jumlah-wabup-bojonegoro-tekankan-pemanfaatan-ckg-untuk-hindari-risiko-penyakit"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/px6UQ9eA4pGomnL1.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Cek Kesehatan Gratis",
+        "Nurul Azizah",
+        "ASN Bojonegoro",
+        "Pemeriksaan Dini",
+        "Kesehatan"
+      ],
+      "file_md": "artikel/2026-12-04_pantura_evaluasi-ckg-asn-bojonegoro.md",
+      "jumlah_kata": 249,
+      "catatan": "",
+      "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "tanda_48j": false,
+      "id": "2026-12-04_pantura_penghargaan-p2dd-sinyal-bojonegoro",
+      "judul": "Bojonegoro Raih Terbaik I P2DD Kategori Ketersediaan Jaringan",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10277/bojonegoro-raih-penghargaan-dari-menko-bidang-perekonomian-dalam-percepatan-dan-perluasan-digitalisasi-daerah"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/cVbNKuuFuOPmModV.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "P2DD",
+        "TP2DD Bojonegoro",
+        "Bapenda Bojonegoro",
+        "Blankspot",
+        "Pembayaran Nontunai"
+      ],
+      "file_md": "artikel/2026-12-04_pantura_penghargaan-p2dd-sinyal-bojonegoro.md",
+      "jumlah_kata": 263,
+      "catatan": "",
+      "status": "butuh_gambar"
+    },
+    {
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "tanda_48j": false,
+      "id": "2026-12-04_pantura_operasi-rokok-ilegal-bubulan-bojonegoro",
+      "judul": "Operasi Rokok Ilegal di Bubulan Bojonegoro Sisir 24 Titik, Tak Ada Temuan",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10274/tim-gabungan-gelar-operasi-pemberantasan-rokok-ilegal-sisir-24-titik-di-wilayah-kecamatan-bubulan"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/622oR2co3sdSHjRn.jpg",
+      "tgl_terbit_sumber": "2026-12-03",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Rokok Ilegal",
+        "Satpol PP Bojonegoro",
+        "Bea Cukai",
+        "Kecamatan Bubulan",
+        "Barang Kena Cukai"
+      ],
+      "catatan": "Berbeda dari paket pemusnahan rokok ilegal Bea Cukai (3 Des); ini operasi penyisiran Satpol PP di Bubulan.",
+      "file_md": "artikel/2026-12-04_pantura_operasi-rokok-ilegal-bubulan-bojonegoro.md",
+      "jumlah_kata": 222,
+      "status": "butuh_gambar"
     }
   ]
 }
