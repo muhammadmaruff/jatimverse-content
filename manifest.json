@@ -13786,7 +13786,7 @@
       ],
       "file_md": "artikel/2026-12-04_surabaya-raya_raperda-transportasi-pool-truk-surabaya.md",
       "jumlah_kata": 299,
-      "catatan": "foto ganda dengan 2026-11-28_surabaya-raya_srrl-ded-2027-lelang-2028",
+      "catatan": "foto ganda dengan 2026-11-28_surabaya-raya_srrl-ded-2027-lelang-2028; di luar rentang waktu",
       "status": "draf",
       "file_jpg": "foto/2026-12-04_surabaya-raya_raperda-transportasi-pool-truk-surabaya.jpg",
       "ukuran_kb": 95.8,
@@ -13963,7 +13963,7 @@
       ],
       "file_md": "artikel/2026-12-04_pantura_evaluasi-ckg-asn-bojonegoro.md",
       "jumlah_kata": 249,
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "status": "butuh_gambar"
     },
     {
@@ -13989,7 +13989,7 @@
       ],
       "file_md": "artikel/2026-12-04_pantura_penghargaan-p2dd-sinyal-bojonegoro.md",
       "jumlah_kata": 263,
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "status": "butuh_gambar"
     },
     {
@@ -14013,7 +14013,7 @@
         "Kecamatan Bubulan",
         "Barang Kena Cukai"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "file_md": "artikel/2026-12-04_pantura_operasi-rokok-ilegal-bubulan-bojonegoro.md",
       "jumlah_kata": 222,
       "status": "butuh_gambar"
@@ -14078,7 +14078,7 @@
       ],
       "file_md": "artikel/2026-12-04_tapal-kuda_wisuda-sekolah-lansia-selantang-ceria-bondowoso.md",
       "jumlah_kata": 261,
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "status": "butuh_gambar"
     },
     {
@@ -14253,7 +14253,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_surabaya-raya_adiwiyata-proklim-surabaya.md",
       "jumlah_kata": 271,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_surabaya-raya_adiwiyata-proklim-surabaya.jpg",
+      "ukuran_kb": 95.6,
+      "dimensi": "1280x720",
+      "wp_media_id": 2781,
+      "wp_post_id": 2782,
+      "wp_url": "https://jatimverse.id/?p=2782",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:53:00+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "8698fd835fd3584f1657702b8ff737a6b89e2c77",
+      "tgl_tayang": "2026-12-05T16:37+07:00"
     },
     {
       "wilayah": "Surabaya Raya",
@@ -14279,7 +14290,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_surabaya-raya_taman-rbra-surabaya.md",
       "jumlah_kata": 258,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_surabaya-raya_taman-rbra-surabaya.jpg",
+      "ukuran_kb": 96.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 2783,
+      "wp_post_id": 2784,
+      "wp_url": "https://jatimverse.id/?p=2784",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:53:07+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "a9f8c6f7c3b8de7741a00daa4c20c1ad748c2f22",
+      "tgl_tayang": "2026-12-05T17:22+07:00"
     },
     {
       "wilayah": "Surabaya Raya",
@@ -14305,7 +14327,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_surabaya-raya_biaya-ekstrakurikuler-surabaya.md",
       "jumlah_kata": 244,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_surabaya-raya_biaya-ekstrakurikuler-surabaya.jpg",
+      "ukuran_kb": 90.6,
+      "dimensi": "1280x720",
+      "wp_media_id": 2785,
+      "wp_post_id": 2786,
+      "wp_url": "https://jatimverse.id/?p=2786",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:53:16+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "3011070ef5daba11c11ee723509c3e15d74b3dd2",
+      "tgl_tayang": "2026-12-05T18:07+07:00"
     },
     {
       "wilayah": "Surabaya Raya",
@@ -14331,7 +14364,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_surabaya-raya_ikd-satu-juta-surabaya.md",
       "jumlah_kata": 234,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_surabaya-raya_ikd-satu-juta-surabaya.jpg",
+      "ukuran_kb": 98.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2787,
+      "wp_post_id": 2788,
+      "wp_url": "https://jatimverse.id/?p=2788",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:53:22+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "03acc936a7eae7438940b21f1442f2536b9aabe8",
+      "tgl_tayang": "2026-12-05T18:52+07:00"
     },
     {
       "wilayah": "Surabaya Raya",
@@ -14357,7 +14401,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_surabaya-raya_hakordia-komik-kejari-surabaya.md",
       "jumlah_kata": 211,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_surabaya-raya_hakordia-komik-kejari-surabaya.jpg",
+      "ukuran_kb": 98.9,
+      "dimensi": "1280x720",
+      "wp_media_id": 2789,
+      "wp_post_id": 2790,
+      "wp_url": "https://jatimverse.id/?p=2790",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:53:30+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "cb39e0651afc217ddb5b03149b7d8134d71add8c",
+      "tgl_tayang": "2026-12-05T19:37+07:00"
     },
     {
       "wilayah": "Surabaya Raya",
@@ -14380,10 +14435,21 @@
         "Parkir QRIS",
         "Desil"
       ],
-      "catatan": "Terbit 3 Des; di luar 24 jam sehingga ditandai 48j.",
+      "catatan": "",
       "file_md": "artikel/2026-12-05_surabaya-raya_kenaikan-pad-beasiswa-surabaya.md",
       "jumlah_kata": 231,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_surabaya-raya_kenaikan-pad-beasiswa-surabaya.jpg",
+      "ukuran_kb": 96.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 2791,
+      "wp_post_id": 2792,
+      "wp_url": "https://jatimverse.id/?p=2792",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:53:38+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "de17d2d39134309aecc68c645d08f39cca529c86",
+      "tgl_tayang": "2026-12-05T20:22+07:00"
     },
     {
       "wilayah": "Mataraman",
@@ -14406,7 +14472,7 @@
         "Kesiapsiagaan Bencana",
         "BMKG"
       ],
-      "catatan": "Foto Flickr ukuran _z (kecil); cek kualitas.",
+      "catatan": "jpg hilang",
       "file_md": "artikel/2026-12-05_mataraman_apel-siaga-bencana-kota-kediri.md",
       "jumlah_kata": 235,
       "status": "butuh_gambar"
@@ -14432,7 +14498,7 @@
         "PBVSI Kota Kediri",
         "Pembinaan Atlet"
       ],
-      "catatan": "",
+      "catatan": "jpg hilang",
       "file_md": "artikel/2026-12-05_mataraman_kejuaraan-voli-pelajar-kota-kediri.md",
       "jumlah_kata": 228,
       "status": "butuh_gambar"
@@ -14461,7 +14527,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_mataraman_defile-korpri-hakordia-blitar.md",
       "jumlah_kata": 223,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_mataraman_defile-korpri-hakordia-blitar.jpg",
+      "ukuran_kb": 97.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 2793,
+      "wp_post_id": 2794,
+      "wp_url": "https://jatimverse.id/?p=2794",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:53:46+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "bc3b922f1934fd52d6e3dd7358b09b50a1f22960",
+      "tgl_tayang": "2026-12-05T21:07+07:00"
     },
     {
       "wilayah": "Mataraman",
@@ -14484,10 +14561,21 @@
         "Disiplin ASN",
         "UU ASN"
       ],
-      "catatan": "Terbit 3 Des; di luar 24 jam sehingga ditandai 48j.",
+      "catatan": "",
       "file_md": "artikel/2026-12-05_mataraman_manajemen-talenta-asn-blitar.md",
       "jumlah_kata": 209,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_mataraman_manajemen-talenta-asn-blitar.jpg",
+      "ukuran_kb": 97.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 2795,
+      "wp_post_id": 2796,
+      "wp_url": "https://jatimverse.id/?p=2796",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:53:51+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "1b22fbe0fa5f6620b54172fe14960165ce8e2bcd",
+      "tgl_tayang": "2026-12-05T21:52+07:00"
     },
     {
       "wilayah": "Pantura",
@@ -14510,7 +14598,7 @@
         "Harga Pangan",
         "Minyakita"
       ],
-      "catatan": "Sumber menulis hari \"Selasa (8/11/2026)\" yang tidak cocok kalender; tanggal pelaksanaan sengaja tidak ditulis.",
+      "catatan": "jpg hilang",
       "file_md": "artikel/2026-12-05_pantura_gerakan-pangan-murah-natal-bojonegoro.md",
       "jumlah_kata": 220,
       "status": "butuh_gambar"
@@ -14536,10 +14624,21 @@
         "Yuhronur Efendi",
         "Penghargaan Gubernur Jatim"
       ],
-      "catatan": "Sumber menyebut penghargaan dari Gubernur Jatim; tanggal penyerahan tidak disebut.",
+      "catatan": "",
       "file_md": "artikel/2026-12-05_pantura_penghargaan-ib-pmk-lamongan.md",
       "jumlah_kata": 216,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_pantura_penghargaan-ib-pmk-lamongan.jpg",
+      "ukuran_kb": 93.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 2797,
+      "wp_post_id": 2798,
+      "wp_url": "https://jatimverse.id/?p=2798",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:54:01+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "a6cc053d15846cd8c28a0471668c2acc5a8698f9",
+      "tgl_tayang": "2026-12-05T22:37+07:00"
     },
     {
       "wilayah": "Pantura",
@@ -14565,7 +14664,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_pantura_festival-difabel-lamongan.md",
       "jumlah_kata": 213,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_pantura_festival-difabel-lamongan.jpg",
+      "ukuran_kb": 93.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2799,
+      "wp_post_id": 2800,
+      "wp_url": "https://jatimverse.id/?p=2800",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:54:09+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "d666677f3de316297961d9573ea6dd3a9e7864b4",
+      "tgl_tayang": "2026-12-05T23:22+07:00"
     },
     {
       "wilayah": "Tapal Kuda",
@@ -14591,7 +14701,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_tapal-kuda_innovative-government-award-pasuruan.md",
       "jumlah_kata": 237,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_tapal-kuda_innovative-government-award-pasuruan.jpg",
+      "ukuran_kb": 94.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 2801,
+      "wp_post_id": 2802,
+      "wp_url": "https://jatimverse.id/?p=2802",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:54:18+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "f324caa59f789b6075f0f28c01929409fe12558d",
+      "tgl_tayang": "2026-12-06T00:07+07:00"
     },
     {
       "wilayah": "Tapal Kuda",
@@ -14617,7 +14738,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_tapal-kuda_bazar-umkm-asn-pasuruan.md",
       "jumlah_kata": 212,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_tapal-kuda_bazar-umkm-asn-pasuruan.jpg",
+      "ukuran_kb": 94.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 2803,
+      "wp_post_id": 2804,
+      "wp_url": "https://jatimverse.id/?p=2804",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:54:25+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "3572c0b5355d35841c982cdf7cc4ece0453b62d7",
+      "tgl_tayang": "2026-12-06T00:52+07:00"
     },
     {
       "wilayah": "Madura",
@@ -14643,7 +14775,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_madura_pembinaan-juru-parkir-sumenep.md",
       "jumlah_kata": 205,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_madura_pembinaan-juru-parkir-sumenep.jpg",
+      "ukuran_kb": 99.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 2805,
+      "wp_post_id": 2806,
+      "wp_url": "https://jatimverse.id/?p=2806",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:54:32+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "271336fbad3e04271055b685a2be9b35557a7cea",
+      "tgl_tayang": "2026-12-06T01:37+07:00"
     },
     {
       "wilayah": "Madura",
@@ -14669,7 +14812,18 @@
       "catatan": "",
       "file_md": "artikel/2026-12-05_madura_bedah-rumah-baiti-jannati-sumenep.md",
       "jumlah_kata": 210,
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-05_madura_bedah-rumah-baiti-jannati-sumenep.jpg",
+      "ukuran_kb": 99.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 2807,
+      "wp_post_id": 2808,
+      "wp_url": "https://jatimverse.id/?p=2808",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-05T15:54:41+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "4b4f654670b769530e5c8dc44a26b9f26b4621c8",
+      "tgl_tayang": "2026-12-06T02:22+07:00"
     }
   ]
 }
