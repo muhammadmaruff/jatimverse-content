@@ -1,399 +1,306 @@
-## https://diskominfo.lamongankab.go.id/posting/66080
+## https://pamekasankab.go.id/berita/1634/hkn-2026-bupati-pamekasan--mantapkan-komitmen-membangun-sektor-kesehatan
 STATUS 200
-JUDUL: Tumbuh di Tengah Keterbatasan | Dinas Komunikasi dan Informatika Kabupaten Lamongan
+JUDUL: Pemerintah Kabupaten Pamekasan
 TGL_META: 
-OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3bbba1be1b3a308ddf88ae2a22487bef.png
-GAMBAR: https://diskominfo.lamongankab.go.id/assets/img/branding/lamongan-megilan-putih.png | https://diskominfo.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3bbba1be1b3a308ddf88ae2a22487bef.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91eae91d752071675c5463925f191028.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a16200a58222b52c51f7b27387b74485.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/61f18f482c2eef2690fb099bcaf84052.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/af7e24a5f9fda8e2d2faed3784ad4cc0.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a9cc0f3da950c09fdffded5b2e92789d.png
+OG_IMAGE: https://pamekasankab.go.id/img-berita/571795075023.jpg
+GAMBAR: https://pamekasankab.go.id/img/lambang.jpg | https://pamekasankab.go.id//img-berita/571795075023.jpg | https://pamekasankab.go.id/img-berita/small_211796466663.jpg | https://pamekasankab.go.id/img-berita/small_281796179977.jpg | https://pamekasankab.go.id/img-berita/small_391795506781.jpg | https://pamekasankab.go.id/img-berita/small_51795415926.jpg | https://pamekasankab.go.id/img-berita/small_511795083839.jpg | https://pamekasankab.go.id/img-berita/small_881794462649.jpg
 ISI:
-Tumbuh di Tengah Keterbatasan | Dinas Komunikasi dan Informatika Kabupaten Lamongan
- Pemerintah Kabupaten Lamongan 
-lamongankab.go.id 
-Berita 
-Tumbuh di Tengah Keterbatasan
-Jumat, 04 Desember 2026 
-•
-112 dilihat 
-Keterbatasan bukanlah penghalang untuk meraih prestasi, hal tersebut dibuktikan oleh para difabel Lamongan, salah satunya Sulastri. Sulastri adalah seorang remaja berusia 14 tahun penyandang disabilitas intelektual (tunagrahita), yang berhasil meraih Juara 1 dalam ajang Got Talent dalam Festival Difabel tingkat SMP di Kabupaten Lamongan.
-Diungkapkan Yayuk Ketua Yayasan SLB Lumbungsari Cahaya Saputra Desa Tunggunjagir yang juga guru dari Sulastri, bahwa muridnya tersebut sempat putus sekolah setelah lulus SD. Setelah SLB-nya berdiri dan mencari anak-anak dengan keterbatasan di daerah mantup, Sulastri kemudian diajak kembali untuk menempuh pendidikan, gratis bersama 22 anak luar biasa lainnya mulai dari TKLB hingga SMPLB. Mengetahui bakat Sulastri yang bersambut dengan informasi Got Talent Festival Difabel Lamongan, pihak yayasan kemudian mencoba peruntungan dengan menyalurkaan bakat menari Sulastri. Tidak disangka mesti hanya memiliki waktu berlatih kurang dari 1 minggu, Sulastri berhasil menjadi pemenang Got Talent tingkat SMP di Lamongan.
-"Mbak Tri kita ajak untuk sekolah dan kita salurkan bakatnya, kita lihat kok bakatnya kalau menari oke lah. Kebetulan kami untuk informasi mendadak, jadi tidak ada persiapan yang sangat matang, alhamdulillah dengan kemauan kita dan kemampuan si anaknya kok nyambung akhirnya kita berangkat untuk lomba dengan persiapan kurang 1 minggu, serta hambatan kondisi badannya agak lemah tidak bisa dipaksakan untuk langsung, by step, bertahap, sesuai mood anaknya," ungkap Bu Yayuk.
-Keberhasilan Sulastri menjadi bukti bahwa setiap anak memiliki potensi, bakat, dan kemampuan yang dapat terus dikembangkan apabila mendapatkan kesempatan, pendampingan, serta dukungan dari lingkungan sekitarnya. Di tengah berbagai keterbatasan yang dimiliki, Sulastri mampu menunjukkan kemampuan terbaiknya di hadapan para peserta dan penonton. Penampilannya menjadi salah satu bukti bahwa anak-anak penyandang disabilitas juga memiliki ruang untuk berkarya, berkompetisi, dan menunjukkan kemampuan diri.
-"Saya senang," ucap Sulastri.
-Diungkapkan Kepala Dinas Sosial Lamongan Galih Yanuar Medi Pratama dalam Gebyar Festival Difabel Jum'at (4/12) di Halaman Pemkab Lamongan, Festival Difabel sinergi Dinsos dan TP PKK Lamongan ini digelar sebagai apresiasi untuk memperingati Hari Disabilitas Internasional, dan bertujuan untuk memberikan ruang bagi penyandang disabilitas dalam menentukan bakat, kreativitas, dan potensi diri, serta meningkatkan kesejahteraan masyarakat untuk mewujudkan Kabupaten Lamongan yang inklusif dan ramah difabel.
-Topik: 
-#Festival Difabel
-#Lamongan Generasi Emas
-#Pendidikan
-#Tim Penggerak Pemberdayaan dan Kesejahteraan Keluarga (TP-PKK)
-Bagikan: 
-Berita
-Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional
-04 Desember 2026 
-Berita
-Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
-04 Desember 2026 
-Berita
-SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
-04 Desember 2026 
-Berita
-Lamongan Makin Tertata, Makin Megilan!
-04 Desember 2026 
-Berita
-Lamongan Sukses Kawal Program IB dan Vaksinasi PMK
-04 Desember 2026 
-Berita
-Sekolah Hijau Berprestasi, Adiwiyata Jadi Apresiasi
-01 Desember 2026 
-Berita
-Kenalan Yuk sama KIM!
-01 Desember 2026 
-Berita
-KORPRI Tidak Boleh Mager!
-01 Desember 2026 
-Berita
-Bukan Sekadar Cek Gratis, CKG Jadi Upaya Lindungi Ratusan Ribu Warga Lamongan
-30 November 2026 
-Berita
-Pangkas Biaya Tani Cabai dan Melon hingga 50 Persen
-30 November 2026 
-Berita
-Dedikasi Panjang Berbuah Apresiasi
-30 November 2026 
-Berita
-Bus Sekolah Gratis untuk Disabilitas
-30 November 2026 
- Pencarian 
- Kategori Publikasi 
-Agenda
-Berita
-Informasi
-Pengumuman
-Siaran Pers
- LAPOR! 
- lamongankab.go.id 
-01
-Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional
- 04 Desember 2026 
-02
-Tumbuh di Tengah Keterbatasan
- 04 Desember 2026 
-03
-Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
- 04 Desember 2026 
-04
-SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
- 04 Desember 2026 
-05
-Lamongan Makin Tertata, Makin Megilan!
- 04 Desember 2026 
- Lihat Portal Berita
+Pemerintah Kabupaten Pamekasan
+ diskominfo@pamekasankab.go.id
+ Jl. Jokotole Gg IV No.01 Pamekasan, Jawa Timur.
+HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan
+ Kamis, 19 November 2026 
+ 301  
+Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur menggelar upacara Hari Kesehatan Nasional (HKN) ke 62 di halaman kantor bupati, di Jalan Kabupaten, Kamis (19/11/2026).
+Bupati Pamekasan, Dr. KH. Kholilurrahman menegaskan, upacara Hari Kesehatan Nasional bukan sekadar seremonial tahunan yang tidak memiliki dampak positif apapun, melainkan harus menjadi momentum refleksi dan evaluasi memantapkan diri membangun sektor kesehatan.
+"Ini bukan sekadar rutinitas tahunan, tetapi momentum penting melakukan refleksi dan evaluasi serta memantapkan komitken kita bersama dalam membangun sektor kesehatan yang lebih baik dan lebih prima," katanya dalam kesempatan tersebut.
+Menurutnya, masyarakat yang sehat akan menjadi cikal bakal lahirnya generasi yang produktif, adaptif, tangguh dan berkontribusi untuk kemajuan Indonesia. Terutama generasi Pamekasan di masa yang akan datang. Sehingga mampu mewujudkan cita-cita bersama menjadi kabupaten yang maju dan berdaya saing.
+"Di bawah semangat Pamekasan Bangkit, sektor kesehatan memegang peranan krusial sebagai pondasi utama dalam menggerakkan roda pembangunan manusia," ujar pengasuh Pondok Pesantren Matsaratul Huda tersebut.
+Mantan anggota DPR RI ini menambahkan, pelayanan kesehatan merupakan hak setiap warga yang tidak boleh diabaikan, tentu hal tersebut bukan hanya menjadi tugas tenaga medis semata, tetapi keterlibatan semua pihak untuk mewujudkan cita-cita mulia tersebut.
+"Sejalan dengan visi Pamekasan Bangkit Bersama untuk Pamekasan Maju yang menuntut sinergi dan kolaborasi secara pentahelix yang melibatkan akademisi, pengusaha, pemerintah, masyarakat, dan media massa. Semuanya sama-sama menjaga kesehatan dimulai dari yang dekat di kehidupan sehari-hari," tandasnya.
+Dikatakan, pola hidup sehat dan melakukan cek kesehatan secara berkala, menjaga kesehatan lingkungan, mengkonsumsi makanan bergizi, aktivitas fisik dan meminta pertolongan tenaga medis apabila membutuhkan merupakan salah satu bentuk kepedulian terhadap kesehatan diri dan lingkungan.
+"Pemkab Pamekasan terus berupaya memastikan masyarakat memperoleh pelayanan kesehatan yang mudah diakses, bermutu, aman dan berorientasi terhadap kebutuhan masyarakat," pungkasnya.
+Dokumentasi Kegiatan
+ Sebelumnya
+ KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+Selanjutnya 
+ Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasan Ditingkatkan 
+BERITA LAINNYA
+Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat
+ Sabtu, 05 Desember 2026 
+HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi
+ Selasa, 01 Desember 2026 
+Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat
+ Selasa, 24 November 2026 
+Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim
+ Senin, 23 November 2026 
+Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasa
+ Kamis, 19 November 2026 
+KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+ Kamis, 12 November 2026 
+Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingg
+ Selasa, 03 November 2026
 
-## https://diskominfo.lamongankab.go.id/posting/66081
+## https://pamekasankab.go.id/berita/1635/jaga-kondusivitas-daerah-wabup-sukriyanto-minta-kolaborasi-pemkab-dan-lapas-pamekasan-ditingkatkan
 STATUS 200
-JUDUL: Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional | Dinas Komunikasi dan Informatika Kabupaten Lamongan
+JUDUL: Pemerintah Kabupaten Pamekasan
 TGL_META: 
-OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91eae91d752071675c5463925f191028.png
-GAMBAR: https://diskominfo.lamongankab.go.id/assets/img/branding/lamongan-megilan-putih.png | https://diskominfo.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91eae91d752071675c5463925f191028.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3bbba1be1b3a308ddf88ae2a22487bef.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a16200a58222b52c51f7b27387b74485.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/61f18f482c2eef2690fb099bcaf84052.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/af7e24a5f9fda8e2d2faed3784ad4cc0.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a9cc0f3da950c09fdffded5b2e92789d.png
+OG_IMAGE: https://pamekasankab.go.id/img-berita/511795083839.jpg
+GAMBAR: https://pamekasankab.go.id/img/lambang.jpg | https://pamekasankab.go.id//img-berita/511795083839.jpg | https://pamekasankab.go.id/img-berita/small_211796466663.jpg | https://pamekasankab.go.id/img-berita/small_281796179977.jpg | https://pamekasankab.go.id/img-berita/small_391795506781.jpg | https://pamekasankab.go.id/img-berita/small_51795415926.jpg | https://pamekasankab.go.id/img-berita/small_571795075023.jpg | https://pamekasankab.go.id/img-berita/small_881794462649.jpg
 ISI:
-Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional | Dinas Komunikasi dan Informatika Kabupaten Lamongan
- Pemerintah Kabupaten Lamongan 
-lamongankab.go.id 
-Berita 
-Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional
-Jumat, 04 Desember 2026 
-•
-152 dilihat 
-Inovasi daerah bukan sekadar menghadirkan kebaruan, tetapi gagasannya harus mampu menjawab kebutuhan masyarakat dan membawa perubahan nyata. Komitmen itu terus diperkuat Pemerintah Kabupaten Lamongan melalui pengembangan berbagai inovasi lintas sektor, mulai dari pelayanan publik, kesehatan hingga pemberdayaan ekonomi masyarakat.
-Komitmen tersebut berbuah prestasi membanggakan. Kabupaten Lamongan berhasil meraih penghargaan dengan kategori Pemerintah Daerah Terinovatif Regional Jawa-Bali dalam ajang 
-Innovative Government Award
- (IGA) 2026, Jumat (4/12) di Hotel Truntum Padang, Sumatera Barat. 
-Tidak hanya itu, pada ajang yang mengusung tema Inovasi Bertumbuh, Ekonomi Tangguh, Rakyat Sejahtera, Kota Soto juga berhasil menempati posisi pertama nasional dengan skor Indeks Inovasi Daerah (IID) tertinggi sebesar 96,86.
-Menerima langsung penghargaan yang diserahkan oleh Wakil Rektor Bidang Hukum, Kerja Sama, dan Kepegawaian IPDN Yusharto Huntoyungo, Bupati Lamongan Yuhronur Efendi menyampaikan bahwa capaian ini menjadi bukti bahwa inovasi yang dikembangkan Pemkab Lamongan tidak berhenti pada gagasan. Melainkan terus didorong agar memberikan manfaat yang terukur bagi masyarakat.
-"Alhamdulillah, Kabupaten Lamongan berhasil memperoleh Indeks Inovasi Daerah tertinggi nomor satu di Indonesia dengan skor 96,86. Ini merupakan hasil kerja bersama dan komitmen seluruh jajaran dalam menghadirkan inovasi yang benar-benar memberikan manfaat bagi masyarakat. Terima kasih atas dukungan dan kolaborasi seluruh pihak. Mari terus berinovasi untuk Lamongan Megilan," tutur Bupati yang akrab disapa Pak Yes.
-Sebelumnya, inovasi Lamongan juga telah ditunjukkan melalui kunjungan lapangan Tim Verifikasi Penilaian IGA 2026 pada 18 November lalu di Pendopo Lokatantra. Dalam kesempatan tersebut, dua inovasi unggulan menjadi fokus penilaian, yakni Megpreneur dan Sistem Informasi Puskesmas Kedungpring (SIMAS KDP).
-Keduanya merepresentasikan inovasi lintas sektor yang dikembangkan Pemkab Lamongan. Megpreneur berfokus pada penguatan ekonomi masyarakat melalui inkubasi kewirausahaan, sedangkan SIMAS KDP menghadirkan transformasi pelayanan kesehatan berbasis digital yang memudahkan masyarakat memperoleh layanan kesehatan.
-Melalui Megpreneur, tercatat sebanyak 590 tim atau 1.537 peserta telah terlibat sejak 2022 hingga 2026. Program ini berhasil menyerap 1.683 tenaga kerja. Bahkan, rata-rata omzet peserta pasca inkubasi meningkat dari 3,58 juta pada 2022 menjadi 58,61 juta pada 2025.
-Sementara itu, SIMAS KDP mencatat total kunjungan pasien mencapai 210.573 orang. Inovasi ini menghadirkan berbagai kemudahan, mulai dari pendaftaran rawat jalan digital, konsultasi kesehatan, layanan pertolongan darurat, perpustakaan sehat, hingga pemeriksaan kesehatan gratis. Dampaknya turut terlihat pada penurunan prevalensi stunting dari 20,5 persen menjadi 4,06 persen serta peningkatan Indeks Kesehatan dari 0,836 menjadi 0,852.
-Topik: 
-#Cek Kesehatan Gratis (CKG)
-#Ekonomi
-#Ekonomi dan Bisnis
-#Innovative Government Award (IGA)
-#Inovasi Daerah
-#Kesehatan
-#Lamongan Sehat
-#Megpreneur
-#Penghargaan
-#Percepatan Penurunan Stunting
-#Young Entrepreneur Success
-#Youth Entrepreneur Success
-Bagikan: 
-Berita
-Tumbuh di Tengah Keterbatasan
-04 Desember 2026 
-Berita
-Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
-04 Desember 2026 
-Berita
-SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
-04 Desember 2026 
-Berita
-Lamongan Makin Tertata, Makin Megilan!
-04 Desember 2026 
-Berita
-Lamongan Sukses Kawal Program IB dan Vaksinasi PMK
-04 Desember 2026 
-Berita
-Sekolah Hijau Berprestasi, Adiwiyata Jadi Apresiasi
-01 Desember 2026 
-Berita
-Kenalan Yuk sama KIM!
-01 Desember 2026 
-Berita
-KORPRI Tidak Boleh Mager!
-01 Desember 2026 
-Berita
-Bukan Sekadar Cek Gratis, CKG Jadi Upaya Lindungi Ratusan Ribu Warga Lamongan
-30 November 2026 
-Berita
-Pangkas Biaya Tani Cabai dan Melon hingga 50 Persen
-30 November 2026 
-Berita
-Dedikasi Panjang Berbuah Apresiasi
-30 November 2026 
-Berita
-Bus Sekolah Gratis untuk Disabilitas
-30 November 2026 
- Pencarian 
- Kategori Publikasi 
-Agenda
-Berita
-Informasi
-Pengumuman
-Siaran Pers
- LAPOR! 
- lamongankab.go.id 
-01
-Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional
- 04 Desember 2026 
-02
-Tumbuh di Tengah Keterbatasan
- 04 Desember 2026 
-03
-Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
- 04 Desember 2026 
-04
-SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
- 04 Desember 2026 
-05
-Lamongan Makin Tertata, Makin Megilan!
- 04 Desember 2026 
- Lihat Portal Berita
+Pemerintah Kabupaten Pamekasan
+ diskominfo@pamekasankab.go.id
+ Jl. Jokotole Gg IV No.01 Pamekasan, Jawa Timur.
+Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasan Ditingkatkan
+ Kamis, 19 November 2026 
+ 356  
+Pamekasan – Wakil Bupati Pamekasan, Sukriyanto, mendorong penguatan kerja sama lintas instansi antara Pemerintah Kabupaten (Pemkab) Pamekasan dan jajaran Lembaga Pemasyarakatan (Lapas). Menurutnya, soliditas kedua lembaga menjadi fondasi penting dalam menjaga kondusivitas wilayah sekaligus mendukung kelancaran pembangunan daerah.
+Pesan tersebut disampaikan Sukriyanto saat menghadiri tasyakuran Hari Bakti Imigrasi dan Pemasyarakatan (Imipas) ke-2 Tahun 2026 di Lapas Kelas IIA Pamekasan, Kamis (19/11/2026). Dalam kesempatan itu, ia mengapresiasi hubungan harmonis yang selama ini telah terbangun dan berharap kemitraan tersebut semakin bertenaga.
+“Kami tidak henti-hentinya berharap kolaborasi dengan Lapas dan Kalapas ini harus tambah energi. Pamekasan teruslah bersinergi dan bersama-sama membangun kondusivitas ke depan,” ujar Sukriyanto.
+Ia menilai, keselarasan program antara pemerintah daerah dan institusi pemasyarakatan akan membuat pelayanan publik berjalan jauh lebih optimal. Terlebih, Lapas memegang peran strategis dalam membina warga binaan sebelum kembali ke tengah masyarakat, yang secara langsung turut menentukan stabilitas sosial di Pamekasan.
+Selain menyoroti sinergi kelembagaan, Sukriyanto juga menitipkan pesan khusus kepada jajaran pegawai yang menerima penghargaan dalam momentum Hari Bakti Imipas kali ini. Ia mengingatkan agar apresiasi tersebut tidak berhenti pada rasa bangga semata, melainkan dimaknai sebagai amanah untuk mendongkrak etos kerja.
+“Kepada yang menerima penghargaan, memang harus bangga. Akan tetapi, dengan penghargaan itu harus lebih bertanggung jawab, karena ini merupakan bentuk amanah dan pencapaian yang luar biasa,” tegasnya.
+Sukriyanto berharap jajaran Lapas Pamekasan terus merawat semangat pengabdian, meningkatkan mutu pembinaan, serta memastikan pemenuhan hak-hak warga binaan berjalan maksimal.
+Sebagai informasi, tasyakuran Hari Bakti Imipas ke-2 yang mengusung tema “Imipas Melayani, Tegas, Tulus Membina” ini turut dihadiri jajaran Kementerian Imigrasi dan Pemasyarakatan, Kepala Lapas Narkotika, perwakilan Balai Pemasyarakatan (Bapas), Ketua Pengadilan Negeri, Kepala Kejaksaan Negeri, perwakilan Polres Pamekasan, pemilik Ayunda, serta sejumlah tamu undangan lainnya.
+Peringatan ini diharapkan tidak sekadar menjadi agenda seremonial tahunan, tetapi juga menjadi titik tolak untuk mempererat koordinasi antar instansi demi mewujudkan Kabupaten Pamekasan yang aman, tertib, dan kondusif.
+Dokumentasi Kegiatan
+ Sebelumnya
+ HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan 
+Selanjutnya 
+ Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim 
+BERITA LAINNYA
+Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat
+ Sabtu, 05 Desember 2026 
+HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi
+ Selasa, 01 Desember 2026 
+Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat
+ Selasa, 24 November 2026 
+Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim
+ Senin, 23 November 2026 
+HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan
+ Kamis, 19 November 2026 
+KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+ Kamis, 12 November 2026 
+Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingg
+ Selasa, 03 November 2026
 
-## https://bojonegorokab.go.id/berita/10278/pemkab-bojonegoro-gelar-podcast-gempur-rokok-ilegal-tingkatkan-pengawasan-melalui-sinergi-lintas-sektor
+## https://pamekasankab.go.id/berita/1636/pamekasan-sukses-jadi-tuan-rumah-hut-ke81-pgri-sejatim
 STATUS 200
-JUDUL: Pemkab Bojonegoro Gelar Podcast Gempur Rokok Ilegal: Tingkatkan Pengawasan Melalui Sinergi Lintas Sektor
+JUDUL: Pemerintah Kabupaten Pamekasan
 TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/RgSNnlr2kiGffxRS.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/RgSNnlr2kiGffxRS.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-04-at-150425.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
+OG_IMAGE: https://pamekasankab.go.id/img-berita/51795415926.jpg
+GAMBAR: https://pamekasankab.go.id/img/lambang.jpg | https://pamekasankab.go.id//img-berita/51795415926.jpg | https://pamekasankab.go.id/img-berita/small_211796466663.jpg | https://pamekasankab.go.id/img-berita/small_281796179977.jpg | https://pamekasankab.go.id/img-berita/small_391795506781.jpg | https://pamekasankab.go.id/img-berita/small_511795083839.jpg | https://pamekasankab.go.id/img-berita/small_571795075023.jpg | https://pamekasankab.go.id/img-berita/small_881794462649.jpg
 ISI:
-Situs Resmi Pemkab Bojonegoro
-Pemkab Bojonegoro Gelar Podcast Gempur Rokok Ilegal: Tingkatkan Pengawasan Melalui Sinergi Lintas Sektor
-Pemkab Bojonegoro Gelar Podcast Gempur Rokok Ilegal: Tingkatkan Pengawasan Melalui Sinergi Lintas Sektor
-Redaksi
-04 Dec 2026
-162 dilihat
- Pemkab Bojonegoro Gelar Podcast Gempur Rokok Ilegal: Tingkatkan Pengawasan Melalui Sinergi Lintas Sektor
-Bojonegorokab.go.id - Pengawasan peredaran rokok ilegal terus dilakukan melalui sinergi lintas sektor dan edukasi kepada masyarakat. Upaya tersebut dibahas dalam podcast “Gempur Rokok Ilegal: Cukai Aman, Daerah Makin Sejahtera” yang berlangsung di Radio Istana Bojonegoro, Jumat (04/12/2026). Kegiatan ini menghadirkan Kepala Bea Cukai Bojonegoro P. Dwi Jogjastara, Kepala Satpol PP Bojonegoro Laela Nur Aeni, dan Kepala Dinas Komunikasi dan Informatika Kabupaten Bojonegoro Arif Afandy.
-Dalam dialog tersebut, Dwi Jogjastara menjelaskan bahwa cukai merupakan pungutan negara yang dikenakan terhadap barang-barang tertentu dengan sifat atau karakteristik khusus sesuai ketentuan perundang-undangan. Pengenaan cukai bertujuan mengendalikan konsumsi, mengawasi peredaran barang yang berdampak negatif bagi masyarakat, serta mengoptimalkan penerimaan negara. Di Indonesia, barang yang dikenakan cukai meliputi hasil tembakau, minuman yang mengandung etil alkohol, dan etil alkohol.
-Khusus produk rokok, cukai dikenakan terhadap hasil tembakau yang diproduksi di dalam negeri maupun yang diimpor. Rokok yang telah memenuhi kewajiban cukai ditandai dengan pita cukai resmi pada kemasannya. Pita tersebut menjadi tanda pelunasan cukai sekaligus alat pengawasan peredaran produk hasil tembakau.
-Dwi mengingatkan masyarakat agar mengenali lima ciri utama rokok ilegal, yakni rokok polos atau tanpa pita cukai, menggunakan pita cukai palsu, menggunakan pita cukai bekas, salah peruntukan, serta salah personalisasi.
-Peredaran rokok ilegal tidak hanya merugikan penerimaan negara, tetapi juga menghambat pengawasan terhadap produk hasil tembakau dan bisa menimbulkan penyakit. Karena itu, masyarakat diimbau tidak hanya mempertimbangkan harga saat membeli rokok, tetapi juga memastikan legalitas produk melalui pita cukai yang tertera pada kemasan.
-Lebih lanjut, Dwi menjelaskan bahwa sebagian penerimaan negara dari cukai hasil tembakau dibagikan kepada pemerintah daerah melalui Dana Bagi Hasil Cukai Hasil Tembakau (DBH CHT). Dana tersebut dimanfaatkan untuk mendukung pembangunan dan kesejahteraan masyarakat melalui tiga bidang utama, yaitu kesejahteraan masyarakat, kesehatan, dan penegakan hukum.
-Pada bidang kesejahteraan masyarakat, DBH CHT dimanfaatkan antara lain untuk peningkatan kualitas bahan baku, pembinaan industri hasil tembakau, serta pemberian bantuan kepada masyarakat. Pada bidang kesehatan, dana tersebut mendukung peningkatan pelayanan dan fasilitas kesehatan. Sementara pada bidang penegakan hukum, DBH CHT digunakan untuk sosialisasi ketentuan cukai, pengawasan, dan pemberantasan rokok ilegal.
-“Cukai tidak hanya menjadi instrumen untuk mengendalikan konsumsi dan mengawasi peredaran barang tertentu, tetapi juga memberikan kontribusi terhadap penerimaan negara. Melalui DBH CHT, sebagian penerimaan tersebut kembali ke daerah untuk mendukung kesejahteraan masyarakat, pelayanan kesehatan, dan penegakan hukum,” jelas Dwi.
-Dari sisi pengawasan, Kepala Satpol PP Bojonegoro Laela Nur Aeni menyampaikan bahwa operasi pemberantasan rokok ilegal merupakan upaya menertibkan peredaran barang kena cukai yang tidak sesuai ketentuan, bukan untuk mempersulit masyarakat, terutama pedagang kecil. Pengawasan di lapangan membutuhkan koordinasi dengan berbagai pihak karena peredaran rokok ilegal memiliki pola yang beragam.
-Laela juga mengajak masyarakat yang mengetahui dugaan peredaran rokok ilegal agar tidak ragu menyampaikan informasi kepada petugas. Ia memastikan identitas dan data pelapor akan dijaga kerahasiaannya.
-“Identitas dan data pelapor akan kami jaga kerahasiaannya. Kami juga menghindari keterlibatan pelapor secara langsung saat proses verifikasi maupun operasi. Jadi, identitas orang yang memberikan informasi benar-benar kami jaga,” jelasnya.
-Sementara itu, Kepala Dinas Komunikasi dan Informatika Kabupaten Bojonegoro Arif Afandy menyampaikan bahwa penyebarluasan informasi menjadi salah satu langkah penting untuk meningkatkan pemahaman masyarakat mengenai ketentuan cukai dan pemberantasan rokok ilegal. Dinkominfo memanfaatkan berbagai kanal komunikasi, mulai dari media sosial, website pemerintah daerah, media massa, media daring, hingga radio.
-Edukasi perlu dikemas dengan bahasa sederhana dan mudah dipahami agar dapat menjangkau berbagai lapisan masyarakat. Format dialog seperti podcast juga memberikan ruang bagi masyarakat untuk memahami persoalan lebih mendalam sekaligus menyampaikan pertanyaan.
-“Melalui berbagai kanal komunikasi, kami berharap informasi mengenai cukai dan pemberantasan rokok ilegal dapat semakin dipahami masyarakat. Kesadaran untuk tidak membeli maupun memperdagangkan rokok ilegal menjadi salah satu bentuk dukungan masyarakat dalam menjaga penerimaan negara dan mendukung pembangunan daerah,” pungkasnya.[zul/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 8.822
-Hari ini : 725
-Bulan ini : 126.684
-Tahun ini : 3.028.376
-Total : 35.988.188
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
+Pemerintah Kabupaten Pamekasan
+ diskominfo@pamekasankab.go.id
+ Jl. Jokotole Gg IV No.01 Pamekasan, Jawa Timur.
+Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim
+ Senin, 23 November 2026 
+ 484  
+Pemkab Pamekasan- Perayaan hari ulang tahun (HUT) ke 81 Persatuan Guru Republik Indonesia (PGRI) se Jawa Timur yang berlokasi di Kabupaten Pamekasan, Madura berlangsung meriah, Sabtu (21/11/2026).
+Acara yang dihadiri sekitar 27 ribu perwakilan guru se Jawa Timur tersebut dihadiri langsung Wakil Gubernur Emil Elistianto Dardak, Ketua PB PGRI, Ketua PGRI Jawa Timur, Kepala Dinas Pendidikan Jawa Timur, perwakilan Kepala Kantor Kementerian Agama se Jawa Timur, dan Forkopimda Kabupaten Pamekasan.
+"Atas nama Pemkab Pamekasan dan seluruh masyarakat Pamekasan kami menyampaikan selamat datang dan terima kasih sebesar-besarnya kepada Gubernur Jawa Timur atas perhatian yang diberikan kepada Kabupaten Pamekasan," ujar Bupati Pamekasan, Dr. KH. Kholilurrahman saat memberikan sambutan dalam acara tersebut.
+Menurutnya, pelaksanaan HUT ke 81 PGRI Jawa Timur yang bertempat di bumi Gerbang Salam akan menjadi motivasi dan penyemangat bagi pelaku pendidikan yang selama ini telah mendedikasikan seluruh tenaganya untuk kemajuan pendidikan di Indonesia. Utamanya tenaga pendidik yang ada di Kabupaten Pamekasan.
+"Semoga kehadiran Bapak/Ibu semakin menjadi penyemangat dan komitmen bersama dalam membangun pendidikan serta meningkatkan kualitas sumber daya manusia," tambah mantan anggota DPR RI tersebut.
+Dikatakan, pihaknya menyampaikan terima kasih atas kepercayaan Pemerintah Provinsi Jawa Timur untuk melaksanakan HUT ke 81 PGRI di Kabupaten Pamekasan. Hal itu selaras dengan komitmen Pemkab Pamekasan membangun sumber daya manusia (SDM) melalui sektor pendidikan.
+"Terkait dengan pendidikan dapat kami laporkan bahwa pada kegiatan Hardiknas tahun ini Pemkab Pamekasan mendapatkan penghargaan Kemendikdasmen atas komitmen Pemkab Pamekasan dalam menjalankan program pembiasaan tujuh kebiasaan anak Indonesia sehat," tandasnya.
+Pantauan di lokasi, kedatangan Wakil Gubernur Jawa Timur, Emil Elistianto Dardak disambut dengan musik daul serta tari tradisional khas Kabupaten Pamekasan. Orang nomor dua di Jawa Timur itu didampingi Bupati Pamekasan, Dr. KH. Kholilurrahman menaiki musik daul tersebut.
+"Kami punya kebijakan bahwa setiap lulusan SD punya kompetensi dalam membaca Al-Qur'an. Alhamdulillah, uji kompetensi ini dilaksanakan di seluruh SD di kelas 6. Melalui program itu kami berharap siswa yang menjadi SDM masa depan tidak hanya memiliki kemampuan intelektual yang baik, tetapi juga kemampuan emosional dan spiritual yang berimbang," pungkasnya.
+Dokumentasi Kegiatan
+ Sebelumnya
+ Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasan Ditingkatkan 
+Selanjutnya 
+ Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat 
+BERITA LAINNYA
+Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat
+ Sabtu, 05 Desember 2026 
+HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi
+ Selasa, 01 Desember 2026 
+Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat
+ Selasa, 24 November 2026 
+Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasa
+ Kamis, 19 November 2026 
+HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan
+ Kamis, 19 November 2026 
+KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+ Kamis, 12 November 2026 
+Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingg
+ Selasa, 03 November 2026
 
-## https://bojonegorokab.go.id/berita/10272/inovatif-bidang-pendidikan-febty-nugraha-ningrum-raih-penghargaan-bunda-paud-inspiratif-2026
+## https://pamekasankab.go.id/berita/1637/luncurkan-nutri-level-upaya-pemkab-pamekasan-tingkatkan-literasi-gizi-masyarakat
 STATUS 200
-JUDUL: Inovatif Bidang Pendidikan, Febty Nugraha Ningrum Raih Penghargaan Bunda PAUD Inspiratif 2026
+JUDUL: Pemerintah Kabupaten Pamekasan
 TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/GM6TuiKDOtqdPU3F.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/GM6TuiKDOtqdPU3F.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-03-at-135520-1.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
+OG_IMAGE: https://pamekasankab.go.id/img-berita/391795506781.jpg
+GAMBAR: https://pamekasankab.go.id/img/lambang.jpg | https://pamekasankab.go.id//img-berita/391795506781.jpg | https://pamekasankab.go.id/img-berita/small_211796466663.jpg | https://pamekasankab.go.id/img-berita/small_281796179977.jpg | https://pamekasankab.go.id/img-berita/small_51795415926.jpg | https://pamekasankab.go.id/img-berita/small_511795083839.jpg | https://pamekasankab.go.id/img-berita/small_571795075023.jpg | https://pamekasankab.go.id/img-berita/small_881794462649.jpg
 ISI:
-Situs Resmi Pemkab Bojonegoro
-Inovatif Bidang Pendidikan, Febty Nugraha Ningrum Raih Penghargaan Bunda PAUD Inspiratif 2026
-Inovatif Bidang Pendidikan, Febty Nugraha Ningrum Raih Penghargaan Bunda PAUD Inspiratif 2026
-Redaksi
-03 Dec 2026
-244 dilihat
- Inovatif Bidang Pendidikan, Febty Nugraha Ningrum Raih Penghargaan Bunda PAUD Inspiratif 2026
-Bojonegorokab.go.id – Kepedulian terhadap pendidikan anak usia dini tidak cukup hanya diwujudkan melalui kehadiran dalam kegiatan sekolah. Lebih dari itu, dibutuhkan perhatian, kepedulian, serta aksi nyata untuk memastikan anak-anak mendapatkan pendidikan terbaik sejak usia dini. 
-Semangat inilah yang ditunjukkan Febty Nugraha Ningrum, Bunda PAUD Desa Donan, Kecamatan Purwosari. Ia berhasil meraih apresiasi Bunda PAUD Inspiratif 2026 Kabupaten Bojonegoro.
-Penghargaan tersebut diberikan dalam rangkaian peringatan Hari Ulang Tahun (HUT) ke-27 Dharma Wanita Persatuan (DWP) Kabupaten Bojonegoro Tahun 2026, yang berlangsung di Griya Dharma Kusuma, Rabu (2/12/2026).
-Sebagai Ketua PKK Desa Donan sekaligus Bunda PAUD, ia berkomitmen menghadirkan lingkungan pendidikan yang lebih baik, dimulai dari jenjang PAUD dan TK. Tidak hanya berfokus pada peserta didik, Febty juga memberikan perhatian terhadap peningkatan kapasitas dan kesejahteraan para pendidik.
-"Yang mendasari saya melakukan inovasi dan kreasi adalah dorongan untuk meningkatkan mutu atau kualitas pendidikan di Desa Donan agar lebih baik, dimulai dari PAUD/TK. Keinginan ini juga disertai upaya meningkatkan kreativitas para pendidik melalui peningkatan SDM, pola pikir, dan karakter, baik bagi pendidik maupun siswa," ujar Febty.
-Sejumlah langkah nyata pun dilakukan. Mulai dari mendorong peningkatan kesejahteraan pendidik, memberikan bantuan laptop untuk masing-masing lembaga PAUD/TK, hingga menyediakan Alat Permainan Edukatif (APE) sebagai penunjang proses pembelajaran.
-Namun, perhatian Febty tidak berhenti pada pemenuhan fasilitas. Ia juga berupaya membangun kedekatan dengan para pendidik melalui silaturahmi yang tidak sekadar bersifat seremonial. Baginya, menjadi Bunda PAUD berarti hadir, mendengarkan, memahami persoalan yang dihadapi lembaga pendidikan, sekaligus ikut mencari solusi.
-Keterlibatan langsung juga menjadi bagian dari pendekatannya. Salah satunya dengan memberikan pembelajaran kepada anak-anak melalui kegiatan mendongeng di Pojok Baca. Cara sederhana ini menjadi upaya menumbuhkan minat baca, kreativitas, sekaligus menghadirkan pengalaman belajar yang menyenangkan bagi anak-anak.
-Sementara itu, Camat Purwosari, Ike Widyaningrum, mengapresiasi semangat dan berbagai inovasi yang dilakukan Bunda PAUD Desa Donan tersebut. Menurutnya, apa yang dilakukan Febty menjadi contoh bahwa peningkatan kualitas pendidikan anak usia dini membutuhkan kepedulian dan keterlibatan banyak pihak.
- "Semangat dan inovasi yang dilakukan Bunda PAUD Desa Donan ini patut diapresiasi. Harapannya, apa yang sudah dilakukan bisa terus berlanjut dan menjadi inspirasi bagi Bunda PAUD lainnya. Ini merupakan bentuk sinergi seluruh elemen di desa, mulai pemerintah desa, PKK, kader, pendidik, hingga orang tua siswa," ungkap Ike.
-Ia menambahkan, langkah ini diharapkan menjadi pendorong peningkatan kualitas pendidikan anak-anak sejak usia dini. Sebab, pendidikan pada masa awal kehidupan merupakan fondasi penting dalam membentuk karakter, kreativitas, dan kemampuan anak untuk menghadapi masa depan.[fif/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 8.822
-Hari ini : 725
-Bulan ini : 126.684
-Tahun ini : 3.028.376
-Total : 35.988.188
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
+Pemerintah Kabupaten Pamekasan
+ diskominfo@pamekasankab.go.id
+ Jl. Jokotole Gg IV No.01 Pamekasan, Jawa Timur.
+Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat
+ Selasa, 24 November 2026 
+ 255  
+Pemkab Pamekasan- Dinas Kesehatan (Dinkes) Kabupaten Pamekasan, Madura, Jawa Timur meluncurkan program Nutri Level dalam rangka memperingati Hari Diabetes Sedunia 2026, di Mandhapa Agung Ronggosukowati, Senin (23/11/2026).
+Kepala Dinkes Pamekasan, dr. Saifuddin menyampaikan, pihaknya berupaya meningkatkan pemahaman masyarakat, mengenai kandungan gizi makanan dan minuman agar lebih cermat memilih pangan sehat melalui program tersebut.
+Nutri level menjadi menjadi salah satu upaya pemerintah daerah mendorong pencegahan diabetes melitus melalui peningkatan literasi gizi agar masyarakat mampu memilah dan memilih makanan dan minuman sesuai standar kesehatan.
+"Dengan launching Nutri Level diharapkan menjadi langkah awal untuk memperluas pemahaman masyarakat, mengenai informasi kandungan gizi serta mendorong pelaku usaha menyediakan pilihan makanan dan minuman yang lebih sehat," ungkapnya.
+Dikatakan, Nutri Level merupakan standardisasi informasi kandungan nutrisi yang dapat menjadi acuan masyarakat dalam menentukan pilihan makanan dan minuman.
+"Sejumlah pelaku usaha kafe di Pamekasan juga kami undang, karena telah mulai menerapkan standar tersebut," terangnya.
+Sementara itu, Sekretaris Daerah Pamekasan Taufikurrachman berharap, peluncuran Nutri Level tidak sebatas kegiatan seremonial, melainkan benar-benar diterapkan di dunia usaha, seperti rumah makan, restoran, sekolah, UMKM, hingga kafe.
+"Nutri Level harus menjadi instrumen edukasi, agar masyarakat semakin mudah memahami kandungan gizi makanan dan minuman yang dikonsumsi. Masyarakat harus semakin cerdas dalam menentukan pilihan pangan," katanya saat membacakan sambutan tertulis Bupati Pamekasan, Dr. KH. Kholilurrahman.
+Menurutnya, tingginya penderita diabetes dalam beberapa tahun terakhir di Pamekasan harus menjadi perhatian serius, mulai menjaga pola hidup sehat, mengurangi konsumsi makanan atau minuman dengan kadar gula tinggi, hingga meningkatkan aktivitas fisik.
+Berdasarkan data Dinas Kesehatan, terdapat 10.021 penderita diabetes melitus pada 2024, pada tahun 2025 meningkat menjadi 10.397 orang, hingga September 2026, jumlah penderita yang tercatat mencapai 7.804 orang.
+Dia berharap, penerapan Nutri Level mendapat dukungan lintas sektor, termasuk perangkat daerah, tenaga kesehatan, organisasi profesi, dunia pendidikan, dan pelaku usaha.
+"Dengan kolaborasi tersebut, masyarakat diharapkan memiliki akses informasi gizi yang lebih baik, sekaligus pilihan makanan dan minuman yang lebih sehat," tutup dia.
+Dokumentasi Kegiatan
+ Sebelumnya
+ Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim 
+Selanjutnya 
+ HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi 
+BERITA LAINNYA
+Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat
+ Sabtu, 05 Desember 2026 
+HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi
+ Selasa, 01 Desember 2026 
+Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim
+ Senin, 23 November 2026 
+Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasa
+ Kamis, 19 November 2026 
+HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan
+ Kamis, 19 November 2026 
+KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+ Kamis, 12 November 2026 
+Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingg
+ Selasa, 03 November 2026
+
+## https://sumenepkab.go.id/berita/baca/babinsa-kawal-mbg-di-kalianget-talango-pastikan-tepat-sasaran-dari-pelajar-hingga-balita
+STATUS 200
+JUDUL: Babinsa Kawal MBG di Kalianget-Talango, Pastikan Tepat Sasaran dari Pelajar hingga Balita
+TGL_META: 
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/18d29120f0a204c33e9bd4483f9004004e7f8c81.jpg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/18d29120f0a204c33e9bd4483f9004004e7f8c81.jpg | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/6943a917066ddf763ba02765a057bddbe807cf5d.jpg | https://sumenepkab.go.id/uploads/images/news_news/13c00758c1e5b76a4dfc7e7ca609c561caabfd57.jpg | https://sumenepkab.go.id/uploads/images/news_news/9b348223975e36a82db054be639f1423dbc67848.jpg | https://sumenepkab.go.id/uploads/images/news_news/c638c558ac51360ea28698b1c77347855b9c934e.jpg
+ISI:
+Babinsa Kawal MBG di Kalianget-Talango, Pastikan Tepat Sasaran dari Pelajar hingga Balita | Kabupaten Sumenep
+ADMIN
+04-12-2026
+167 Kali
+Babinsa Kawal MBG di Kalianget-Talango, Pastikan Tepat Sasaran dari Pelajar hingga Balita
+Media Center, Jumat ( 04/12 ) Program Makan Bergizi Gratis (MBG) di Kabupaten Sumenep terus mendapat pendampingan dari Babinsa, agar penyalurannya berjalan tertib, lancar, dan tepat sasaran.
+Pendampingan dilakukan Babinsa Koramil 0827/02 Kalianget dengan sasaran MBG mencakup pelajar TK hingga SMA, guru, tenaga kependidikan, ibu hamil, ibu menyusui, dan balita di wilayah Kecamatan Kalianget dan Talango, Jumat (04/12/2026).
+Babinsa Kalianget Timur, Sertu Rahmat, mengatakan, masyarakat menyambut keberadaan program MBG, karena membantu memenuhi kebutuhan makanan bergizi, khususnya bagi anak-anak sekolah.
+"Respons masyarakat cukup baik. Program ini dirasakan manfaatnya, terutama oleh anak-anak sekolah. Kami melihat para penerima mendapatkan layanan makanan yang memang dibutuhkan," ujarnya.
+Selain memantau respons masyarakat, Babinsa juga memperhatikan kelancaran distribusi dan kemungkinan kendala yang muncul selama pelaksanaan program.
+"Dari pendampingan hari ini, penyaluran berjalan lancar. Belum ditemukan kendala menonjol. Kami tetap berkoordinasi dengan pihak SPPG agar distribusi berjalan tertib dan tepat sasaran," tambahnya.
+Melalui pendampingan tersebut, Babinsa turut mendukung kelancaran program pemerintah sekaligus memastikan pelayanan kepada masyarakat berjalan dengan baik, dari pelajar hingga kelompok rentan seperti balita, ibu hamil, dan ibu menyusui. ( Ren, Fer )
+Berita Terbaru
+06-12-2026
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+05-12-2026
+Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+04-12-2026
+Wujud Kepedulian Sosial HAB ke-81, Kemenag Sumenep Gandeng BAZNAS Bedah Rumah Warga Banjar Timur
+04-12-2026
+49 Juru Parkir Dibina, Disperkimhub Sumenep Tertibkan Parkir dan Perkuat PAD
+04-12-2026
+Pisah Sambut Kapolresta Sumenep, Irwan Andy Purnamawan Siap Perkuat Pelayanan dan Kemitraan Masyarakat
+
+## https://sumenepkab.go.id/berita/baca/mahfud-md-inayah-wahid-dan-abd-ala-hadiri-point-of-view-di-universitas-annuqayah
+STATUS 200
+JUDUL: Mahfud MD, Inayah Wahid, dan Abd A’la Hadiri Point of View di Universitas Annuqayah
+TGL_META: 
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/335e7f5b433668c51a93b9591b19faca36750110.jpg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/335e7f5b433668c51a93b9591b19faca36750110.jpg | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/6943a917066ddf763ba02765a057bddbe807cf5d.jpg | https://sumenepkab.go.id/uploads/images/news_news/13c00758c1e5b76a4dfc7e7ca609c561caabfd57.jpg | https://sumenepkab.go.id/uploads/images/news_news/9b348223975e36a82db054be639f1423dbc67848.jpg | https://sumenepkab.go.id/uploads/images/news_news/c638c558ac51360ea28698b1c77347855b9c934e.jpg
+ISI:
+Mahfud MD, Inayah Wahid, dan Abd A’la Hadiri Point of View di Universitas Annuqayah | Kabupaten Sumenep
+ADMIN
+29-11-2026
+2358 Kali
+Mahfud MD, Inayah Wahid, dan Abd A’la Hadiri Point of View di Universitas Annuqayah
+Media Center, Ahad (29/11) Pakar hukum tata negara Prof. Dr. Moh. Mahfud MD, Ning Inayah Wahid dari Jaringan Gusdurian, dan Prof. Dr. KH Abd. A'la menghadiri kegiatan Point of View bertajuk “Integrasi Ilmu dan Iman dalam Pelestarian Alam” di Auditorium As-Syarqawi, Pondok Pesantren Annuqayah, Guluk-Guluk, Sumenep, Sabtu (28/11/2026). Kegiatan yang digelar Universitas Annuqayah bekerja sama dengan Jaringan Gusdurian tersebut menjadi ruang dialog ilmuwan, tokoh lintas agama, aktivis, dan masyarakat untuk memperkuat kesadaran menjaga lingkungan.
+Rektor Universitas Annuqayah, KH Mohammad Hosnan, menyambut kehadiran keluarga besar Jaringan Gusdurian di kampus yang mengusung konsep tatakrama berwawasan lingkungan. Ia menyebut pertemuan tersebut bukan sekadar kunjungan, melainkan silaturahmi ilmu dan nilai yang mempertemukan kepedulian terhadap alam dengan ajaran keimanan.
+“Kehadiran keluarga besar Gusdurian merupakan kehormatan bagi Universitas Annuqayah. Ini bukan kunjungan biasa, tetapi silaturahmi ilmu dan nilai. Bagi kami, menjaga alam bukan hanya soal ekologi, tetapi juga bagian dari iman,” ujar Hosnan.
+Ia kemudian mengingatkan pesan Al-Qur'an agar manusia tidak membuat kerusakan di bumi setelah Allah memperbaikinya. Menurutnya, pesan tersebut sejalan dengan pemikiran Gus Dur bahwa merusak bumi berarti merusak kemanusiaan.
+Hosnan menambahkan, kolaborasi Universitas Annuqayah dan Sekretariat Nasional Jaringan Gusdurian merupakan ikhtiar untuk mempertemukan ilmu pengetahuan dan nilai keimanan dalam menjaga lingkungan.
+“Ilmu tanpa iman akan membuat sombong, sedangkan iman tanpa ilmu akan mudah dibodohi. Keduanya harus dipadukan untuk merawat bumi,” tegasnya.
+Koordinator Seknas Jaringan Gusdurian, Jay Ahmad, menilai Universitas Annuqayah memiliki kedekatan dengan tema yang diangkat karena pesantren tersebut selama ini dikenal memiliki perhatian terhadap isu ekologi dan pelestarian alam.
+“Pesantren Annuqayah selalu menjadi referensi bagaimana pesantren selaras dengan alam dan konsen dengan isu ekologi. Semoga melalui kegiatan Point of View ini, kita tidak hanya pulang membawa ilmu, tetapi juga membawa iman untuk berbuat lebih baik dalam melestarikan alam,” kata Jay Ahmad.
+Dalam kesempatan tersebut, Universitas Annuqayah juga meluncurkan dua lembaga, yakni Lembaga Bantuan Hukum (LBH) Tatakrama dan Gusdur Center. LBH Tatakrama diresmikan oleh Mahfud MD, sedangkan Gusdur Center diresmikan oleh Alissa Wahid, Direktur Jaringan Gusdurian.
+Kehadiran kedua lembaga tersebut menjadi bagian dari pengembangan peran Universitas Annuqayah dalam bidang layanan hukum, penguatan pemikiran, dan pengembangan nilai-nilai kemanusiaan.
+(Miko, Farhan)
+Berita Terbaru
+06-12-2026
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+05-12-2026
+Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+04-12-2026
+Wujud Kepedulian Sosial HAB ke-81, Kemenag Sumenep Gandeng BAZNAS Bedah Rumah Warga Banjar Timur
+04-12-2026
+49 Juru Parkir Dibina, Disperkimhub Sumenep Tertibkan Parkir dan Perkuat PAD
+04-12-2026
+Pisah Sambut Kapolresta Sumenep, Irwan Andy Purnamawan Siap Perkuat Pelayanan dan Kemitraan Masyarakat
+
+## https://sumenepkab.go.id/berita/baca/raih-predikat-kabupaten-informatif-diskominfo-sumenep-siap-perkuat-inovasi-digital-hingga-tingkat-desa-untuk-lawan-hoaks
+STATUS 200
+JUDUL: Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+TGL_META: 
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/6943a917066ddf763ba02765a057bddbe807cf5d.jpg | https://sumenepkab.go.id/uploads/images/news_news/13c00758c1e5b76a4dfc7e7ca609c561caabfd57.jpg | https://sumenepkab.go.id/uploads/images/news_news/9b348223975e36a82db054be639f1423dbc67848.jpg | https://sumenepkab.go.id/uploads/images/news_news/c638c558ac51360ea28698b1c77347855b9c934e.jpg
+ISI:
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks | Kabupaten Sumenep
+ADMIN
+06-12-2026
+101 Kali
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+Media Center, Minggu ( 06/12 ) Sumenep sukses meraih predikat Kabupaten Informatif pada ajang Malam Anugerah Keterbukaan Informasi Publik Komisi Informasi (KI) Jawa Timur Award 2026 di Surabaya, Sabtu (05/12/2026) malam.
+Pencapaian tertinggi dalam keterbukaan informasi publik ini menjadi momentum bagi Dinas Komunikasi dan Informatika (Diskominfo) Kabupaten Sumenep untuk terus memperkuat literasi dan layanan informasi berbasis digital di tengah pesatnya arus media sosial.  
+​Kepala Dinas Komunikasi dan Informatika (Diskominfo) Kabupaten Sumenep, Indra Wahyudi, menyampaikan, capaian tersebut merupakan hasil kerja keras kolaboratif tim Pejabat Pengelola Informasi dan Dokumentasi (PPID) sejak berdirinya KI di Sumenep pada 2013, sekaligus selaras dengan atensi Bupati Sumenep Achmad Fauzi Wongsojudo.
+Namun, ia menegaskan bahwa tantangan keterbukaan informasi ke depan justru semakin kompleks seiring tingginya penetrasi internet masyarakat.
+​"Saat ini sekitar 84,32 persen masyarakat sudah menggunakan internet melalui ponsel pintar (smartphone) dan mencari informasi lewat media sosial. Padahal, informasi yang semakin banyak belum tentu semakin dekat pada kebenaran," ujarnya, Minggu (06/12/2026).  
+​Indra Wahyudi memaparkan, sejumlah ancaman serius di ruang digital yang harus diantisipasi bersama. Pertama, algoritma media sosial yang cenderung mengangkat konten pemicu amarah dan ketakutan, serta menciptakan gelembung pendapat (bubble algorithm) yang menyuburkan polarisasi.
+"Kedua, maraknya penyebaran hoaks, disinformasi yang sengaja dibuat untuk memecah belah, kebiasaan membagikan kabar tanpa verifikasi (sharing without filtering), hingga rekayasa kecerdasan buatan (AI) yang membuat konten palsu kian sulit dibedakan dari aslinya," paparnya.  
+​Menurut Indra Wahyudi, tertutupnya akses informasi publik yang valid dapat memicu ancaman nyata berupa konflik sosial hingga perpecahan di tengah masyarakat. Oleh karena itu, pemerintah dituntut hadir mengisi ruang-ruang digital dan media sosial dengan konten berita akurat, valid, dan berbasis data sehingga dapat dipercaya, guna mewujudkan tata kelola pemerintahan yang baik (good governance) serta transparan.  
+​"Tugas kami hadir memberikan informasi yang benar kepada masyarakat agar mereka tidak terjebak informasi menyesatkan di media sosial. Dengan informasi yang benar, transparansi pemerintah dan good governance akan terwujud," tegasnya.  
+​Sebagai langkah konkret ke depan, Diskominfo Kabupaten Sumenep berkomitmen terus memperbarui dan memperluas jangkauan inovasi layanan informasi publik SiPintar PPID hingga menjangkau seluruh wilayah desa.
+​"Ke depan, pengembangan inovasi SiPintar PPID akan semakin kami perbarui dan perluas jangkauannya sampai ke tingkat desa. Harapannya, masyarakat di pelosok sekalipun bisa mendapatkan akses informasi publik yang valid, cepat, dan mudah," pungkas Indra Wahyudi. ( Fer )
+Berita Terbaru
+06-12-2026
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+05-12-2026
+Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+04-12-2026
+Wujud Kepedulian Sosial HAB ke-81, Kemenag Sumenep Gandeng BAZNAS Bedah Rumah Warga Banjar Timur
+04-12-2026
+49 Juru Parkir Dibina, Disperkimhub Sumenep Tertibkan Parkir dan Perkuat PAD
+04-12-2026
+Pisah Sambut Kapolresta Sumenep, Irwan Andy Purnamawan Siap Perkuat Pelayanan dan Kemitraan Masyarakat
+
+## https://sumenepkab.go.id/berita/baca/tongkat-komando-polresta-sumenep-berpindah-irwan-andy-purnamawan-resmi-jabat-kapolresta
+STATUS 200
+JUDUL: Tongkat Komando Polresta Sumenep Berpindah, Irwan Andy Purnamawan Resmi Jabat Kapolresta
+TGL_META: 
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/408df3ef137e70fb63cc6431b40513d08df3fd17.jpeg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/408df3ef137e70fb63cc6431b40513d08df3fd17.jpeg | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/6943a917066ddf763ba02765a057bddbe807cf5d.jpg | https://sumenepkab.go.id/uploads/images/news_news/13c00758c1e5b76a4dfc7e7ca609c561caabfd57.jpg | https://sumenepkab.go.id/uploads/images/news_news/9b348223975e36a82db054be639f1423dbc67848.jpg | https://sumenepkab.go.id/uploads/images/news_news/c638c558ac51360ea28698b1c77347855b9c934e.jpg
+ISI:
+Tongkat Komando Polresta Sumenep Berpindah, Irwan Andy Purnamawan Resmi Jabat Kapolresta | Kabupaten Sumenep
+ADMIN
+29-11-2026
+628 Kali
+Tongkat Komando Polresta Sumenep Berpindah, Irwan Andy Purnamawan Resmi Jabat Kapolresta
+Media Center, Senin ( 30/11 ) Tongkat komando Kepolisian Resor Kota (Polresta) Sumenep resmi berganti. Serah terima jabatan (sertijab) Kapolresta Sumenep digelar di Mapolda Jawa Timur, dipimpin langsung Kapolda Jawa Timur Dekananto Eko Purwono, Minggu (29/11/2026).
+Sertijab ini merupakan bagian dari dinamika organisasi Polri dalam rangka penyegaran kepemimpinan, pengembangan karier, serta peningkatan kinerja institusi dalam memberikan pelayanan terbaik kepada masyarakat.
+Dalam sertijab tersebut, jabatan Kapolresta Sumenep resmi diserahkan dari Indra Sentanu, kepada Irwan Andy Purnamawan.
+Pergantian kepemimpinan ini merupakan hal yang wajar dalam institusi Polri, sebagai bentuk pembinaan organisasi dan personel guna menjaga kesinambungan pelaksanaan tugas kepolisian, khususnya dalam menjaga keamanan dan ketertiban masyarakat, penegakan hukum, serta pelayanan publik.
+Selama menjabat, Ariek Indra Sentanu telah menjalankan berbagai tugas dan program dalam menjaga situasi kamtibmas tetap kondusif, memperkuat sinergitas dengan Forkopimda, tokoh agama, tokoh masyarakat, serta seluruh elemen masyarakat di Kabupaten Sumenep.
+Kepemimpinan yang telah dijalankan diharapkan menjadi fondasi keberlanjutan program-program positif yang telah dibangun, sekaligus penguatan pelayanan kepolisian yang humanis, responsif, dan profesional.
+Dengan kepemimpinan baru ini, Polresta Sumenep diharapkan terus meningkatkan kinerja, menjaga soliditas internal, serta memperkuat kepercayaan masyarakat terhadap institusi Polri, demi terwujudnya situasi kamtibmas yang aman, tertib, dan kondusif di wilayah Kabupaten Sumenep. (Res/Ren/Fer)
+Berita Terbaru
+06-12-2026
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+05-12-2026
+Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+04-12-2026
+Wujud Kepedulian Sosial HAB ke-81, Kemenag Sumenep Gandeng BAZNAS Bedah Rumah Warga Banjar Timur
+04-12-2026
+49 Juru Parkir Dibina, Disperkimhub Sumenep Tertibkan Parkir dan Perkuat PAD
+04-12-2026
+Pisah Sambut Kapolresta Sumenep, Irwan Andy Purnamawan Siap Perkuat Pelayanan dan Kemitraan Masyarakat
