@@ -14824,6 +14824,58 @@
       "catatan_wp": "",
       "sidik_meta": "4b4f654670b769530e5c8dc44a26b9f26b4621c8",
       "tgl_tayang": "2026-12-06T02:22+07:00"
+    },
+    {
+      "id": "2026-12-06_surabaya-raya_evaluasi-ikk-lppd-kota-mojokerto",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Mojokerto",
+      "judul": "Pemkot Mojokerto Evaluasi 121 Indikator Kinerja LPPD 2026",
+      "url_sumber": [
+        "https://web.mojokertokota.go.id/berita/evaluasi-capaian-ikk-lppd-2026-ning-ita-minta-opd-optimalkan-kinerja-dan-ketepatan-pelaporan-9pm1svjgtl"
+      ],
+      "url_foto_sumber": "https://web.mojokertokota.go.id/images/berita/pwtvGLZZUxjmu4W2ZOKoQv6xz2be6h8BnKzdW3YY.jpg",
+      "tgl_terbit_sumber": "2026-12-04",
+      "kredit_foto": "Pemkot Mojokerto",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "LPPD 2026",
+        "IKK",
+        "Pemkot Mojokerto",
+        "Ika Puspitasari",
+        "Kinerja OPD"
+      ],
+      "jumlah_kata": 294,
+      "file_md": "artikel/2026-12-06_surabaya-raya_evaluasi-ikk-lppd-kota-mojokerto.md",
+      "catatan": "",
+      "status": "butuh_gambar",
+      "tanda_48j": true
+    },
+    {
+      "id": "2026-12-06_surabaya-raya_aduan-warga-wates-mojokerto",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Mojokerto",
+      "judul": "Dinsos Mojokerto Tindaklanjuti Aduan Dua Warga Wates",
+      "url_sumber": [
+        "https://web.mojokertokota.go.id/berita/respons-aduan-warga-pemkot-mojokerto-koordinasikan-bantuan-bagi-warga-wates-il2liqpbay"
+      ],
+      "url_foto_sumber": "https://web.mojokertokota.go.id/images/berita/lollCR4GFxO2YNNJlmAIDW2lyy1H5EC7ioXGPkgS.jpg",
+      "tgl_terbit_sumber": "2026-12-04",
+      "kredit_foto": "Pemkot Mojokerto",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Dinsos P3A",
+        "DTSEN",
+        "Bantuan Sosial",
+        "Kelurahan Wates",
+        "Kota Mojokerto"
+      ],
+      "jumlah_kata": 269,
+      "file_md": "artikel/2026-12-06_surabaya-raya_aduan-warga-wates-mojokerto.md",
+      "catatan": "",
+      "status": "butuh_gambar",
+      "tanda_48j": true
     }
   ]
 }
