@@ -1,199 +1,688 @@
-## DAFTAR https://bojonegorokab.go.id/berita
+## https://bojonegorokab.go.id/berita/10273/sukses-tingkatkan-kinerja-peternakan-disnakkan-bojonegoro-raih-tiga-penghargaan-tingkat-jatim-2026
 STATUS 200
-- Dorong Ekonomi Produktif, Disnakkan Bojonegoro Jalankan Program Beternak Itik Bagi Warga Miskin | https://bojonegorokab.go.id/berita/10281/dorong-ekonomi-produktif-disnakkan-bojonegoro-jalankan-program-beternak-itik-bagi-warga-miskin | 05 Dec 2026 Dorong Ekonomi Produktif, Disnakkan Bojonegoro Jalankan Program Beternak Itik Bagi Warga Miskin Bojonegorokab.go.id – Satu lagi inovasi Pemkab Bojonegoro un...
-- Pemkab Bojonegoro Gelar Podcast Gempur Rokok Ilegal: Tingkatkan Pengawasan Melalui Sinergi Lintas Sektor | https://bojonegorokab.go.id/berita/10278/pemkab-bojonegoro-gelar-podcast-gempur-rokok-ilegal-tingkatkan-pengawasan-melalui-sinergi-lintas-sektor | 04 Dec 2026 Pemkab Bojonegoro Gelar Podcast Gempur Rokok Ilegal: Tingkatkan Pengawasan Melalui Sinergi Lintas Sektor Bojonegorokab.go.id - Pengawasan peredaran rokok ilegal terus dila...
-- Bojonegoro Raih Penghargaan dari Kemendagri Sebagai Kabupaten Sangat Inovatif di Ajang IGA 2026 | https://bojonegorokab.go.id/berita/10280/bojonegoro-raih-penghargaan-dari-kemendagri-sebagai-kabupaten-sangat-inovatif-di-ajang-iga-2026 | 04 Dec 2026 Bojonegoro Raih Penghargaan dari Kemendagri Sebagai Kabupaten Sangat Inovatif di Ajang IGA 2026 Bojonegorokab.go.id - Kabupaten Bojonegoro meraih penghargaan 'Kabupaten Sangat Inovatif&...
-- Jelang Natal dan Tahun Baru, DKPP Bojonegoro Akan Gelar Gerakan Pangan Murah Serentak | https://bojonegorokab.go.id/berita/10279/jelang-natal-dan-tahun-baru-dkpp-bojonegoro-akan-gelar-gerakan-pangan-murah-serentak | 04 Dec 2026 Jelang Natal dan Tahun Baru, DKPP Bojonegoro Akan Gelar Gerakan Pangan Murah Serentak Bojonegorokab.go.id – Menjelang perayaan Natal 2026 dan Tahun Baru 2027, Dinas Ketahana...
-- Inovatif Bidang Pendidikan, Febty Nugraha Ningrum Raih Penghargaan Bunda PAUD Inspiratif 2026 | https://bojonegorokab.go.id/berita/10272/inovatif-bidang-pendidikan-febty-nugraha-ningrum-raih-penghargaan-bunda-paud-inspiratif-2026 | 03 Dec 2026 Inovatif Bidang Pendidikan, Febty Nugraha Ningrum Raih Penghargaan Bunda PAUD Inspiratif 2026 Bojonegorokab.go.id – Kepedulian terhadap pendidikan anak us...
-- Sukses Tingkatkan Kinerja Peternakan, Disnakkan Bojonegoro Raih Tiga Penghargaan Tingkat Jatim 2026 | https://bojonegorokab.go.id/berita/10273/sukses-tingkatkan-kinerja-peternakan-disnakkan-bojonegoro-raih-tiga-penghargaan-tingkat-jatim-2026 | 03 Dec 2026 Sukses Tingkatkan Kinerja Peternakan, Disnakkan Bojonegoro Raih Tiga Penghargaan Tingkat Jatim 2026 Bojonegorokab.go.id – Dinas Peternakan dan Perikanan (Disnak...
-- Tim Gabungan Gelar Operasi Pemberantasan Rokok Ilegal, Sisir 24 Titik di Wilayah Kecamatan Bubulan | https://bojonegorokab.go.id/berita/10274/tim-gabungan-gelar-operasi-pemberantasan-rokok-ilegal-sisir-24-titik-di-wilayah-kecamatan-bubulan | 03 Dec 2026 Tim Gabungan Gelar Operasi Pemberantasan Rokok Ilegal, Sisir 24 Titik di Wilayah Kecamatan Bubulan Bojonegorokab.go.id – Satuan Polisi Pamong Praja (Satpol PP)...
-- Rayakan HUT Ke-27, DWP Bojonegoro Terus Berkomitmen Wujudkan Keluarga yang Kuat | https://bojonegorokab.go.id/berita/10270/rayakan-hut-ke-27-dwp-bojonegoro-terus-berkomitmen-wujudkan-keluarga-yang-kuat | 03 Dec 2026 Rayakan HUT Ke-27, DWP Bojonegoro Terus Berkomitmen Wujudkan Keluarga yang Kuat Bojonegorokab.go.id – Peran penting perempuan dalam membentu...
-- pemkab@bojonegorokab.go.id | mailto:pemkab@bojonegorokab.go.id | Email pemkab@bojonegorokab.go.id dinkominfo@bojonegorokab.go.id
-- dinkominfo@bojonegorokab.go.id | mailto:dinkominfo@bojonegorokab.go.id | Email pemkab@bojonegorokab.go.id dinkominfo@bojonegorokab.go.id
-- Revisi PERBUP 35 Tahun 2015 | javascript:void(0); | 
+JUDUL: Sukses Tingkatkan Kinerja Peternakan, Disnakkan Bojonegoro Raih Tiga Penghargaan Tingkat Jatim 2026
+TGL_META: 
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/GjSi7fHJdwYXNyKb.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/GjSi7fHJdwYXNyKb.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-03-at-141133.jpeg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-03-at-141121.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png
+ISI:
+Situs Resmi Pemkab Bojonegoro
+Sukses Tingkatkan Kinerja Peternakan, Disnakkan Bojonegoro Raih Tiga Penghargaan Tingkat Jatim 2026
+Sukses Tingkatkan Kinerja Peternakan, Disnakkan Bojonegoro Raih Tiga Penghargaan Tingkat Jatim 2026
+Redaksi
+03 Dec 2026
+248 dilihat
+ Sukses Tingkatkan Kinerja Peternakan, Disnakkan Bojonegoro Raih Tiga Penghargaan Tingkat Jatim 2026
+Bojonegorokab.go.id – Dinas Peternakan dan Perikanan (Disnakkan) Kabupaten Bojonegoro meraih tiga penghargaan tingkat Provinsi Jawa Timur Tahun 2026. Penghargaan tersebut diterima langsung oleh Kepala Disnakkan Kabupaten Bojonegoro, Catur Rahayu, pada Selasa (1/12/2026) di Surabaya.
+Tiga penghargaan yang berhasil diraih Disnakkan Bojonegoro tersebut meliputi peringkat I kategori Kabupaten/Kota dengan Konsistensi Pelaporan Kelahiran Terbaik. Selanjutnya, peringkat II kategori Kabupaten dengan Kinerja Vaksinasi Penyakit Mulut dan Kuku (PMK) pada Sapi Potong Terbaik, serta peringkat II kategori Kabupaten/Kota dengan Kinerja Petugas Pelayanan Informasi Pasar Terbaik.
+Kepala Disnakkan Kabupaten Bojonegoro, Catur Rahayu, menyampaikan bahwa capaian tersebut merupakan hasil kerja keras, dedikasi, dan kolaborasi seluruh jajaran Disnakkan Bojonegoro dalam menjalankan tugas dan memberikan pelayanan kepada masyarakat.
+Menurutnya, penghargaan ini menjadi bentuk apresiasi atas upaya yang telah dilakukan dalam meningkatkan kinerja di bidang peternakan, mulai dari konsistensi pelaporan kelahiran ternak, pelaksanaan vaksinasi PMK, hingga pelayanan informasi pasar.
+“Prestasi ini diharapkan menjadi motivasi bagi seluruh jajaran Disnakkan Bojonegoro untuk terus meningkatkan kinerja dan kualitas pelayanan kepada masyarakat,” ungkapnya.
+Dengan capaian tersebut, Pemerintah Kabupaten Bojonegoro terus mendorong penguatan sektor peternakan melalui peningkatan kualitas pelayanan, pengendalian penyakit hewan, serta pengelolaan informasi yang mendukung perkembangan peternakan di Kabupaten Bojonegoro. [ai/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 8.822
+Hari ini : 725
+Bulan ini : 126.684
+Tahun ini : 3.028.376
+Total : 35.988.188
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
 
-## DAFTAR https://baghumas.bojonegorokab.go.id/berita
+## https://bojonegorokab.go.id/berita/10281/dorong-ekonomi-produktif-disnakkan-bojonegoro-jalankan-program-beternak-itik-bagi-warga-miskin
 STATUS 200
-- Bupati Bojonegoro Lantik Pengurus ASPERTIB, Perkuat Sinergi Kampus Cetak Lulusan Pencipta Lapangan Kerja | https://baghumas.bojonegorokab.go.id/berita/bupati-bojonegoro-lantik-pengurus-aspertib-perkuat-sinergi-kampus-cetak-lulusan-pencipta-lapangan-kerja | 03 Desember 2026 219 Pembaca Bupati Bojonegoro Lantik Pengurus ASPERTIB, Perkuat Sinergi Kampus Cetak Lulusan Pencipta Lapangan Kerja BOJONEGORO – Bupati Bojonegoro, Setyo Wahono, resmi melantik jajaran pengurus Asosiasi
-- Sorotan 02 Des 2026 Cegah Perundungan Sejak Dini, Pemkab Bojonegoro Perkuat Budaya Sekolah Aman dan Nyaman Baca warta | https://baghumas.bojonegorokab.go.id/berita/cegah-perundungan-sejak-dini-pemkab-bojonegoro-perkuat-budaya-sekolah-aman-dan-nyaman | 
-- Sorotan 02 Des 2026 Bupati Setyo Wahono Resmi Lantik Pengurus PMI Harapkan Semakin Responsif Dalam Kesiapsiagaan Bencana Baca warta | https://baghumas.bojonegorokab.go.id/berita/bupati-setyo-wahono-resmi-lantik-pengurus-pmi-harapkan-semakin-responsif-dalam-kesiapsiagaan-bencana | 
-- 02 Des 2026 • 45 Peringati HUT ke-27 DWP dan Hari Ibu ke-98, Wakil Bupati Dorong Perempuan Berdaya, Cerdas Digital, dan Jaga Ketahanan Kelua | https://baghumas.bojonegorokab.go.id/berita/peringati-hut-ke-27-dwp-dan-hari-ibu-ke-98-wakil-bupati-dorong-perempuan-berdaya-cerdas-digital-dan-jaga-ketahanan-keluarga | 02 Des 2026 • 45 Peringati HUT ke-27 DWP dan Hari Ibu ke-98, Wakil Bupati Dorong Perempuan Berdaya, Cerdas Digital, dan Jaga Ketahanan Keluarga Bojonegoro – Wakil Bupati Bojonegoro, Nurul Azizah dan Penasihat DWP, Cantik
-- 02 Des 2026 • 41 Wabup Nurul Azizah Tegaskan Program RTLH Harus Berbasis Data dan Prioritas Kebutuhan Masyarakat Bojonegoro – Pemerintah Kab | https://baghumas.bojonegorokab.go.id/berita/wabup-nurul-azizah-tegaskan-program-rtlh-harus-berbasis-data-dan-prioritas-kebutuhan-masyarakat | 02 Des 2026 • 41 Wabup Nurul Azizah Tegaskan Program RTLH Harus Berbasis Data dan Prioritas Kebutuhan Masyarakat Bojonegoro – Pemerintah Kabupaten Bojonegoro terus memperkuat komitmen pengentasan kemiskinan melalui progr
-- 01 Des 2026 • 153 Dampingi Gubernur Jatim Serahkan Bantuan Alsintan, Bupati Bojonegoro Perkuat Langkah Menuju Kedaulatan Pangan ​Bojonegoro- | https://baghumas.bojonegorokab.go.id/berita/dampingi-gubernur-jatim-serahkan-bantuan-alsintan-bupati-bojonegoro-perkuat-langkah-menuju-kedaulatan-pangan | 01 Des 2026 • 153 Dampingi Gubernur Jatim Serahkan Bantuan Alsintan, Bupati Bojonegoro Perkuat Langkah Menuju Kedaulatan Pangan ​Bojonegoro-Bupati Bojonegoro mendampingi Gubernur Jawa Timur Khofifah Indar Parawansa menye
-- 01 Des 2026 • 79 Serahkan Bantuan Pendidikan, Gubernur Khofifah Ajak Murid Bojonegoro Berani Bermimpi Tinggi Bojonegoro – Pemerintah Provins | https://baghumas.bojonegorokab.go.id/berita/serahkan-bantuan-pendidikan-gubernur-khofifah-ajak-murid-bojonegoro-berani-bermimpi-tinggi | 01 Des 2026 • 79 Serahkan Bantuan Pendidikan, Gubernur Khofifah Ajak Murid Bojonegoro Berani Bermimpi Tinggi Bojonegoro – Pemerintah Provinsi Jawa Timur terus memperkuat akses pendidikan bagi peserta didik dari keluarga 
-- 01 Des 2026 • 58 Pemkab Bojonegoro Perkuat Layanan Kesehatan, Perluas Akses Penanganan Jantung dan Cuci Darah Bojonegoro – Pemerintah Kabupa | https://baghumas.bojonegorokab.go.id/berita/pemkab-bojonegoro-perkuat-layanan-kesehatan-perluas-akses-penanganan-jantung-dan-cuci-darah | 01 Des 2026 • 58 Pemkab Bojonegoro Perkuat Layanan Kesehatan, Perluas Akses Penanganan Jantung dan Cuci Darah Bojonegoro – Pemerintah Kabupaten Bojonegoro terus memperkuat sektor kesehatan sebagai salah satu prioritas pe
-- 30 Nov 2026 • 1.3K Bupati Bojonegoro Apresiasi Pengabdian 57 PNS yang Memasuki Masa Purna Tugas Bojonegoro – Sebanyak 57 Pegawai Negeri Sipi | https://baghumas.bojonegorokab.go.id/berita/bupati-bojonegoro-apresiasi-pengabdian-57-pns-yang-memasuki-masa-purna-tugas | 30 Nov 2026 • 1.3K Bupati Bojonegoro Apresiasi Pengabdian 57 PNS yang Memasuki Masa Purna Tugas Bojonegoro – Sebanyak 57 Pegawai Negeri Sipil (PNS) di lingkungan Pemerintah Kabupaten Bojonegoro menerima Surat Keputusan (
-- 30 Nov 2026 • 106 Bupati Pimpin Upacara Peringatan HUT KORPRI, Hari Kesehatan Nasional, dan Hari Guru Nasional: Tegaskan Komitmen Pengabdian | https://baghumas.bojonegorokab.go.id/berita/bupati-pimpin-upacara-peringatan-hut-korpri-hari-kesehatan-nasional-dan-hari-guru-nasional-tegaskan-komitmen-pengabdian-dan-pelayanan-publik-dengan-sepenuh-hati | 30 Nov 2026 • 106 Bupati Pimpin Upacara Peringatan HUT KORPRI, Hari Kesehatan Nasional, dan Hari Guru Nasional: Tegaskan Komitmen Pengabdian dan Pelayanan Publik dengan sepenuh hati Bojonegoro — Bupati Setyo Wahono berti
-- 29 Nov 2026 • 173 Program SINGA MIKRO, Pemkab Bojonegoro Hadirkan Subsidi Bunga untuk Perkuat Modal dan Kembangkan UMKM Bojonegoro, Pemerint | https://baghumas.bojonegorokab.go.id/berita/program-singa-mikro-pemkab-bojonegoro-hadirkan-subsidi-bunga-untuk-perkuat-modal-dan-kembangkan-umkm | 29 Nov 2026 • 173 Program SINGA MIKRO, Pemkab Bojonegoro Hadirkan Subsidi Bunga untuk Perkuat Modal dan Kembangkan UMKM Bojonegoro, Pemerintah Kabupaten Bojonegoro terus memperkuat komitmen dalam mendorong pertumbuhan us
-- 28 Nov 2026 • 65 Wabup Bojonegoro Tanam Pohon Balsa di Tretes, Dorong Kelestarian Hutan dan Komoditas Ekspor ​Bojonegoro-Wakil Bupati Bojone | https://baghumas.bojonegorokab.go.id/berita/wabup-bojonegoro-tanam-pohon-balsa-di-tretes-dorong-kelestarian-hutan-dan-komoditas-ekspor | 28 Nov 2026 • 65 Wabup Bojonegoro Tanam Pohon Balsa di Tretes, Dorong Kelestarian Hutan dan Komoditas Ekspor ​Bojonegoro-Wakil Bupati Bojonegoro, Nurul Azizah, mengikuti penanaman serentak pohon balsa di lahan Perhutani 
-- 27 Nov 2026 • 501 Progres Tanggul MH. Thamrin Capai 85 Persen, Wabup Nurul Azizah Serahkan Dana Kerohiman CSR BPR Kepada Warga Terdampak Akt | https://baghumas.bojonegorokab.go.id/berita/progres-tanggul-mh-thamrin-capai-85-persen-wabup-nurul-azizah-serahkan-dana-kerohiman-csr-bpr-kepada-warga-terdampak-aktivitas-pembangunan-tanggul | 27 Nov 2026 • 501 Progres Tanggul MH. Thamrin Capai 85 Persen, Wabup Nurul Azizah Serahkan Dana Kerohiman CSR BPR Kepada Warga Terdampak Aktivitas Pembangunan Tanggul BOJONEGORO – Pemerintah Kabupaten Bojonegoro melalui 
+JUDUL: Dorong Ekonomi Produktif, Disnakkan Bojonegoro Jalankan Program Beternak Itik Bagi Warga Miskin
+TGL_META: 
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/S0LqikQ0VSyZ1W4U.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/S0LqikQ0VSyZ1W4U.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/insentif-1.png
+ISI:
+Situs Resmi Pemkab Bojonegoro
+Dorong Ekonomi Produktif, Disnakkan Bojonegoro Jalankan Program Beternak Itik Bagi Warga Miskin
+Dorong Ekonomi Produktif, Disnakkan Bojonegoro Jalankan Program Beternak Itik Bagi Warga Miskin
+Redaksi
+05 Dec 2026
+119 dilihat
+ Dorong Ekonomi Produktif, Disnakkan Bojonegoro Jalankan Program Beternak Itik Bagi Warga Miskin
+Bojonegorokab.go.id – Satu lagi inovasi Pemkab Bojonegoro untuk meningkatkan kesejahteraan masyarakat melalui pemberdayaan ekonomi produktif. Yakni melalui Program GEMBIRA (Gerakan Masyarakat Beternak Itik Sejahtera), yakni pemberian bantuan sarana budidaya ternak itik kepada keluarga miskin sebagai stimulan untuk mengembangkan usaha peternakan.
+Kepala Bidang Kesehatan Hewan, Pengolahan dan Pemasaran Hasil Peternakan yang berada di bawah naungan Dinas Peternakan dan Perikanan (Disnakkan), drh. Lutfi Nurrahman menyampaikan Program ini menyasar masyarakat miskin yang masuk dalam Data Tunggal Sosial dan Ekonomi Nasional (DTSEN) desil 1–5 serta memenuhi persyaratan teknis. Pada tahun 2026, jumlah sasaran penerima manfaat program GEMBIRA sebanyak 100 Keluarga Penerima Manfaat (KPM).
+“Program GEMBIRA memiliki konsep pemberdayaan yang serupa dengan program GAYATRI. Namun, keduanya memiliki perbedaan pada komoditas bantuan yang diberikan. Jika GAYATRI berfokus pada pengembangan ayam petelur, maka GEMBIRA memberikan bantuan berupa itik petelur,” jelasnya.
+Setiap KPM menerima paket bantuan berupa 20 ekor itik betina dara, 2 ekor itik jantan, 200 kilogram pakan, 1 roll paranet, serta obat-obatan untuk mendukung kegiatan budidaya. Adapun pelaksanaan program GEMBIRA di Kecamatan Kanor menjangkau lima desa, yakni Desa Pilang, Prigi, Sumberwangi, Pesen, dan Kabalan.
+“Sebelum pendistribusian bantuan, para KPM terlebih dahulu diberikan bimbingan teknis (bimtek) sebagai bekal pengetahuan dalam mengelola dan memelihara ternak itik dengan baik,” imbuhnya.
+Program ini memiliki sejumlah tujuan, di antaranya meningkatkan populasi ternak itik di Kabupaten Bojonegoro, meningkatkan produksi telur itik sebagai sumber pangan dan pendapatan masyarakat, serta memberdayakan keluarga miskin melalui usaha peternakan itik petelur.
+“Selain itu, GEMBIRA diharapkan mampu menambah pendapatan KPM sekaligus mendukung percepatan penurunan angka kemiskinan di Kabupaten Bojonegoro,” tandasnya.
+Dari program ini diharap seluruh penerima manfaat dapat mengelola bantuan dengan baik dan mengembangkan paket bantuan yang telah diberikan. Dengan demikian, program GEMBIRA tidak hanya menjadi bantuan stimulan, tetapi juga dapat berkembang menjadi sumber pendapatan baru yang berkelanjutan bagi keluarga penerima manfaat
+“Melalui program ini, Pemkab Bojonegoro berkomitmen terus mendorong penguatan ekonomi masyarakat melalui sektor peternakan, sehingga mampu meningkatkan kesejahteraan keluarga sekaligus mendukung upaya percepatan pengentasan kemiskinan di Kabupaten Bojonegoro,” pungkasnya. [ai/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 8.822
+Hari ini : 725
+Bulan ini : 126.684
+Tahun ini : 3.028.376
+Total : 35.988.188
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
 
-## DAFTAR https://tubankab.go.id/home
+## https://diskominfo.lamongankab.go.id/posting/66075
 STATUS 200
-- Tupoksi Pemerintah Kabupaten | https://tubankab.go.id/page/tupoksi-pemerintah-kabupaten | 
-- Produk Unggulan dan Wisata Kuliner | https://tubankab.go.id/page/produk-unggulan | 
-- Dorong Produktivitas dan … | https://tubankab.go.id/entry/dorong-produktivitas-dan-inovasi-berkelanjutan-pabrik-tuban-raih-siddhakarya-2026 | 
-- Bupati Tuban Bersinergi … | https://tubankab.go.id/entry/bupati-tuban-bersinergi-forkopimda-tuban-bangun-kembali-rumah-korban-kebakaran-di-sumurgung-dan-beri-layanan-kesehatan | 
-- Hadapi Tantangan Iklim, … | https://tubankab.go.id/entry/hadapi-tantangan-iklim-wagub-emil-dardak-dorong-percepatan-tanam-berbasis-teknologi-di-jatim | 
-- Kegiatan Bupati dan Wakil Bupati | https://tubankab.go.id/categories/kegiatan-bupati-dan-wakil-bupati | 
-- Sugiantoro Pimpin PERSAKMI … | https://tubankab.go.id/entry/sugiantoro-pimpin-persakmi-tuban-periode-2026-2030-dorong-kolaborasi-pembangunan-kesehatan | Umum Sugiantoro Pimpin PERSAKMI … 05 December 2026 20:32 Yavid
-- Kabupaten Tuban Raih Predikat … | https://tubankab.go.id/entry/kabupaten-tuban-raih-predikat-sangat-inovatif-2026-jumlah-inovasi-daerah-meningkat | Kegiatan Pemerintahan Kabupaten Tuban Raih Predikat … 04 December 2026 15:59 Yavid
-- Tuban Raih Peringkat I Jawa … | https://tubankab.go.id/entry/tuban-raih-peringkat-i-jawa-timur-untuk-kinerja-pengobatan-pmk-tahun-2026 | Kegiatan Pemerintahan Tuban Raih Peringkat I Jawa … 04 December 2026 15:33 Yavid
-- Pemkab Tuban Kolaborasikan … | https://tubankab.go.id/entry/pemkab-tuban-kolaborasikan-bpbd-dan-baznas-untuk-bangun-kembali-rumah-warga-terdampak-kebakaran | Kegiatan Pemerintahan Pemkab Tuban Kolaborasikan … 03 December 2026 14:20 Yavid
-- 18 Sekolah di Tuban Raih … | https://tubankab.go.id/entry/18-sekolah-di-tuban-raih-penghargaan-adiwiyata-nasional-dan-mandiri-dlhp-tekankan-keberlanjutan-gerakan-peduli-lingkungan | Kegiatan Pemerintahan 18 Sekolah di Tuban Raih … 03 December 2026 12:52 Yavid
-- Gubernur Jatim Tekankan Sinergi TPID dan TP2DD, Bupati Tuban Siap Perkuat Pengendalian Inflasi dan Digitalisasi | https://tubankab.go.id/entry/gubernur-jatim-tekankan-sinergi-tpid-dan-tp2dd-bupati-tuban-siap-perkuat-pengendalian-inflasi-dan-digitalisasi | Gubernur Jatim Tekankan Sinergi TPID dan TP2DD, Bupati Tuban Siap Perkuat Pengendalian Inflasi dan Digitalisasi 26 February 2026 17:56 Yavid Tubankab - Gubernur Jawa Timur Khofifah Indar Parawansa memimpin High Level Mee
-- Bupati Lindra Ajak Pelajar … | https://tubankab.go.id/entry/bupati-lindra-ajak-pelajar-tuban-tanamkan-nasionalisme-dan-semangat-persatuan | Bupati Lindra Ajak Pelajar … 02 December 2026 14:14 Yavid
-- Gerakan Pangan Murah di … | https://tubankab.go.id/entry/gerakan-pangan-murah-di-tuban-khofifah-dorong-stabilitas-harga-dan-peluang-ekspor-umkm | Gerakan Pangan Murah di … 01 December 2026 22:04 Yavid
-- KADO INDAH PADA HARI JADI TUBAN 732 | https://tubankab.go.id/gallery/kado-indah-pada-hari-jadi-tuban-732 | KADO INDAH PADA HARI JADI TUBAN 732 13 November 2025 09:32
-- HARI JADI 732 KABUPATEN TUBAN | https://tubankab.go.id/gallery/hari-jadi-732-kabupaten-tuban | HARI JADI 732 KABUPATEN TUBAN 13 November 2025 09:16
-- PERINGATAN HARI PAHLAWAN 2025 | https://tubankab.go.id/gallery/peringatan-hari-pahlawan-2025 | PERINGATAN HARI PAHLAWAN 2025 11 November 2025 08:54
-- Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban | https://tubankab.go.id/announcement/pengumuman-hasil-akhir-seleksi-calon-direktur-pdam-tirta-lestari-kabupaten-tuban | 
-- Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA) | https://tubankab.go.id/announcement/pengumuman-hasil-akhir-seleksi-calon-komisaris-pt-ronggolawe-sukses-mandiri-perseroda | 
-- Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA) | https://tubankab.go.id/announcement/pengumuman-hasil-akhir-seleksi-calon-direktur-pt-ronggolawe-sukses-mandiri-perseroda | 
-- Desa Digital : Menuju Tuban Smart City | https://tubankab.go.id/video/desa-digital-menuju-tuban-smart-city | 
-- UPACARA PENGIBARAN BENDERA HUT KE-79 RI DI GOR RANGGA JAYA ANORAGA TUBAN | https://tubankab.go.id/video/upacara-pengibaran-bendera-hut-ke-79-ri-di-gor-rangga-jaya-anoraga-tuban | 
-- MAS LINDRA KUKUHKAN PASKIBRAKA KABUPATEN TUBAN 2024 | https://tubankab.go.id/video/mas-lindra-kukuhkan-paskibraka-kabupaten-tuban-2024 | 
+JUDUL: Lamongan Makin Tertata, Makin Megilan! | Dinas Komunikasi dan Informatika Kabupaten Lamongan
+TGL_META: 
+OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/af7e24a5f9fda8e2d2faed3784ad4cc0.png
+GAMBAR: https://diskominfo.lamongankab.go.id/assets/img/branding/lamongan-megilan-putih.png | https://diskominfo.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/af7e24a5f9fda8e2d2faed3784ad4cc0.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91eae91d752071675c5463925f191028.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3bbba1be1b3a308ddf88ae2a22487bef.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a16200a58222b52c51f7b27387b74485.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/61f18f482c2eef2690fb099bcaf84052.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a9cc0f3da950c09fdffded5b2e92789d.png
+ISI:
+Lamongan Makin Tertata, Makin Megilan! | Dinas Komunikasi dan Informatika Kabupaten Lamongan
+ Pemerintah Kabupaten Lamongan 
+lamongankab.go.id 
+Berita 
+Lamongan Makin Tertata, Makin Megilan!
+Jumat, 04 Desember 2026 
+•
+127 dilihat 
+Dianggap memiliki kualitas yang baik dalam perencanaan dan pengaturan serta pengendalian pemanfaatan ruang, Pemerintah Kabupaten Lamongan melalui Dinas Bina Marga, Cipta Karya, dan Tata Ruang Lamongan pada 9 November lalu berhasil memperoleh Penghargaan Penilaian Kinerja Penyelenggaraan Penataan Ruang Tahun 2026 berpredikat baik, dengan nilai 92,91 dari Gubernur Jawa Timur.
+Penghargaan ini diberikan sebagai bentuk apresiasi atas hasil audit dan evaluasi kinerja Pemkab Lamongan dalam mengatur, membina, melaksanakan, dan mengawasi tata ruang sesuai ketentuan yang berlaku. Selain itu, juga merupakan bentuk komitmen kuat Pemkab Lamongan dalan mewujudkan penyelenggaraan penataan ruang yang tertib, terarah, dan berkelanjutan.
+Diperolehnya penghargaan ini juga diharapkan dapat menjadi motivasi untuk terus meningkatkan kualitas perencanaan, pemanfaatan, dan pengendalian pemanfaatan ruang, guna mewujudkan Lamongan yang semakin maju, tertata, dan berdaya saing.
+“Penghargaan ini merupakan bentuk apresiasi sekaligus motivasi bagi Kabupaten Lamongan untuk terus meningkatkan kualitas penyelenggaraan penataan ruang. Semoga kedepannya kami dapat terus berkomitmen mewujudkan tata ruang yang tertib, terencana, berkelanjutan, dan mampu mendukung pembangunan serta kesejahteraan masyarakat Lamongan," ujar Bupati Lamongan Yuhronur Efendi.
+Topik: 
+#100% Pelayanan Publik Berkualitas
+#Infrastruktur
+#Lamongan Hijau
+#Pelayanan Publik
+#Penghargaan
+Bagikan: 
+Berita
+Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional
+04 Desember 2026 
+Berita
+Tumbuh di Tengah Keterbatasan
+04 Desember 2026 
+Berita
+Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
+04 Desember 2026 
+Berita
+SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
+04 Desember 2026 
+Berita
+Lamongan Sukses Kawal Program IB dan Vaksinasi PMK
+04 Desember 2026 
+Berita
+Sekolah Hijau Berprestasi, Adiwiyata Jadi Apresiasi
+01 Desember 2026 
+Berita
+Kenalan Yuk sama KIM!
+01 Desember 2026 
+Berita
+KORPRI Tidak Boleh Mager!
+01 Desember 2026 
+Berita
+Bukan Sekadar Cek Gratis, CKG Jadi Upaya Lindungi Ratusan Ribu Warga Lamongan
+30 November 2026 
+Berita
+Pangkas Biaya Tani Cabai dan Melon hingga 50 Persen
+30 November 2026 
+Berita
+Dedikasi Panjang Berbuah Apresiasi
+30 November 2026 
+Berita
+Bus Sekolah Gratis untuk Disabilitas
+30 November 2026 
+ Pencarian 
+ Kategori Publikasi 
+Agenda
+Berita
+Informasi
+Pengumuman
+Siaran Pers
+ LAPOR! 
+ lamongankab.go.id 
+01
+Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional
+ 04 Desember 2026 
+02
+Tumbuh di Tengah Keterbatasan
+ 04 Desember 2026 
+03
+Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
+ 04 Desember 2026 
+04
+SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
+ 04 Desember 2026 
+05
+Lamongan Makin Tertata, Makin Megilan!
+ 04 Desember 2026 
+ Lihat Portal Berita
 
-## DAFTAR https://diskominfo.lamongankab.go.id/
+## https://diskominfo.lamongankab.go.id/posting/66076
 STATUS 200
-- Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional | https://diskominfo.lamongankab.go.id/posting/66081 | Berita Terbaru Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional Jumat, 04 Desember 2026
-- Frequently Asked Questions (FAQ) | https://diskominfo.lamongankab.go.id/faq | 
-- Survei Kepuasan Masyarakat | https://senyumla.lamongankab.go.id/ | 
-- Tumbuh di Tengah Keterbatasan 04 Desember 2026 | https://diskominfo.lamongankab.go.id/posting/66080 | Tumbuh di Tengah Keterbatasan 04 Desember 2026 Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI! 04 Desember 2026 SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel 04 Desember 2026 Lamongan Makin Tertata
-- Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI! 04 Desember 2026 | https://diskominfo.lamongankab.go.id/posting/66077 | Tumbuh di Tengah Keterbatasan 04 Desember 2026 Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI! 04 Desember 2026 SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel 04 Desember 2026 Lamongan Makin Tertata
-- SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel 04 Desember 2026 | https://diskominfo.lamongankab.go.id/posting/66076 | Tumbuh di Tengah Keterbatasan 04 Desember 2026 Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI! 04 Desember 2026 SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel 04 Desember 2026 Lamongan Makin Tertata
-- Lamongan Makin Tertata, Makin Megilan! 04 Desember 2026 | https://diskominfo.lamongankab.go.id/posting/66075 | Tumbuh di Tengah Keterbatasan 04 Desember 2026 Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI! 04 Desember 2026 SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel 04 Desember 2026 Lamongan Makin Tertata
-- 07 Sep Pakta Integritas dan Komitmen Anti Kecurangan | https://diskominfo.lamongankab.go.id/posting/59624 | 07 Sep Pakta Integritas dan Komitmen Anti Kecurangan 06 Jul Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan 02 Jul Dinas Komunikasi dan Informatika Kabupaten Lamongan Ril
-- 06 Jul Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan | https://diskominfo.lamongankab.go.id/posting/56120 | 07 Sep Pakta Integritas dan Komitmen Anti Kecurangan 06 Jul Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan 02 Jul Dinas Komunikasi dan Informatika Kabupaten Lamongan Ril
-- 02 Jul Dinas Komunikasi dan Informatika Kabupaten Lamongan Rilis Hasil Survei Kepuasan Masyarakat Semester 1 Tahun 2026 | https://diskominfo.lamongankab.go.id/posting/56408 | 07 Sep Pakta Integritas dan Komitmen Anti Kecurangan 06 Jul Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan 02 Jul Dinas Komunikasi dan Informatika Kabupaten Lamongan Ril
-- 23 Jun Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelolaan Pengaduan Pelayanan Publik | https://diskominfo.lamongankab.go.id/posting/54997 | 07 Sep Pakta Integritas dan Komitmen Anti Kecurangan 06 Jul Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan 02 Jul Dinas Komunikasi dan Informatika Kabupaten Lamongan Ril
-- 08 Jun Surat Keputusan Standar Pelayanan pada Dinas Komunikasi dan Informatika Kabupaten Lamongan | https://diskominfo.lamongankab.go.id/posting/53762 | 07 Sep Pakta Integritas dan Komitmen Anti Kecurangan 06 Jul Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan 02 Jul Dinas Komunikasi dan Informatika Kabupaten Lamongan Ril
-- 04 Jun Surat Keputusan Pengelola Pengaduan Pelayanan Publik pada Dinas Komunikasi dan Informatika Kabupaten Lamongan Tahun 2026 | https://diskominfo.lamongankab.go.id/posting/53590 | 07 Sep Pakta Integritas dan Komitmen Anti Kecurangan 06 Jul Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan 02 Jul Dinas Komunikasi dan Informatika Kabupaten Lamongan Ril
-- 22 Okt Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital | https://diskominfo.lamongankab.go.id/posting/63047 | 22 Okt Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital 15 Okt [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 17 Agu [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI H
-- 15 Okt [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 | https://diskominfo.lamongankab.go.id/posting/63105 | 22 Okt Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital 15 Okt [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 17 Agu [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI H
-- 17 Agu [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI HUT KE-81 RI | KABUPATEN LAMONGAN | https://diskominfo.lamongankab.go.id/posting/59675 | 22 Okt Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital 15 Okt [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 17 Agu [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI H
-- 17 Agu [LIVE ] UPACARA PENURUNAN BENDERA MERAH PUTIH HUT KE-81 | https://diskominfo.lamongankab.go.id/posting/59667 | 22 Okt Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital 15 Okt [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 17 Agu [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI H
-- 18 Jun [LIVE] Pengukuhan Hafidz Hafidzah | https://diskominfo.lamongankab.go.id/posting/54785 | 22 Okt Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital 15 Okt [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 17 Agu [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI H
-- 25 Mei [LIVE] Kirab Budaya dan Pasamuan Agung Hari Jadi Lamongan ke-457 | https://diskominfo.lamongankab.go.id/posting/52786 | 22 Okt Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital 15 Okt [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 17 Agu [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI H
-- 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA | https://diskominfo.lamongankab.go.id/posting/62381 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 | https://diskominfo.lamongankab.go.id/posting/62379 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI | https://diskominfo.lamongankab.go.id/posting/62375 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETNIS DI LAMONGAN | https://diskominfo.lamongankab.go.id/posting/62373 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 02 Sep PERUBAHAN APBD 2026 FOKUS KEBUTUHAN PRIORITAS | https://diskominfo.lamongankab.go.id/posting/62369 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 01 Sep PEMKAB LAMONGAN BERHASIL MITIGASI KEKERINGAN PADA MT II | https://diskominfo.lamongankab.go.id/posting/62367 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 26 Agu WISUDA SELANTANG, 208 LANSIA LAMONGAN SIAP MENJADI PRIBADI SEHAT DAN BERDAYA | https://diskominfo.lamongankab.go.id/posting/62359 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 26 Agu MEGPRENEUR 2026 BUKA PELUANG USAHA WIRAUSAHA MUDA | https://diskominfo.lamongankab.go.id/posting/62358 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 20 Agu PULUHAN PASANGAN DI LAMONGAN IKUTI ISBAT NIKAH TERPADU | https://diskominfo.lamongankab.go.id/posting/62355 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- 17 Agu HUT KE-81 RI, PEMKAB LAMONGAN SERAHKAN TALI ASIH VETERAN HINGGA REMISI | https://diskominfo.lamongankab.go.id/posting/62354 | 14 Sep KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA 11 Sep LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 07 Sep JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI 05 Sep PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETN
-- Rekapitulasi Layanan Aspirasi dan Pengaduan Online Rakyat (LAPOR!) Dinas Komunikasi dan Informatika Kabupaten Lamongan Bulan Oktober 2026 12 | https://diskominfo.lamongankab.go.id/posting/64907 | 
-- Rekapitulasi Layanan Aspirasi dan Pengaduan Online Rakyat (LAPOR!) Bulan Oktober 2026 12 November 2026 | https://diskominfo.lamongankab.go.id/posting/64898 | 
-- 2 Tahun Pertama Pemerintahan, Kerja Nyata untuk Negeri 27 Oktober 2026 | https://diskominfo.lamongankab.go.id/posting/63628 | 
-- Rekapitulasi Layanan Aspirasi dan Pengaduan Online Rakyat (LAPOR!) Dinas Komunikasi dan Informatika Kabupaten Lamongan Bulan September 2026  | https://diskominfo.lamongankab.go.id/posting/63480 | 
-- Rekapitulasi Layanan Aspirasi dan Pengaduan Online Rakyat (LAPOR!) Bulan September 2026 23 Oktober 2026 | https://diskominfo.lamongankab.go.id/posting/63475 | 
-- Rekapitulasi Layanan Aspirasi dan Pengaduan Online Rakyat (LAPOR!) Dinas Komunikasi dan Informatika Kabupaten Lamongan Bulan Agustus 2026 14 | https://diskominfo.lamongankab.go.id/posting/61071 | 
-- Terindikasi Hoaks [HOAKS] Tautan Bansos Pelajar dari Kemensos 09 November 2026 | https://diskominfo.lamongankab.go.id/posting/64619 | 
-- Terindikasi Hoaks [HOAKS] Waspada Pesan Whatsapp Palsu Mengatasnamakan Dinas Komunikasi dan Informatika Kabupaten Lamongan 06 November 2026 | https://diskominfo.lamongankab.go.id/posting/64596 | 
-- Terindikasi Hoaks [HOAKS] Tautan Lowongan Kerja PLN 2026 06 November 2026 | https://diskominfo.lamongankab.go.id/posting/64546 | 
-- Terindikasi Hoaks [HOAKS] Tautan Lowongan Kerja Nutrifood Indonesia 30 September 2026 | https://diskominfo.lamongankab.go.id/posting/62122 | 
-- Terindikasi Hoaks [HOAKS] Alat Makan Tembaga Mampu Menetralkan Racun dalam Tubuh 30 September 2026 | https://diskominfo.lamongankab.go.id/posting/62121 | 
-- Terindikasi Hoaks [HOAKS] Video Laut Merak Kering Imbas Erupsi Gunung Anak Krakatau 29 September 2026 | https://diskominfo.lamongankab.go.id/posting/62086 | 
-- Terindikasi Hoaks [HOAKS] Purbaya Minta Dukungan Bongkar Korupsi Setelah Tak Jabat Menkeu 22 September 2026 | https://diskominfo.lamongankab.go.id/posting/61531 | 
-- Terindikasi Hoaks [HOAKS] DPRD Kota Malang Hentikan Program Makan Bergizi Gratis 09 September 2026 | https://diskominfo.lamongankab.go.id/posting/60964 | 
-- Terindikasi Hoaks [HOAKS] Tautan Pendaftaran Bantuan Sejahtera Purna Bakti 2026 untuk Pensiunan PNS 09 September 2026 | https://diskominfo.lamongankab.go.id/posting/60963 | 
-- Terindikasi Hoaks [HOAKS] Kebakaran Hutan Kalimantan Merambat ke Pemukiman Brunei Darussalam 09 September 2026 | https://diskominfo.lamongankab.go.id/posting/60962 | 
+JUDUL: SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel | Dinas Komunikasi dan Informatika Kabupaten Lamongan
+TGL_META: 
+OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/61f18f482c2eef2690fb099bcaf84052.png
+GAMBAR: https://diskominfo.lamongankab.go.id/assets/img/branding/lamongan-megilan-putih.png | https://diskominfo.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/61f18f482c2eef2690fb099bcaf84052.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91eae91d752071675c5463925f191028.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3bbba1be1b3a308ddf88ae2a22487bef.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a16200a58222b52c51f7b27387b74485.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/af7e24a5f9fda8e2d2faed3784ad4cc0.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a9cc0f3da950c09fdffded5b2e92789d.png
+ISI:
+SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel | Dinas Komunikasi dan Informatika Kabupaten Lamongan
+ Pemerintah Kabupaten Lamongan 
+lamongankab.go.id 
+Berita 
+SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
+Jumat, 04 Desember 2026 
+•
+123 dilihat 
+Kemudahan membayar pajak daerah kini semakin dekat dengan masyarakat. Melalui inovasi digital SIMAYA (Sistem Informasi Pembayaran), Pemerintah Kabupaten Lamongan terus mendorong pelayanan perpajakan yang praktis, transparan, dan akuntabel. Konsistensi tersebut mengantarkan Badan Pendapatan Daerah (Bapenda) Kabupaten Lamongan meraih penghargaan Program Unggulan Terbaik Kedua Kategori Layanan Sistem Pembayaran dari Menteri Koordinator Bidang Perekonomian, pada 29 Juli 2026 lalu di Jakarta.
+SIMAYA mulai diterapkan pada tahun 2023, yangamna merupakan layanan pembayaran Pajak Bumi dan Bangunan Perdesaan dan Perkotaan (PBB-P2) berbasis digital. Untuk penggunaannya, masyarakat cukup mengakses laman simaya.bapenda-lamongan.com, memasukkan Nomor Objek Pajak (NOP), kemudian melakukan generate QRIS untuk menyelesaikan pembayaran. Melalui sistem ini, masyarakat juga dapat memantau realisasi pembayaran pajak secara real time.
+Bupati Lamongan Yuhronur Efendi menyampaikan bahwa inovasi SIMAYA menjadi salah satu bentuk komitmen pemerintah daerah dalam menghadirkan pelayanan publik yang semakin mudah sekaligus memperkuat tata kelola pendapatan daerah.
+"Digitalisasi pelayanan pajak bukan hanya tentang memudahkan masyarakat dalam melakukan pembayaran, tetapi juga membangun transparansi, meningkatkan kepatuhan wajib pajak, serta memperkuat kepercayaan masyarakat kepada pemerintah. Kami ingin pelayanan semakin mudah diakses dan penerimaan daerah dapat dikelola secara optimal," tutur Bupati yang akrab disapa Pak Yes.
+Penerapan SIMAYA tentu membawa dampak postingan, terlihat dari peningkatan realisasi penerimaan PBB-P2. Pada 2022, realisasi tercatat sebesar 43,07 miliar. Angka tersebut terus meningkat menjadi 44,74 miliar pada 2023, 49,97 miliar pada 2024, hingga mencapai 58,16 miliar pada 2025. Secara keseluruhan, terjadi peningkatan sebesar 35 persen dalam kurun waktu 2022–2025.
+Pertumbuhan tersebut sejalan dengan meningkatnya pemanfaatan layanan digital. Jumlah pengguna SIMAYA yang semula 113 orang pada 2023 melonjak menjadi 1.862 orang pada 2024, dan mencapai 72.432 orang pada 2025. Tingkat kepatuhan wajib pajak juga meningkat dari 85 persen pada 2023 menjadi 94 persen pada 2024, hingga mencapai 99 persen pada 2025.
+Ke depan, SIMAYA diharapkan terus mendorong perubahan pola pembayaran pajak dari sistem kolektif menuju pembayaran mandiri secara digital. Selain meningkatkan ketepatan waktu pembayaran dan kesadaran masyarakat, inovasi ini juga memperkuat administrasi perpajakan berbasis data serta menekan potensi kebocoran penerimaan daerah.
+Topik: 
+#100% Pelayanan Publik Berkualitas
+#Ekoni
+#Inovasi Daerah
+#Pelayanan Publik
+#Pendapatan Asli Daerah (PAD)
+#Transformasi Digitalisasi Pelayanan Publik
+Bagikan: 
+Berita
+Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional
+04 Desember 2026 
+Berita
+Tumbuh di Tengah Keterbatasan
+04 Desember 2026 
+Berita
+Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
+04 Desember 2026 
+Berita
+Lamongan Makin Tertata, Makin Megilan!
+04 Desember 2026 
+Berita
+Lamongan Sukses Kawal Program IB dan Vaksinasi PMK
+04 Desember 2026 
+Berita
+Sekolah Hijau Berprestasi, Adiwiyata Jadi Apresiasi
+01 Desember 2026 
+Berita
+Kenalan Yuk sama KIM!
+01 Desember 2026 
+Berita
+KORPRI Tidak Boleh Mager!
+01 Desember 2026 
+Berita
+Bukan Sekadar Cek Gratis, CKG Jadi Upaya Lindungi Ratusan Ribu Warga Lamongan
+30 November 2026 
+Berita
+Pangkas Biaya Tani Cabai dan Melon hingga 50 Persen
+30 November 2026 
+Berita
+Dedikasi Panjang Berbuah Apresiasi
+30 November 2026 
+Berita
+Bus Sekolah Gratis untuk Disabilitas
+30 November 2026 
+ Pencarian 
+ Kategori Publikasi 
+Agenda
+Berita
+Informasi
+Pengumuman
+Siaran Pers
+ LAPOR! 
+ lamongankab.go.id 
+01
+Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional
+ 04 Desember 2026 
+02
+Tumbuh di Tengah Keterbatasan
+ 04 Desember 2026 
+03
+Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
+ 04 Desember 2026 
+04
+SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
+ 04 Desember 2026 
+05
+Lamongan Makin Tertata, Makin Megilan!
+ 04 Desember 2026 
+ Lihat Portal Berita
 
-## DAFTAR https://www.kedirikab.go.id/
+## https://ponorogo.go.id/2026/12/05/ganti-kata-kasihan-dengan-dukungan-berdayakan-penyandang-disabilitas-di-ponorogo-agar-mandiri/
 STATUS 200
-- AYO MANFAATKAN APLIKASI KESATU | https://www.kedirikab.go.id/detailhighlight/ayo-manfaatkan-aplikasi-kesat | AYO MANFAATKAN APLIKASI KESATU Urus izin usaha nggak perlu ribet lagi! Sekarang semua layanan perizinan & non perizinan DPMPTSP Kab. Kediri udah ada dalam 1 aplikasi KESATU - Kediri Satu Pintu Semua bisa diakses dari HP 
-- Petikan Putusan Pengadilan Nomor 134/Pid.B/2026/PN | https://www.kedirikab.go.id/detailhighlight/petikan-putusan-pengadilan-nomor-134pidb2026pn-gpr-an-terpidana-mgiono-als-gentong-bin-slamet | Petikan Putusan Pengadilan Nomor 134/Pid.B/2026/PN Petikan Putusan Pengadilan Nomor 134/Pid.B/2026/PN
-- Rekapitulasi Aduan Masyarakat Halo Masbup 2.0 Edisi Juli 2026 | https://www.kedirikab.go.id/detailhighlight/rekapitulasi-aduan-masyarakat-halo-masbup-20-edisi-juli-2026 | Rekapitulasi Aduan Masyarakat Halo Masbup 2.0 Edisi Juli 2026 Penasaran nggak sih apa saja yang jadi fokus perhatian warga di bulan Juli ? Yuk, intip Laporan Aduan Masyarakat melalui Aplikasi Halo Masbup 2.0 edisi bulan 
-- Rekapitulasi Aduan Masyarakat Halo Masbup 2.0 Edisi Juni 2026 | https://www.kedirikab.go.id/detailhighlight/rekapitulasi-aduan-masyarakat-halo-masbup-20-edisi-juni-2026 | Rekapitulasi Aduan Masyarakat Halo Masbup 2.0 Edisi Juni 2026 Partisipasi masyarakat dalam menyampaikan aspirasi, pengaduan, dan masukan terus menunjukkan hasil yang positif. Selama bulan Juni 2026, tercatat 242 aduan ma
-- Rekapitulasi Pelaksanaan Rencana Aksi Tindak Lanjut Hasil Survei Penilaian Integritas (SPI) | https://www.kedirikab.go.id/detailhighlight/rekapitulasi-pelaksanaan-rencana-aksi-tindak-lanjut-hasil-survei-penilaian-integritas-spi | Rekapitulasi Pelaksanaan Rencana Aksi Tindak Lanjut Hasil Survei Penilaian Integritas (SPI) Pemerintah Kabupaten Kediri beserta jajarannya dengan dikoordinasikan oleh inspektorat berhasil menuntaskan seluruh Rencana Aksi
-- Sambut Sensus Ekonomi 2026 | https://www.kedirikab.go.id/detailhighlight/sambut-sensus-ekonomi-2026 | Sambut Sensus Ekonomi 2026 Mari mengenal lebih dekat Sensus Ekonomi 2026 (SE2026). SE2026 akan dilaksanakan BPS pada 1 Mei - 31 Agustus 2026. Mari bersama Mencatat Ekonomi Indonesia! #SE2026
-- Pemerintah Kabupaten Kediri | https://www.kedirikab.go.id/detailhighlight/pemerintah-kabupaten-kediri | Pemerintah Kabupaten Kediri Alamat : Jalan Soekarno Hatta Nomor 1, Kecamatan Ngasem, Kabupaten Kediri Hubungi Kami : (0354) 696714 Email : [email protected] Waktu Pelayanan : Senin - Kamis : 07.15 - 15.30 | Jumat : 07.00
-- Daftar Informasi di Kecualikan Tahun 2026 | https://www.kedirikab.go.id/detailhighlight/daftar-informasi-di-kecualikan-tahun-2026 | Daftar Informasi di Kecualikan Tahun 2026 Daftar Informasi yang Dikecualikan Tahun 2026 memuat informasi yang telah ditetapkan sebagai informasi yang dikecualikan dari akses publik sesuai dengan ketentuan peraturan perun
-- Laporan Aduan Masyarakat Aplikasi Hao Masbup Edisi Agustus 2026 | https://www.kedirikab.go.id/detailhighlight/laporan-aduan-masyarakat-aplikasi-hao-masbup-edisi-agustus-2026 | Laporan Aduan Masyarakat Aplikasi Hao Masbup Edisi Agustus 2026 Penasaran nggak sih apa saja yang jadi fokus perhatian warga di bulan Agustus? Yuk, intip Rekap Laporan Aduan Masyarakat melalui Aplikasi Halo Masbup 2.0 ed
-- Puskesmas Plosoklaten Raih Penghargaan Puskesmas Terbaik Capaian CKG Anak Balita 2026 | https://www.kedirikab.go.id/detailhighlight/puskesmas-plosoklaten-raih-penghargaan-puskesmas-terbaik-capaian-ckg-anak-balita-2026 | Puskesmas Plosoklaten Raih Penghargaan Puskesmas Terbaik Capaian CKG Anak Balita 2026 Kabupaten Kediri – Puskesmas Plosoklaten berhasil meraih penghargaan sebagai Puskesmas Terbaik kategori Capaian CKG Anak Balita Tahun 
-- Kolaborasi Pemkab Kediri dan TNI, Jembatan Perintis Garuda Hubungkan Akses Antarwilayah | https://www.kedirikab.go.id/detailberita/kolaborasi-pemkab-kediri-dan-tni-jembatan-perintis-garuda-hubungkan-akses-antarwilayah | 03/12/2026 14:25 Kolaborasi Pemkab Kediri dan TNI, Jembatan Perintis Garuda Hubungkan Akses Antarwilayah
-- Bisnis Barber Makin Menjanjikan, Pemkab Kediri Bekali Warga Keterampilan dan Strategi Usaha | https://www.kedirikab.go.id/detailberita/bisnis-barber-makin-menjanjikan-pemkab-kediri-bekali-warga-keterampilan-dan-strategi-usaha | 02/12/2026 15:53 Bisnis Barber Makin Menjanjikan, Pemkab Kediri Bekali Warga Keterampilan dan Strategi Usaha
-- Mas Dhito Ingin SMA Dharma Wanita Boarding School Tetap Jadi Solusi Bagi Anak Desil 1 dan 2 | https://www.kedirikab.go.id/detailberita/mas-dhito-ingin-sma-dharma-wanita-boarding-school-tetap-jadi-solusi-bagi-anak-desil-1-dan-2 | 01/12/2026 17:08 Mas Dhito Ingin SMA Dharma Wanita Boarding School Tetap Jadi Solusi Bagi Anak Desil 1 dan 2
-- Lindungi Generasi Muda dari HIV/AIDS, Pemkab Kediri Tekankan Edukasi Tanpa Stigma | https://www.kedirikab.go.id/detailberita/lindungi-generasi-muda-dari-hivaids-pemkab-kediri-tekankan-edukasi-tanpa-stigma | 01/12/2026 16:47 Lindungi Generasi Muda dari HIV/AIDS, Pemkab Kediri Tekankan Edukasi Tanpa Stigma
-- Mas Dhito Berikan Motivasi Riska Jelang Kejurnas Boccia di Jakarta | https://www.kedirikab.go.id/detailberita/mas-dhito-berikan-motivasi-riska-jelang-kejurnas-boccia-di-jakarta | 01/12/2026 15:27 Mas Dhito Berikan Motivasi Riska Jelang Kejurnas Boccia di Jakarta
-- HUT Korpri ke-55, Pemkab Kediri Ingatkan ASN Berikan Pelayanan Terbaik kepada Masyarakat | https://www.kedirikab.go.id/detailberita/hut-korpri-ke-55-pemkab-kediri-ingatkan-asn-berikan-pelayanan-terbaik-kepada-masyarakat | 01/12/2026 13:27 HUT Korpri ke-55, Pemkab Kediri Ingatkan ASN Berikan Pelayanan Terbaik kepada Masyarakat
+JUDUL: Ganti Kata Kasihan dengan Dukungan, Berdayakan Penyandang Disabilitas di Ponorogo agar Mandiri – Pemerintah Kabupaten Ponorogo
+TGL_META: 2026-12-05T09:10:58+00:00
+OG_IMAGE: https://ponorogo.go.id/wp-content/uploads/2026/12/20155-100kb-1170x694.jpg
+GAMBAR: https://ponorogo.go.id/wp-content/themes/warok/assets/logo.png | https://ponorogo.go.id/wp-content/uploads/2026/12/20155-100kb.jpg | https://ponorogo.go.id/wp-content/uploads/2026/12/20156-1170x694.jpg | https://ponorogo.go.id/wp-content/uploads/2026/12/20158-1170x694.jpg
+ISI:
+Ganti Kata Kasihan dengan Dukungan, Berdayakan Penyandang Disabilitas di Ponorogo agar Mandiri – Pemerintah Kabupaten Ponorogo
+Ganti Kata Kasihan dengan Dukungan, Berdayakan Penyandang Disabilitas di Ponorogo agar Mandiri
+ Kominfo 
+ 5 December 2026 
+ 16:10 WIB
+ 62 
+KESETARAAN hak, aksesibilitas fasilitas publik, kuota ketenagakerjaan, serta konsesi dan pemberdayaan ekonomi bagi penyandang disabilitas dijamin Undang-Undang Nomor 8 Tahun 2016. Karena itu, Plt Bupati Ponorogo Lisdyarita menitipkan tiga hal penting bersamaan peringatan Hari Disabilitas Internasional (HDI) yang jatuh setiap 3 Desember.
+“Memastikan layanan publik benar-benar inklusif, membuka peluang ekonomi kreatif bagi penyandang disabilitas, serta mengajak masyarakat menjadi agen inklusi dengan menghentikan perundungan, stigma, dan diskriminasi,” kata Asisten Pemerintahan dan Kesejahteraan Rakyat Pemkab Ponorogo Bambang Suhendro saat mewakili Bunda Lis –sapaan Lisdyarita–, Sabtu (5/12/2026).
+Peringatan HDI di Ponorogo berlangsung di Panggung Ekonomi Kreatif (Ekraf). Bambang Gulo –sapaan Bambang Suhendro– juga menyatakan komitmen Pemkab Ponorogo mewujudkan daerah yang ramah, peduli, dan inklusif bagi penyandang disabilitas.
+FOTO: TIM KOMINFO PONOROGO
+“Tidak hanya melalui peningkatan akses layanan publik, tetapi juga pemberdayaan dan terbukanya kesempatan bagi penyandang disabilitas untuk berkarya serta mandiri,” tegasnya.
+Dalam peringatan HDI itu, juga diserahkan bantuan sembako, alat bantu jalan, kaki palsu, dan sepatu ankle foot orthosis (AFO), serta apresiasi kepada kontingen Pekan Paralimpik Pelajar Daerah (peparpeda). Lebih dari itu, Pemkab Ponorogo mendorong agar karya penyandang disabilitas, mulai dari kerajinan, kuliner, hingga seni, mendapat ruang pemasaran di toko oleh-oleh, hotel, maupun e-katalog pemerintah. Pun, panggung ekonomi kreatif dapat menjadi ruang tumbuh bagi wirausaha disabilitas. “Mari kita ganti kata kasihan menjadi dukungan, dan kata tidak mampu menjadi mampu dengan cara yang berbeda,” pesan Bambang Gulo.
+Sementara itu, Yuli Setiyono, ketua Panitia HDI Kabupaten Ponorogo 2026, ikut menekankan bahwa pemberdayaan menjadi hal penting agar penyandang disabilitas memiliki kesempatan untuk hidup mandiri dan mendapatkan penghasilan. Dia mengapreasi perhatian Pemkab Ponorogo selama ini yang melalui Dinas Sosial P3A melakukan pembinaan dan pendampingan terhadap komunitas disabilitas. Apresiasi turut diberikan kepada Polres Ponorogo atas layanan penerbitan SIM D, khusus bagi penyandang disabilitas yang mengemudikan kendaraan modifikasi sesuai kebutuhan.
+“Yang penting, disabilitas itu bisa berdaya sehingga tidak merepotkan orang lain, bisa mandiri, dan syukur-syukur memiliki penghasilan,” ungkapnya. (kominfo/art)
 
-## DAFTAR https://trenggalekkab.go.id/
-STATUS 403 
-
-## DAFTAR https://madiunkab.go.id/
-STATUS 403 
-
-## DAFTAR https://nganjukkab.go.id/
+## https://ponorogo.go.id/2026/12/05/kejuaraan-renang-piala-bupati-libatkan-ratusan-atlet-se-jatim-pemkab-ponorogo-bidik-potensi-sport-tourism/
 STATUS 200
-- Perizinan OSS & MPP Digital | https://perizinan.nganjukkab.go.id/ | 
-- Pajak PBB Cek Pajak Online | https://bapenda.nganjukkab.go.id | 
-- Loker Kerja Bursa Kerja Disnaker | https://loker.nganjukkab.go.id/ | 
-- Pendidikan PPDB & Sekolah | https://siprestasi.dispendiknganjuk.net/ | 
-- Lihat Seluruh Berita Daerah → | https://nganjukkab.go.id/berita | Kabar & Publikasi PEMKAB NGANJUK Informasi peliputan kegiatan resmi, pembangunan daerah, dan siaran pers pemerintah Lihat Seluruh Berita Daerah →
-- Bupati Nganjuk Dukung Pelestarian Itik Lengki, Jadi Potensi Unggulan Petern... | https://nganjukkab.go.id/detail-kabar/bupati-nganjuk-dukung-pelestarian-itik-lengki-jadi-potensi-unggulan-peternakan-daerah | 04 December 2026 • 1 day ago Bupati Nganjuk Dukung Pelestarian Itik Lengki, Jadi Potensi Unggulan Petern... Nganjuk, PING-Pemerintah Kabupaten (Pemkab) Nganjuk terus mendorong pengembangan potensi peternaka...
-- KIM Kepuh Bersinergi Nganjuk Raih Penghargaan Media Audiovisual Terbaik I J... | https://nganjukkab.go.id/detail-kabar/kim-kepuh-bersinergi-nganjuk-raih-penghargaan-media-audiovisual-terbaik-i-jpra-jatim-digital-award-2026 | 04 December 2026 • 1 day ago KIM Kepuh Bersinergi Nganjuk Raih Penghargaan Media Audiovisual Terbaik I J... NGANJUK, PING – Prestasi membanggakan kembali ditorehkan Kabupaten Nganjuk. Kelompok Komunitas Inf...
-- Sambut HUT ke-55 KORPRI, BAZNAS Nganjuk Salurkan Beras dan Uang Saku untuk... | https://nganjukkab.go.id/detail-kabar/sambut-hut-ke-55-korpri-baznas-nganjuk-salurkan-beras-dan-uang-saku-untuk-abang-becak | 04 December 2026 • 1 day ago Sambut HUT ke-55 KORPRI, BAZNAS Nganjuk Salurkan Beras dan Uang Saku untuk... Nganjuk, PING – Memperingati Hari Ulang Tahun (HUT) ke-55 Korps Pegawai Republik Indonesia (KORPRI...
-- Kabupaten Nganjuk Raih Dua Penghargaan pada JPRA 2026 | https://nganjukkab.go.id/detail-kabar/kabupaten-nganjuk-raih-dua-penghargaan-pada-jpra-2026 | 03 December 2026 • 2 days ago Kabupaten Nganjuk Raih Dua Penghargaan pada JPRA 2026 SURABAYA, PING– Kabupaten Nganjuk kembali menorehkan prestasi di tingkat Provinsi Jawa Timur. Kali i...
-- Bea Cukai Kediri dan Satpol PP Nganjuk Sita 7.980 Batang Rokok Ilegal dalam... | https://nganjukkab.go.id/detail-kabar/bea-cukai-kediri-dan-satpol-pp-nganjuk-sita-7980-batang-rokok-ilegal-dalam-operasi-pasar | 03 December 2026 • 2 days ago Bea Cukai Kediri dan Satpol PP Nganjuk Sita 7.980 Batang Rokok Ilegal dalam... Nganjuk, PING – Upaya menekan peredaran rokok ilegal di Kabupaten Nganjuk terus dilakukan melalui...
-- Dinas PUPR Nganjuk Tingkatkan Kompetensi Tenaga Konstruksi Melalui Sertifik... | https://nganjukkab.go.id/detail-kabar/dinas-pupr-nganjuk-tingkatkan-kompetensi-tenaga-konstruksi-melalui-sertifikasi-skk | 03 December 2026 • 2 days ago Dinas PUPR Nganjuk Tingkatkan Kompetensi Tenaga Konstruksi Melalui Sertifik... Nganjuk, PING – Peningkatan kualitas sumber daya manusia menjadi salah satu perhatian Dinas Pekerj...
-- Isi Survei Kepuasan Publik → | https://nganjukkab.go.id/skm | 
+JUDUL: Kejuaraan Renang Piala Bupati Libatkan Ratusan Atlet Se-Jatim, Pemkab Ponorogo Bidik Potensi Sport Tourism – Pemerintah Kabupaten Ponorogo
+TGL_META: 2026-12-05T09:14:46+00:00
+OG_IMAGE: https://ponorogo.go.id/wp-content/uploads/2026/12/Kejuaraan-Renang-Piala-Bupati-Libatkan-Ratusan-Atlet-Se-Jatim-Pemkab-Ponorogo-Bidik-Potensi-Sport-Tourism-1170x694.jpg
+GAMBAR: https://ponorogo.go.id/wp-content/themes/warok/assets/logo.png | https://ponorogo.go.id/wp-content/uploads/2026/12/Kejuaraan-Renang-Piala-Bupati-Libatkan-Ratusan-Atlet-Se-Jatim-Pemkab-Ponorogo-Bidik-Potensi-Sport-Tourism.jpg | https://ponorogo.go.id/wp-content/uploads/2026/12/20171-1170x694.jpg | https://ponorogo.go.id/wp-content/uploads/2026/12/20170-1170x694.jpg
+ISI:
+Kejuaraan Renang Piala Bupati Libatkan Ratusan Atlet Se-Jatim, Pemkab Ponorogo Bidik Potensi Sport Tourism – Pemerintah Kabupaten Ponorogo
+Kejuaraan Renang Piala Bupati Libatkan Ratusan Atlet Se-Jatim, Pemkab Ponorogo Bidik Potensi Sport Tourism
+ Kominfo 
+ 5 December 2026 
+ 16:14 WIB
+ 75 
+KOLAM Renang Tirto Menggolo (KRTM) Ponorogo memiliki tuah tersendiri. Terbukti, tiga kali gelaran Kejuaraan Renang Piala Bupati Ponorogo di KRTM selalu mengundang peserta dalam jumlah ratusan. Ketua Harian Pengprov Akuatik Indonesia Jawa Timur (Jatim) Herlambang Wijaya menjadi saksi tingginya antusias atlet renang pelajar turun bertanding di KRTM.
+“Saya tidak pernah absen hadir sejak Bupati Polman Cup pertama sampai tahun ketiga ini. Ponorogo memiliki daya tarik luar biasa di akuatik,” kata Herlambang saat membuka Kejuaraan renang antar pelajar dan antar klub se-Jawa Timur itu, Sabtu (5/12/2026).
+Pihaknya mencatat jadwal kompetisi yang ketat di Ponorogo akan memotivasi para atlet renang lebih giat berlatih untuk meraih prestasi. Apalagi, Pengurus Cabang (Pengcab) Akuatik Ponorogo juga menggelar kejuaraan kelompok usia (KU) 5 hingga 10 tahun. “Kalau mampu mengembangkan kejuaraan hingga skala nasional, makandampaknya akan lebih besar terhadap pergerakan UMKM dan kunjungan wisata ke Ponorogo,” ungkap Herlambang.
+FOTO: TIM KOMINFO PONOROGO
+Dalam kesempatan yang sama, Kepala Bidang Pemuda dan Olahraga di Dinas Kebudayaan, Pariwisata, Pemuda dan Olahraga (Disbudparpora) Ponorogo Wakhid Purwanto membenarkan bahwa pihaknya tengah merancang event olahraga sebagai instrumen strategis untuk menggerakkan perekonomian lokal melalui konsep sport tourism. Kejuaraan Renang Piala Bupati Ponorogo 2026, misalnya, dengan keterlibatan sekitar 350 atlet pelajar beserta pelatih dan wali atlet dari seluruh penjuru Jawa Timur bakal membawa efek ganda (multiplier effect) bagi sektor perhotelan, kuliner, hingga pelaku usaha mikro, kecil, dan menengah (UMKM).
+“Pada hari yang sama saja, empat agenda berlangsung secara bersamaan di sepanjang Jalan Pramuka. Belum lagi, malamnya bertepatan dengan peringatan pengakuan Reog Ponorogo sebagai Warisan Budaya Takbenda (WBTb) oleh UNESCO dengan 100 dhadhak merak tampil bareng di depan Paseban Alun-Alun Ponorogo,” jelas Wakhid.
+Masih kata dia, ajang tahun kejuaraan renang antar pelajar dan antar klub se Jawa Timur menjadi bagian penting dari pembinaan atlet jangka panjang. Hasil pertandingan dapat mengukur hasil latihan para atlet lokal sebelum terjun ke ajang multievent yang lebih besar. “Termasuk persiapan menuju Porprov Jatim tahun depan. Harapannya tentu tumbuh bibit-bibit perenang berprestasi dari Ponorogo,” ujar Wakhid. (kominfo/wbi)
 
-## DAFTAR https://pacitankab.go.id/
+## https://tubankab.go.id/entry/bupati-tuban-bersinergi-forkopimda-tuban-bangun-kembali-rumah-korban-kebakaran-di-sumurgung-dan-beri-layanan-kesehatan
 STATUS 200
-- Kabupaten Pacitan Raih Penghargaan Terbaik Kinerja Pembiayaan UMKM Prima 2026 Dari Gubernur Jatim | https://pacitankab.go.id/kabupaten-pacitan-raih-penghargaan-terbaik-kinerja-pembiayaan-umkm-prima-2026-dari-gubernur-jatim/ | berita 19 November 2026 Kabupaten Pacitan Raih Penghargaan Terbaik Kinerja Pembiayaan UMKM Prima 2026 Dari Gubernur Jatim Pemerintah Kabupaten Pacitan meraih penghargaan Terbaik dengan kategori Kinerja Pembiayaan UMKM Pr
-- Gelar Bakti sosial Akademi TNI Dan Akpol Bagikan 5000 Sembako | https://pacitankab.go.id/gelar-bakti-sosial-akademi-tni-dan-akpol-bagikan-5000-sembako/ | berita 9 November 2026 Gelar Bakti sosial Akademi TNI Dan Akpol Bagikan 5000 Sembako Mewakili Bupati Pacitan, Sekretaris Daerah (Sekda) Pacitan Heru Wiwoho hadir dalam acara bakti sosial dalam rangka latihan napak tilas 
-- POPDA Jatim 2026, 82 Atlet Pacitan Bawa Misi Prestasi dan Harga Diri Daerah | https://pacitankab.go.id/popda-jatim-2026-82-atlet-pacitan-bawa-misi-prestasi-dan-harga-diri-daerah/ | berita 5 November 2026 POPDA Jatim 2026, 82 Atlet Pacitan Bawa Misi Prestasi dan Harga Diri Daerah PACITAN– Sebanyak 82 atlet pelajar Kabupaten Pacitan resmi berangkat menuju Pekan Olahraga Pelajar Daerah (POPDA) Jawa Ti
-- Nyaman Jiwo Beachrun Pacitan 2026 Bidik 1.000 Pelari, Hadirkan Pengalaman Berlari di Jalur Pesisir | https://pacitankab.go.id/nyaman-jiwo-beachrun-pacitan-2026-bidik-1-000-pelari-hadirkan-pengalaman-berlari-di-jalur-pesisir/ | berita 27 Oktober 2026 Nyaman Jiwo Beachrun Pacitan 2026 Bidik 1.000 Pelari, Hadirkan Pengalaman Berlari di Jalur Pesisir PACITAN – Kabupaten Pacitan bersiap menjadi tuan rumah ajang lari trail bertaraf nasional melalui 
-- Jelang Revalidasi UNESCO 2027, Tiga Wilayah Perkuat Kolaborasi Pengelolaan Geopark Gunung Sewu | https://pacitankab.go.id/jelang-revalidasi-unesco-2027-tiga-wilayah-perkuat-kolaborasi-pengelolaan-geopark-gunung-sewu/ | berita 24 Oktober 2026 Jelang Revalidasi UNESCO 2027, Tiga Wilayah Perkuat Kolaborasi Pengelolaan Geopark Gunung Sewu PACITAN – Pemerintah Kabupaten Pacitan bersama Kabupaten Wonogiri dan Kabupaten Gunungkidul memperkuat
-- Transformasi Layanan Publik | https://mpp.pacitankab.go.id/ | Pengendalian Inflasi Pengentasan Kemiskinan Pencegahan Stunting Kemudahan Berusaha Transformasi Layanan Publik Ekraf Kota Layak Anak Smart City Inovasi Infrastruktur
-- 27 Apr 2026 LOWONGAN JABATAN PENGAWAS PERUMDAM KABUPATEN PACITAN | https://pacitankab.go.id/lowongan-jabatan-pengawas/ | 
-- 24 Feb 2026 PLN Akan Bangun PLTA Pomped Storage Kapasitas 1000 MW Di Pacitan | https://pacitankab.go.id/pln-akan-bangun-plta-pomped-storage-kapasitas-1000-mw-di-pacitan/ | 
-- 24 Feb 2026 Senyum 1.089 Anak Yatim di Pendopo: Saat Zakat Menjadi Harapan di Hari Jadi Pacitan ke-281 | https://pacitankab.go.id/senyum-1-089-anak-yatim-di-pendopo-saat-zakat-menjadi-harapan-di-hari-jadi-pacitan-ke-281/ | 
-- 09 Feb 2026 Peringati Hari Pers Nasional, FPPA dan Pemkab Kompak Jaga Kebersihan Pantai | https://pacitankab.go.id/peringati-hari-pers-nasional-fppa-dan-pemkab-kompak-jaga-kebersihan-pantai/ | 
-- 07 Feb 2026 100 Abang Becak di Pacitan Terima Becak Listrik Gratis dari Presiden | https://pacitankab.go.id/100-abang-becak-di-pacitan-terima-becak-listrik-gratis-dari-presiden/ | 
-- X / Twitter @PemkabPacitan | https://twitter.com/PemkabPacitan | 
-- YouTube PEMKABPACITANofficial | https://www.youtube.com/@PEMKABPACITANofficial | 
+JUDUL: Bupati Tuban Bersinergi Forkopimda Tuban Bangun Kembali Rumah Korban Kebakaran di Sumurgung dan Beri Layanan Kesehatan  | Situs Resmi Pemerintah Kabupaten Tuban
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-12/sukimin-berita-1-1.jpg
+ISI:
+Bupati Tuban Bersinergi Forkopimda Tuban Bangun Kembali Rumah Korban Kebakaran di Sumurgung dan Beri Layanan Kesehatan | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
+Beranda
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Sugiantoro Pimpin …
+Dorong Produktivitas dan …
+Kabupaten Tuban Raih …
+Tuban Raih Peringkat I …
+Bupati Tuban Bersinergi …
+Hadapi Tantangan Iklim, …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+Bupati Tuban Bersinergi Forkopimda Tuban Bangun Kembali Rumah Korban Kebakaran di Sumurgung dan Beri Layanan Kesehatan
+Beranda
+Berita
+Bupati Tuban Bersinergi Forkopimda Tuban Bangun Kembali Rumah Korban Kebakaran di Sumurgung dan Beri Layanan Kesehatan
+Bupati Tuban, Aditya Halindra Faridzky, berbincang dengan Sukimin, warga yang rumahnya terdampak kebakaran di Desa Sumurgung, Kecamatan Tuban. (agus)
+Bupati Tuban Bersinergi Forkopimda Tuban Bangun Kembali Rumah Korban Kebakaran di Sumurgung dan Beri Layanan Kesehatan
+ 03 December 2026 12:57
+ Yavid
+Kegiatan Bupati dan Wakil Bupati
+, 
+ 403
+Tubankab – 
+Sukimin (75), warga Dusun Bongkol, Desa Sumurgung, Kecamatan Tuban, mendapat perhatian dan bantuan setelah hunian yang ditempatinya mengalami kebakaran. Pemerintah Kabupaten Tuban bersama Forkopimda, Baznas, dan warga setempat bergotong royong membangun kembali rumah tersebut agar Sukimin dapat kembali menempati hunian yang lebih layak. Selain pemulihan tempat tinggal, perhatian juga diberikan terhadap kondisi kesehatannya.
+Dalam kunjungan tersebut, Bupati bersama Forkopimda dan Baznas Tuban menyerahkan paket bantuan kepada korban. Kebakaran terjadi sekitar pukul 19.10 WIB dan diduga dipicu kelalaian pemilik rumah yang lupa mematikan kompor saat beristirahat. Petugas Pemadam Kebakaran (Damkar) tiba di lokasi sekitar pukul 19.30 WIB setelah menerima laporan. Namun, api dengan cepat menghanguskan bangunan yang didominasi material kayu dan bambu.
+Akibat kejadian itu, rumah Sukimin habis terbakar dan tidak menyisakan bangunan maupun barang-barang di dalamnya. Bahkan, uang tunai yang disimpan di dalam bantal tempat tidurnya turut hangus dilalap api.
+Menanggapi musibah tersebut, Bupati Tuban, Aditya Halindra Faridzky, menyampaikan bahwa kunjungan bersama Forkopimda merupakan bentuk kehadiran pemerintah di tengah masyarakat. Peristiwa itu menyebabkan Sukimin, yang tinggal seorang diri, kehilangan rumah beserta uang tunai yang disimpan di tempat tidurnya.
+Sebagai bentuk kepedulian dan semangat gotong royong, Pemkab Tuban bersama TNI, Polri, BPBD, Baznas Tuban, pemerintah kecamatan, pemerintah desa, serta warga sekitar sepakat membangun kembali rumah Sukimin agar lebih layak huni. Rumah tersebut nantinya juga akan dilengkapi fasilitas kamar mandi yang sebelumnya belum tersedia. Proses pembangunan ditargetkan rampung dalam waktu satu hingga dua pekan ke depan.
+Terkait rencana pembangunan tersebut, Bupati menyampaikan bahwa prosesnya akan diawali dengan tradisi selamatan sesuai permintaan warga dan sebagai bentuk penghormatan terhadap tradisi setempat.
+"Sesuai permintaan warga dan menghormati tradisi, pembangunan rumah akan diawali dengan tradisi selamatan (tumpengan, red) dulu," tuturnya, Kamis (3/12).
+Selain itu, bantuan logistik dan material segera disalurkan, meliputi semen, batu kumbung, kayu, paket sembako, selimut, kompor, hingga perabotan rumah tangga lainnya.
+Tidak hanya untuk korban, Bupati Tuban bersama jajaran Forkopimda juga memberikan bantuan perbaikan bagi sejumlah rumah tetangga di sisi kanan dan kiri lokasi kejadian yang turut terdampak kebakaran. Mas Lindra turut mengapresiasi kepedulian warga sekitar yang menunjukkan semangat gotong royong dalam membantu sesama.
+Di samping pemulihan kondisi rumah, Mas Lindra juga menaruh perhatian pada kesehatan Sukimin yang tinggal seorang diri. Berdasarkan hasil peninjauan di lapangan, korban diketahui mengalami gangguan penglihatan akibat adanya daging tumbuh pada mata sebelah kanan.
+Sebagai tindak lanjut, Sukimin akan segera dirujuk ke RSUD dr. R. Koesma Tuban untuk menjalani tindakan operasi kecil agar dapat kembali beraktivitas secara normal.
+Sebagai informasi, Sukimin merupakan warga Dusun Bongkol 1 RT 5 RW 1, Desa Sumurgung, Kecamatan Tuban. Ia tercatat sebagai penerima bantuan Program Keluarga Harapan (PKH), Bantuan Pangan Non Tunai (BPNT), dan Bantuan Pangan. 
+(ags/yav)
+ -
+comments powered by 
+Disqus
+Berita Populer
+18 Sekolah di Tuban Raih Penghargaan Adiwiyata Nasional dan Mandiri, DLHP Tekankan Keberlanjutan Gerakan Peduli Lingkungan
+ 03 December 2026 12:52
+ 1214
+Bupati Tuban Bersinergi Forkopimda Tuban Bangun Kembali Rumah Korban Kebakaran di Sumurgung dan Beri Layanan Kesehatan
+ 03 December 2026 12:57
+ 404
+Gerakan Pangan Murah di Tuban, Khofifah Dorong Stabilitas Harga dan Peluang Ekspor UMKM
+ 01 December 2026 22:04
+ 256
+Pemkab Tuban Kolaborasikan BPBD dan Baznas untuk Bangun Kembali Rumah Warga Terdampak Kebakaran
+ 03 December 2026 14:20
+ 241
+Hadapi Tantangan Iklim, Wagub Emil Dardak Dorong Percepatan Tanam Berbasis Teknologi di Jatim
+ 02 December 2026 14:27
+ 220
+Agenda
+ Agenda hari ini dan kedepan belum ada
+Pengumuman
+Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban
+Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA)
+Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA)
+TELEPON PENTING
+IRD RSUD dr. R. Koesma
+ 321010
+PMI
+ 321089
+PEMADAM
+ (0356) 321016
+UGD RS NU
+ 328299
+UGD RS Muhammadiyah
+ 321334
+POLRES Tuban
+ 321290
+KODIM 0811 Tuban
+ 321200
+TELKOM
+ 108
+PLN
+ 123
+PDAM Tirta Lestari Tuban
+ (0356) 321478
+IGD RS. MEDIKA MULIA
+ (0356) 321222 / 0858 005 719 94
+Apotik Jaga
+ Apotek jaga hari ini dan kedepan belum ada
+Galeri Video
+Desa Digital : Menuju Tuban Smart City
+UPACARA PENGIBARAN BENDERA HUT KE-79 RI DI GOR RANGGA JAYA ANORAGA TUBAN
+MAS LINDRA KUKUHKAN PASKIBRAKA KABUPATEN TUBAN 2024
+PESONA TUBAN
+Launcing Si Mas Ganteng
+Pengunjung
 
-## DAFTAR https://kabar.tulungagung.go.id/feed/
-STATUS 0 GAGAL: ConnectTimeout: HTTPSConnectionPool(host='kabar.tulungagung.go.id', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='kabar.tulungagung.go.i
-
-## DAFTAR https://www.magetankab.go.id/
+## https://tubankab.go.id/entry/dorong-produktivitas-dan-inovasi-berkelanjutan-pabrik-tuban-raih-siddhakarya-2026
 STATUS 200
-
-
-## DAFTAR https://ponorogo.go.id/
-STATUS 200
-- Kejuaraan Renang Piala Bupati Libatkan Ratusan Atlet Se-Jatim, Pemkab Ponorogo Bidik Potensi Sport Tourism | https://ponorogo.go.id/2026/12/05/kejuaraan-renang-piala-bupati-libatkan-ratusan-atlet-se-jatim-pemkab-ponorogo-bidik-potensi-sport-tourism/ | 
-- Ganti Kata Kasihan dengan Dukungan, Berdayakan Penyandang Disabilitas di Ponorogo agar Mandiri | https://ponorogo.go.id/2026/12/05/ganti-kata-kasihan-dengan-dukungan-berdayakan-penyandang-disabilitas-di-ponorogo-agar-mandiri/ | 
-- Benang Merah Desa Hebat dan Desa Berseri Jawa Timur, 4 Desa di Ponorogo Raih Penghargaan Lingkungan | https://ponorogo.go.id/2026/12/05/benang-merah-desa-hebat-dan-desa-berseri-jawa-timur-4-desa-di-ponorogo-raih-penghargaan-lingkungan/ | 
-- Lagi dan Lagi, Dinas Kominfo Ponorogo Raih Predikat Terbaik Jatim Public Relations Award | https://ponorogo.go.id/2026/12/04/lagi-dan-lagi-dinas-kominfo-ponorogo-raih-predikat-terbaik-jatim-public-relations-award/ | 
-- Redam Gejolak Harga Pangan dan Genjot Transaksi Nontunai, Pemkab Ponorogo Galang Lintas Sektor | https://ponorogo.go.id/2026/12/03/redam-gejolak-harga-pangan-dan-genjot-transaksi-nontunai-pemkab-ponorogo-galang-lintas-sektor/ | 
-- Indeks Pembangunan Statistik Ponorogo Naik Drastis, Kominfo Mainkan Peran Selaku Wali Data | https://ponorogo.go.id/2026/12/02/indeks-pembangunan-statistik-ponorogo-naik-drastis-kominfo-mainkan-peran-selaku-wali-data/ | 
-- Pemkab Ponorogo Bekali Para Sekretaris Tata Kelola Produk Hukum Daerah | https://ponorogo.go.id/2026/12/01/pemkab-ponorogo-bekali-para-sekretaris-tata-kelola-produk-hukum-daerah/ | 
-- Pilih Dyah Ayu Jadi Ketua Perwosi Ponorogo karena Sukses Pimpin Dinkes yang Sarat Kegiatan | https://ponorogo.go.id/2026/12/01/pilih-dyah-ayu-jadi-ketua-perwosi-ponorogo-karena-sukses-pimpin-dinkes-yang-sarat-kegiatan/ | 
-- Tahun Kedua Desa Hebat di Ponorogo Saatnya Beri Perubahan Nyata Pada Kesejahteraan Masyarakat | https://ponorogo.go.id/2026/12/01/tahun-kedua-desa-hebat-di-ponorogo-saatnya-beri-perubahan-nyata-pada-kesejahteraan-masyarakat/ | 
-- Kearsipan di Dinas Kominfo dan Statistik Ponorogo Sangat Baik, Sisihkan 40 Perangkat Daerah Lainnya | https://ponorogo.go.id/2026/11/30/kearsipan-di-dinas-kominfo-dan-statistik-ponorogo-sangat-baik-sisihkan-40-perangkat-daerah-lainnya/ | 
-- Kabupaten Ponorogo Terbaik Kedua Penyelenggaraan Nama Rupabumi Jawa Timur, Bunda Lisdyarita: Wujud Komitmen Jaga Identitas Daerah | https://ponorogo.go.id/2026/11/10/kabupaten-ponorogo-terbaik-kedua-penyelenggaraan-nama-rupabumi-jawa-timur-bunda-lisdyarita-wujud-komitmen-jaga-identitas-daerah/ | 
-- Karangpatihan dan Bringinan Raih Best Village Government, Ponorogo Borong Penghargaan Radar Madiun Award 2026 | https://ponorogo.go.id/2026/10/02/karangpatihan-dan-bringinan-raih-best-village-government-ponorogo-borong-penghargaan-radar-madiun-award-2026/ | 
-- Plt Bupati Lisdyarita Dapat Hadiah Rp 2 M, Pemkab Ponorogo Terbaik Nasional Layani Akses Pendidikan | https://ponorogo.go.id/2026/08/29/plt-bupati-lisdyarita-dapat-hadiah-rp-2-m-pemkab-ponorogo-terbaik-nasional-layani-akses-pendidikan/ | 
-- Kadinkes Tegaskan Ponorogo Bersih, Aman, Nyaman, Sehat untuk Dihuni | https://ponorogo.go.id/2026/02/05/kadinkes-tegaskan-ponorogo-bersih-aman-nyaman-sehat-untuk-dihuni/ | 
-- Gembok Katresnan Antar Desa Bringinan Juara Nasional Perlindungan Pekerja Migran | https://ponorogo.go.id/2026/01/22/gembok-katresnan-antar-desa-bringinan-juara-nasional-perlindungan-pekerja-migran/ | 
-- Bentuk Posbankum di Seluruh Desa dan Kelurahan, Bunda Lisdyarita Terima Penghargaan | https://ponorogo.go.id/2025/12/12/bentuk-posbankum-di-seluruh-desa-dan-kelurahan-bunda-lisdyarita-terima-penghargaan/ | 
-- Kantor Imigrasi Jadikan Dinas Kominfo dan Statistik Ponorogo Sebagai Mitra Kerja Terbaik | https://ponorogo.go.id/2025/12/11/kantor-imigrasi-jadikan-dinas-kominfo-dan-statistik-ponorogo-sebagai-mitra-kerja-terbaik/ | 
-- Ponorogo Jadi 10 Terbaik di Jatim untuk Coverage Perlindungan Jaminan Sosial Ketenagakerjaan | https://ponorogo.go.id/2025/12/05/ponorogo-jadi-10-terbaik-di-jatim-untuk-coverage-perlindungan-jaminan-sosial-ketenagakerjaan/ | 
-- Pemkab Ponorogo Raih KI Awards Jawa Timur 2025, Lisdyarita Canangkan Naik Peringkat | https://ponorogo.go.id/2025/11/30/pemkab-ponorogo-raih-ki-awards-jawa-timur-2025-lisdyarita-canangkan-naik-peringkat/ | 
-- SADAP (Satu Data Ponorogo) | https://sadap.ponorogo.go.id/ | 
-- JDIH (Jaringan Dokumentasi & Informasi Hukum) | https://jdihprokum.ponorogo.go.id/ | 
-- PPID (Pejabat Pengelola Informasi dan Dokumentasi) | https://ppid.ponorogo.go.id/ | 
-- CSIRT (Computer Security Incident Response Team) Ponorogo | https://csirt.ponorogo.go.id/ | 
-- SP4N-LAPOR! (Layanan Aduan) | https://www.lapor.go.id/ | 
-- LPSE (Layanan Pengadaan Secara Elektronik) | https://spse.inaproc.id/ponorogo | 
-- SIPANDA-UNIK (Sistem Pajak Berbasis NIK) | https://sipandaunik.ponorogo.go.id/ | 
-- SMEP (Sistem Monitoring Evaluasi Pelaporan) | https://smep.ponorogo.go.id/ | 
-- SIMOBI (Sistem Billing Kabupaten Ponorogo) | https://simobi.ponorogo.go.id/ | 
-- Pemerintah Kabupaten Ponorogo | https://facebook.com/pngkab | 
-- Jl. Ir. H Juanda No.198, Tonatan, Kec. Ponorogo, Kabupaten Ponorogo, Jawa Timur 63418 | https://maps.google.com/?q=Jl.+Ir.+H+Juanda+No.198,+Tonatan,+Kec.+Ponorogo,+Kabupaten+Ponorogo,+Jawa+Timur,+63418 | 
+JUDUL: Dorong Produktivitas dan Inovasi Berkelanjutan, Pabrik Tuban Raih Siddhakarya 2026  | Situs Resmi Pemerintah Kabupaten Tuban
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://tubankab.go.id/files/site-config/tubankab.gif | https://tubankab.go.id/theme/newtubankab/assets/images/spin.svg?1b31c63725 | https://tubankab.go.id/files/2024-08/instansi.png | https://tubankab.go.id/files/2024-08/kecamatan.png | https://tubankab.go.id/files/2024-08/desa-digital.png | https://tubankab.go.id/files/2024-08/puskesmas.png | https://tubankab.go.id/theme/newtubankab/assets/images/Logo-02.png?946485995e | https://tubankab.go.id/files/2026-12/sig-1.jpg
+ISI:
+Dorong Produktivitas dan Inovasi Berkelanjutan, Pabrik Tuban Raih Siddhakarya 2026 | Situs Resmi Pemerintah Kabupaten Tuban
+(0356) 321020, 8832697
+info@tubankab.go.id
+Beranda
+Profil
+Profil Tuban
+Profil Pimpinan Daerah
+Visi Misi
+Struktur Organisasi
+Tupoksi Pemerintah Kabupaten
+Penghargaan
+Geografi
+Demografi
+Lambang Daerah
+Produk Unggulan dan Wisata Kuliner
+Pesona Pariwisata
+Redaksi
+Publikasi
+LPSE
+JDIH
+Transparansi Anggaran
+Sakip Kab. Tuban
+Agenda
+Pengumuman
+Galeri Foto
+Galeri Video
+e-Announcement LHKPN
+PPID
+Pengaduan Masyarakat
+Berita
+Sugiantoro Pimpin …
+Dorong Produktivitas dan …
+Kabupaten Tuban Raih …
+Tuban Raih Peringkat I …
+Bupati Tuban Bersinergi …
+Hadapi Tantangan Iklim, …
+Kategori Berita
+Kegiatan Bupati dan Wakil Bupati
+Kegiatan Pemerintahan
+Umum
+Produk Unggulan
+Pesona Pariwisata
+Berita Nasional
+Porprov VIII 2023
+Porprov 2019
+MTQ 2020
+Dorong Produktivitas dan Inovasi Berkelanjutan, Pabrik Tuban Raih Siddhakarya 2026
+Beranda
+Berita
+Dorong Produktivitas dan Inovasi Berkelanjutan, Pabrik Tuban Raih Siddhakarya 2026
+Perwakilan PT Solusi Bangun Indonesia Tbk Pabrik Tuban menunjukkan piagam penghargaan Siddhakarya 2026 kategori Berkembang dari Pemerintah Provinsi Jawa Timur. (ist)
+Dorong Produktivitas dan Inovasi Berkelanjutan, Pabrik Tuban Raih Siddhakarya 2026
+ 30 November 2026 22:46
+ Yavid
+Umum
+, 
+ 157
+Tubankab 
+– PT Solusi Bangun Indonesia Tbk melalui Pabrik Tuban meraih penghargaan Siddhakarya 2026 kategori Berkembang dari Pemerintah Provinsi Jawa Timur. Penghargaan ini menjadi apresiasi atas upaya perusahaan dalam menjaga dan meningkatkan produktivitas melalui penerapan inovasi serta pengelolaan sumber daya secara efisien dan berkelanjutan.
+Penghargaan yang diselenggarakan melalui Dinas Tenaga Kerja dan Transmigrasi Provinsi Jawa Timur tersebut diserahkan oleh Asisten Pemerintahan dan Kesejahteraan Rakyat Sekretariat Daerah Provinsi Jawa Timur, Imam Hidayat, S.Sos., M.M., kepada Maintenance Manager Pabrik Tuban, Heri Kristanto, di Gedung Dinas Kebudayaan dan Pariwisata Provinsi Jawa Timur, Minggu (30/11).
+Sebagai informasi, Siddhakarya merupakan penghargaan produktivitas tingkat provinsi yang mengacu pada Keputusan Menteri Ketenagakerjaan RI Nomor 156 Tahun 2021 tentang Sistem Manajemen Peningkatan Produktivitas (SIMPRO). Apresiasi ini diberikan kepada perusahaan yang dinilai berhasil mempertahankan dan meningkatkan kinerja produktivitas secara konsisten melalui penerapan teknik, metode, serta inovasi manajemen mutu dan efisiensi.
+General Manager Pabrik Tuban, Priyatno, menyampaikan bahwa capaian tersebut merupakan hasil kolaborasi seluruh karyawan dalam membangun budaya kerja yang produktif, inovatif, dan berorientasi pada keberlanjutan.
+“Bagi kami, produktivitas bukan semata-mata tentang menghasilkan produk secara lebih efisien, tetapi juga bagaimana industri mampu mengoptimalkan sumber daya, menjaga kualitas, dan menciptakan nilai tambah secara berkelanjutan. Kami meyakini industri yang semakin produktif dan berdaya saing akan memiliki kontribusi lebih kuat dalam mendukung aktivitas ekonomi serta pembangunan daerah,” ujar Priyatno.
+Sejalan dengan komitmen tersebut, Pabrik Tuban terus mengembangkan berbagai inisiatif untuk meningkatkan produktivitas dan daya saing. Upaya itu antara lain dilakukan melalui pemanfaatan teknologi digital untuk optimalisasi operasional, peningkatan efisiensi penggunaan energi dan air, serta pengelolaan limbah dengan pendekatan ekonomi sirkular.
+Berbagai inisiatif tersebut sekaligus menjadi bagian dari kontribusi perusahaan dalam mendorong transformasi industri bahan bangunan yang lebih efisien dan ramah lingkungan. Dengan mengoptimalkan proses produksi serta pemanfaatan sumber daya, perusahaan berupaya menjaga keberlanjutan kegiatan industri sekaligus mendukung kebutuhan pembangunan yang terus berkembang. 
+(chusnul/yav)
+ -
+comments powered by 
+Disqus
+Berita Populer
+18 Sekolah di Tuban Raih Penghargaan Adiwiyata Nasional dan Mandiri, DLHP Tekankan Keberlanjutan Gerakan Peduli Lingkungan
+ 03 December 2026 12:52
+ 1214
+Bupati Tuban Bersinergi Forkopimda Tuban Bangun Kembali Rumah Korban Kebakaran di Sumurgung dan Beri Layanan Kesehatan
+ 03 December 2026 12:57
+ 404
+Gerakan Pangan Murah di Tuban, Khofifah Dorong Stabilitas Harga dan Peluang Ekspor UMKM
+ 01 December 2026 22:04
+ 256
+Pemkab Tuban Kolaborasikan BPBD dan Baznas untuk Bangun Kembali Rumah Warga Terdampak Kebakaran
+ 03 December 2026 14:20
+ 241
+Hadapi Tantangan Iklim, Wagub Emil Dardak Dorong Percepatan Tanam Berbasis Teknologi di Jatim
+ 02 December 2026 14:27
+ 220
+Agenda
+ Agenda hari ini dan kedepan belum ada
+Pengumuman
+Pengumuman Hasil Akhir Seleksi Calon Direktur PDAM Tirta Lestari Kabupaten Tuban
+Pengumuman Hasil Akhir Seleksi Calon Komisaris PT Ronggolawe Sukses Mandiri (PERSERODA)
+Pengumuman Hasil Akhir Seleksi Calon Direktur PT Ronggolawe Sukses Mandiri (PERSERODA)
+TELEPON PENTING
+IRD RSUD dr. R. Koesma
+ 321010
+PMI
+ 321089
+PEMADAM
+ (0356) 321016
+UGD RS NU
+ 328299
+UGD RS Muhammadiyah
+ 321334
+POLRES Tuban
+ 321290
+KODIM 0811 Tuban
+ 321200
+TELKOM
+ 108
+PLN
+ 123
+PDAM Tirta Lestari Tuban
+ (0356) 321478
+IGD RS. MEDIKA MULIA
+ (0356) 321222 / 0858 005 719 94
+Apotik Jaga
+ Apotek jaga hari ini dan kedepan belum ada
+Galeri Video
+Desa Digital : Menuju Tuban Smart City
+UPACARA PENGIBARAN BENDERA HUT KE-79 RI DI GOR RANGGA JAYA ANORAGA TUBAN
+MAS LINDRA KUKUHKAN PASKIBRAKA KABUPATEN TUBAN 2024
+PESONA TUBAN
+Launcing Si Mas Ganteng
+Pengunjung
