@@ -1,50 +1,74 @@
-## https://bag-umum.malangkab.go.id/berita/bupati-malang-gerak-cepat-tinjau-pasar-singosari-evaluasi-bangunan-segera-dilakukan
-STATUS 0 GAGAL: ReadTimeout: HTTPSConnectionPool(host='bag-umum.malangkab.go.id', port=443): Read timed out. (read timeout=20)
-
-## https://pertanahan.malangkab.go.id/berita/bupati-malang-gerak-cepat-tinjau-pasar-singosari-evaluasi-bangunan-segera-dilakukan
-STATUS 0 GAGAL: ReadTimeout: HTTPSConnectionPool(host='pertanahan.malangkab.go.id', port=443): Read timed out. (read timeout=20)
-
-## https://gemamedia.mojokertokota.go.id/berita/16796/2026/12/tiga-hari-gelaran-1001-pasar-rakyat-di-kota-mojokerto-catat-omzet-rp848-juta
+## https://malangkab.go.id/Content/detail/bupati-malang-gerak-cepat-tinjau-pasar-singosari-evaluasi-bangunan-segera-dilakukan
 STATUS 200
-JUDUL: Tiga Hari Gelaran 1001 Pasar Rakyat di Kota Mojokerto, Catat Omzet Rp84,8 Juta
+JUDUL: Portal Website Kabupaten Malang
 TGL_META: 
-OG_IMAGE: https://gemamedia.mojokertokota.go.id/uploads/2026/12/avBOuvQgJeG4J0uJvsmjF0LXCtkGLQeZWUGI5s8V-400x300.jpg
-GAMBAR: https://gemamedia.mojokertokota.go.id/assets/frontend/images/logo.png | https://gemamedia.mojokertokota.go.id/assets/frontend/images/logo@2x.png | https://gemamedia.mojokertokota.go.id/assets/frontend/images/gema-bnn.jpg | https://gemamedia.mojokertokota.go.id/media/berita/avBOuvQgJeG4J0uJvsmjF0LXCtkGLQeZWUGI5s8V.jpg | https://gemamedia.mojokertokota.go.id/assets/frontend/images/footer-widget-logo.png
+OG_IMAGE: 
+GAMBAR: https://malangkab.go.id/assets/img/logo-2 new.png | https://malangkab.go.id/assets/img/instagram-icon.png | https://malangkab.go.id/assets/img/youtube-icon.png | https://malangkab.go.id/assets/img/twitter-icon.png | https://malangkab.go.id/assets/img/dropdown-arrow.png | https://malangkab.go.id/assets/img/dropdown-arrow.png | https://malangkab.go.id/assets/img/dropdown-arrow.png | https://malangkab.go.id/assets/img/dropdown-arrow.png
 ISI:
-Gema Media | Tiga Hari Gelaran 1001 Pasar Rakyat di Kota Mojokerto, Catat Omzet Rp84,8 Juta
-Tentang
-Kontak
-Sitemap
-Streaming
-Masuk
-Facebook
-Twitter
-Instagram
-Youtube
-Berita Terkini
-35 Sekolah di Kota Mojokerto Raih Penghargaan Adiwiyata 2026
-Cegah Bullying di Sekolah, Pemkot Mojokerto Siapkan Satgas dan Aplikasi..
-Salurkan APE, Ning Ita Dorong Bunda PAUD Kelurahan Optimalkan Pembelajaran..
-Wali Kota Mojokerto Tekankan Penguatan Sinergi dalam Pelaksanaan Posyandu 6..
-Tiga Hari Gelaran 1001 Pasar Rakyat di Kota Mojokerto, Catat Omzet Rp84,8 Juta
- 02 Dec 2026
- Ekonomi dan Bisnis
- API Berita
- 34
-1001 Pasar Rakyat di Bale Wilwatikta Kota Mojokerto
-Kota Mojokerto – Gelaran 1001 Pasar Rakyat yang berlangsung selama tiga hari, 27–29 November 2026, di Bale Wilwatikta, Kelurahan Kedundung, Kecamatan Magersari, Kota Mojokerto, mencatatkan omzet penjualan sebesar Rp84.882.000. Capaian tersebut menjadi hasil positif dari penyelenggaraan program yang diinisiasi oleh Kementerian Koordinator Pemberdayaan Masyarakat (Kemenko PM) dalam upaya memperluas akses pasar dan mendorong pemberdayaan UMKM.
-Dari total omzet tersebut, sebanyak 47 tenant UMKM berhasil membukukan penjualan sebesar Rp63.517.000. Sementara itu, kegiatan Pasar Murah mencatatkan omzet sebesar Rp21.365.000.
-Wali Kota Mojokerto Ika Puspitasari atau yang akrab disapa Ning Ita menyampaikan rasa syukur atas terselenggaranya program 1001 Pasar Rakyat yang memberikan ruang bagi pelaku UMKM untuk memperkenalkan sekaligus memasarkan produknya secara langsung kepada masyarakat.
-“Alhamdulillah, kami bersyukur kegiatan 1001 Pasar Rakyat dapat terselenggara dengan baik di Kota Mojokerto. Dalam waktu tiga hari, kegiatan ini mampu menghasilkan omzet penjualan mencapai lebih dari Rp84 juta. Ini menjadi capaian yang patut kita syukuri sekaligus bukti bahwa ketika UMKM diberikan ruang dan kesempatan untuk bertemu langsung dengan konsumen, potensi ekonomi masyarakat dapat bergerak,” tutur Ning Ita.
-Ia berharap kegiatan serupa dapat terus dikembangkan sebagai salah satu upaya memperkuat ekosistem UMKM, memperluas jangkauan pemasaran, serta meningkatkan daya saing produk lokal.
-Sekretaris Kementerian Koordinator Pemberdayaan Masyarakat (Sesmenko PM), Andie Megantara, saat berkunjung pada Sabtu 28/11/2026 menyampaikan bahwa pelaku UMKM membutuhkan ekosistem yang mendukung produk mereka agar dapat bertemu dengan konsumen maupun mitra usaha. Menurutnya, pemanfaatan ruang dan aset publik untuk kegiatan ekonomi masyarakat dapat menjadi salah satu langkah strategis dalam mendukung pengembangan UMKM.
-“UMKM membutuhkan ekosistem yang memungkinkan produk mereka bertemu dengan konsumen dan mitra usaha. Karena itu, pelaksanaan 1001 Pasar Rakyat ini juga menjadi bahan bagi kami untuk menyusun rekomendasi pemanfaatan aset publik secara berkelanjutan, sehingga model seperti ini dapat menjadi rujukan bagi daerah lain,” ungkap Andie.
-Ia juga menilai Kota Mojokerto memiliki potensi besar untuk mengembangkan model pemberdayaan UMKM melalui pemanfaatan aset publik. Hal tersebut didukung oleh besarnya jumlah pelaku usaha di Kota Mojokerto.
-“ Kota Mojokerto memiliki potensi yang besar. Sebanyak 66,05 persen penduduknya berada pada usia produktif, dengan jumlah UMKM mencapai 27.939 unit dan 98,76 persen di antaranya merupakan usaha mikro. Potensi ini perlu didukung melalui ekosistem yang mampu membuka akses pasar dan mempertemukan pelaku usaha dengan konsumen maupun mitra usaha,” jelasnya.
-Dalam gelaran tersebut, sebanyak 47 UMKM terkurasi turut berpartisipasi dengan menghadirkan beragam produk dari sektor kuliner, fesyen, dan kriya. Berbagai produk unggulan lokal ditampilkan untuk memberikan pilihan kepada masyarakat sekaligus memperluas peluang pemasaran bagi para pelaku usaha.
-Tidak hanya menghadirkan aktivitas jual beli, rangkaian kegiatan 1001 Pasar Rakyat juga diisi dengan lokakarya pengembangan usaha, aktivasi komunitas, jalan sehat, hiburan rakyat, serta layanan kesehatan gratis. Beragam kegiatan tersebut menjadi upaya menghadirkan pasar rakyat yang tidak hanya berorientasi pada transaksi ekonomi, tetapi juga menjadi ruang interaksi, pemberdayaan, dan aktivitas sosial masyarakat.
-Melalui penyelenggaraan 1001 Pasar Rakyat, diharapkan pemanfaatan aset publik dapat memberikan nilai tambah bagi masyarakat, sekaligus membuka peluang lebih luas bagi UMKM untuk tumbuh, berkembang, dan meningkatkan kontribusinya terhadap perekonomian daerah. (Humas)
-Bagikan berita ini:
-⇐ Ning Ita Jamin Akses Pendidikan bagi Anak Kota Mojokerto
-Pemkot Mojokerto Ajukan Tiga Raperda Strategis Tahun 2026 Dalam Paripurna DPRD ⇒
-Berita Terkait:
+Portal Website Kabupaten Malang
+✖
+Menu Aksesibilitas
+×
+Mode Suara
+Nonaktif
+Besar Teks
+Level: 
+1
+Tinggi Garis
+Level: 
+1
+Skala Abu-Abu
+Nonaktif
+Text Align
+Left
+Perbesar Kursor
+Nonaktif
+Reset Semua
+Bupati Malang Gerak Cepat Tinjau Pasar Singosari, Evaluasi Bangunan Segera Dilakukan
+2026-12-06 11:42:31 
+ Admin
+ BERITA 
+SINGOSARI – Bupati Malang, Drs. H. M. Sanusi, M.M., bersama Jajaran Forkopimda Kabupaten Malang bergerak cepat meninjau langsung lokasi ambruknya atap selasar Pasar Singosari, Kecamatan Singosari, Kabupaten Malang, Minggu (6/12) pagi. Kunjungan tersebut dilakukan sebagai bentuk respons cepat Pemerintah Kabupaten Malang terhadap musibah yang mengakibatkan dua orang meninggal dunia.
+Pemerintah Kabupaten (Pemkab) Malang menyampaikan duka cita mendalam atas peristiwa tersebut. Selain memastikan penanganan di lokasi kejadian, Pemkab Malang juga menyiapkan santunan bagi keluarga korban meninggal dunia sebagai bentuk kepedulian dan perhatian pemerintah daerah kepada masyarakat yang terdampak musibah.
+Sekretaris Daerah Kabupaten Malang, Budiar menyampaikan bahwa Pemkab Malang bersama instansi terkait akan melakukan pembersihan material bangunan yang ambruk serta memastikan proses penanganan berjalan dengan baik. Pemerintah daerah juga akan melakukan evaluasi menyeluruh terhadap kondisi dan kelayakan bangunan Pasar Singosari yang diketahui telah berusia sekitar 26 tahun.
+Sebagai tindak lanjut, Pemkab Malang akan berkoordinasi dengan Dinas Pekerjaan Umum dan Penataan Ruang (PUPR) untuk melakukan pemeriksaan teknis terhadap konstruksi bangunan. Hasil evaluasi tersebut nantinya menjadi dasar dalam menentukan langkah penanganan, baik melalui renovasi maupun pembangunan kembali pasar.
+“Kalau bisa memang PUPR akan membantu kita, membantu untuk direnovasi atau bangun baru sekalian,” ungkap Sekda Budiar.
+Pemerintah Kabupaten Malang juga menegaskan bahwa keselamatan masyarakat menjadi prioritas utama dalam penanganan musibah ini. Pemerintah daerah akan terus melakukan koordinasi lintas perangkat daerah dan instansi terkait, termasuk memastikan kondisi bangunan pasar melalui pemeriksaan teknis secara menyeluruh. Hasil evaluasi nantinya akan menjadi bahan pertimbangan dalam menentukan kebijakan penataan dan perbaikan Pasar Singosari ke depan, sehingga aktivitas perdagangan dapat kembali berjalan dengan aman dan nyaman.
+Sementara itu, Kapolsek Singosari, AKP Achmad Zainuddin, menjelaskan bahwa peristiwa ambruknya atap selasar Pasar Singosari diperkirakan terjadi sekitar pukul 03.30 WIB. Petugas telah mengevakuasi dua korban yang ditemukan tertimpa reruntuhan dan dinyatakan meninggal dunia.
+Hingga Minggu pagi, petugas gabungan masih melakukan pencarian serta pengangkatan material bangunan guna memastikan tidak ada korban lain yang tertimbun. Pemkab Malang terus berkoordinasi dengan pihak terkait untuk mendukung proses penanganan di lokasi kejadian, sekaligus menindaklanjuti evaluasi kondisi bangunan demi menjamin keamanan dan keselamatan masyarakat. 
+Peninjauan tersebut turut dihadiri jajaran Muspika Kecamatan Singosari, Kepala Pelaksana BPBD Kabupaten Malang, Kepala Satpol PP Kabupaten Malang, Kepala Dinas Perindustrian dan Perdagangan (Disperindag) Kabupaten Malang, Direktur RSUD Lawang, Kepala Puskesmas Singosari, Kepala Dinas Tenaga Kerja Kabupaten Malang, serta Kepala Bagian Pengadaan Barang dan Jasa (PBJ) Setda Kabupaten Malang. Kehadiran jajaran lintas perangkat daerah tersebut merupakan bentuk sinergi dan koordinasi dalam mendukung percepatan penanganan musibah ambruknya Pasar Singosari.(prokopim/dhe)
+Galeri Terkait
+Bagikan artikel:
+ Jelajahi lebih banyak informasi kegiatan Perangkat Daerah!
+Berita Lainnya
+Sekilas Info BPBD
+25 Nov 2026
+Perkuat Kesiapsiagaan Wilayah, BPBD Kabupaten Malang Kukuhkan 33 Kecamatan Tangguh Bencana dan Serahkan Kencana Award 2026
+Baca Selengkapnya
+25 Nov 2026
+Antisipasi Bencana di Musim Hujan, Pemkab Malang Gelar Rakor Penetapan Status Tanggap Darurat Bencana Hidrometeorologi Tahun 2026
+Baca Selengkapnya
+30 Oct 2026
+BPBD Kabupaten Malang Melaksanakan Verifikasi Lapangan Kencana Award 2026 Tingkat Kabupaten Malang berbasis Lima Dimensi Penilaian
+Baca Selengkapnya
+WEBSITE RESMI PEMERINTAH KABUPATEN MALANG
+ Jalan Raden Panji No 158 Kepanjen,
+ Kabupaten Malang, Jawa Timur 65163
+ Telp/Fax: (0341) 392024
+ Email: sekda@malangkab.go.id 
+Informasi
+Portal
+Beranda
+Profil
+Pemerintah
+Perangkat Daerah
+Pelayanan Publik
+Kebijakan & Privasi
+Statistik
+Pengunjung
+Hari ini: 0
+Minggu ini: 46
+Bulan ini: 0
+Tahun ini: 247,342
+Lokasi
+ Copyrights © 2024 All Rights Reserved by Diskominfo Kabupaten
