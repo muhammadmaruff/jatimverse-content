@@ -14472,7 +14472,7 @@
         "Kesiapsiagaan Bencana",
         "BMKG"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "file_md": "artikel/2026-12-05_mataraman_apel-siaga-bencana-kota-kediri.md",
       "jumlah_kata": 235,
       "status": "butuh_gambar"
@@ -14498,7 +14498,7 @@
         "PBVSI Kota Kediri",
         "Pembinaan Atlet"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "file_md": "artikel/2026-12-05_mataraman_kejuaraan-voli-pelajar-kota-kediri.md",
       "jumlah_kata": 228,
       "status": "butuh_gambar"
@@ -14598,7 +14598,7 @@
         "Harga Pangan",
         "Minyakita"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "file_md": "artikel/2026-12-05_pantura_gerakan-pangan-murah-natal-bojonegoro.md",
       "jumlah_kata": 220,
       "status": "butuh_gambar"
@@ -14848,8 +14848,19 @@
       "jumlah_kata": 294,
       "file_md": "artikel/2026-12-06_surabaya-raya_evaluasi-ikk-lppd-kota-mojokerto.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_surabaya-raya_evaluasi-ikk-lppd-kota-mojokerto.jpg",
+      "ukuran_kb": 96.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2823,
+      "wp_post_id": 2824,
+      "wp_url": "https://jatimverse.id/?p=2824",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:38:56+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "23b434ad118aa2e4097761981b4c88e7c2c5de5c",
+      "tgl_tayang": "2026-12-06T16:23+07:00"
     },
     {
       "id": "2026-12-06_surabaya-raya_aduan-warga-wates-mojokerto",
@@ -14874,8 +14885,19 @@
       "jumlah_kata": 269,
       "file_md": "artikel/2026-12-06_surabaya-raya_aduan-warga-wates-mojokerto.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_surabaya-raya_aduan-warga-wates-mojokerto.jpg",
+      "ukuran_kb": 99.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 2825,
+      "wp_post_id": 2826,
+      "wp_url": "https://jatimverse.id/?p=2826",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:39:03+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "569ae0565a423f93fe984b1bec075703f448a776",
+      "tgl_tayang": "2026-12-06T17:08+07:00"
     },
     {
       "id": "2026-12-06_mataraman_minisoccer-hut-rsud-gambiran-kediri",
@@ -14897,7 +14919,7 @@
         "Qowimuddin",
         "HUT ke-151"
       ],
-      "catatan": "Foto diambil dari daftar gambar halaman (Flickr); verifikasi kecocokan saat proses foto.",
+      "catatan": "jpg hilang",
       "jumlah_kata": 268,
       "file_md": "artikel/2026-12-06_mataraman_minisoccer-hut-rsud-gambiran-kediri.md",
       "status": "butuh_gambar",
@@ -14926,8 +14948,19 @@
       "jumlah_kata": 261,
       "file_md": "artikel/2026-12-06_mataraman_aplikasi-polisi-peduli-perundungan-jombang.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_mataraman_aplikasi-polisi-peduli-perundungan-jombang.jpg",
+      "ukuran_kb": 88.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2827,
+      "wp_post_id": 2828,
+      "wp_url": "https://jatimverse.id/?p=2828",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:39:11+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "8f52f1cc2cb503760ab0ab06171e535f8b956565",
+      "tgl_tayang": "2026-12-06T17:53+07:00"
     },
     {
       "id": "2026-12-06_mataraman_konjen-rrt-museum-potehi-gudo-jombang",
@@ -14952,8 +14985,19 @@
       "jumlah_kata": 233,
       "file_md": "artikel/2026-12-06_mataraman_konjen-rrt-museum-potehi-gudo-jombang.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_mataraman_konjen-rrt-museum-potehi-gudo-jombang.jpg",
+      "ukuran_kb": 98.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2829,
+      "wp_post_id": 2830,
+      "wp_url": "https://jatimverse.id/?p=2830",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:39:19+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "a5fa372e467981635c318e08a96e419751af5600",
+      "tgl_tayang": "2026-12-06T18:38+07:00"
     },
     {
       "id": "2026-12-06_mataraman_kejuaraan-renang-piala-bupati-ponorogo",
@@ -14978,8 +15022,19 @@
       "jumlah_kata": 248,
       "file_md": "artikel/2026-12-06_mataraman_kejuaraan-renang-piala-bupati-ponorogo.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_mataraman_kejuaraan-renang-piala-bupati-ponorogo.jpg",
+      "ukuran_kb": 96.9,
+      "dimensi": "1280x720",
+      "wp_media_id": 2831,
+      "wp_post_id": 2832,
+      "wp_url": "https://jatimverse.id/?p=2832",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:39:29+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "b08e7f6fa5bd5ab599d06f23aad030d3c4aa26cc",
+      "tgl_tayang": "2026-12-06T19:23+07:00"
     },
     {
       "id": "2026-12-06_pantura_gembira-itik-petelur-bojonegoro",
@@ -15003,7 +15058,7 @@
       ],
       "jumlah_kata": 202,
       "file_md": "artikel/2026-12-06_pantura_gembira-itik-petelur-bojonegoro.md",
-      "catatan": "",
+      "catatan": "jpg hilang",
       "status": "butuh_gambar",
       "tanda_48j": true
     },
@@ -15030,8 +15085,19 @@
       "jumlah_kata": 233,
       "file_md": "artikel/2026-12-06_pantura_simaya-pbb-lamongan.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_pantura_simaya-pbb-lamongan.jpg",
+      "ukuran_kb": 93.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2833,
+      "wp_post_id": 2834,
+      "wp_url": "https://jatimverse.id/?p=2834",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:39:39+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "1787b617c02385718e4b00260f6ac02280812087",
+      "tgl_tayang": "2026-12-06T20:08+07:00"
     },
     {
       "id": "2026-12-06_pantura_podcast-gempur-rokok-ilegal-bojonegoro",
@@ -15055,7 +15121,7 @@
       ],
       "jumlah_kata": 243,
       "file_md": "artikel/2026-12-06_pantura_podcast-gempur-rokok-ilegal-bojonegoro.md",
-      "catatan": "",
+      "catatan": "jpg hilang",
       "status": "butuh_gambar",
       "tanda_48j": true
     },
@@ -15082,9 +15148,12 @@
       ],
       "jumlah_kata": 289,
       "file_md": "artikel/2026-12-06_madura_kabupaten-informatif-sumenep.md",
-      "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "catatan": "judul > ~70 karakter",
+      "status": "draf",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_madura_kabupaten-informatif-sumenep.jpg",
+      "ukuran_kb": 92.5,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-06_tapal-kuda_pppk-paruh-waktu-banyuwangi",
@@ -15109,8 +15178,19 @@
       "jumlah_kata": 219,
       "file_md": "artikel/2026-12-06_tapal-kuda_pppk-paruh-waktu-banyuwangi.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_tapal-kuda_pppk-paruh-waktu-banyuwangi.jpg",
+      "ukuran_kb": 98.3,
+      "dimensi": "1280x720",
+      "wp_media_id": 2835,
+      "wp_post_id": 2836,
+      "wp_url": "https://jatimverse.id/?p=2836",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:39:48+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0c635485c5a7aadb275617dbf3f3488bcd5d9b10",
+      "tgl_tayang": "2026-12-06T20:53+07:00"
     },
     {
       "id": "2026-12-06_tapal-kuda_banyuwangi-muscle-beach-2026",
@@ -15135,8 +15215,19 @@
       "jumlah_kata": 212,
       "file_md": "artikel/2026-12-06_tapal-kuda_banyuwangi-muscle-beach-2026.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_tapal-kuda_banyuwangi-muscle-beach-2026.jpg",
+      "ukuran_kb": 95.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 2837,
+      "wp_post_id": 2838,
+      "wp_url": "https://jatimverse.id/?p=2838",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:39:55+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "ad1b36514b8b276c4cb68310e5bf72a2e32fd871",
+      "tgl_tayang": "2026-12-06T21:38+07:00"
     },
     {
       "id": "2026-12-06_tapal-kuda_temu-sibat-pmi-banyuwangi",
@@ -15161,8 +15252,19 @@
       "jumlah_kata": 225,
       "file_md": "artikel/2026-12-06_tapal-kuda_temu-sibat-pmi-banyuwangi.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_tapal-kuda_temu-sibat-pmi-banyuwangi.jpg",
+      "ukuran_kb": 99.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 2839,
+      "wp_post_id": 2840,
+      "wp_url": "https://jatimverse.id/?p=2840",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:40:03+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "60d51145bbae1f9b762310d2b6797d9e13f2a663",
+      "tgl_tayang": "2026-12-06T22:23+07:00"
     },
     {
       "id": "2026-12-06_tapal-kuda_desa-wisata-sumberwringin-bondowoso",
@@ -15186,7 +15288,7 @@
       ],
       "jumlah_kata": 202,
       "file_md": "artikel/2026-12-06_tapal-kuda_desa-wisata-sumberwringin-bondowoso.md",
-      "catatan": "",
+      "catatan": "jpg hilang",
       "status": "butuh_gambar",
       "tanda_48j": true
     },
@@ -15213,8 +15315,19 @@
       "jumlah_kata": 214,
       "file_md": "artikel/2026-12-06_madura_pisah-sambut-kapolresta-sumenep.md",
       "catatan": "",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-06_madura_pisah-sambut-kapolresta-sumenep.jpg",
+      "ukuran_kb": 99.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2841,
+      "wp_post_id": 2842,
+      "wp_url": "https://jatimverse.id/?p=2842",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-06T15:40:14+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "91b4f118fcaf5f34b0500dcdd664ce1246f52682",
+      "tgl_tayang": "2026-12-06T23:08+07:00"
     }
   ]
 }
