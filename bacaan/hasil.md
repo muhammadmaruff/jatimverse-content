@@ -1,230 +1,563 @@
-## https://bojonegorokab.go.id/berita/10176/pasar-rakyat-digelar-di-dander-bupati-bojonegoro-dorong-setiap-desa-punya-produk-unggulan
+## https://sumenepkab.go.id/berita/baca/seribu-peserta-meriahkan-sumenep-sun-run-2026-bupati-ajak-masyarakat-budayakan-hidup-sehat
 STATUS 200
-JUDUL: Pasar Rakyat Digelar di Dander, Bupati Bojonegoro Dorong Setiap Desa Punya Produk Unggulan
+JUDUL: Seribu Peserta Meriahkan Sumenep Sun Run 2026, Bupati Ajak Masyarakat Budayakan Hidup Sehat
 TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/cjNTDQk77ndp7N5Z.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/cjNTDQk77ndp7N5Z.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-07-at-204114.jpeg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-11-07-at-204136.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/23bebfd8693f7857b90997770cb92706435db9a7.jpg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/23bebfd8693f7857b90997770cb92706435db9a7.jpg | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/23bebfd8693f7857b90997770cb92706435db9a7.jpg | https://sumenepkab.go.id/uploads/images/news_news/2e052d7899b234350166c5a6eaabc449c1e1751a.jpg | https://sumenepkab.go.id/uploads/images/news_news/6943a917066ddf763ba02765a057bddbe807cf5d.jpg | https://sumenepkab.go.id/uploads/images/news_news/13c00758c1e5b76a4dfc7e7ca609c561caabfd57.jpg
 ISI:
-Situs Resmi Pemkab Bojonegoro
-Pasar Rakyat Digelar di Dander, Bupati Bojonegoro Dorong Setiap Desa Punya Produk Unggulan
-Pasar Rakyat Digelar di Dander, Bupati Bojonegoro Dorong Setiap Desa Punya Produk Unggulan
-Redaksi
-07 Nov 2026
-289 dilihat
- Pasar Rakyat Digelar di Dander, Bupati Bojonegoro Dorong Setiap Desa Punya Produk Unggulan
-Bojonegorokab.go.id – Pasar Rakyat yang digelar Pemkab Bojonegoro menjadi momen penting mengembangkan potensi UMKM lokal. Pasar yang dikemas dalam program PASS Isya (Pasar Murah Setelah Sholat Isya) di Desa Ngraseh, Kecamatan Dander Jumat (6/11/2026) ini dipadati warga yang hendak berbelanja kebutuhan rumah tangga.
-Kegiatan diawali dengan sholat Isya berjamaah di Masjid Sabilul Muttaqin. Usai beribadah, Bupati Bojonegoro Setyo Wahono bersama anggota DPRD, perwakilan BUMD, jajaran organisasi perangkat daerah (OPD), Forkopimcam, Kementerian Agama, serta Dewan Masjid Indonesia (DMI) Bojonegoro berjalan kaki sekitar 500 meter menuju lokasi Pasar Rakyat.
-Bupati Bojonegoro Setyo Wahono menyampaikan bahwa Pasar Rakyat bukan sekadar tempat transaksi jual beli, melainkan menjadi sarana untuk menggali potensi ekonomi yang dimiliki setiap desa. Menurutnya, kekuatan ekonomi daerah harus dibangun dari desa dengan mengoptimalkan seluruh potensi yang ada.
-“Kalau seluruh desa perekonomiannya kuat dan masyarakatnya makmur, tidak ada lain yang bisa kita katakan bahwa Kabupaten Bojonegoro akan menjadi kabupaten yang unggul di Jawa Timur,” ujarnya.
-Ia menegaskan, Bojonegoro memiliki potensi besar di sektor pertanian. Namun, penguatan ekonomi masyarakat juga harus dibarengi dengan pengembangan UMKM, sehingga sumber penghasilan masyarakat semakin beragam dan tidak hanya bergantung pada satu sektor.
-Melalui Pasar Rakyat, para pelaku UMKM memiliki kesempatan untuk mempromosikan produk, mengenalkan hasil kreativitas, sekaligus menjangkau konsumen secara lebih luas. “Pasar rakyat ini merupakan salah satu cara kita untuk menggerakkan ekonomi masyarakat, khususnya UMKM. Harapan kita ada promosi, ada pengenalan produk, dan juga inovasi baru yang bisa dilakukan para penggerak ekonomi,” jelasnya.
-Untuk memperkuat langkah tersebut, Bupati meminta Dinas Perdagangan, Koperasi dan Usaha Mikro (Disdagkop UM) melakukan kurasi terhadap potensi dan produk unggulan dari seluruh desa di Kabupaten Bojonegoro. Langkah ini dinilai penting agar produk lokal memiliki identitas, kualitas, dan daya saing sehingga berpeluang menembus pasar yang lebih luas.
-Pemerintah daerah juga siap memberikan dukungan melalui promosi dan berbagai upaya pengembangan agar UMKM desa semakin dikenal dan mampu naik kelas.
-“Setiap desa itu ada unggulannya, sehingga kami bisa memberikan apresiasi. Saya minta Dinas Perdagangan mencoba mengkurasi potensi yang ada di Bojonegoro. Nanti kita bantu, baik promosi maupun lainnya, agar UMKM di desa bisa naik,” tegasnya.
-Selain penguatan UMKM, kegiatan juga membantu masyarakat memperoleh kebutuhan pokok dengan harga terjangkau. Pelaksanaannya melibatkan sejumlah OPD, mulai dari sektor pertanian hingga perdagangan, serta menggandeng Bulog dan mitra terkait untuk mendukung operasi pasar.
-Tidak hanya menggerakkan aktivitas ekonomi, kegiatan ini juga menjadi momentum memperkuat kepedulian sosial melalui penyerahan santunan kepada anak yatim piatu dan lanjut usia (lansia).
-Bupati berharap seluruh potensi desa dapat dimaksimalkan melalui kolaborasi pemerintah, pelaku usaha, dan masyarakat. Dengan demikian, pertumbuhan ekonomi tidak hanya terlihat dari meningkatnya aktivitas perdagangan, tetapi juga memberikan dampak nyata terhadap kesejahteraan warga.
-“Kita harus memaksimalkan potensi yang ada di desa agar masyarakat bahagia, makmur dan membanggakan,” pungkasnya.
-Program PASS ISYA’ (Pasar Rakyat) di Desa Ngraseh dijadwalkan berlangsung selama tiga hari, mulai Jumat hingga Minggu. Melalui kegiatan ini, Pemkab Bojonegoro berharap dapat menjadi ruang tumbuh bagi UMKM, memperluas pemasaran produk unggulan desa, menjaga keterjangkauan kebutuhan pokok, sekaligus memperkuat perputaran ekonomi masyarakat dari tingkat desa.[fif/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 46.314
-Hari ini : 717
-Bulan ini : 172.274
-Tahun ini : 3.073.966
-Total : 36.033.785
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
+Seribu Peserta Meriahkan Sumenep Sun Run 2026, Bupati Ajak Masyarakat Budayakan Hidup Sehat | Kabupaten Sumenep
+ADMIN
+06-12-2026
+227 Kali
+Seribu Peserta Meriahkan Sumenep Sun Run 2026, Bupati Ajak Masyarakat Budayakan Hidup Sehat
+Media Center, Minggu ( 06/12 ) Seribu peserta dari berbagai daerah di Nusantara antusias mengikuti Sumenep Sun Run 2026 yang digelar di Kabupaten Sumenep.
+Bupati Sumenep, Achmad Fauzi Wongsojudo, mengatakan, pihaknya mengapresiasi tingginya partisipasi peserta dalam Sumenep Sun Run 2026, sebagai bukti bahwa semakin tingginya minat masyarakat terhadap kegiatan olahraga, khususnya olahraga lari.
+Sumenep Sun Run bukan sekadar kegiatan olahraga, tetapi menjadi sarana mempererat kebersamaan, membangun semangat sportivitas, serta menciptakan masyarakat yang lebih sehat dan produktif.
+"Kami ingin melalui momentum ini mampu membangun kesadaran masyarakat untuk membudayakan hidup sehat dengan berolahraga," kata Bupati di sela melepas peserta di depan Kantor PUTR Sumenep, Minggu (06/12/2026).
+la menyatakan, Pemerintah Daerah mendukung kegiatan olahraga yang melibatkan masyarakat, karena merupakan salah satu aktivitas sederhana yang bisa dilakukan berbagai kalangan demi menjaga kebugaran dan meningkatkan kualitas kesehatan.
+Karena itu, masyarakat menjadikan olahraga sebagai bagian dari kehidupan sehari-hari, sehingga jangan hanya berolahraga ketika ada kegiatan tertentu, tetapi jadikan sebagai kebiasaan untuk menjaga kesehatan.
+"Sumenep Sun Run mampu menjadi ruang positif bagi masyarakat, khususnya generasi muda, untuk membangun pola hidup aktif, sehat, dan produktif," ungkapnya.
+Panitia penyelenggara, Erik Susanto, mengatakan, peserta yang mengikuti kegiatannya tidak berasal dari Pulau Madura dan Jawa Timur saja, melainkan sejumlah daerah, di antaranya Aceh, Banten, Jawa Tengah, Jawa Barat, Jakarta, serta berbagai kota lainnya.
+“Keberagaman daerah peserta ini menunjukkan bahwa Sumenep Sun Run mampu menarik perhatian masyarakat dari luar Madura, untuk datang dan berpartisipasi dalam kegiatan olahraga yang digelar di Kabupaten Sumenep,” tuturnya.
+Melalui Sumenep Sun Run 2026, diharapkan Kabupaten Sumenep semakin terkenal sebagai daerah yang mampu menyelenggarakan kegiatan olahraga dengan daya tarik lintas daerah, sekaligus menjadi destinasi bagi komunitas olahraga dari berbagai penjuru Nusantara.
+“Sebanyak seribu peserta mengikuti Sumenep Sun Run 2026, yakni sebanyak 150 pelari mengikuti kategori 10K, sementara sisanya berpartisipasi dalam kategori 5K,” pungkasnya. ( Yasik, Fer )
+Berita Terbaru
+06-12-2026
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+06-12-2026
+Seribu Peserta Meriahkan Sumenep Sun Run 2026, Bupati Ajak Masyarakat Budayakan Hidup Sehat
+06-12-2026
+Hoaks Bisa Merenggut Nyawa, Meutya Hafid Ajak 'Aisyiyah Jaga Ruang Digital
+05-12-2026
+Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+04-12-2026
+Wujud Kepedulian Sosial HAB ke-81, Kemenag Sumenep Gandeng BAZNAS Bedah Rumah Warga Banjar Timur
 
-## https://baghumas.bojonegorokab.go.id/berita/semarak-pasar-rakyat-bojonegoro-2026-sinergi-bangkitkan-ekonomi-lokal-dan-umkm
+## https://sumenepkab.go.id/berita/baca/perkuat-perlindungan-sosial-pemkab-sumenep-kucurkan-bantuan-miliaran-rupiah
 STATUS 200
-JUDUL: Semarak Pasar Rakyat Bojonegoro 2026: Sinergi Bangkitkan Ekonomi Lokal dan UMKM - Bagian Protokol dan Komunikasi Pimpinan
-TGL_META: 2026-11-07T00:00:00+07:00
-OG_IMAGE: https://baghumas.bojonegorokab.go.id/og/berita/semarak-pasar-rakyat-bojonegoro-2026-sinergi-bangkitkan-ekonomi-lokal-dan-umkm.jpg
-GAMBAR: https://baghumas.bojonegorokab.go.id/logo-kab.png | https://baghumas.bojonegorokab.go.id/storage/posts/2026-11-07/zwOI9AO7uCSYX0xaE6cGA1HMu1quIWjxhH9iVMrb.webp | https://baghumas.bojonegorokab.go.id/storage/posts/2026-12-06/55aNoPYK3090XkgNtbD0uZo9SOCog6lE0SiN4bjb.webp | https://baghumas.bojonegorokab.go.id/storage/posts/2026-12-03/YurOlsScFMS1T1b2kvTisDfsOOXJehE7yJ44bto7.webp | https://baghumas.bojonegorokab.go.id/storage/posts/2026-12-02/qPdtL6PCF85Ko13rDqysZCimym2y0lmQ1umjDKqC.webp | https://baghumas.bojonegorokab.go.id/logo-kab.png
+JUDUL: Perkuat Perlindungan Sosial, Pemkab Sumenep Kucurkan Bantuan Miliaran Rupiah
+TGL_META: 
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/d4b0e99d92b694f85122f74de034f2ef69e969f5.jpg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/d4b0e99d92b694f85122f74de034f2ef69e969f5.jpg | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/23bebfd8693f7857b90997770cb92706435db9a7.jpg | https://sumenepkab.go.id/uploads/images/news_news/2e052d7899b234350166c5a6eaabc449c1e1751a.jpg | https://sumenepkab.go.id/uploads/images/news_news/6943a917066ddf763ba02765a057bddbe807cf5d.jpg | https://sumenepkab.go.id/uploads/images/news_news/13c00758c1e5b76a4dfc7e7ca609c561caabfd57.jpg
 ISI:
-Semarak Pasar Rakyat Bojonegoro 2026: Sinergi Bangkitkan Ekonomi Lokal dan UMKM - Bagian Protokol dan Komunikasi Pimpinan
+Perkuat Perlindungan Sosial, Pemkab Sumenep Kucurkan Bantuan Miliaran Rupiah | Kabupaten Sumenep
+ADMIN
+01-12-2026
+422 Kali
+Perkuat Perlindungan Sosial, Pemkab Sumenep Kucurkan Bantuan Miliaran Rupiah
+Media Center, Selasa ( 01/12 ) Pemerintah Kabupaten Sumenep melalui Dinas Sosial Pemberdayaan Perempuan dan Perlindungan Anak menyalurkan berbagai program bantuan sosial kepada masyarakat.
+Total bantuan sosial ini mencapai Rp6,94 miliar, meliputi Bantuan Langsung Tunai Dana Bagi Hasil Cukai Hasil Tembakau (BLT-DBHCHT), bantuan bagi lembaga dan organisasi keagamaan, alat bantu disabilitas, bantuan sembako, serta beasiswa bagi mahasiswa berprestasi dari keluarga kurang mampu.
+“Program ini bentuk komitmen pemerintah daerah dalam meningkatkan kesejahteraan masyarakat, memperkuat perlindungan sosial, serta memberikan perhatian kepada kelompok masyarakat yang membutuhkan,” kata Kepala Dinas Sosial Pemberdayaan Perempuan dan Perlindungan Anak Abd. Rahman Riadi di sela-sela Penyerahan Bantuan Sosial, di Gedung KORPRI, Selasa (01/12/2026). 
+Bantuan program BLT-DBHCHT pada Perubahan APBD Tahun Anggaran 2026,  mengalokasikan anggaran sebesar Rp1.935.900.000,- bagi 2.151 penerima, terdiri dari 1.127 buruh pabrik tembakau yang tersebar di 56 pabrik rokok serta 1.024 buruh tani tembakau di 13 kecamatan dan 59 desa.
+Bantuan uang beasiswa kepada 85 mahasiswa berprestasi dari keluarga tidak mampu dengan total anggaran sebesar Rp273.500.000,-, dengan harapan  membantu meringankan beban biaya pendidikan sekaligus memotivasi mahasiswa untuk terus meningkatkan prestasi akademiknya.
+Bantuan sembako kepada 400 lanjut usia (lansia) dan penyandang disabilitas dengan nilai anggaran Rp351.856.400,-, sementara bantuan sembako bagi 90 anak yatim piatu dialokasikan sebesar Rp79.167.690,-.
+“Pemkab Sumenep mengalokasikan bantuan uang kepada 78 lembaga atau organisasi keagamaan dengan total anggaran mencapai Rp4.309.150.000,-, guna mendukung keberlangsungan kegiatan, serta pengembangan lembaga dan organisasi keagamaan dalam memberikan pelayanan kepada masyarakat,” terangnya.
+Selain bantuan itu, pihaknya menyiapkan alat bantu bagi penyandang disabilitas sebagai upaya mendukung kemandirian, mobilitas, dan peningkatan kualitas hidup penerima manfaat.
+Yang jelas, pihaknya berkomitmen penyaluran bantuan dilaksanakan secara tepat sasaran, transparan, dan akuntabel, sehingga bisa memberikan dampak nyata bagi peningkatan kesejahteraan masyarakat.
+“Semoga jumlah penerima program bantuan sosial pada tahun selanjutnya bertambah dalam rangka membantu masyarakat,” pungkas Abd. Rahman Riadi. ( Yasik, Fer )
+Berita Terbaru
+06-12-2026
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+06-12-2026
+Seribu Peserta Meriahkan Sumenep Sun Run 2026, Bupati Ajak Masyarakat Budayakan Hidup Sehat
+06-12-2026
+Hoaks Bisa Merenggut Nyawa, Meutya Hafid Ajak 'Aisyiyah Jaga Ruang Digital
+05-12-2026
+Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+04-12-2026
+Wujud Kepedulian Sosial HAB ke-81, Kemenag Sumenep Gandeng BAZNAS Bedah Rumah Warga Banjar Timur
+
+## https://sumenepkab.go.id/berita/baca/pendamping-pkh-pragaan-singgung-bansos-tahap-iv-pkh-dan-bpnt-cair-bertahap
+STATUS 200
+JUDUL: Pendamping PKH Pragaan Singgung Bansos Tahap IV PKH dan BPNT Cair Bertahap
+TGL_META: 
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/733f1a6a6cfa414eff5a706dcc6fb55f2ceeeaa5.jpg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/733f1a6a6cfa414eff5a706dcc6fb55f2ceeeaa5.jpg | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/23bebfd8693f7857b90997770cb92706435db9a7.jpg | https://sumenepkab.go.id/uploads/images/news_news/2e052d7899b234350166c5a6eaabc449c1e1751a.jpg | https://sumenepkab.go.id/uploads/images/news_news/6943a917066ddf763ba02765a057bddbe807cf5d.jpg | https://sumenepkab.go.id/uploads/images/news_news/13c00758c1e5b76a4dfc7e7ca609c561caabfd57.jpg
+ISI:
+Pendamping PKH Pragaan Singgung Bansos Tahap IV PKH dan BPNT Cair Bertahap | Kabupaten Sumenep
+ADMIN
+30-11-2026
+396 Kali
+Pendamping PKH Pragaan Singgung Bansos Tahap IV PKH dan BPNT Cair Bertahap
+Media Center, Senin ( 30/11 ) Pencairan Bantuan Sosial (Bansos) tahap IV untuk Program Keluarga Harapan (PKH) dan Bantuan Pangan Non-Tunai (BPNT) mulai disalurkan secara bertahap.
+Dalam penyaluran tahap ini, data Keluarga Penerima Manfaat (KPM) mengalami pembaruan, sehingga sebagian warga mengalami perubahan nominal bantuan hingga pencoretan dari daftar penerima.
+Hal tersebut disampaikan Pendamping PKH Kecamatan Pragaan, Miftahuddin Hasan, saat memimpin Apel Gabungan, di halaman Kantor Kecamatan Pragaan, Kabupaten Sumenep.
+Miftahuddin menjelaskan, perubahan data penerima Bantuan Sosial (Bansos) terjadi, karena proses pemutakhiran data berkala serta penyesuaian kondisi ekonomi dan kelayakan KPM.
+Salah satu faktor utamanya adalah perubahan desil kesejahteraan keluarga, termasuk ketika penghasilan keluarga tercatat melampaui ambang batas yang ditentukan.
+Selain itu, penerima yang kondisi ekonominya membaik atau mengajukan graduasi mandiri secara otomatis tidak lagi masuk dalam kelompok sasaran bantuan.
+"Berubah karena ada perubahan desil, salah satunya penghasilan keluarga di atas PMK, dan lain-lain. Biasanya setiap tahap mengalami perubahan nominal sebab alasan perubahan desil," terang Miftahuddin, Senin (30/11/2026).
+Pada kesempatan yang sama, Miftahuddin juga menyampaikan bahwa Kementerian Sosial tengah menggalakkan program Perlindungan Sosial (Perlinsos). Program tersebut ditujukan untuk melindungi sekaligus meningkatkan kesejahteraan masyarakat miskin dan rentan, terutama warga yang selama ini belum terjangkau bantuan sosial.
+Pemerintah membuka kesempatan bagi masyarakat umum yang telah memiliki Nomor Induk Kependudukan (NIK) atau Identitas Kependudukan Digital (IKD) untuk mendaftar sebagai agen Perlinsos dan berperan aktif membantu pendataan di lingkungan masing-masing.
+"Yang punya IKD atau NIK silahkan mendaftar," tegasnya.
+Melalui portal Perlinsos, status kelayakan calon penerima bansos dapat langsung terdeteksi. Miftahuddin mengimbau masyarakat untuk bijak dalam menggunakan fitur sanggah dan menyesuaikannya dengan kondisi ekonomi yang sebenarnya di lapangan.
+"Kalau memang faktanya tidak layak lebih baik tak usah disanggah. Kalau memang faktanya layak, silahkan disanggah," pintanya.
+Ia menegaskan bahwa pendaftaran melalui portal Perlinsos tidak serta-merta membuat seseorang langsung ditetapkan sebagai penerima Bansos.
+Proses tersebut berfungsi sebagai pendataan awal, pembaruan data, maupun pengajuan usulan yang tetap harus melalui tahapan verifikasi oleh sistem.
+"Bukan berarti langsung menerima bantuan, masih ada verifikasi dan penetapan dari sistem," pungkasnya. (KIM-Pragaan/Ismi,Fer)
+Berita Terbaru
+06-12-2026
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+06-12-2026
+Seribu Peserta Meriahkan Sumenep Sun Run 2026, Bupati Ajak Masyarakat Budayakan Hidup Sehat
+06-12-2026
+Hoaks Bisa Merenggut Nyawa, Meutya Hafid Ajak 'Aisyiyah Jaga Ruang Digital
+05-12-2026
+Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+04-12-2026
+Wujud Kepedulian Sosial HAB ke-81, Kemenag Sumenep Gandeng BAZNAS Bedah Rumah Warga Banjar Timur
+
+## https://sumenepkab.go.id/berita/baca/babinsa-kawal-mbg-di-kalianget-talango-pastikan-tepat-sasaran-dari-pelajar-hingga-balita
+STATUS 200
+JUDUL: Babinsa Kawal MBG di Kalianget-Talango, Pastikan Tepat Sasaran dari Pelajar hingga Balita
+TGL_META: 
+OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/18d29120f0a204c33e9bd4483f9004004e7f8c81.jpg
+GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/18d29120f0a204c33e9bd4483f9004004e7f8c81.jpg | https://sumenepkab.go.id/uploads/images/news_news/2f7be4359735b4965605ef7d1b93749f9b87b28a.jpg | https://sumenepkab.go.id/uploads/images/news_news/23bebfd8693f7857b90997770cb92706435db9a7.jpg | https://sumenepkab.go.id/uploads/images/news_news/2e052d7899b234350166c5a6eaabc449c1e1751a.jpg | https://sumenepkab.go.id/uploads/images/news_news/6943a917066ddf763ba02765a057bddbe807cf5d.jpg | https://sumenepkab.go.id/uploads/images/news_news/13c00758c1e5b76a4dfc7e7ca609c561caabfd57.jpg
+ISI:
+Babinsa Kawal MBG di Kalianget-Talango, Pastikan Tepat Sasaran dari Pelajar hingga Balita | Kabupaten Sumenep
+ADMIN
+04-12-2026
+225 Kali
+Babinsa Kawal MBG di Kalianget-Talango, Pastikan Tepat Sasaran dari Pelajar hingga Balita
+Media Center, Jumat ( 04/12 ) Program Makan Bergizi Gratis (MBG) di Kabupaten Sumenep terus mendapat pendampingan dari Babinsa, agar penyalurannya berjalan tertib, lancar, dan tepat sasaran.
+Pendampingan dilakukan Babinsa Koramil 0827/02 Kalianget dengan sasaran MBG mencakup pelajar TK hingga SMA, guru, tenaga kependidikan, ibu hamil, ibu menyusui, dan balita di wilayah Kecamatan Kalianget dan Talango, Jumat (04/12/2026).
+Babinsa Kalianget Timur, Sertu Rahmat, mengatakan, masyarakat menyambut keberadaan program MBG, karena membantu memenuhi kebutuhan makanan bergizi, khususnya bagi anak-anak sekolah.
+"Respons masyarakat cukup baik. Program ini dirasakan manfaatnya, terutama oleh anak-anak sekolah. Kami melihat para penerima mendapatkan layanan makanan yang memang dibutuhkan," ujarnya.
+Selain memantau respons masyarakat, Babinsa juga memperhatikan kelancaran distribusi dan kemungkinan kendala yang muncul selama pelaksanaan program.
+"Dari pendampingan hari ini, penyaluran berjalan lancar. Belum ditemukan kendala menonjol. Kami tetap berkoordinasi dengan pihak SPPG agar distribusi berjalan tertib dan tepat sasaran," tambahnya.
+Melalui pendampingan tersebut, Babinsa turut mendukung kelancaran program pemerintah sekaligus memastikan pelayanan kepada masyarakat berjalan dengan baik, dari pelajar hingga kelompok rentan seperti balita, ibu hamil, dan ibu menyusui. ( Ren, Fer )
+Berita Terbaru
+06-12-2026
+Raih Predikat Kabupaten Informatif, Diskominfo Sumenep Siap Perkuat Inovasi Digital hingga Tingkat Desa untuk Lawan Hoaks
+06-12-2026
+Seribu Peserta Meriahkan Sumenep Sun Run 2026, Bupati Ajak Masyarakat Budayakan Hidup Sehat
+06-12-2026
+Hoaks Bisa Merenggut Nyawa, Meutya Hafid Ajak 'Aisyiyah Jaga Ruang Digital
+05-12-2026
+Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+04-12-2026
+Wujud Kepedulian Sosial HAB ke-81, Kemenag Sumenep Gandeng BAZNAS Bedah Rumah Warga Banjar Timur
+
+## https://pamekasankab.go.id/berita/1635/
+STATUS 200
+JUDUL: Pemerintah Kabupaten Pamekasan
+TGL_META: 
+OG_IMAGE: https://pamekasankab.go.id/img-berita/511795083839.jpg
+GAMBAR: https://pamekasankab.go.id/img/lambang.jpg | https://pamekasankab.go.id//img-berita/511795083839.jpg | https://pamekasankab.go.id/img-berita/small_211796466663.jpg | https://pamekasankab.go.id/img-berita/small_281796179977.jpg | https://pamekasankab.go.id/img-berita/small_391795506781.jpg | https://pamekasankab.go.id/img-berita/small_51795415926.jpg | https://pamekasankab.go.id/img-berita/small_571795075023.jpg | https://pamekasankab.go.id/img-berita/small_881794462649.jpg
+ISI:
+Pemerintah Kabupaten Pamekasan
+ diskominfo@pamekasankab.go.id
+ Jl. Jokotole Gg IV No.01 Pamekasan, Jawa Timur.
+Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasan Ditingkatkan
+ Kamis, 19 November 2026 
+ 370  
+Pamekasan – Wakil Bupati Pamekasan, Sukriyanto, mendorong penguatan kerja sama lintas instansi antara Pemerintah Kabupaten (Pemkab) Pamekasan dan jajaran Lembaga Pemasyarakatan (Lapas). Menurutnya, soliditas kedua lembaga menjadi fondasi penting dalam menjaga kondusivitas wilayah sekaligus mendukung kelancaran pembangunan daerah.
+Pesan tersebut disampaikan Sukriyanto saat menghadiri tasyakuran Hari Bakti Imigrasi dan Pemasyarakatan (Imipas) ke-2 Tahun 2026 di Lapas Kelas IIA Pamekasan, Kamis (19/11/2026). Dalam kesempatan itu, ia mengapresiasi hubungan harmonis yang selama ini telah terbangun dan berharap kemitraan tersebut semakin bertenaga.
+“Kami tidak henti-hentinya berharap kolaborasi dengan Lapas dan Kalapas ini harus tambah energi. Pamekasan teruslah bersinergi dan bersama-sama membangun kondusivitas ke depan,” ujar Sukriyanto.
+Ia menilai, keselarasan program antara pemerintah daerah dan institusi pemasyarakatan akan membuat pelayanan publik berjalan jauh lebih optimal. Terlebih, Lapas memegang peran strategis dalam membina warga binaan sebelum kembali ke tengah masyarakat, yang secara langsung turut menentukan stabilitas sosial di Pamekasan.
+Selain menyoroti sinergi kelembagaan, Sukriyanto juga menitipkan pesan khusus kepada jajaran pegawai yang menerima penghargaan dalam momentum Hari Bakti Imipas kali ini. Ia mengingatkan agar apresiasi tersebut tidak berhenti pada rasa bangga semata, melainkan dimaknai sebagai amanah untuk mendongkrak etos kerja.
+“Kepada yang menerima penghargaan, memang harus bangga. Akan tetapi, dengan penghargaan itu harus lebih bertanggung jawab, karena ini merupakan bentuk amanah dan pencapaian yang luar biasa,” tegasnya.
+Sukriyanto berharap jajaran Lapas Pamekasan terus merawat semangat pengabdian, meningkatkan mutu pembinaan, serta memastikan pemenuhan hak-hak warga binaan berjalan maksimal.
+Sebagai informasi, tasyakuran Hari Bakti Imipas ke-2 yang mengusung tema “Imipas Melayani, Tegas, Tulus Membina” ini turut dihadiri jajaran Kementerian Imigrasi dan Pemasyarakatan, Kepala Lapas Narkotika, perwakilan Balai Pemasyarakatan (Bapas), Ketua Pengadilan Negeri, Kepala Kejaksaan Negeri, perwakilan Polres Pamekasan, pemilik Ayunda, serta sejumlah tamu undangan lainnya.
+Peringatan ini diharapkan tidak sekadar menjadi agenda seremonial tahunan, tetapi juga menjadi titik tolak untuk mempererat koordinasi antar instansi demi mewujudkan Kabupaten Pamekasan yang aman, tertib, dan kondusif.
+Dokumentasi Kegiatan
+ Sebelumnya
+ HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan 
+Selanjutnya 
+ Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim 
+BERITA LAINNYA
+Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat
+ Sabtu, 05 Desember 2026 
+HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi
+ Selasa, 01 Desember 2026 
+Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat
+ Selasa, 24 November 2026 
+Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim
+ Senin, 23 November 2026 
+HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan
+ Kamis, 19 November 2026 
+KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan 
+ Kamis, 12 November 2026 
+Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingg
+ Selasa, 03 November 2026
+
+## https://pasuruankab.go.id/berita/gubernur-khofifah-resmikan-wisata-taman-candra
+STATUS 200
+JUDUL: Gubernur Khofifah Resmikan Wisata Taman Candra
+TGL_META: 
+OG_IMAGE: https://pasuruankab.go.id/download-image/gubernur-khofifah-resmikan-wisata-taman-candra/posts/tumbnail
+GAMBAR: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Lambang_Kabupaten_Pasuruan.png/250px-Lambang_Kabupaten_Pasuruan.png | https://pasuruankab.go.id/download-file/eyJpdiI6InJWeDRaazF5OXF3eXo2b1lIckR3SVE9PSIsInZhbHVlIjoiNmZ1M3FOZ2QySkVEMDRzNXhQK3J1UT09IiwibWFjIjoiMDIxZDJjOTc5NjY1N2Q3MTY2MjRkZmZhYmNkNWMxYWQzMzdiYjFjM2E0Mjk0Zjk3MzFhMzVmNzlkOWVlODNiMiIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6Ikh6Mk5mM2tXelJpUXlqYXB1eEtNanc9PSIsInZhbHVlIjoiUlRSODFYU0ZWL05La05RTS9NZFA4QT09IiwibWFjIjoiNzE2NTkyMGEzMWY2N2Q5NGJiNjZjYTAzYzljMjUxMjc3MTJkYjlmZDZjYzE3MjRmYTI4MTU4NjE3NWVhYjI5ZSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IkdpbC9WMU04ZWtQamFvUTJ4Q2Q2NlE9PSIsInZhbHVlIjoiNTNuV2c5Qk11aTcrUll3MFpGek1oZz09IiwibWFjIjoiZmJmZTRlYmEyODhhYzExMWIxYzUxM2Q5NDdiMDJjOWZjOGZiN2FhMjU5YTU1ZTA5MzI1OTYwZDJmZWJkYTEzOSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IlIrcStjYjVBR0VPWWRua1Q4MGYrcEE9PSIsInZhbHVlIjoiVnlxSm1HUDdyUE1TMkNWK3RSbXRPQT09IiwibWFjIjoiZDBlYWRmNTk2ZTYxZDQwNjlkNjFkZDNjNjhmNTI0Zjc1ZmExN2I2YzM1ZGM0NTQyNTZkNTg4NWVjYjI2ZjJiMCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6InIwZkM1ZDdLbjdvWTBLSWkzU0o0MVE9PSIsInZhbHVlIjoiVmd1dEU5a2tURFVyd1BYU2hDSFFKdz09IiwibWFjIjoiZmEzOWY0OWI4MjcyOTZkYWUwYmZmZTIyZTA2MTQ2MWQ5Y2VhOGJhYjczOGFlNmE4M2VkMjg2M2M1NTY3MTNjMyIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6ImNIYW8xQnNrNEQ5Q1VIUUsyM1REOWc9PSIsInZhbHVlIjoiakFDUk91SlUxZjFvQlRydzlvMis3QT09IiwibWFjIjoiMWYyYjk4Y2M4YzJkODdmNmIxYjJhOWM4MTU4NzJjYzcwYWJkOGY1YWViZjRlOWZjYzIzOTVkOTc3MTI4ODUxZCIsInRhZyI6IiJ9/posts/gambar_posts/berita
+ISI:
+Gubernur Khofifah Resmikan Wisata Taman Candra | Website Pemerintah Kabupaten Pasuruan
+ Gubernur Khofifah Resmikan Wisata Taman Candra
+06 Desember 2026 (17:59)
+Pariwisata
+95x Dilihat
+0 Komentar
+Emil Akbar
+ E-Paper PDF
+ E-Paper JPG
+Gubernur Jawa Timur, Khofifah Indar Parawansa meresmikan Wisata Taman Candra, Minggu (6/12/2026) sore.
+Peresmian tempat wisata yang lokasinya jadi satu di kawasan Taman Candra Wilwatikta, Desa Sumbergedang, Kecamatan Pandaan, Kabupaten Pasuruan ini ditandai dengan penandatanganan prasasti serta peletakan batu pertama musholla Ar Rohmah di dalam kawasan Taman Candra.
+Dalam sambutannya, Khofifah mengatakan bahwa Pemprov Jatim sangat berterima kasih kepada pihak ketiga, dalam hal ini Managemen Makoya yang membangun Wisata Taman Candra dengan sebegitu indah sebagai wisata keluarga Jawa Timur.
+"Saya beberapa kali dulu ke sini selalu putar otak bagaimana caranya Kawasan Taman Chandra Wilwatikta Pandaan ini yang sangat luas bisa dimaksimalkan agar bervalue. Nah ketemulah dengan Makoya, matur nuwon Pak Hartono," katanya. 
+Dengan diresmikannya Wisata Taman Candra, Khofifah berharap ada keberlanjutan inovasi yang terus dilakukan demi memanjakan para pengunjung yang ingin berwisata ke Taman Candra.
+"Bicara tentang tempat wisata itu, ya harus terus berinovasi. Kalau bisa 2 minggu sekali harus ada yang baru, kalau tidak ada inovasi, maka bosan," ungkapnya. 
+Selain inovasi, Khofifah juga berharap kuliner yang diperjual belikan di Wisata Taman Candra dapat menyesuaikan kemampuan masyarakat umum, serta mengutamakan higienitas dalam penyajiannya.
+"Kulinernya jangan mahal-mahal, silahkan dikomunikasikan dengan camat dan desa. Kemudian ada standar higienitas dalam penyajian, serta menu harus sesuai dengan budget dan kemampuan masyarakat umum," imbuhnya. 
+Sementara itu, ​Kepala Dinas Kebudayaan dan Pariwisata (Disbudpar) Jawa Timur Evy Afianasari menambahkan Taman Candra Wilwatikta merupakan salah satu aset strategis milik Pemerintah Provinsi Jawa Timur dengan luas sekitar 12 hektar.
+Untuk mengoptimalkan pemanfaatannya, Disbudpar Jatim melalui Unit Pelaksana Teknis (UPT) Pemberdayaan Lembaga Seni dan Ekonomi Kreatif Wilwatikta menjalin kerja sama kemitraan dengan PT Mavoya pada lahan seluas kurang lebih 3 hektar.
+​"Proses kami jalankan secara bertahap dan hati-hati sesuai dengan peraturan dan perundangan. Area kami sterilkan terlebih dahulu, kualitas air tanah diuji bersama Dinas ESDM, analisis dampak lalu lintas kami koordinasikan dengan Dinas Perhubungan, serta sarana pendukung disiapkan hingga akhirnya menjalani soft launching pada bulan April 2026," terang Evy.
+Di tempat yang sama, Pengelola Wisata Taman Candra, Muhammad Adrian Fadhilah menjelaskan saat ini sudah ada 16 wahana yang bisa jadi pilihan para pengunjung dalam berwisata di Taman Chandra.
+Yang terbaru ada go car untuk dewasa dan anak-anak dengan arena yang seru dan trek yang mengasyikkan. Selain itu, ada dino mini ride yang ada di arena boom boom car, serta chandra tree house play land, di mana ada rumah pohon yang unik ditambah ada banyak wahana di dalamnya meliputi rainbow slide hingga flying fox yang bisa dimainkan sepuasnya.
+"Pokoknya kami tunggu kedatangannya, Karena hanya di Wisata Taman Candra, semua pengunjung boleh membawa makanan minuman dari rumah, dan tiket masuk gratis mulai jam 5 sore sampai malam, serta dapatkan nuansa alam hutan kota yang menawan," ajaknya.
+Diketahui, peresmian Wisata Taman Candra juga dihadiri 
+Asisten I dan Asisten II Setda Prov Jatim hingga beberapa Kepala OPD di Lingkungan Pemprov Jatim, kemudian 
+Sekretaris Daerah Kabupaten Pasuruan, Yudha Triwidya Sasongko dan undangan lainnya. (emil)
+Bagikan :
+12
+11
+Ringkasan AI 
+Beta
+ Ringkasan AI adalah alat untuk mempermudah Anda membaca berita dalam bentuk poin-poin
+ penting. Ringkasan ini dibuat oleh kecerdasan buatan (AI), dan kami tidak menjamin
+ keakuratan sepenuhnya.
+ Silakan klik tombol di bawah ini untuk menghasilkan ringkasan berita oleh AI.
+ Generate Ringkasan oleh AI 
+ Komentar
+ Belum ada komentar. Jadilah yang pertama berkomentar!
+Tinggalkan Komentar:
+Berita Lainnya
+ Gubernur Khofifah Resmikan Wisata Taman Candra
+ Gubernur Jawa Timur, Khofifah Indar Parawansa meresmikan Wisata Taman Candra, Mi...
+06 Desember 2026
+ Pariwisata
+ Sentra Ikan Asap Lezat Bergizi Itu Ada Di Kecamatan Beji
+ Hingga
+saat ini, Kecamatan Beji identik dengan kawasan sentra penghasil ikan as...
+06 Desember 2026
+ Ekonomi
+ Jamin Ketersediaan Bahan Pangan dan Kendalian Inflasi Daerah. Pemkab Pasuruan dan Pemkot Kupang Jalin Kerja Sama
+ Dalam rangka menjamin ketersediaan bahan pangan serta pengendalian inflasi daera...
+04 Desember 2026
+ Ekonomi
+ Pemkab Pasuruan Raih Penghargaan Innovative Government Award 2026 Kategori Sangat Inovatif
+ Pemerintah Kabupaten Pasuruan kembali meraih penghargaan bergengsi tingkat nasio...
+04 Desember 2026
+ Pelayanan Publik
+ Ajak ASN Beli Produk UMKM. Pemkab Pasuruan Gelar Bazar
+ Pemerintah Kabupaten Pasuruan punya cara tersendiri agar seluruh ASN (Aparatur s...
+04 Desember 2026
+ Ekonomi
+Kategori
+Agrowisata
+Bantuan
+Budaya
+Ekonomi
+Kepegawaian
+Kesehatan
+Lingkungan
+Nasionalisme
+Olahraga
+Pariwisata
+Pelayanan Publik
+Pemerintahan
+Pendidikan
+Politik
+Umum
+Wisata Budaya 
+ Home
+ Profil
+ Profil Daerah
+ Arti Lambang
+ Peta Pasuruan
+ Visi dan Misi
+ Sejarah Kabupaten Pasuruan
+ Gambaran Umum Kabupaten Pasuruan
+ Pimpinan Daerah
+ Bupati & Wakil Bupati
+ Lembaga Legislatif
+ Lembaga Eksekutif
+ Perangkat Daerah
+ Layanan
+ Kependudukan
+ Perizinan & Investasi
+ Perpajakan & Retribusi
+ Kesehatan
+ Pendidikan
+ Transportasi dan Perhubungan
+ Perikanan
+ Keolahragaan
+ Tanaga Kerja
+ Lingkungan Hidup & Persampahan
+ Informasi
  Berita
- Semarak Pasar Rakyat Bojonegoro 2026: Sinergi Bangkitkan Ekonomi Lokal dan UMKM
-Kembali ke Berita
- Semarak Pasar Rakyat Bojonegoro 2026: Sinergi Bangkitkan Ekonomi Lokal dan UMKM
-Bagian Protokol dan Komunikasi Pimpinan
-Tim Publikasi Informasi Publik
- 07 November 2026
- 2 min baca
- 146 kali
- Semarak Pasar Rakyat Bojonegoro 2026: Sinergi Bangkitkan Ekonomi Lokal dan UMKM
-Bojonegoro - Menggerakkan roda ekonomi dari tingkat desa kini bukan sekadar wacana di Kabupaten Bojonegoro. Melalui kolaborasi antara pemerintah, pelaku usaha, dan masyarakat, denyut nadi perekonomian kembali dipacu agar lebih hidup dan berdaya saing. Langkah nyata ini diwujudkan melalui gelaran Pasar Rakyat Tahun 2026 yang mengusung tema, "Menggerakkan ekonomi lokal, menguatkan UMKM, mewujudkan masyarakat bahagia, makmur, dan membanggakan". 
-Pasar Rakyat tahun ini tidak hanya menjadi wadah transaksi jual beli, melainkan sarana strategis untuk promosi produk unggulan daerah, perluasan akses pasar, serta instrumen pengendalian inflasi daerah. Untuk menunjang hal tersebut, pemerintah memfasilitasi 50 stand UMKM yang diisi oleh para pelaku usaha mikro. Lebih dari sekadar pasar, acara ini menghadirkan layanan publik terpadu dari berbagai instansi, mulai dari layanan Nomor Induk Berusaha (NIB), layanan cek kesehatan gratis (CKG), pendaftaran Kartu Pedagang Produktif, hingga layanan perbankan. 
-Tidak berhenti di situ, daya tarik acara semakin diperkuat dengan adanya Operasi Pasar Murah yang melibatkan langsung Bulog. Terdapat pula inovasi sosial-religius bernama "Pass Isya" atau Pasar Setelah Sholat Isya, Pasar sembako murah yang digelar dimasjid setelah sholat isya', sebuah program yang lahir dari sinergi bersama antara DMI (Dewan Masjid Indonesia) dan FKUB. 
-Bupati Bojonegoro, Setyo Wahono, yang hadir membuka langsung kegiatan ini, menegaskan visinya bahwa Bojonegoro tidak boleh hanya bertumpu pada keunggulan hasil pertanian, tetapi juga harus berjaya di sektor UMKM. Beliau mendorong setiap kepala desa untuk menggali serta menemukan minimal satu produk keunggulan dari wilayahnya masing-masing. Produk-produk unggulan desa inilah yang nantinya akan dikurasi, difasilitasi perizinannya, dan dibantu pemasarannya guna menciptakan identitas daerah atau branding yang kuat. 
-Sesi perdana pasar rakyat ini ditempatkan di lapangan Desa Ngeraseh, Kegiatan yang dimeriahkan oleh penampilan kesenian dan grup band lokal ini beroperasi dari sore hari, yakni pukul 16.00 hingga 21.00 WIB. Agar manfaat ekonomi ini merata, Pasar Rakyat 2026 didesain untuk berjalan sebanyak 6 sesi di 6 kecamatan yang berbeda. Berikut adalah jadwal lengkap pelaksanaannya: 
-6–8 November: Lapangan Desa Ngraseh, Kecamatan Dander 
-13–15 November: Lapangan Desa Pekuwon, Kecamatan Sumberrejo 
-20–22 November: Lapangan Desa Baureno, Kecamatan Baureno
-27–29 November: Lapangan Desa Senganten, Kecamatan Gondang 
-4–6 Desember: Lapangan Desa Bakalan, Kecamatan Tambakrejo 
-11–13 Desember: Lapangan Desa Sumberjo, Kecamatan Malo
-Dengan sinergi lintas sektor yang apik, Pasar Rakyat 2026 membawa pesan dan harapan kuat. Seperti yang ditegaskan oleh Bapak Bupati, kemakmuran masyarakat harus diraih terlebih dahulu, karena dari kemakmuran itulah akan lahir kebanggaan yang sejati bagi Kabupaten Bojonegoro.
-Bagikan:
-Kembali ke Semua Berita
-Memuat...
+ Agenda
+ Galeri
+ Galeri Foto
+ Galeri Video
+ PPID
+ Jelajah
+ Fasilitas Umum
+ Potensi Daerah
+ Kontak
 
-## https://portal.lamongankab.go.id/posting/66081
+## https://pasuruankab.go.id/berita/sentra-ikan-asap-lezat-bergizi-itu-ada-di-kecamatan-beji
 STATUS 200
-JUDUL: Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional | Portal Berita Pemerintah Kabupaten Lamongan
+JUDUL: Sentra Ikan Asap Lezat Bergizi Itu Ada Di Kecamatan Beji
 TGL_META: 
-OG_IMAGE: https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91eae91d752071675c5463925f191028.png
-GAMBAR: https://portal.lamongankab.go.id/assets/img/logo/logo-pemkab-lamongan-116x166.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/91eae91d752071675c5463925f191028.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/3bbba1be1b3a308ddf88ae2a22487bef.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a16200a58222b52c51f7b27387b74485.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/61f18f482c2eef2690fb099bcaf84052.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/af7e24a5f9fda8e2d2faed3784ad4cc0.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/a9cc0f3da950c09fdffded5b2e92789d.png | https://lamongankab.go.id/beranda/images/article/thumbnail/portal/9a6d302c75943e986ec6ae6afcf8a622.png
+OG_IMAGE: https://pasuruankab.go.id/download-image/sentra-ikan-asap-lezat-bergizi-itu-ada-di-kecamatan-beji/posts/tumbnail
+GAMBAR: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Lambang_Kabupaten_Pasuruan.png/250px-Lambang_Kabupaten_Pasuruan.png | https://pasuruankab.go.id/download-file/eyJpdiI6InBPOEs0d3Axbk1FdzhEWWdqeitEZXc9PSIsInZhbHVlIjoiQUE0Q3pGTjlSdXlCSzVSbDV1dmtLQT09IiwibWFjIjoiNzkxNjYzZjQ1YjMyM2I2ODA1ZWYzNDZlYTEyMzJiOGY5NmM5MGFjOGIwODY0ZjExMjI0YzhjY2ZkNzE4N2VlNyIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IitPbWhPbkJCejdTNFg3dVVqV294cUE9PSIsInZhbHVlIjoiWnJWYW1GN2cxVWVBZnVodjZsazdmdz09IiwibWFjIjoiZmZkZTBhZmMyNzkzZGU3OGQ0NTg1YzAzNzVhNDExOWRlMjMwYzJiNzE2YzEwZGE2NzU3OGI1OTU1MDlmMGZjMCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6InJZNlZ6VEJqUGFCY1RqVm1yYktnNmc9PSIsInZhbHVlIjoidktyOWcxK1QySkdHM0E0cFhWRmtiZz09IiwibWFjIjoiZjM3MDc2OGI2YmRlNTlhMzRkYmUyMzA4NmFkOGU5NjBjNjY4OTJiMzYxZmM1ZGMzZGRlMzE0YjI2ODE5NzIwOSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IkJjQ3diL2xMRmxWUXRBMzFVdmtoWlE9PSIsInZhbHVlIjoicVNjWHV4aUNmZnpjTVFhTWh0VjBYUT09IiwibWFjIjoiMjYzMmRmMDdhMjZiOWYyYjU2NTdmNGE2YzczMWJiYmZiZmExNmVkMjBlNWY4MDRlY2NmMTczY2ExMzc1ZTIxYyIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6Im15UTl0QXNNaDg3bkZIRTg3ZFhQeFE9PSIsInZhbHVlIjoiMkZBMjBzeGFwcUZ5NjMzTzVGdVYvUT09IiwibWFjIjoiZTE4MDIwM2U1YjY0NTM0NTBiZjJiODI3YTA3N2JjM2M0OTk3YzE4NWU2NTljODI2ZWUwZGYwZmNkYjhkNjlhMSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6Ik9tajh3WGtYRDVOd2FFSjNRYS9VRGc9PSIsInZhbHVlIjoiekhncEZXMDVFZXpqZTVxVCtkNlpqQT09IiwibWFjIjoiNDFjMDE4MTUzMGUzOTBmYjUzNmZjZTczNjBlZmNhMzBkY2EyYzQ2NmZlNDRkM2VhYmEyMjYwYzQxOTRkMzI5MSIsInRhZyI6IiJ9/posts/gambar_posts/berita
 ISI:
-Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional | Portal Berita Pemerintah Kabupaten Lamongan
- Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional 
-berita
-Jumat, 04 Desember 2026
-194x dilihat
-Inovasi daerah bukan sekadar menghadirkan kebaruan, tetapi gagasannya harus mampu menjawab kebutuhan masyarakat dan membawa perubahan nyata. Komitmen itu terus diperkuat Pemerintah Kabupaten Lamongan melalui pengembangan berbagai inovasi lintas sektor, mulai dari pelayanan publik, kesehatan hingga pemberdayaan ekonomi masyarakat.
-Komitmen tersebut berbuah prestasi membanggakan. Kabupaten Lamongan berhasil meraih penghargaan dengan kategori Pemerintah Daerah Terinovatif Regional Jawa-Bali dalam ajang 
-Innovative Government Award
- (IGA) 2026, Jumat (4/12) di Hotel Truntum Padang, Sumatera Barat. 
-Tidak hanya itu, pada ajang yang mengusung tema Inovasi Bertumbuh, Ekonomi Tangguh, Rakyat Sejahtera, Kota Soto juga berhasil menempati posisi pertama nasional dengan skor Indeks Inovasi Daerah (IID) tertinggi sebesar 96,86.
-Menerima langsung penghargaan yang diserahkan oleh Wakil Rektor Bidang Hukum, Kerja Sama, dan Kepegawaian IPDN Yusharto Huntoyungo, Bupati Lamongan Yuhronur Efendi menyampaikan bahwa capaian ini menjadi bukti bahwa inovasi yang dikembangkan Pemkab Lamongan tidak berhenti pada gagasan. Melainkan terus didorong agar memberikan manfaat yang terukur bagi masyarakat.
-"Alhamdulillah, Kabupaten Lamongan berhasil memperoleh Indeks Inovasi Daerah tertinggi nomor satu di Indonesia dengan skor 96,86. Ini merupakan hasil kerja bersama dan komitmen seluruh jajaran dalam menghadirkan inovasi yang benar-benar memberikan manfaat bagi masyarakat. Terima kasih atas dukungan dan kolaborasi seluruh pihak. Mari terus berinovasi untuk Lamongan Megilan," tutur Bupati yang akrab disapa Pak Yes.
-Sebelumnya, inovasi Lamongan juga telah ditunjukkan melalui kunjungan lapangan Tim Verifikasi Penilaian IGA 2026 pada 18 November lalu di Pendopo Lokatantra. Dalam kesempatan tersebut, dua inovasi unggulan menjadi fokus penilaian, yakni Megpreneur dan Sistem Informasi Puskesmas Kedungpring (SIMAS KDP).
-Keduanya merepresentasikan inovasi lintas sektor yang dikembangkan Pemkab Lamongan. Megpreneur berfokus pada penguatan ekonomi masyarakat melalui inkubasi kewirausahaan, sedangkan SIMAS KDP menghadirkan transformasi pelayanan kesehatan berbasis digital yang memudahkan masyarakat memperoleh layanan kesehatan.
-Melalui Megpreneur, tercatat sebanyak 590 tim atau 1.537 peserta telah terlibat sejak 2022 hingga 2026. Program ini berhasil menyerap 1.683 tenaga kerja. Bahkan, rata-rata omzet peserta pasca inkubasi meningkat dari 3,58 juta pada 2022 menjadi 58,61 juta pada 2025.
-Sementara itu, SIMAS KDP mencatat total kunjungan pasien mencapai 210.573 orang. Inovasi ini menghadirkan berbagai kemudahan, mulai dari pendaftaran rawat jalan digital, konsultasi kesehatan, layanan pertolongan darurat, perpustakaan sehat, hingga pemeriksaan kesehatan gratis. Dampaknya turut terlihat pada penurunan prevalensi stunting dari 20,5 persen menjadi 4,06 persen serta peningkatan Indeks Kesehatan dari 0,836 menjadi 0,852.
- Topik Terkait: 
- Cek Kesehatan Gratis (CKG) 
- Ekonomi 
- Ekonomi dan Bisnis 
- Innovative Government Award (IGA) 
- Inovasi Daerah 
- Kesehatan 
- Lamongan Sehat 
- Megpreneur 
- Penghargaan 
- Percepatan Penurunan Stunting 
- Young Entrepreneur Success 
- Youth Entrepreneur Success 
- Bagikan Posting Ini 
-Sebarkan informasi ini melalui platform:
-Posting Lainnya
- Berita • 04 Desember 2026 
-Tumbuh di Tengah Keterbatasan
- Berita • 04 Desember 2026 
-Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI!
- Berita • 04 Desember 2026 
-SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
- Berita • 04 Desember 2026 
-Lamongan Makin Tertata, Makin Megilan!
- Berita • 04 Desember 2026 
-Lamongan Sukses Kawal Program IB dan Vaksinasi PMK
- Berita • 01 Desember 2026 
-Sekolah Hijau Berprestasi, Adiwiyata Jadi Apresiasi
- Berita • 01 Desember 2026 
-KORPRI Tidak Boleh Mager!
- Berita • 30 November 2026 
-Bukan Sekadar Cek Gratis, CKG Jadi Upaya Lindungi Ratusan Ribu Warga Lamongan
- Berita • 30 November 2026 
-Pangkas Biaya Tani Cabai dan Melon hingga 50 Persen
- Berita • 30 November 2026 
-Dedikasi Panjang Berbuah Apresiasi
- Berita • 30 November 2026 
-Bus Sekolah Gratis untuk Disabilitas
- Berita • 29 November 2026 
-Saatnya Gali Potensi dan Unjuk Prestasi di Lamongan Heroes Cup 2026
-LAPOR!
-Kategori Publikasi
-Agenda 
-Berita 
-Informasi 
-Pengumuman 
-Siaran Pers 
-PEMERINTAH KABUPATEN LAMONGAN
- Jl. Basuki Rahmad No. 1, Kecamatan Lamongan, Kabupaten Lamongan, Provinsi Jawa Timur, Kode Pos 62214 
- diskominfo@lamongankab.go.id 
- +628113021708 
- © 2026 Pemerintah Kabupaten Lamongan
+Sentra Ikan Asap Lezat Bergizi Itu Ada Di Kecamatan Beji | Website Pemerintah Kabupaten Pasuruan
+ Sentra Ikan Asap Lezat Bergizi Itu Ada Di Kecamatan Beji
+06 Desember 2026 (15:03)
+Ekonomi
+130x Dilihat
+0 Komentar
+Eka Maria
+ E-Paper PDF
+ E-Paper JPG
+Hingga
+saat ini, Kecamatan Beji identik dengan kawasan sentra penghasil ikan asap yang
+terkenal dengan kesegaran dan kelezatan citarasanya. Ikan Patin, Gurami, Bandeng
+dan Mujair adalah jenis ikan yang banyak dijual di Pasar Ikan Asap, Gedang
+Klutuk, Desa Kedungboto.
+Sedikitnya ada 19 lapak penjual ikan asap yang meramaikan setiap harinya. Buka
+setiap hari mulai pagi hingga sore hari dengan akses jalan cukup lebar,
+menjadikan Pasar Ikan Asap Kedungboto sebagai ikon wisata kuliner yang kian banyak dikunjungi pembeli. Mulai
+warga sekitar yang berdomisili di Beji, Bangil dan sekitarnya hingga dari luar
+kota.
+Pengunaan
+batok dan sabut Kelapa keirng sebagai media pengasapan untuk pengasapan menjadi
+keunikan dan ciri khas tersendiri bagi para pengrajin ikan asap Beji. Seperti
+yang dilakukan Lisa, diantara pegiat UMKM sekaligus pemilik usaha ikan asap
+bermerek dagang “Kedai Ikan Asap Artomoro” yang sudah berjualan lama disana. Menurutnya,
+pemakaian batok dan sabut Kelapa kering untuk pengasapan ikan lebih aman. Bonusnya
+lagi, memberikan aroma khas pada ikan.
+“Kelebihan
+produk ikan asap kami semua yang berjualan di sini, aroma dan rasanya yang
+khas. Ikannya pasti segar dan ikan pilihan yang kami olah, diasap pakai batok
+Kepala kering sampai tanak betul. Jadi lebih awet untuk oleh-oleh atau untuk
+lauk. Ikannya bisa langsung dikonsumsi atau dimasak lagi,” tuturnya kepada Tim
+Humas Dinas Kominfo Kabupaten Pasuruan pada hari Minggu (6/12/2026) siang.
+Selain
+membuka lapak di Pasar Ikan Asap Kedungboto, Lisa juga berekspansi berjualan
+secara daring melalui akun media sosial yang dikelolanya. Berbekal keyakinan bahwa
+bermacam produk ikan asapnya adalah produk kuliner khas Kabupaten Pasuruan yang
+memiliki peluang bisnis yang menjanjikan keuntungan “gurih”, ia bersama
+keluarga kecilnya kian massif dalam mengembangkan usahanya ke berbagai 
+platform.
+“Pemasaran
+kita sudah mencakup luar kota dan luar pulau. Pengirimannya kita menggunakan jasa
+ekspedisi. Selain itu, kami manfaatkan media sosial seperti Instagram @kedaiartomorombalisa
+dan Tiktok @lisakhusnia dan @lisaaa8842. Pemesanan 
+online
+ bisa langsung menghubungi di nomor WA 085806315646,” ucapnya
+dengan tersenyum. 
+Senada dengan Lisa, Irfan Ketua Kelompok Pengasap Mina Sumber Rejeki yang juga memiliki lapak di Pasar Ikan Asap Kedungboto  menerapkan strategi pemasaran yang sama. Berjualan secara 
+online 
+mulai digencarkannya sejak beberapa waktu lalu. Siap menerima pembelian beragam ikan asap yang diolahnya langsung. Komplit disajikan dengan sambal super pedasnya sebagai pelengkap. 
+"Monggo kami juga sedia bermacam ikan asap. Ada Bandeng tanpa duri, Gurami, Patin dan Nila. Bandeng asap per bijinya Rp 25.000, ada yang Rp 35.000 tergantung besar-kecilnya. Gurami isi 2 sekitar Rp 60.000 juga tergantung besar-kecilnya. Kalau Nila sekarang Rp 35.000 isi 3 sampai 4 ekor," imbuhnya. (Eka Maria) 
+Bagikan :
+0
+0
+Ringkasan AI 
+Beta
+ Ringkasan AI adalah alat untuk mempermudah Anda membaca berita dalam bentuk poin-poin
+ penting. Ringkasan ini dibuat oleh kecerdasan buatan (AI), dan kami tidak menjamin
+ keakuratan sepenuhnya.
+ Silakan klik tombol di bawah ini untuk menghasilkan ringkasan berita oleh AI.
+ Generate Ringkasan oleh AI 
+ Komentar
+ Belum ada komentar. Jadilah yang pertama berkomentar!
+Tinggalkan Komentar:
+Berita Lainnya
+ Gubernur Khofifah Resmikan Wisata Taman Candra
+ Gubernur Jawa Timur, Khofifah Indar Parawansa meresmikan Wisata Taman Candra, Mi...
+06 Desember 2026
+ Pariwisata
+ Sentra Ikan Asap Lezat Bergizi Itu Ada Di Kecamatan Beji
+ Hingga
+saat ini, Kecamatan Beji identik dengan kawasan sentra penghasil ikan as...
+06 Desember 2026
+ Ekonomi
+ Jamin Ketersediaan Bahan Pangan dan Kendalian Inflasi Daerah. Pemkab Pasuruan dan Pemkot Kupang Jalin Kerja Sama
+ Dalam rangka menjamin ketersediaan bahan pangan serta pengendalian inflasi daera...
+04 Desember 2026
+ Ekonomi
+ Pemkab Pasuruan Raih Penghargaan Innovative Government Award 2026 Kategori Sangat Inovatif
+ Pemerintah Kabupaten Pasuruan kembali meraih penghargaan bergengsi tingkat nasio...
+04 Desember 2026
+ Pelayanan Publik
+ Ajak ASN Beli Produk UMKM. Pemkab Pasuruan Gelar Bazar
+ Pemerintah Kabupaten Pasuruan punya cara tersendiri agar seluruh ASN (Aparatur s...
+04 Desember 2026
+ Ekonomi
+Kategori
+Agrowisata
+Bantuan
+Budaya
+Ekonomi
+Kepegawaian
+Kesehatan
+Lingkungan
+Nasionalisme
+Olahraga
+Pariwisata
+Pelayanan Publik
+Pemerintahan
+Pendidikan
+Politik
+Umum
+Wisata Budaya 
+ Home
+ Profil
+ Profil Daerah
+ Arti Lambang
+ Peta Pasuruan
+ Visi dan Misi
+ Sejarah Kabupaten Pasuruan
+ Gambaran Umum Kabupaten Pasuruan
+ Pimpinan Daerah
+ Bupati & Wakil Bupati
+ Lembaga Legislatif
+ Lembaga Eksekutif
+ Perangkat Daerah
+ Layanan
+ Kependudukan
+ Perizinan & Investasi
+ Perpajakan & Retribusi
+ Kesehatan
+ Pendidikan
+ Transportasi dan Perhubungan
+ Perikanan
+ Keolahragaan
+ Tanaga Kerja
+ Lingkungan Hidup & Persampahan
+ Informasi
+ Berita
+ Agenda
+ Galeri
+ Galeri Foto
+ Galeri Video
+ PPID
+ Jelajah
+ Fasilitas Umum
+ Potensi Daerah
+ Kontak
 
-## https://portal.lamongankab.go.id/posting/66082
-STATUS 404 
-
-## https://portal.lamongankab.go.id/posting/66083
-STATUS 404 
-
-## https://portal.lamongankab.go.id/posting/66084
-STATUS 404 
-
-## https://portal.lamongankab.go.id/posting/66085
-STATUS 404 
-
-## https://portal.lamongankab.go.id/posting/66086
-STATUS 404 
+## https://pasuruankab.go.id/berita/dprd-setujui-raperda-apbd-kabupaten-pasuruan-tahun-anggaran-2027-jadi-perda
+STATUS 200
+JUDUL: DPRD Setujui Raperda APBD Kabupaten Pasuruan tahun Anggaran 2027 Jadi Perda
+TGL_META: 
+OG_IMAGE: https://pasuruankab.go.id/download-image/dprd-setujui-raperda-apbd-kabupaten-pasuruan-tahun-anggaran-2027-jadi-perda/posts/tumbnail
+GAMBAR: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Lambang_Kabupaten_Pasuruan.png/250px-Lambang_Kabupaten_Pasuruan.png | https://pasuruankab.go.id/download-file/eyJpdiI6InBNc0tzanFJdGJjbWl2WU1YVi9EWXc9PSIsInZhbHVlIjoiWng2WHI3Q3lvK0FEbHBlQUJoWE9EQT09IiwibWFjIjoiN2JiZTMzMDUxOWU4MDAzN2Q2OGM0MTllZTk0YTJhODU1ZjE5ZjAwZThiZDZkMjk5MjU5NjU0ODM2OWMwNzgwMSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6ImVXYy9xZFJwMXRveTFoMm56V3RQcXc9PSIsInZhbHVlIjoiam83SXdmc1h2cnArZnYwZ3ZPTElXQT09IiwibWFjIjoiNTQ1OWM5YWY4ZWJhYTg3NzgyMmMzMGZjN2IyYjkzZDNiNzFkZDk0OWMyN2IzYjJiOTk5ZWFhNTI5Mzg4MzQ2OCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IlU1dmRadmRpV3NiTzZSR1Z3YVpVMFE9PSIsInZhbHVlIjoiOURrUUh2ejV0MW0vUUhUdFZKQWw0dz09IiwibWFjIjoiM2VkYTUzY2E3MGIzNTYxNDZkN2U0ZjZmYjhjMjA5MWU3ZWY2MDc4NzQ5NGNmN2MzYTg4N2IzZjY5YWM4NzNlMSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IndmTHAwNUVuRWF3bWpnMTRTcVZ6QkE9PSIsInZhbHVlIjoiMVR3TkM2SndBbTM0ZW10MGszNWNqUT09IiwibWFjIjoiMGVjNTkzM2U4Nzk2N2VkOTMyYWQ4OTM4MzM4ZjE5ODhjMzZiNzI4ZGZiYjU1NDhiZjI1ODBjOTVmYjdlMjUwYyIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6Ii9leWkxd3J6NHd2Y3ZYUlZZWkMwQ3c9PSIsInZhbHVlIjoibVhSNVBMdEJSWkdvL0dzaWhOYlZkZz09IiwibWFjIjoiYjhjMDc3ZmEyNGVlZmFhMjU3ZDFhZmE2ZjkxYjkzYzU2MzNhN2RhMWNmODA1NTg0YjU0ZjM4YTBhNTk5YzVkZiIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IlRSdlZsZ3NGVHVDbEkwbGxlc1g0R1E9PSIsInZhbHVlIjoiaGdwLzNEdS9kZDRDdDcwUDJtS1UwZz09IiwibWFjIjoiY2M5OTVhMWI0NWMxNjJkNDVjYjdjNTZmNzlmY2Y1NDRkYmUzMTkyMGU4NjdiMDUwZjFkMzk4ZTFlMGEyMjkyYyIsInRhZyI6IiJ9/posts/gambar_posts/berita
+ISI:
+DPRD Setujui Raperda APBD Kabupaten Pasuruan tahun Anggaran 2027 Jadi Perda | Website Pemerintah Kabupaten Pasuruan
+ DPRD Setujui Raperda APBD Kabupaten Pasuruan tahun Anggaran 2027 Jadi Perda
+28 November 2026 (16:31)
+Politik
+476x Dilihat
+0 Komentar
+Emil Akbar
+ E-Paper PDF
+ E-Paper JPG
+DPRD Kabupaten Pasuruan menyetujui Rancangan Peraturan Daerah (Raperda) APBD Kabupaten Pasuruan tahun anggaran 2027 menjadi Peraturan Daerah (Perda).
+Persetujuan tersebut diwujudkan dengan penandatanganan berita acara persetujuan oleh Pimpinan DPRD Kabupaten Pasuruan maupun Bupati Pasuruan, Rusdi Sutejo dalam Rapat Paripurna di Gedung DPRD Kabupaten Pasuruan, Sabtu (28/11/2026) siang. 
+Pantauan di lokasi, sebelum disetujui, Ketua DPRD Kabupaten Pasuruan, Samsul Hidayat terlebih dulu membuka acara sekaligus menyatakan bahwa rapat paripurna telah dinyatakan quorum, dan selanjutnya mendengatkan Laporan Badan Anggaran DPRD Kabupaten Pasuruan terhadap Raperda APBD Kabupaten Pasuruan tahun anggaran 2027 yang disampaikan M.Sholeh.
+Dalam laporannya, Sholeh menyatakan bahwa berdasarkan seluruh rangkaian pembahasan, pencermatan dan penyempurnaan Tim Anggaran Pemerintah Kabupaten Pasuruan dan Badan anggaran DPRD Kabupaten Pasuruan, menyimpulkan dan menyetujui Raperda tentang APBD Kabupaten Pasuruan tahun anggaran 2027 dengan komposisi akhir Pendapatan daerah sebesar Rp 3.642.590.980.774. Kemudian belanja daerah sebesar Rp 4.082.374. 039.983, Defisit sebesar Rp 439.778.059.209, pembiayaan netto sebesar Rp 439.778.059.209  dan SILPA 0 (sisa lebih pembiayaan anggaran daerah) atau berimbang.
+"Untuk selanjutmya disetujui bersama dan ditetapkan menjadi Perda dalam Rapat Paripurna DPRD Kabupaten Pasuruan," ucapnya.
+Usai penyampaian laporan Badan Anggaran DPRD Kabupaten Pasuruan, acara dilanjutkan dengan pembacaan  Keputusan DPRD Kabupaten Pasuruan oleh Ketua DPRD, Samsul Hidayat.
+Berdasarkan Keputusan DPRD Kabupaten Pasuruan nomor 21 tahun 2026 tentang persetujuan Raperda APBD Kabupaten Pasuruan tahun anggaran 2027 berdasarkan Surat Bupati Pasuruan nomor 900/921/202/2026 tanggal 11 september perihal Raperda APBD Tahun anggaran 2027, maka DPRD Kabupaten Pasuruan menyetujui Raperda APBD Kabupaten Pasuruan tahun anggaran 2027, menjadi Perda.
+"Hasil rapat paripurna DPRD Kabupaten Pasuruan tanggal 26 november 2026 memutuskan, menetapkan, menyetujui Raperda APBD Kabupaten Pasuruan tahun anggaran 2027 menjadi Perda. Keputusan ini mulai berlaku sejak tanggal ditetapkan dan ditandatangani oleh seluruh Pimpinan DPRD Kabupaten Pasuruan serta Bupati Pasuruan," kata Samsul dilanjutkan dengan mengetuk palu sidang sebanyak tiga kali.
+Sementara itu, Bupati Pasuruan, Rusdi Sutejo menyampaikan terima kasih dan penghargaan yang setinggi – tingginya kepada segenap pimpinan dan seluruh anggota DPRD Kabupaten Pasuruan atas atensi, masukan, saran dan pendapatnya yang konstruktif.
+"Semoga persetujuan bersama terhadap rancangan peraturan daerah tentang APBD tahun anggaran 2027 ini dapat menjadi titik awal bagi sinergi yang lebih kuat antara eksekutif dan legislatif dalam mewujudkan pembangunan daerah yang inklusif, berkelanjutan, dan berpihak kepada masyarakat," tegasnya. 
+Terkait adanya penurunan fiskal, Pemerintah Kabupaten Pasuruan menurut Mas Rusdi akan berkomitmen untuk mengelola APBD tahun anggaran 2027 secara efektif, efisien, transparan, akuntabel, dan berorientasi pada hasil.
+"Belanja daerah akan diarahkan untuk memenuhi kebutuhan belanja yang bersifat wajib dan mengikat, mendukung program prioritas nasional, serta mendukung pencapaian visi, misi dan prioritas pembangunan daerah Kabupaten Pasuruan," tutupnya. (emil)
+Bagikan :
+37
+37
+Ringkasan AI 
+Beta
+ Ringkasan AI adalah alat untuk mempermudah Anda membaca berita dalam bentuk poin-poin
+ penting. Ringkasan ini dibuat oleh kecerdasan buatan (AI), dan kami tidak menjamin
+ keakuratan sepenuhnya.
+ Silakan klik tombol di bawah ini untuk menghasilkan ringkasan berita oleh AI.
+ Generate Ringkasan oleh AI 
+ Komentar
+ Belum ada komentar. Jadilah yang pertama berkomentar!
+Tinggalkan Komentar:
+Berita Lainnya
+ Gubernur Khofifah Resmikan Wisata Taman Candra
+ Gubernur Jawa Timur, Khofifah Indar Parawansa meresmikan Wisata Taman Candra, Mi...
+06 Desember 2026
+ Pariwisata
+ Sentra Ikan Asap Lezat Bergizi Itu Ada Di Kecamatan Beji
+ Hingga
+saat ini, Kecamatan Beji identik dengan kawasan sentra penghasil ikan as...
+06 Desember 2026
+ Ekonomi
+ Jamin Ketersediaan Bahan Pangan dan Kendalian Inflasi Daerah. Pemkab Pasuruan dan Pemkot Kupang Jalin Kerja Sama
+ Dalam rangka menjamin ketersediaan bahan pangan serta pengendalian inflasi daera...
+04 Desember 2026
+ Ekonomi
+ Pemkab Pasuruan Raih Penghargaan Innovative Government Award 2026 Kategori Sangat Inovatif
+ Pemerintah Kabupaten Pasuruan kembali meraih penghargaan bergengsi tingkat nasio...
+04 Desember 2026
+ Pelayanan Publik
+ Ajak ASN Beli Produk UMKM. Pemkab Pasuruan Gelar Bazar
+ Pemerintah Kabupaten Pasuruan punya cara tersendiri agar seluruh ASN (Aparatur s...
+04 Desember 2026
+ Ekonomi
+Kategori
+Agrowisata
+Bantuan
+Budaya
+Ekonomi
+Kepegawaian
+Kesehatan
+Lingkungan
+Nasionalisme
+Olahraga
+Pariwisata
+Pelayanan Publik
+Pemerintahan
+Pendidikan
+Politik
+Umum
+Wisata Budaya 
+ Home
+ Profil
+ Profil Daerah
+ Arti Lambang
+ Peta Pasuruan
+ Visi dan Misi
+ Sejarah Kabupaten Pasuruan
+ Gambaran Umum Kabupaten Pasuruan
+ Pimpinan Daerah
+ Bupati & Wakil Bupati
+ Lembaga Legislatif
+ Lembaga Eksekutif
+ Perangkat Daerah
+ Layanan
+ Kependudukan
+ Perizinan & Investasi
+ Perpajakan & Retribusi
+ Kesehatan
+ Pendidikan
+ Transportasi dan Perhubungan
+ Perikanan
+ Keolahragaan
+ Tanaga Kerja
+ Lingkungan Hidup & Persampahan
+ Informasi
+ Berita
+ Agenda
+ Galeri
+ Galeri Foto
+ Galeri Video
+ PPID
+ Jelajah
+ Fasilitas Umum
+ Potensi Daerah
+ Kontak
