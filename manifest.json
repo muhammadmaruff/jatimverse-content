@@ -15392,6 +15392,58 @@
    "file_md": "artikel/2026-12-07_surabaya-raya_pasar-surya-inspeksi-pasar.md",
    "status": "butuh_gambar",
    "tanda_48j": true
+  },
+  {
+   "id": "2026-12-07_mataraman_kaleko-mojokrapak-jombang-pkk",
+   "wilayah": "Mataraman",
+   "kabkota": "Kabupaten Jombang",
+   "judul": "Arumi Bachsin Puji Kawasan Pangan Terpadu KALEKO di Mojokrapak Jombang",
+   "url_sumber": [
+    "https://www.jombangkab.go.id/berita/petik-hasil-kampung-aku-hatinya-pkk-arumi-bachsin-puji-inovasi-kaleko-desa-mojokrapak-jombang-26456"
+   ],
+   "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/ece32536-50ca-4e54-b354-c2478df55753.jpg",
+   "tgl_terbit_sumber": "2026-12-06",
+   "kredit_foto": "Pemkab Jombang",
+   "kategori": "ekonomi",
+   "rubrik": "cuan-jatim",
+   "tag": [
+    "KALEKO",
+    "Mojokrapak",
+    "TP PKK Jatim",
+    "Ketahanan Pangan",
+    "Stunting"
+   ],
+   "catatan": "",
+   "jumlah_kata": 238,
+   "file_md": "artikel/2026-12-07_mataraman_kaleko-mojokrapak-jombang-pkk.md",
+   "status": "butuh_gambar",
+   "tanda_48j": true
+  },
+  {
+   "id": "2026-12-07_mataraman_bimtek-koperasi-kota-kediri",
+   "wilayah": "Mataraman",
+   "kabkota": "Kota Kediri",
+   "judul": "Pemkot Kediri Dorong Koperasi Tak Hanya Andalkan Simpan Pinjam",
+   "url_sumber": [
+    "https://kedirikota.go.id/p/berita/10114296/pemkot-kediri-dorong-koperasi-kembangkan-peluang-usaha-dan-tingkatkan-kepatuhan-pajak"
+   ],
+   "url_foto_sumber": "",
+   "tgl_terbit_sumber": "2026-12-05",
+   "kredit_foto": "Pemkot Kediri",
+   "kategori": "ekonomi",
+   "rubrik": "cuan-jatim",
+   "tag": [
+    "Koperasi",
+    "Dinkop UMTK Kediri",
+    "Bimtek Perpajakan",
+    "Ferry Djatmiko",
+    "Kota Kediri"
+   ],
+   "catatan": "Foto utama tidak terbaca (OG kosong, hosting Flickr); perlu dicari manual. Kegiatan 3 Des, terbit 5 Des.",
+   "jumlah_kata": 215,
+   "file_md": "artikel/2026-12-07_mataraman_bimtek-koperasi-kota-kediri.md",
+   "status": "butuh_gambar",
+   "tanda_48j": true
   }
  ]
 }
