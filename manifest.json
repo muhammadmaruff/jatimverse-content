@@ -15444,6 +15444,84 @@
    "file_md": "artikel/2026-12-07_mataraman_bimtek-koperasi-kota-kediri.md",
    "status": "butuh_gambar",
    "tanda_48j": true
+  },
+  {
+   "id": "2026-12-07_tapal-kuda_wisata-taman-candra-pandaan",
+   "wilayah": "Tapal Kuda",
+   "kabkota": "Kabupaten Pasuruan",
+   "judul": "Khofifah Resmikan Wisata Taman Candra di Pandaan, Pasuruan",
+   "url_sumber": [
+    "https://pasuruankab.go.id/berita/gubernur-khofifah-resmikan-wisata-taman-candra"
+   ],
+   "url_foto_sumber": "https://pasuruankab.go.id/download-image/gubernur-khofifah-resmikan-wisata-taman-candra/posts/tumbnail",
+   "tgl_terbit_sumber": "2026-12-06",
+   "kredit_foto": "Pemkab Pasuruan",
+   "kategori": "jelajah",
+   "rubrik": "jelajah-jatim",
+   "tag": [
+    "Taman Candra Wilwatikta",
+    "Khofifah",
+    "Wisata Pandaan",
+    "Disbudpar Jatim",
+    "Pasuruan"
+   ],
+   "catatan": "Nama mitra tertulis Makoya dan PT Mavoya di sumber.",
+   "jumlah_kata": 210,
+   "file_md": "artikel/2026-12-07_tapal-kuda_wisata-taman-candra-pandaan.md",
+   "status": "butuh_gambar",
+   "tanda_48j": true
+  },
+  {
+   "id": "2026-12-07_tapal-kuda_sentra-ikan-asap-beji-pasuruan",
+   "wilayah": "Tapal Kuda",
+   "kabkota": "Kabupaten Pasuruan",
+   "judul": "Pasar Ikan Asap Kedungboto Beji Jadi Ikon Wisata Kuliner Pasuruan",
+   "url_sumber": [
+    "https://pasuruankab.go.id/berita/sentra-ikan-asap-lezat-bergizi-itu-ada-di-kecamatan-beji"
+   ],
+   "url_foto_sumber": "https://pasuruankab.go.id/download-image/sentra-ikan-asap-lezat-bergizi-itu-ada-di-kecamatan-beji/posts/tumbnail",
+   "tgl_terbit_sumber": "2026-12-06",
+   "kredit_foto": "Pemkab Pasuruan",
+   "kategori": "ekonomi",
+   "rubrik": "cuan-jatim",
+   "tag": [
+    "Ikan Asap",
+    "Pasar Ikan Asap Kedungboto",
+    "UMKM Pasuruan",
+    "Kecamatan Beji",
+    "Kuliner Khas"
+   ],
+   "catatan": "",
+   "jumlah_kata": 204,
+   "file_md": "artikel/2026-12-07_tapal-kuda_sentra-ikan-asap-beji-pasuruan.md",
+   "status": "butuh_gambar",
+   "tanda_48j": true
+  },
+  {
+   "id": "2026-12-07_madura_sumenep-sun-run-2026",
+   "wilayah": "Madura",
+   "kabkota": "Kabupaten Sumenep",
+   "judul": "Seribu Pelari Ikuti Sumenep Sun Run 2026",
+   "url_sumber": [
+    "https://sumenepkab.go.id/berita/baca/seribu-peserta-meriahkan-sumenep-sun-run-2026-bupati-ajak-masyarakat-budayakan-hidup-sehat"
+   ],
+   "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/23bebfd8693f7857b90997770cb92706435db9a7.jpg",
+   "tgl_terbit_sumber": "2026-12-06",
+   "kredit_foto": "Pemkab Sumenep",
+   "kategori": "bola",
+   "rubrik": "derbi-jatim",
+   "tag": [
+    "Sumenep Sun Run",
+    "Lari 10K",
+    "Bupati Sumenep",
+    "Olahraga",
+    "Hidup Sehat"
+   ],
+   "catatan": "",
+   "jumlah_kata": 206,
+   "file_md": "artikel/2026-12-07_madura_sumenep-sun-run-2026.md",
+   "status": "butuh_gambar",
+   "tanda_48j": true
   }
  ]
 }
