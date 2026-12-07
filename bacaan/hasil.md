@@ -1,412 +1,134 @@
-## https://www.nganjukkab.go.id/detail-kabar/bupati-nganjuk-dukung-pelestarian-itik-lengki-jadi-potensi-unggulan-peternakan-daerah
+## DAFTAR https://pasuruankab.go.id/berita
 STATUS 200
-JUDUL: Bupati Nganjuk Dukung Pelestarian Itik Lengki, Jadi Potensi Unggulan Peternakan Daerah
-TGL_META: 2026-12-04T00:00:00+07:00
-OG_IMAGE: https://www.nganjukkab.go.id/upload_file/news_image/f6ec57e39961fae1946e6f36e15cd242.jpg
-GAMBAR: https://www.nganjukkab.go.id/assets/img/logoping.png | https://www.nganjukkab.go.id/upload_file/news_image/f6ec57e39961fae1946e6f36e15cd242.jpg | https://nganjukkab.go.id/upload_file/news_image/editor_7f2e6cd0dfe08a182cb637c7b286c298.jpg | https://www.nganjukkab.go.id/upload_file/news_image/318569c88efb9d37f8da46e1a68da4e5.jpg | https://www.nganjukkab.go.id/upload_file/news_image/11997ddfc17dd647842c619e7d062bb3.jpg | https://www.nganjukkab.go.id/upload_file/news_image/25e03a9a8fcfc7342b6b1830b62c5022.jpeg | https://www.nganjukkab.go.id/upload_file/news_image/9c1b60b2b5e62a63262069efc309f856.jpg | https://www.nganjukkab.go.id/assets/frontend/images/log.png
-ISI:
-Bupati Nganjuk Dukung Pelestarian Itik Lengki, Jadi Potensi Unggulan Peternakan Daerah - Pemerintah Kabupaten Nganjuk
- Jl. Basuki Rahmat No. 1, Nganjuk
- (0358) 321001
-|
-Font:
-A-
-A
-A+
-A++
-Audio
-Aksesibilitas
-|
- Masuk OPD
- Ekonomi
- Pertanian & Pangan
- Bupati Nganjuk Dukung Pelestarian Itik Lengki, Jadi Potensi Unggulan Peternakan Daerah
- Itik Lengki sebagai rumpun lokal dorong pelestarian genetik dan penguatan ekonomi peternak Nganjuk
- Ahmad Zaki Mubarok Auton
- 04 December 2026
-• 15:22 WIB
- 207 kali dibaca
-Bagikan:
- Dengarkan Berita Ini
- Audio SPBE • Bahasa Indonesia
- Klik tombol putar untuk mendengarkan artikel warta ini
-~5 mnt dengar
-Kecepatan:
-0.8x
-1x
-1.2x
-1.5x
-Nganjuk,
-PING
--
-Pemerintah Kabupaten (Pemkab) Nganjuk terus mendorong
-pengembangan potensi peternakan lokal sebagai salah satu upaya memperkuat
-perekonomian daerah. Salah satunya melalui pelestarian dan pengembangan Itik
-Lengki yang kini telah mendapatkan pengakuan resmi sebagai rumpun ternak lokal melalui
-Keputusan Menteri Pertanian Republik Indonesia Nomor
-12328/KPTS/PK.040/F/10/2026.
-Komitmen
-tersebut disampaikan Bupati Nganjuk, Marhaen Djumadi, dalam sambutan tertulis
-yang dibacakan oleh Kepala Dinas Pertanian Kabupaten Nganjuk, Ida Shobihatin,
-pada kegiatan Pelepasan Rumpun Itik Lengki di PT Multi Farmindo Jaya, Desa
-Prayungan, Kecamatan Lengkong, Kabupaten Nganjuk, Kamis (4/12/2026).
-Dalam
-sambutannya, Bupati Marhaen menyampaikan apresiasi dan penghargaan kepada
-Kementerian Pertanian Republik Indonesia melalui Direktorat Jenderal Peternakan
-dan Kesehatan Hewan, PT Multi Farmindo Jaya, Dinas Peternakan Provinsi Jawa
-Timur, Dinas Pertanian Kabupaten Nganjuk, serta seluruh pihak yang telah
-berkontribusi dalam pengembangan dan pelestarian sumber daya genetik ternak
-lokal, khususnya Itik Lengki.
-Menurutnya,
-penetapan Itik Lengki sebagai rumpun ternak lokal bukan sekadar pengakuan
-administratif, melainkan bentuk penghargaan atas kekayaan sumber daya genetik
-daerah sekaligus hasil kerja keras dan kolaborasi berbagai pihak dalam menjaga
-serta mengembangkan potensi peternakan lokal.
-“Momentum
-ini merupakan peristiwa penting dan membanggakan bagi Kabupaten Nganjuk. Kita
-patut bersyukur karena memiliki kekayaan sumber daya peternakan lokal yang
-berpotensi menjadi salah satu kekuatan ekonomi daerah,” demikian disampaikan Ida
-Shobihatin membacakan sambutan bupati.
-Bupati
-Marhaen berharap, pengakuan terhadap rumpun Itik Lengki dapat ditindaklanjuti
-dengan program pengembangan yang berkelanjutan, bukan sekadar kegiatan
-seremonial. Upaya tersebut mencakup pelestarian plasma nutfah untuk menjaga
-kemurnian genetik dan keberlanjutan populasi, peningkatan kualitas budidaya dan
-produktivitas melalui penerapan teknologi peternakan, manajemen pemeliharaan
-yang baik, penyediaan pakan berkualitas, serta pelayanan kesehatan hewan.
-Selain
-itu, penguatan kelembagaan dan kemitraan peternak juga menjadi perhatian
-penting. “Sinergi antara perusahaan, kelompok peternak, perguruan tinggi,
-pemerintah, dan seluruh pemangku kepentingan diharapkan mampu membangun
-ekosistem peternakan yang produktif dan berdaya saing,” tambahnya.
-Pengembangan
-Itik Lengki juga diharapkan mampu memberikan nilai tambah secara ekonomi,
-membuka peluang usaha baru, meningkatkan pendapatan masyarakat, menciptakan
-lapangan kerja, serta memperkuat perekonomian desa.
-Secara
-khusus, Bupati berharap PT Multi Farmindo Jaya dapat terus mengambil peran
-strategis sebagai mitra Pemerintah Kabupaten Nganjuk dalam pelestarian,
-pembibitan, peningkatan mutu, dan penyebarluasan manfaat Itik Lengki kepada
-masyarakat peternak.
-Kepada
-para peternak, Bupati juga berpesan agar terus meningkatkan semangat dalam
-mengembangkan usaha, terbuka terhadap inovasi dan teknologi, serta senantiasa
-menjaga kualitas dan keberlanjutan usaha peternakan.
-“Jadikan
-potensi lokal ini sebagai peluang untuk meningkatkan kesejahteraan keluarga dan
-masyarakat,” pesannya.
-Lebih
-lanjut, Pemerintah Kabupaten Nganjuk menegaskan komitmennya untuk terus
-mendukung pengembangan sektor pertanian dan peternakan sebagai salah satu pilar
-pembangunan ekonomi daerah. Potensi lokal yang dimiliki Nganjuk diharapkan
-dapat berkembang menjadi produk unggulan daerah yang berdaya saing dan
-memberikan manfaat ekonomi secara luas.
-Melalui
-momentum pelepasan rumpun Itik Lengki ini, seluruh pemangku kepentingan diajak
-untuk bersama-sama menjaga, mengembangkan, meningkatkan kualitas produksi,
-serta memperluas peluang pasar.
-Bupati
-Marhaen berharap, Kecamatan Lengkong dapat menjadi salah satu pusat
-pengembangan peternakan Itik Lengki yang semakin luas dan memberikan manfaat
-nyata bagi masyarakat, sekaligus menjadi kebanggaan Kabupaten Nganjuk.
-“Kita
-ingin agar potensi lokal yang dimiliki Kabupaten Nganjuk dapat berkembang
-menjadi produk unggulan daerah, memiliki daya saing, serta memberikan manfaat
-ekonomi secara luas bagi masyarakat,” tutupnya.
-Dengan
-kolaborasi dan komitmen bersama, Itik Lengki diharapkan tidak hanya menjadi
-kekayaan genetik lokal yang lestari, tetapi juga mampu berkembang menjadi
-komoditas peternakan unggulan yang mendorong kemajuan ekonomi dan kesejahteraan
-masyarakat Kabupaten Nganjuk.
-Menemukan informasi ini bermanfaat?
-Bantu sebarkan berita resmi Pemkab Nganjuk kepada rekan dan masyarakat.
- WhatsApp
- Facebook
-Menu Aksesibilitas Disabilitas
-Sesuaikan kenyamanan visual membaca Anda (Alt + A)
-Ukuran Font (Text Scaling):
-90%
-100%
-115%
-130%
-Mode Kontras Tinggi
-Meningkatkan ketajaman teks & garis tepi visual
- Aktifkan
-Font Ramah Disleksia
-Jarak huruf & tinggi baris lebih longgar dan mudah dibaca
- Aktifkan
-Sorot Tautan & Tombol
-Garis bawah tebal & outline fokus jelas saat bernavigasi
- Aktifkan
-Mode Monokrom (Grayscale)
-Menghilangkan warna untuk akomodasi buta warna
- Aktifkan
-Audio Narator Tunanetra
-TTS Suara
-Membacakan teks & navigasi dengan suara berbahasa Indonesia (Alt + S)
- Aktifkan
- Reset ke Standar
- Terapkan & Tutup
-Audio Narator
-Matikan
-Siap membaca (Sentuh teks atau gunakan Tab)
-Baca Halaman
-Jeda
-Stop
-Matikan Audio
+- Pelayanan Publik Diskoperindag Kabupaten Pasuruan Luncurkan Kartu N... Pemerintah Kabupaten (Pemkab) Pasuruan melalui Dinas Koperasi, UKM, P | https://pasuruankab.go.id/berita/diskoperindag-kabupaten-pasuruan-luncurkan-kartu-nip | 
+- Pelayanan Publik 8507 Titik APJ Smart System Siap Dibangun. 24 Keca... Bupati Pasuruan, Rusdi Sutejo betul-betul berkomitmen untuk malkukan  | https://pasuruankab.go.id/berita/8507-titik-apj-smart-system-siap-dibangun-24-kecamatan-bakal-terang-benderang | 
+- Agrowisata Panen Raya. Apel Nongkojajar Bombardir Pasar Wisat... Petani apel nongkojajar tengah panen raya. Namun tak bisa dipung... 07 Dese | https://pasuruankab.go.id/berita/panen-raya-apel-nongkojajar-bombardir-pasar-wisata-cheng-hoo-pandaan | 
+- Olahraga PORWAPROV II Jatim 2026, Kontingen Kabupaten Pasur... Kontingen Kabupaten Pasuruan berhasil meraih 20 medali dalam ajang Pek... 07  | https://pasuruankab.go.id/berita/porwaprov-ii-jatim-2026-kontingen-kabupaten-pasuruan-raih-6-emas-5-perak-dan-9-perunggu | 
+- Pelayanan Publik Pemkab Pasuruan Siapkan Program "Pasuruan Terang",... Pemerintah Kabupaten Pasuruan menyiapkan terobosan besar untuk menera | https://pasuruankab.go.id/berita/pemkab-pasuruan-siapkan-program-pasuruan-terang-pasang-8-507-lampu-jalan-pintar-lewat-skema-kpbu | 
+- Pariwisata Gubernur Khofifah Resmikan Wisata Taman Candra Gubernur Jawa Timur, Khofifah Indar Parawansa meresmikan Wisata Taman ... 06 Desem | https://pasuruankab.go.id/berita/gubernur-khofifah-resmikan-wisata-taman-candra | 
+- Ekonomi Sentra Ikan Asap Lezat Bergizi Itu Ada Di Kecamata... Hingga saat ini, Kecamatan Beji identik dengan kawasan sentra penghas... 06 De | https://pasuruankab.go.id/berita/sentra-ikan-asap-lezat-bergizi-itu-ada-di-kecamatan-beji | 
+- Ekonomi Jamin Ketersediaan Bahan Pangan dan Kendalian Infl... Dalam rangka menjamin ketersediaan bahan pangan serta pengendalian inf... 04 D | https://pasuruankab.go.id/berita/jamin-ketersediaan-bahan-pangan-dan-kendalian-inflasi-daerah-pemkab-pasuruan-dan-pemkot-kupang-jalin-kerja-sama | 
+- Pelayanan Publik Pemkab Pasuruan Raih Penghargaan Innovative Govern... Pemerintah Kabupaten Pasuruan kembali meraih penghargaan bergengsi ti | https://pasuruankab.go.id/berita/pemkab-pasuruan-raih-penghargaan-innovative-government-award-2026-kategori-sangat-inovatif | 
+- Ekonomi Ajak ASN Beli Produk UMKM. Pemkab Pasuruan Gelar B... Pemerintah Kabupaten Pasuruan punya cara tersendiri agar seluruh ASN (... 04 D | https://pasuruankab.go.id/berita/ajak-asn-beli-produk-umkm-pemkab-pasuruan-gelar-bazar | 
+- Pelayanan Publik Mas Rusdi Tegaskan Berinvestasi di Kabupaten Pasur... Bupati Pasuruan, Rusdi Sutejo menegaskan bahwa Pemerintah Kabupaten P | https://pasuruankab.go.id/berita/mas-rusdi-tegaskan-berinvestasi-di-kabupaten-pasuruan-dijamin-mudah-cepat-dan-tepat | 
+- Pelayanan Publik Mas Rusdi Tegaskan Bahwa Kepentingan Investasi Tid... Pemerintah Kabupaten Pasuruan menggelar Konsultasi Publik (KP) Tahap  | https://pasuruankab.go.id/berita/mas-rusdi-tegaskan-bahwa-kepentingan-investasi-tidak-boleh-dipisahkan-dari-tanggung-jawab-menjaga-lingkungan-dan-masyarakat | 
+- Sejarah Kabupaten Pasuruan | https://pasuruankab.go.id/halaman/sejarah-singkat-kab-pasuruan | 
+- Gambaran Umum Kabupaten Pasuruan | https://pasuruankab.go.id/halaman/gambaran-umum-kabupaten-pasuruan-2025 | 
+- Transportasi dan Perhubungan | https://pasuruankab.go.id/layanan/transportasi | 
+- Lingkungan Hidup & Persampahan | https://pasuruankab.go.id/layanan/lingkungan | 
 
-## https://www.nganjukkab.go.id/detail-kabar/gelar-ajang-nganjuk-mantu-pemkab-nganjuk-hidupkan-ekonomi-kreatif-dan-perkuat-tradisi-budaya
+## DAFTAR https://pamekasankab.go.id/berita
 STATUS 200
-JUDUL: Gelar Ajang "Nganjuk Mantu", Pemkab Nganjuk Hidupkan Ekonomi Kreatif dan Perkuat Tradisi Budaya
-TGL_META: 2026-12-07T00:00:00+07:00
-OG_IMAGE: https://www.nganjukkab.go.id/upload_file/news_image/318569c88efb9d37f8da46e1a68da4e5.jpg
-GAMBAR: https://www.nganjukkab.go.id/assets/img/logoping.png | https://www.nganjukkab.go.id/upload_file/news_image/318569c88efb9d37f8da46e1a68da4e5.jpg | https://www.nganjukkab.go.id/upload_file/news_image/editor_17d83c039d6be7a3ea41c0e580901e05.jpg | https://www.nganjukkab.go.id/upload_file/news_image/editor_9c9588d69c577dea322f927f6d38aa56.jpg | https://www.nganjukkab.go.id/upload_file/news_image/editor_f1332c8185327f2fc003b4c8a573c584.jpg | https://www.nganjukkab.go.id/upload_file/news_image/11997ddfc17dd647842c619e7d062bb3.jpg | https://www.nganjukkab.go.id/upload_file/news_image/f6ec57e39961fae1946e6f36e15cd242.jpg | https://www.nganjukkab.go.id/upload_file/news_image/25e03a9a8fcfc7342b6b1830b62c5022.jpeg
-ISI:
-Gelar Ajang "Nganjuk Mantu", Pemkab Nganjuk Hidupkan Ekonomi Kreatif dan Perkuat Tradisi Budaya - Pemerintah Kabupaten Nganjuk
- Jl. Basuki Rahmat No. 1, Nganjuk
- (0358) 321001
-|
-Font:
-A-
-A
-A+
-A++
-Audio
-Aksesibilitas
-|
- Masuk OPD
- Ekonomi
- Pariwisata & Budaya
- Gelar Ajang "Nganjuk Mantu", Pemkab Nganjuk Hidupkan Ekonomi Kreatif dan Perkuat Tradisi Budaya
- Empat puluh pasang pengantin ikuti kirab hingga resepsi di Pendopo KRT Sosro Koesoemo
- Arfin Khoirul
- 07 December 2026
-• 19:12 WIB
- 38 kali dibaca
-Bagikan:
- Dengarkan Berita Ini
- Audio SPBE • Bahasa Indonesia
- Klik tombol putar untuk mendengarkan artikel warta ini
-~4 mnt dengar
-Kecepatan:
-0.8x
-1x
-1.2x
-1.5x
-Nganjuk, PING–
- Pemerintah Kabupaten (Pemkab) Nganjuk menggelar ajang "Nganjuk Mantu" (atau Nganjuk Mantu Gedhen) pada Senin, 7 Desember 2026, yang diikuti 40 pasang pengantin dari berbagai kecamatan serta sejumlah daerah sekitar dan luar kota, seperti Blitar, Kediri, Trenggalek, hingga Jawa Tengah. Kegiatan ini dirancang untuk melestarikan tradisi budaya lokal sekaligus menggerakkan ekosistem ekonomi kreatif masyarakat di Kabupaten Nganjuk.
-Pelaksana Tugas (Plt.) Kepala Dinas Pemuda, Olahraga, Budaya, dan Pariwisata (Disporabudpar) Kabupaten Nganjuk, Jaenuri, menjelaskan bahwa rangkaian acara terbagi menjadi dua agenda utama, yakni Rias Manten Competition di Gedung Mpu Sindok yang dilanjutkan dengan prosesi Temu Manten serta resepsi di Pendopo KRT Sosro Koesoemo. Setelah dirias, seluruh pasangan pengantin mengikuti kirab melintasi Jalan Kartini hingga Jalan Basuki Rahmat sebelum menuju pendopo.
-Menurut Jaenuri, perhelatan ini sengaja diarahkan untuk menghidupkan berbagai sektor ekonomi kreatif lokal di Nganjuk.
-"Rangkaian kegiatan ini dirancang untuk menghidupkan ekosistem ekonomi kreatif lokal, mulai dari perias atau MUA, fotografer, videografer, perangkai bunga/dekorasi, pelaku hiburan, katering, hingga penyedia jasa wedding organizer."
-Selain para pelaku jasa pernikahan, kemeriahan acara juga melibatkan unsur pendukung seni dan publikasi seperti pengrawit, tim dokumentasi, hingga konten kreator agar gaung Nganjuk Mantu dapat tersampaikan secara luas kepada masyarakat.
-Dalam sambutannya di hadapan para pengantin dan keluarga besar, Bupati Nganjuk menegaskan bahwa kehadiran pemerintah daerah melalui program ini merupakan bentuk komitmen nyata dalam mendampingi masyarakat, baik dari sisi pelestarian tradisi maupun penguatan aspek administrasi pernikahan. Ia menyebut pengantin yang mengikuti prosesi kali ini memiliki rentang usia yang beragam, mulai dari yang termuda berusia 18 tahun hingga yang paling senior berusia 70 tahun.
-"Acara mantu atau Nganjuk Mantu Gedhen ini tidak sekadar ritual, tetapi adalah program prioritas kita, termasuk juga di dalamnya di samping pembangunan-pembangunan fisik, Nganjuk harus ada pembangunan-pembangunan yang kaitannya nonfisik. Termasuk ada mungkin yang sebelumnya kawin siri misalnya, dari sisi agama sah alhamdulillah, tapi mungkin dari hukum positif perlu penguatan-penguatan."
-Ia juga menambahkan bahwa di Nganjuk masih terdapat pandangan sosial terkait pentingnya prosesi adat dan resepsi agar pernikahan dirasakan lengkap secara budaya. Melalui penyelenggaraan resepsi di Pendopo KRT Sosro Koesoemo dengan Bupati dan Wakil Bupati bertindak sebagai orang tua bagi para pengantin, pemerintah berupaya menghadirkan kebanggaan sekaligus kebersamaan bagi warga.
-Sebagai informasi, kegiatan Nganjuk Mantu kali ini menjadi penyelenggaraan mantu kedua bagi pimpinan daerah setelah sebelumnya pada periode 2023 digelar dengan sekitar 50 pasang pengantin. Pemkab Nganjuk berharap kegiatan ini dapat terus memperkuat kerukunan keluarga, menumbuhkan kebahagiaan masyarakat, serta memberikan dampak ekonomi berkelanjutan bagi pelaku usaha lokal.
- Topik Terkait:
- #pariwisata
- #budaya
- #disparpora
-Menemukan informasi ini bermanfaat?
-Bantu sebarkan berita resmi Pemkab Nganjuk kepada rekan dan masyarakat.
- WhatsApp
- Facebook
-Menu Aksesibilitas Disabilitas
-Sesuaikan kenyamanan visual membaca Anda (Alt + A)
-Ukuran Font (Text Scaling):
-90%
-100%
-115%
-130%
-Mode Kontras Tinggi
-Meningkatkan ketajaman teks & garis tepi visual
- Aktifkan
-Font Ramah Disleksia
-Jarak huruf & tinggi baris lebih longgar dan mudah dibaca
- Aktifkan
-Sorot Tautan & Tombol
-Garis bawah tebal & outline fokus jelas saat bernavigasi
- Aktifkan
-Mode Monokrom (Grayscale)
-Menghilangkan warna untuk akomodasi buta warna
- Aktifkan
-Audio Narator Tunanetra
-TTS Suara
-Membacakan teks & navigasi dengan suara berbahasa Indonesia (Alt + S)
- Aktifkan
- Reset ke Standar
- Terapkan & Tutup
-Audio Narator
-Matikan
-Siap membaca (Sentuh teks atau gunakan Tab)
-Baca Halaman
-Jeda
-Stop
-Matikan Audio
+- Pemkab Pamekasan Raih Peringkat 6 Kabupaten/Kota Informatif dalam KI Jatim Awards 2026 | https://pamekasankab.go.id/berita/1640/pemkab-pamekasan-raih-peringkat-6-kabupatenkota-informatif-dalam-ki-jatim-awards-2026 | Pemkab Pamekasan Raih Peringkat 6 Kabupaten/Kota Informatif dalam KI Jatim Awards 2026 Senin, 07 Desember 2026 85 Pemkab Pamekasan- Pemerintah Kabupaten Pamekasan kembali memperoleh apresiasi dalam ajang Malam Anugerah K
+- Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat | https://pamekasankab.go.id/berita/1639/pemkab-pamekasan-raih-iga-2026-kategori-sangat-inovatif-dari-pemerintah-pusat | Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat Sabtu, 05 Desember 2026 93 Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur kembali menorehkan prestasi di tingka
+- HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi | https://pamekasankab.go.id/berita/1638/hut-ke55-korpri-bupati-pamekasan-ajak-asn-berinovasi | HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi Selasa, 01 Desember 2026 141 Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur menggelar upacara hari ulang tahun ke-55 Korps Pegawai Rep
+- Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat | https://pamekasankab.go.id/berita/1637/luncurkan-nutri-level-upaya-pemkab-pamekasan-tingkatkan-literasi-gizi-masyarakat | Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat Selasa, 24 November 2026 285 Pemkab Pamekasan- Dinas Kesehatan (Dinkes) Kabupaten Pamekasan, Madura, Jawa Timur meluncurkan program Nutri 
+- Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim | https://pamekasankab.go.id/berita/1636/pamekasan-sukses-jadi-tuan-rumah-hut-ke81-pgri-sejatim | Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim Senin, 23 November 2026 508 Pemkab Pamekasan- Perayaan hari ulang tahun (HUT) ke 81 Persatuan Guru Republik Indonesia (PGRI) se Jawa Timur yang berlokasi di Kabupa
+- Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasan Ditingkatkan | https://pamekasankab.go.id/berita/1635/jaga-kondusivitas-daerah-wabup-sukriyanto-minta-kolaborasi-pemkab-dan-lapas-pamekasan-ditingkatkan | Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasan Ditingkatkan Kamis, 19 November 2026 388 Pamekasan – Wakil Bupati Pamekasan, Sukriyanto, mendorong penguatan kerja sama lintas instan
+- HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan | https://pamekasankab.go.id/berita/1634/hkn-2026-bupati-pamekasan--mantapkan-komitmen-membangun-sektor-kesehatan | HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan Kamis, 19 November 2026 322 Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur menggelar upacara Hari Kesehatan Nasion
+- KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan | https://pamekasankab.go.id/berita/1633/ksad-dan-gubernur-jatim-hadiri-penutupan-tmmd-ke-130-di-pamekasan- | KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan Kamis, 12 November 2026 850 Pemkab Pamekasan- Penutupan TNI Manunggal Membangun Desa (TMMD) ke 130 yang berlangsung di Lapangan Nagara Bhakti Mandhapa Agh
+- Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingga Santunan Kematian | https://pamekasankab.go.id/berita/1632/upacara-hari-jadi-ke496-pemkab-pamekasan-apresiasi-tokoh-penggerak-pendidikan-hingga-santunan-kematian | Upacara Hari Jadi ke-496, Pemkab Pamekasan Apresiasi Tokoh Penggerak Pendidikan hingga Santunan Kematian Selasa, 03 November 2026 703 Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur menggela
+- Wow! Malam Kemilau Madura Berlangsung Spektakuler | https://pamekasankab.go.id/berita/1631/wow-malam-kemilau-madura-berlangsung-spektakuler | Wow! Malam Kemilau Madura Berlangsung Spektakuler Selasa, 03 November 2026 619 Pemkab Pamekasan- Event Malam Kemilau Madura yang bertempat di alun alun Monumen Arek Lancor Kabupaten Pamekasan, Jawa Timur berlangsung spek
 
-## https://www.nganjukkab.go.id/detail-kabar/kadis-pertanian-ungkap-keunggulan-itik-lengki-42-hari-bisa-capai-bobot-15-kilogram
+## DAFTAR https://sumenepkab.go.id/berita
 STATUS 200
-JUDUL: Kadis Pertanian Ungkap Keunggulan Itik Lengki, 42 Hari Bisa Capai Bobot 1,5 Kilogram
-TGL_META: 2026-12-04T00:00:00+07:00
-OG_IMAGE: https://www.nganjukkab.go.id/upload_file/news_image/11997ddfc17dd647842c619e7d062bb3.jpg
-GAMBAR: https://www.nganjukkab.go.id/assets/img/logoping.png | https://www.nganjukkab.go.id/upload_file/news_image/11997ddfc17dd647842c619e7d062bb3.jpg | https://nganjukkab.go.id/upload_file/news_image/editor_72663ef1ed48302b6fe01e482e95cbb0.jpeg | https://www.nganjukkab.go.id/upload_file/news_image/318569c88efb9d37f8da46e1a68da4e5.jpg | https://www.nganjukkab.go.id/upload_file/news_image/f6ec57e39961fae1946e6f36e15cd242.jpg | https://www.nganjukkab.go.id/upload_file/news_image/25e03a9a8fcfc7342b6b1830b62c5022.jpeg | https://www.nganjukkab.go.id/upload_file/news_image/9c1b60b2b5e62a63262069efc309f856.jpg | https://www.nganjukkab.go.id/assets/frontend/images/log.png
-ISI:
-Kadis Pertanian Ungkap Keunggulan Itik Lengki, 42 Hari Bisa Capai Bobot 1,5 Kilogram - Pemerintah Kabupaten Nganjuk
- Jl. Basuki Rahmat No. 1, Nganjuk
- (0358) 321001
-|
-Font:
-A-
-A
-A+
-A++
-Audio
-Aksesibilitas
-|
- Masuk OPD
- Ekonomi
- Pertanian & Pangan
- Kadis Pertanian Ungkap Keunggulan Itik Lengki, 42 Hari Bisa Capai Bobot 1,5 Kilogram
- Itik hasil pemuliaan JAPFA: selain pertumbuhan cepat dan bobot tubuh seragam, Itik Lengki memiliki potensi produksi telur hingga 85,3 persen
- Ahmad Zaki Mubarok Auton
- 04 December 2026
-• 16:03 WIB
- 76 kali dibaca
-Bagikan:
- Dengarkan Berita Ini
- Audio SPBE • Bahasa Indonesia
- Klik tombol putar untuk mendengarkan artikel warta ini
-~6 mnt dengar
-Kecepatan:
-0.8x
-1x
-1.2x
-1.5x
-Nganjuk,
-PING
-– Kabupaten Nganjuk kembali menjadi bagian dari perkembangan inovasi peternakan
-nasional melalui pengembangan Itik Lengki, rumpun itik pedaging lokal hasil
-pemuliaan PT Multi Farmindo Jaya (MFJ), anak usaha PT Japfa Comfeed Indonesia
-Tbk (JAPFA).
-Itik
-yang memiliki keunggulan pertumbuhan cepat dan produktivitas tinggi tersebut
-kini resmi memperoleh pengakuan pemerintah melalui Surat Keputusan (SK)
-Pelepasan Rumpun dari Direktorat Jenderal Peternakan dan Kesehatan Hewan,
-Kementerian Pertanian RI.
-Kepala
-Dinas Pertanian Kabupaten Nganjuk, Ida Shobihatin, menjelaskan bahwa Itik
-Lengki merupakan hasil proses penelitian dan pemuliaan yang dirancang untuk
-menghasilkan rumpun itik pedaging lokal dengan performa pertumbuhan optimal,
-ukuran tubuh seragam, serta efisiensi produksi yang baik.
-Hal
-itu disampaikan Ida usai menghadiri kegiatan Pelepasan Rumpun Itik Lengki di PT
-Multi Farmindo Jaya, Desa Prayungan, Kecamatan Lengkong, Kabupaten Nganjuk,
-Kamis (4/12/2026).
-Menurut
-Ida, kehadiran Itik Lengki menjadi salah satu inovasi penting dalam
-pengembangan komoditas peternakan, khususnya untuk memperkuat ketersediaan
-sumber protein hewani sekaligus meningkatkan pilihan ternak unggul bagi
-masyarakat.
-“Berbeda
-dengan itik pedaging pada umumnya, Itik Lengki dikembangkan melalui proses
-penelitian dan pemuliaan untuk menghasilkan ternak dengan karakteristik
-pertumbuhan yang baik, ukuran tubuh seragam, serta efisiensi produksi. Dari
-sisi penampilan, itik ini memiliki ciri khas bulu putih bersih, ukuran tubuh
-sedang, serta warna paruh dan kaki kuning pucat hingga cerah,” jelas Ida.
-Ia
-menambahkan, salah satu keunggulan utama Itik Lengki terletak pada kemampuan
-pertumbuhan bobot badannya yang relatif cepat. Sejak menetas, anak itik atau 
-Day
-Old Duck
- (DOD) memiliki bobot sekitar 46 gram. Dalam waktu pemeliharaan 42
-hari, bobotnya berpotensi mencapai 1,5 kilogram.
-Sementara
-pada usia dewasa atau sekitar 25 minggu, bobot itik jantan dapat mencapai 2,6
-kilogram dan betina sekitar 2,4 kilogram.
-Keunggulan
-tersebut dinilai menjadi peluang bagi pengembangan usaha peternakan itik
-pedaging karena dapat memberikan alternatif komoditas dengan masa pemeliharaan
-yang relatif singkat dan potensi hasil produksi yang menjanjikan.
-Sementara
-itu, Head of Production JAPFA, Daniel Iki, mengatakan Itik Lengki merupakan
-rumpun itik pedaging unggulan yang dikembangkan dengan memperhatikan aspek
-pertumbuhan, keseragaman fisik, serta produktivitas.
-“Pada
-usia panen 42 hari, bobot Itik Lengki dapat mencapai 1,5 kilogram. Selain itu,
-karakteristik tubuhnya relatif seragam dengan ciri khas bulu putih bersih,
-ukuran tubuh medium, serta paruh dan kaki berwarna kuning pucat hingga cerah,”
-ungkap Daniel.
-Tidak
-hanya unggul sebagai itik pedaging, Itik Lengki juga memiliki potensi
-reproduksi yang cukup menjanjikan. Itik ini mulai bertelur pada usia 18–19
-minggu dengan puncak produksi telur mencapai 85,3 persen.
-Adapun
-tingkat fertilitas telur mencapai 87,3 persen, daya tetas sebesar 80 persen,
-serta rata-rata bobot telur sekitar 64 gram.
-“Keunggulan
-Itik Lengki tidak hanya terletak pada pertumbuhan bobot badannya, tetapi juga
-performa reproduksinya. Dengan puncak produksi telur mencapai 85,3 persen,
-fertilitas 87,3 persen, dan daya tetas 80 persen, rumpun ini memiliki potensi
-untuk mendukung pengembangan peternakan secara berkelanjutan,” jelas Daniel.
-Dukungan
-terhadap pengembangan rumpun itik lokal tersebut juga disampaikan Direktur
-Perbibitan dan Produksi Ternak, Direktorat Jenderal Peternakan dan Kesehatan
-Hewan Kementerian Pertanian RI, Dr. Ir. Hary Syuhada, S.Pt., M.Sc., IPU.
-Ia
-mengapresiasi langkah JAPFA dalam mengembangkan rumpun itik lokal melalui
-penelitian dan pemuliaan yang dilakukan secara berkelanjutan.
-“Pengembangan
-Rumpun Itik Lengki menunjukkan bahwa inovasi pemuliaan dalam negeri memiliki
-peran penting dalam memperkuat sektor peternakan nasional. Kami berharap
-kehadiran rumpun itik lokal unggul ini dapat meningkatkan produktivitas
-peternakan, memperluas pilihan bagi peternak, serta mendukung ketersediaan
-protein hewani bagi masyarakat,” ujarnya.
-Direktur
-JAPFA, Rachmat Indrajaya, menegaskan bahwa pengembangan Itik Lengki merupakan
-bagian dari komitmen perusahaan dalam meningkatkan kualitas genetik itik lokal
-melalui penelitian dan pemuliaan jangka panjang.
-Menurutnya,
-proses pengembangan rumpun tersebut telah melalui tahapan penelitian yang
-panjang untuk menghasilkan itik pedaging lokal berkualitas dengan karakteristik
-pertumbuhan yang baik, seragam, dan efisien.
-“Peluncuran
-Rumpun Itik Lengki ini merupakan wujud komitmen perusahaan dalam perbaikan mutu
-itik lokal. Pengembangan rumpun Itik Lengki telah melalui proses penelitian dan
-pemuliaan yang panjang. Ini merupakan langkah nyata JAPFA dalam menghadirkan
-rumpun itik pedaging lokal berkualitas tinggi, dengan karakteristik pertumbuhan
-yang baik, seragam, dan efisien,” tutur Rachmat.
-Saat
-ini, populasi Itik Lengki telah mencapai lebih dari 14.500 ekor dan dikelola
-oleh PT Multi Farmindo Jaya. Rachmat berharap inovasi tersebut mampu memberikan
-nilai tambah bagi industri peternakan sekaligus membuka peluang pengembangan
-komoditas ternak lokal untuk memenuhi kebutuhan pasar.
-Dengan
-berbagai keunggulan yang dimiliki, kehadiran Itik Lengki diharapkan tidak hanya
-menambah pilihan rumpun itik pedaging di Indonesia, tetapi juga mendorong
-peningkatan produktivitas peternak, memperkuat industri peternakan dalam
-negeri, serta mendukung ketahanan pangan dan pemenuhan kebutuhan protein hewani
-nasional.
-Bagi
-Kabupaten Nganjuk, pengembangan inovasi peternakan seperti Itik Lengki juga
-menjadi momentum untuk memperkuat potensi sektor peternakan daerah sekaligus
-membuka peluang ekonomi baru melalui pengembangan usaha budidaya ternak lokal.
- Topik Terkait:
- #dispe
- #disperta
- #pangan
-Menemukan informasi ini bermanfaat?
-Bantu sebarkan berita resmi Pemkab Nganjuk kepada rekan dan masyarakat.
- WhatsApp
- Facebook
-Menu Aksesibilitas Disabilitas
-Sesuaikan kenyamanan visual membaca Anda (Alt + A)
-Ukuran Font (Text Scaling):
-90%
-100%
-115%
-130%
-Mode Kontras Tinggi
-Meningkatkan ketajaman teks & garis tepi visual
- Aktifkan
-Font Ramah Disleksia
-Jarak huruf & tinggi baris lebih longgar dan muda
+- Bukan Sekadar Tugas, Babinsa Langsar Turun Tangan Bantu Warga Bangun Rumah | https://sumenepkab.go.id/berita/baca/bukan-sekadar-tugas-babinsa-langsar-turun-tangan-bantu-warga-bangun-rumah | Bukan Sekadar Tugas, Babinsa Langsar Turun Tangan Bantu Warga Bangun Rumah 07-12-2026 52 kali Media Center, Senin ( 07/12 ) Kepedulian terhadap kondisi masyarakat tidak selalu diwujudkan melalui bantuan materi. Kehadiran
+- Sambut Hakordia 2026, Kejari Sumenep Gelar Lomba Pidato Bahasa Inggris dan Film Pendek Antikorupsi | https://sumenepkab.go.id/berita/baca/sambut-hakordia-2026-kejari-sumenep-gelar-lomba-pidato-bahasa-inggris-dan-film-pendek-antikorupsi | Sambut Hakordia 2026, Kejari Sumenep Gelar Lomba Pidato Bahasa Inggris dan Film Pendek Antikorupsi 07-12-2026 94 kali Media Center, Senin ( 07/12 ) Kejaksaan Negeri (Kejari) Sumenep menggelar dua jenis lomba bertema anti
+- Meutya Hafid: Jangan Korbankan Keselamatan Publik demi Mengejar Klik | https://sumenepkab.go.id/berita/baca/meutya-hafid-jangan-korbankan-keselamatan-publik-demi-mengejar-klik | Meutya Hafid: Jangan Korbankan Keselamatan Publik demi Mengejar Klik 07-12-2026 73 kali Media Center, Senin ( 07/12 ) Informasi bohong dan konten bermuatan suku, agama, ras, dan antargolongan (SARA) dapat memicu kebencia
+- FORSEKDESI Harus Jadi Motor Penggerak Kemajuan dan Profesionalisme Pemerintahan Desa | https://sumenepkab.go.id/berita/baca/forsekdesi-harus-jadi-motor-penggerak-kemajuan-dan-profesionalisme-pemerintahan-desa | FORSEKDESI Harus Jadi Motor Penggerak Kemajuan dan Profesionalisme Pemerintahan Desa 07-12-2026 105 kali Media Center, Senin ( 07/12 ) Forum Sekretaris Desa Indonesia (FORSEKDESI) Kabupaten Sumenep menjadi momentum penti
+- Gandeng BRI, Kemenag Sumenep Tingkatkan Kualitas Layanan Terpadu bagi Masyarakat | https://sumenepkab.go.id/berita/baca/gandeng-bri-kemenag-sumenep-tingkatkan-kualitas-layanan-terpadu-bagi-masyarakat | Gandeng BRI, Kemenag Sumenep Tingkatkan Kualitas Layanan Terpadu bagi Masyarakat 07-12-2026 83 kali Media Center, Senin (09/12) Kantor Kementerian Agama (Kemenag) Kabupaten Sumenep menggandeng Bank Rakyat Indonesia (BRI)
+- Diskominfo Sumenep Sosialisasikan Fitur Terbaru SiLaPoR 112 kepada Operator Puskesmas dan RSUD Abuya Kangean | https://sumenepkab.go.id/berita/baca/diskominfo-sumenep-sosialisasikan-fitur-terbaru-silapor-112-kepada-operator-puskesmas-dan-rsud-abuya-kangean | 03-12-2026 Diskominfo Sumenep Sosialisasikan Fitur Terbaru SiLaPoR 112 kepada Operator Puskesmas dan RSUD Abuya Kangean
+- Apresiasi Dedikasi Petugas, Kepala Diskominfo Sumenep Berikan Penghargaan Best Call Taker SiLaPoR 112 | https://sumenepkab.go.id/berita/baca/apresiasi-dedikasi-petugas-kepala-diskominfo-sumenep-berikan-penghargaan-best-call-taker-silapor-112 | 01-12-2026 Apresiasi Dedikasi Petugas, Kepala Diskominfo Sumenep Berikan Penghargaan Best Call Taker SiLaPoR 112
+- Perkuat Perlindungan Sosial, Pemkab Sumenep Kucurkan Bantuan Miliaran Rupiah | https://sumenepkab.go.id/berita/baca/perkuat-perlindungan-sosial-pemkab-sumenep-kucurkan-bantuan-miliaran-rupiah | 01-12-2026 Perkuat Perlindungan Sosial, Pemkab Sumenep Kucurkan Bantuan Miliaran Rupiah
+- Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah | https://sumenepkab.go.id/berita/baca/sumenep-raih-penghargaan-kabupaten-informatif-bukti-pelayanan-informasi-makin-mudah | 05-12-2026 Sumenep Raih Penghargaan Kabupaten Informatif, Bukti Pelayanan Informasi Makin Mudah
+- Babinsa Saronggi Kawal Dapur MBG, Pastikan Makanan Layak dan Porsi Tepat | https://sumenepkab.go.id/berita/baca/babinsa-saronggi-kawal-dapur-mbg-pastikan-makanan-layak-dan-porsi-tepat | 02-12-2026 Babinsa Saronggi Kawal Dapur MBG, Pastikan Makanan Layak dan Porsi Tepat
+
+## DAFTAR https://banyuwangikab.go.id/berita
+STATUS 200
+- Investasi Pendidikan Rp48,5 Miliar, Unair Bangun Gedung Baru FIKKIA Banyuwangi | https://banyuwangikab.go.id/berita/investasi-pendidikan-rp48-5-miliar-unair-bangun-gedung-baru-fikkia-banyuwangi | Investasi Pendidikan Rp48,5 Miliar, Unair Bangun Gedung Baru FIKKIA Banyuwangi Gelar Festival Kita Bisa, Banyuwangi Perkuat Komitmen Pendidikan Inklusi Diikuti 300 Lebih Peserta se-Indonesia, Banyuwangi Muscle Beach 2026
+- Gelar Festival Kita Bisa, Banyuwangi Perkuat Komitmen Pendidikan Inklusi | https://banyuwangikab.go.id/berita/gelar-festival-kita-bisa-banyuwangi-perkuat-komitmen-pendidikan-inklusi | Investasi Pendidikan Rp48,5 Miliar, Unair Bangun Gedung Baru FIKKIA Banyuwangi Gelar Festival Kita Bisa, Banyuwangi Perkuat Komitmen Pendidikan Inklusi Diikuti 300 Lebih Peserta se-Indonesia, Banyuwangi Muscle Beach 2026
+- Diikuti 300 Lebih Peserta se-Indonesia, Banyuwangi Muscle Beach 2026 Jadi Ajang Penjaringan Atlet | https://banyuwangikab.go.id/berita/diikuti-300-lebih-peserta-se-indonesia-banyuwangi-muscle-beach-2026-jadi-ajang-penjaringan-atlet | Investasi Pendidikan Rp48,5 Miliar, Unair Bangun Gedung Baru FIKKIA Banyuwangi Gelar Festival Kita Bisa, Banyuwangi Perkuat Komitmen Pendidikan Inklusi Diikuti 300 Lebih Peserta se-Indonesia, Banyuwangi Muscle Beach 2026
+- Perkuat Kesiapsiagaan Bencana, 155 Relawan SIBAT PMI Banyuwangi Ikuti Temu Relawan | https://banyuwangikab.go.id/berita/perkuat-kesiapsiagaan-bencana-155-relawan-sibat-pmi-banyuwangi-ikuti-temu-relawan | Investasi Pendidikan Rp48,5 Miliar, Unair Bangun Gedung Baru FIKKIA Banyuwangi Gelar Festival Kita Bisa, Banyuwangi Perkuat Komitmen Pendidikan Inklusi Diikuti 300 Lebih Peserta se-Indonesia, Banyuwangi Muscle Beach 2026
+- Banyuwangi Borong Empat Penghargaan Pada Anugerah Jatim Digital Awards | https://banyuwangikab.go.id/berita/banyuwangi-borong-empat-penghargaan-pada-anugerah-jatim-digital-awards | Investasi Pendidikan Rp48,5 Miliar, Unair Bangun Gedung Baru FIKKIA Banyuwangi Gelar Festival Kita Bisa, Banyuwangi Perkuat Komitmen Pendidikan Inklusi Diikuti 300 Lebih Peserta se-Indonesia, Banyuwangi Muscle Beach 2026
+- Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 2 minggu yang lalu | https://banyuwangikab.go.id/berita/banyuwangi-jadi-pilot-project-tahapan-penyaluran-bansos-digital-satu-rekening-untuk-semua-bantuan | Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 2 minggu yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 1 minggu yang lalu Kapal Tanpa Awak Kemenhan Buatan Banyuwangi Diserahkan Ke
+- UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 1 minggu yang lalu | https://banyuwangikab.go.id/berita/umk-banyuwangi-2027-ditetapkan-rp-3-2-juta-naik-7-85-persen | Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 2 minggu yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 1 minggu yang lalu Kapal Tanpa Awak Kemenhan Buatan Banyuwangi Diserahkan Ke
+- Kapal Tanpa Awak Kemenhan Buatan Banyuwangi Diserahkan Ke TN... 1 minggu yang lalu | https://banyuwangikab.go.id/berita/kapal-tanpa-awak-kemenhan-buatan-banyuwangi-diserahkan-ke-tni-al | Banyuwangi Jadi Pilot Project Tahapan Penyaluran Bansos Digi... 2 minggu yang lalu UMK Banyuwangi 2027 Ditetapkan Rp 3,2 Juta, Naik 7,85 Persen 1 minggu yang lalu Kapal Tanpa Awak Kemenhan Buatan Banyuwangi Diserahkan Ke
+- Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif | https://banyuwangikab.go.id/berita/sembilan-kali-beruntun-banyuwangi-kembali-jadi-kabupaten-terinovatif | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi | https://banyuwangikab.go.id/berita/serunya-teman-disabilitas-adu-ketangkasan-dan-kreativitas-di-banyuwangi | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 3 hari yang lalu Bupati Ipuk Ajukan Ribuan PPPK Paruh Waktu Banyuwangi Jadi PPPK Pusat Mulai 2027 | https://banyuwangikab.go.id/berita/bupati-ipuk-ajukan-ribuan-pppk-paruh-waktu-banyuwangi-jadi-pppk-pusat-mulai-2027 | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Wisata 4 hari yang lalu Pameran Seni "New Majesty Banyuwangi" Hadirkan Galeri Virtual dan Teknologi Digital | https://banyuwangikab.go.id/berita/pameran-seni-new-majesty-banyuwangi-hadirkan-galeri-virtual-dan-teknologi-digital | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 5 hari yang lalu Lantik Lurah Baru, Bupati Ipuk: Jaga Kebersihan Wilayah Dan Urus Anak Putus Sekolah | https://banyuwangikab.go.id/berita/lantik-lurah-baru-bupati-ipuk-jaga-kebersihan-wilayah-dan-urus-anak-putus-sekolah | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 6 hari yang lalu Peringati HKN ke-62, Bupati Ipuk Tekankan Layanan Kesehatan Inklusif dan Merata | https://banyuwangikab.go.id/berita/peringati-hkn-ke-62-bupati-ipuk-tekankan-layanan-kesehatan-inklusif-dan-merata | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Pendidikan 1 minggu yang lalu Lomba Sholawat Majelis Taklim, Wabup Mujiono: Ajang Perkuat Ukhuwah Islamiyah | https://banyuwangikab.go.id/berita/lomba-sholawat-majelis-taklim-wabup-mujiono-ajang-perkuat-ukhuwah-islamiyah | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 1 minggu yang lalu APBD Banyuwangi 2027 Disepakati, PAD Ditargetkan Naik 9,37 Persen di Tengah Penurunan Dana Transfer | https://banyuwangikab.go.id/berita/apbd-banyuwangi-2027-disepakati-pad-ditargetkan-naik-9-37-persen-di-tengah-penurunan-dana-transfer | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 1 minggu yang lalu Hari Kesehatan Nasional, Banyuwangi Gelar Bakti Sosial Operasi Bibir Sumbing Gratis | https://banyuwangikab.go.id/berita/hari-kesehatan-nasional-banyuwangi-gelar-bakti-sosial-operasi-bibir-sumbing-gratis | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Pendidikan 1 minggu yang lalu Peringati HKN ke-62, Banyuwangi Ajak Generasi Muda Lawan Insecurity dan Jaga Kesehatan Mental | https://banyuwangikab.go.id/berita/peringati-hkn-ke-62-banyuwangi-ajak-generasi-muda-lawan-insecurity-dan-jaga-kesehatan-mental | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 1 minggu yang lalu Jadikan Data sebagai Kompas Pembangunan, Banyuwangi Perkuat Satu Data Daerah | https://banyuwangikab.go.id/berita/jadikan-data-sebagai-kompas-pembangunan-banyuwangi-perkuat-satu-data-daerah | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 1 minggu yang lalu Pemkab dan BNNK Banyuwangi Musnahkan 94 Gram Sabu, Wabup: Bersama Perangi Narkoba | https://banyuwangikab.go.id/berita/pemkab-dan-bnnk-banyuwangi-musnahkan-94-gram-sabu-wabup-bersama-perangi-narkoba | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 1 minggu yang lalu Tangani Sampah Secara Sirkular, Program Banyuwangi Hijau Telah Jangkau 79 Desa | https://banyuwangikab.go.id/berita/tangani-sampah-secara-sirkular-program-banyuwangi-hijau-telah-jangkau-79-desa | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 1 minggu yang lalu Gelar Rembug Disabilitas, Pemkab Banyuwangi Serap Aspirasi soal Beasiswa hingga Kesempatan Kerja | https://banyuwangikab.go.id/berita/gelar-rembug-disabilitas-pemkab-banyuwangi-serap-aspirasi-soal-beasiswa-hingga-kesempatan-kerja | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 1 minggu yang lalu Kemendagri Tetapkan Banyuwangi Terbaik III Nasional dalam Pelayanan Administrasi Kependudukan | https://banyuwangikab.go.id/berita/kemendagri-tetapkan-banyuwangi-terbaik-iii-nasional-dalam-pelayanan-administrasi-kependudukan | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Wisata 1 minggu yang lalu Masuk Kandidat Lima Besar Desa Wisata Nasional 2026, Desa Bangsring Banyuwangi Jalani Verifikasi Lapangan | https://banyuwangikab.go.id/berita/masuk-kandidat-lima-besar-desa-wisata-nasional-2026-desa-bangsring-banyuwangi-jalani-verifikasi-lapangan | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Umum 2 minggu yang lalu Berawal dari Bibit Kecil, Mbah Wagirin Sukses Kembangkan Kebun Tanaman Hias Selama 17 Tahun | https://banyuwangikab.go.id/berita/berawal-dari-bibit-kecil-mbah-wagirin-sukses-kembangkan-kebun-tanaman-hias-selama-17-tahun | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+- Olahraga 2 minggu yang lalu Marak Atraksi Seni Budaya di Banyuwangi, Produksi Alat Musik Tradisional Banjir Pesanan Hingga Luar Negeri | https://banyuwangikab.go.id/berita/marak-atraksi-seni-budaya-di-banyuwangi-produksi-alat-musik-tradisional-banjir-pesanan-hingga-luar-negeri | Umum 3 hari yang lalu Sembilan Kali Beruntun, Banyuwangi Kembali jadi Kabupaten Terinovatif Umum 3 hari yang lalu Serunya Teman Disabilitas Adu Ketangkasan dan Kreativitas di Banyuwangi Umum 3 hari yang lalu Bupati Ipuk 
+
+## DAFTAR https://bondowosokab.go.id/
+STATUS 200
+- Kick Off Penyusunan Rencana Kerja Pemerintah Daerah Tahun 2028 | https://bondowosokab.go.id/berita/kick-off-penyusunan-rencana-kerja-pemerintah-daerah-tahun-2028 | 
+- Pemkab Bondowoso Gelar Seminar Bertajukk "Peran Strategis Mahasiswa Sebagai Agent Of Change Dalam Pencegahan Korupsi Menuju Indonesia Emas 2 | https://bondowosokab.go.id/berita/pemkab-bondowoso-gelar-seminar-bertajukk-peran-strategis-mahasiswa-sebagai-agent-of-change-dalam-pencegahan-korupsi-menuju-indonesia-emas-2045 | 
+- Focus Group Discussion II Blueprint Smart City Branding Kabupaten Bondowoso | https://bondowosokab.go.id/berita/focus-group-discussion-ii-blueprint-smart-city-branding-kabupaten-bondowoso | 
+- Gebyar Puncak Peringatan Hari Kesehatan Nasional Ke-62 Tahun 2026 | https://bondowosokab.go.id/berita/gebyar-puncak-peringatan-hari-kesehatan-nasional-ke-62-tahun-2026 | 
+- Haul KH. Abdurrahman Wahid Sekaligus Harlah Nahdlatul Ulama Ke-103 | https://bondowosokab.go.id/berita/haul-kh-abdurrahman-wahid-sekaligus-nahdlatul-ulama-ke-103 | 
+- Ribuan Peserta Ikuti Jalan Jalan Sehat Dalam HAKORDIA Tahun 2026 | https://bondowosokab.go.id/berita/ribuan-peserta-ikuti-jalan-jalan-sehat-dalam-hakordia-tahun-2026 | 
+- Desa Sumberwringin Sabet Juara Dua Kategori Desa Wisata Berbasis Alam Wonderful Award Indonesia 2026 | https://bondowosokab.go.id/berita/desa-sumberwringin-sabet-juara-dua-kategori-desa-wisata-berbasis-alam-wonderful-award-indonesia-2026 | 
+- SIPD | Kementerian Dalam Negeri | https://sipd-ri.kemendagri.go.id | 
+- Sistem Administrasi dan Informasi Desa (SAID) | https://said-v1.bondowosokab.go.id | 
+- Sistem Elektronik Layanan Adminduk Sinergi dengan Instansi Kesehatan (SELASIH) | https://selasih.bondowosokab.go.id | 
+- Sistem Informasi Manajemen Pegawai (SIMPEG) | http://simpeg.bondowosokab.go.id | 
+- Sistem Informasi Presensi Pegawai (SIPP) | https://play.google.com/store/apps/details?id=id.go.bondowosokab.siapp&hl=id | 
+- Sistem Integrasi Kedisiplinan ASN | http://sinka.bondowosokab.go.id | 
+- Pelayanan Publik 15 Aplikasi | https://bondowosokab.go.id/#tab_1 | 
+- Web Dinas & Badan 20 Aplikasi | https://bondowosokab.go.id/#tab_3 | 
+- JDIH (Jaringan Dokumentasi dan Informasi Hukum) | https://jdih.bondowosokab.go.id | 
+- JDIH DPRD (Jaringan Dokumentasi dan Informasi Hukum Dewan Perwakilan Rakyat Daerah) | https://jdihdprd.bondowosokab.go.id | 
+- LPSE Pemerintah Kabupaten Bondowoso | https://lpse.bondowosokab.go.id | 
+- Pejabat Pengelola Informasi dan Dokumentasi (PPID) | https://ppid.bondowosokab.go.id | 
+- Satu Data Bondowoso (SADAB) | https://sadab.bondowosokab.go.id/ | 
+- SIGABAN (Sistem Informasi tangGAp BencANa) | https://play.google.com/store/apps/details?id=id.go.bondowosokab.sigaban&pcampaignid=web_share | 
+- Sistem Informasi Aplikasi Perijinan Online Kabupaten Bondowoso | https://siapo.bondowosokab.go.id/main/login.php | 
+- Survey Kepuasan Masyarakat dan Buku Tamu Digital | https://skmv2.bondowosokab.go.id | 
+- WEBSITE TOURISM BONDOWOSO | https://tourism.bondowosokab.go.id | 
+- BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA | https://bkpsdm.bondowosokab.go.id | 
+- Badan Kesatuan Bangsa dan Politik (BAKESBANGPOL) | https://bakesbangpol.bondowosokab.go.id | 
+- BADAN PENANGGULANGAN BENCANA DAERAH | https://bpbd.bondowosokab.go.id | 
+- BADAN PENGELOLAAN KEUANGAN DAN ASET DAERAH | https://bpkad.bondowosokab.go.id | 
+- Badan Perencanaan Pembangunan Penelitian dan Pengembangan Daerah (BP4D) | https://bp4d.bondowosokab.go.id | 
+- DINAS BINA MARGA, SUMBER DAYA AIR, DAN BINA KONSTRUKSI | https://bsbk.bondowosokab.go.id | 
+- DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL | https://dispendukpencapil.bondowosokab.go.id | 
+- DINAS KOMUNIKASI DAN INFORMATIKA | https://kominfo.bondowosokab.go.id | 
+- DINAS KOPERASI, PERINDUSTRIAN, DAN PERDAGANGAN | https://diskoperindag.bondowosokab.go.id | 
+- DINAS PENANAMAN MODAL,PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA | https://siapo.bondowosokab.go.id/main1/index.php | 
+- Dinas Perpustakaan dan Kearsipan (DISPUSIP) | https://dispusip.bondowosokab.go.id | 
+- DINAS PERTANIAN DAN KETAHANAN PANGAN | https://pertanian.bondowosokab.go.id | 
+- DINAS PERUMAHAN, KAWASAN PERMUKIMAN, CIPTA KARYA, DAN TATA RUANG | https://perkimciptaru.bondowosokab.go.id | 
+- DINAS SOSIAL, PEMBERDAYAAN PEREMPUAN, PERLINDUNGAN ANAK, DAN KELUARGA BERENCANA | https://dinsosp3akb.bondowosokab.go.id | 
+- SATUAN POLISI PAMONG PRAJA | https://satpolpp.bondowosokab.go.id | 
+
+## DAFTAR https://situbondokab.go.id/
+STATUS 403 
+
+## DAFTAR https://lumajangkab.go.id/
+STATUS 200
+- Bimtek dan Pengukuhan FKDM Kecamatan, Bakesbangpol Lumajang Perkuat Upaya Deteksi Dini dan Cegah Dini Baca | https://lumajangkab.go.id/berita-opd/detail/15956 | 07 Desember 2026 | BAKESBANGPOL Bimtek dan Pengukuhan FKDM Kecamatan, Bakesbangpol Lumajang Perkuat Upaya Deteksi Dini dan Cegah Dini Baca
+- Kembangkan WARTA KIM Terbaru, Satu Dashboard untuk Memantau Ribuan Cerita dan Informasi dari Desa di Lumajang Baca | https://lumajangkab.go.id/berita-opd/detail/15955 | 07 Desember 2026 | DISKOMINFO Kembangkan WARTA KIM Terbaru, Satu Dashboard untuk Memantau Ribuan Cerita dan Informasi dari Desa di Lumajang Baca
+- Memperingati Hari Bhakti PU ke-81 Tahun 2026 ????????? Baca | https://lumajangkab.go.id/berita-opd/detail/15952 | 07 Desember 2026 | DPUTR Memperingati Hari Bhakti PU ke-81 Tahun 2026 ????????? Baca
+- Agam Abdillah, Pembalap Cilik Lumajang yang Menginspirasi dan Menjaga Etika Berkendara 13 Maret 2025 Lainnya | https://e-gallery.lumajangkab.go.id/main/detail_foto/5227/agam-abdillah-pembalap-cilik-lumajang-yang-menginspirasi-dan-menjaga-etika-berkendara | 
+
+## DAFTAR https://probolinggokab.go.id/
+STATUS 403 
+
+## DAFTAR https://bangkalankab.go.id/berita
+STATUS 403 
+
+## DAFTAR https://sampangkab.go.id/
+STATUS 0 GAGAL: ConnectTimeout: HTTPSConnectionPool(host='sampangkab.go.id', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sampangkab.go.id', port=443) at 0x
