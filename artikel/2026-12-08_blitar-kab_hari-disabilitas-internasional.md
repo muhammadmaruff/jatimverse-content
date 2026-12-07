@@ -1,0 +1,9 @@
+# Pemkab Blitar Siapkan Rencana Aksi Daerah Disabilitas 2027-2029
+
+BLITAR – Bupati Blitar Rijanto menghadiri peringatan Hari Disabilitas Internasional (HDI) 2026 di Pendopo Agung Hand Astasih, Senin (7/12/2026). Peringatan bertema "Satu Asa Sejuta Karya" itu dihadiri Wakil Bupati, perwakilan Forkopimda, Kepala Dinas Sosial, Cabang Dinas Pendidikan, Ketua Baznas, tokoh masyarakat, serta organisasi penyandang disabilitas seperti PPDI, Pertuni, Gerkatin, Itmi, HWDI, dan NPCI, juga kelompok batik Rumah Kinasih.
+
+Dalam sambutannya, Rijanto mengatakan HDI yang diperingati setiap 3 Desember menjadi momentum memperkuat komitmen menghormati, melindungi, dan memenuhi hak penyandang disabilitas sesuai Undang-Undang Nomor 8 Tahun 2016. "Hak dan kesempatan yang setara tersebut mencakup pendidikan, kesehatan, pekerjaan, aksesibilitas, hingga pelayanan publik, sejalan dengan visi Kabupaten Blitar Berdaya dan Berjaya agar kemajuan daerah dirasakan seluruh warga tanpa terkecuali," jelasnya.
+
+Sebagai langkah konkret pada 2026, Pemkab Blitar menyusun Rencana Aksi Daerah Penyandang Disabilitas Tahun 2027-2029 yang rencananya ditindaklanjuti dengan penyusunan rancangan peraturan bupati. Bupati juga mengapresiasi 11 SLB, para guru, tenaga pendidik, orang tua, pendamping, serta organisasi dan kelompok binaan yang mendampingi anak-anak disabilitas menampilkan seni dan kreativitas.
+
+Rijanto berpesan kepada anak-anak disabilitas agar terus belajar, berlatih, dan berkarya tanpa rasa rendah diri karena setiap individu memiliki keistimewaan dan peluang meraih masa depan yang lebih baik. Ia mengajak semua pihak membangun sinergi untuk menghilangkan stigma dan diskriminasi serta memperluas akses layanan publik yang inklusif. Menurutnya, penyusunan rencana aksi daerah dan penyerahan berbagai bantuan sosial menunjukkan komitmen penuh Pemkab Blitar mewujudkan kemandirian dan kesejahteraan penyandang disabilitas.
