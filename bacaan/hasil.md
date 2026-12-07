@@ -1,208 +1,624 @@
-## https://kedirikota.go.id/p/berita/10114299/jelang-akhir-tahun-inflasi-kota-kediri-terkendali-di-angka--022-persen
+## https://bojonegorokab.go.id/berita/10282/bojonegoro-raih-penghargaan-kabupaten-informatif-dari-komisi-informasi-jawa-timur
 STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
+JUDUL: Bojonegoro Raih Penghargaan Kabupaten Informatif dari Komisi Informasi Jawa Timur
 TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796282780.jpg | https://live.staticflickr.com/65535/55694853045_c67d11c0aa_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg | https://live.staticflickr.com/65535/55694549978_1264f3bf60_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435874.jpg
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/5xcKUTxSGHYxt7nt.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/5xcKUTxSGHYxt7nt.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-06-at-162410.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
 ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Jelang Akhir Tahun, Inflasi Kota Kediri Terkendali…
-Jelang Akhir Tahun, Inflasi Kota Kediri Terkendali di Angka -0,22 Persen
- berita | 
- 04/12/2026
- Sebagai upaya menjaga stabilitas harga komoditas agar tetap terkendali, Badan Pusat Statistik (BPS) bersama Tim Pengendalian Inflasi Daerah (TPID) Kota Kediri secara rutin melaksanakan pemantauan Indeks Harga Konsumen (IHK) dan disampaikan dalam Press Release Berita Resmi Statistik (BRS) yang digelar oleh BPS Kota Kediri secara daring pada Selasa (1/12).
-Disampaikan oleh Emil Wahyudiono, Kepala BPS Kota Kediri, pada Bulan November, Kota Kediri mengalami deflasi sebesar -0,22%. Angka tersebut lebih rendah dibandingkan deflasi Jawa Timur yakni -0,12% dan nasional -0,04%. Sedangkan secara tahunan, Kota Kediri mengalami inflasi year-on-year sebesar 2,56%.
-Selanjutnya untuk komoditas yang memberikan andil terhadap deflasi bulan November 2026 di Kota Kediri antara lain: daging ayam ras menyumbang deflasi sebesar -0,21%; emas perhiasan sebesar -0,07%; telur ayam ras sebesar -0,03%; bawang putih, jagung manis, cabai rawit, sawi hijau masing-masing sebesar -0,01%.
-Di sisi lain, sejumlah komoditas turut menahan laju deflasi atau mengalami inflasi yaitu: bawang merah dengan andil inflasi sebesar 0,02%; pisang, kacang panjang, kopi bubuk, ikan nila, pepaya, dan pir masing-masing sebesar 0,01%.
-Selain memaparkan kondisi inflasi Bulan November, di kesempatan tersebut, Emil juga menyampaikan beberapa hal yang perlu diwaspadai terjadi pada bulan Desember karena berpotensi mempengaruhi kenaikan harga berbagai komoditas. Diantaranya: ketersediaan stok dan distribusi komoditas beras, daging ayam dan telur ayam ras, serta komoditas pangan lainnya akibat permintaan konsumen.
-"Kami mengimbau agar TPID perlu memperhatikan ketersediaan stok dan distribusi terutama komoditas bahan pangan. Karena melihat tren yang terjadi pada tahun-tahun sebelumnya, terjadi kenaikan permintaan menjelang Natal, tahun baru, dan libur sekolah. Untuk itu, ketersediaan pasokan dan distribusi perlu diperhatikan," ucapnya. 
-Selain peningkatan komoditas bahan pangan, tren tahun sebelumnya juga menunjukkan peningkatan mobilisasi masyarakat saat libur Natal dan tahun baru. Hal itu akan berdampak pada tarif angkutan kereta api, angkutan udara, dan angkutan antarkota. Dengan demikian, intervensi kebijakan pemerintah melalui penyesuaian tarif angkutan akan memberikan pengaruh terhadap besaran inflasi yang terjadi pada Bulan Desember.
-Menanggapi hal tersebut, Rabu (02/12). Kepala Bagian Administrasi Perekonomian sekaligus Sekretaris TPID Kota Kediri, Noviana Rachmawati menyampaikan bahwa kondisi inflasi Kota Kediri pada November 2026 masih dalam kondisi terkendali dan berada dalam rentang sasaran nasional. 
-"Kami melihat deflasi November ini bukan deflasi karena daya beli melemah, tapi lebih karena pasokan komoditas pangan utama membaik. Misalnya Daging ayam ras, telur ayam ras, serta bawang putih, jagung manis, cabai rawit, dan sawi hijau yang jadi penyumbang deflasi. Ini artinya harga pangan yang sempat tinggi di bulan sebelumnya mulai turun dan kembali terjangkau bagi masyarakat," ujar Novi.
-Menanggapi peringatan BPS terkait potensi kenaikan harga di bulan Desember, pihaknya menegaskan TPID Kota Kediri sudah menyiapkan langkah antisipasi. Menurutnya, Desember memang selalu menjadi bulan rawan karena ada Natal, Tahun Baru, dan libur sekolah yang mendorong kenaikan permintaan dan mobilisasi masyarakat.
-"Kami sependapat dengan BPS. Desember itu tantangannya ada di dua hal, stok pangan dan tarif angkutan. Karena itu, kami sudah meminta seluruh anggota TPID untuk memperketat pemantauan," jelasnya.
-Adapun langkah yang disiapkan TPID Kota Kediri antara lain: 
-Berkoordinasi secara intens dengan lintas sektor melalui High level Meeting baik tingkat provinsi yang dilaksanakan pada tanggal 18 November 2026, tingkat mataraman yang dilaksanakan pada tanggal 24 November 2026 maupun tingkat Kota yang dilaksanakan pada tanggal 27 November 2026. Menjaga Stok dan Distribusi Pangan dengan memastikan stok atau ketersediaan beras, daging ayam ras, telur ayam ras, dan komoditas pangan lainnya aman melalui pemantauan yang dilakukan secara rutin ke pasar tradisional dan modern. Menggelar Gerakan Pangan Murah (GPM) mulai tanggal 30 November s.d 4 Desember 2026 di 5 kelurahan. Pantau harga setiap hari melalui aplikasi www. siasat.kedirikota.go.id, jika ada komoditas yang naik tidak wajar, akan segera ditindaklanjuti.
-"Kami mengimbau masyarakat agar tidak perlu panic buying. Stok pangan kita sejauh ini aman, dan TPID akan terus hadir memastikan harga tetap stabil sampai akhir tahun dan bagi masyarakat yang mau liburan saat Nataru, Kami imbau agar merencanakan perjalanan lebih awal” pungkasnya.
-Berita Terkait
-Stabilitas Harga Terjaga, Inflasi Kota Kediri Oktober 2026 Terendah Se-Jatim
-Wujudkan Akurasi DTSEN, Dinsos Kota Kediri Verifikasi Ulang Ribuan Data
-Jelang Grand Final, Finalis Panji Galuh Kota Kediri Dibekali Dasar Pramuwisata
-Jelang Grand Final, Finalis Panji Galuh Kota Kediri Dibekali Dasar Pramuwisata
-Senyum Ribuan Anak Hiasi Puncak Hari Jadi Kota Kediri ke-1147 dalam Acara Santunan Anak Yatim
+Situs Resmi Pemkab Bojonegoro
+Bojonegoro Raih Penghargaan Kabupaten Informatif dari Komisi Informasi Jawa Timur
+Bojonegoro Raih Penghargaan Kabupaten Informatif dari Komisi Informasi Jawa Timur
+Redaksi
+06 Dec 2026
+150 dilihat
+ Bojonegoro Raih Penghargaan Kabupaten Informatif dari Komisi Informasi Jawa Timur
+Bojonegorokab.go.id - Keterbukaan informasi publik terus diwujudkan Pemkab Bojonegoro. Hasilnya, Bojonegoro meraih predikat Informatif untuk kategori Pemerintah Kabupaten/Kota. Penyerahakan penghargaan dilakukan pada Malam Anugerah Keterbukaan Informasi Publik yang digelar Komisi Informasi Provinsi Jawa Timur pada Sabtu (5/12/2026) di Surabaya. Bojonegoro meraih nilai 91,40.
+Capaian serupa diraih dua pemerintah desa di Kabupaten Bojonegoro. Yaitu Pemerintah Desa Campurejo Kecamatan Bojonegoro dengan nilai 90,46, dan Pemerintah Desa Bareng Kecamatan Sekar dengan nilai 96,14. Keduanya meraih predikat Informatif dalam kategori Pemerintah Desa.
+Penghargaan ini menjadi bentuk apresiasi atas upaya badan publik dalam menjalankan keterbukaan informasi, meningkatkan kualitas pelayanan informasi, serta memenuhi hak masyarakat untuk memperoleh informasi publik secara transparan dan akuntabel.
+Ketua Komisi Informasi Provinsi Jawa Timur, A. Nur Aminuddin, menyampaikan bahwa jumlah badan publik berpredikat Informatif di Jawa Timur terus meningkat, dari 47 badan publik pada 2025 menjadi 52 badan publik pada 2026.
+Menurutnya, hal ini menunjukkan kualitas pelaksanaan keterbukaan informasi yang semakin baik, dengan komitmen dan partisipasi badan publik sebagai fondasi layanan informasi di Jawa Timur.
+Ia juga mengungkapkan upaya mendorong peraturan daerah tentang layanan informasi publik agar mengikat seluruh badan publik, mulai dari perangkat daerah di tingkat provinsi dan kabupaten/kota, BUMD, lembaga vertikal, hingga pemerintah desa.
+“Kami berharap kualitas layanan informasi di tingkat desa setara dengan provinsi dan kabupaten, sehingga seluruh desa dapat berpredikat Informatif pada tahun-tahun mendatang,” ujarnya.
+Kepala Dinas Kominfo Provinsi Jawa Timur, Sherlita Ratna Dewi Agustin yang hadir mewakili Gubernur Jawa Timur Khofifah Indar Parawansa, menyampaikan bahwa keterbukaan bukan sekadar kewajiban administratif, melainkan hak masyarakat yang dijamin undang-undang.
+Ia juga menyoroti bahwa sebagian besar masyarakat kini mencari informasi melalui media sosial, sehingga strategi layanan informasi perlu menyesuaikan, dan menekankan pentingnya menyajikan informasi yang benar dan telah terverifikasi.
+“Saya harap agar menjadikan PPID sebagai garda terdepan pelayanan informasi, bukan sekadar pelengkap struktur organisasi. Kedua, memperkuat kapasitas SDM pengelola informasi. Ketiga, memanfaatkan teknologi dan kolaborasi untuk menghadirkan layanan informasi yang inklusif dan ramah pengguna,” tambahnya.
+Penghargaan untuk Bojonegoro diterima langsung oleh Kepala Dinkominfo Arif Afandy. Capaian ini diharapkan menjadi pemacu bagi Pemkab Bojonegoro beserta pemerintah desa untuk terus meningkatkan kualitas layanan informasi publik yang cepat, mudah, dan akurat bagi masyarakat. [del/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 10.418
+Hari ini : 694
+Bulan ini : 181.974
+Tahun ini : 3.083.670
+Total : 36.043.488
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
+
+## https://bojonegorokab.go.id/berita/10283/cantika-wahono-sambut-kunjungan-ketua-pkk-jawa-timur-tinjau-program-gayatri-untuk-ketahahan-pangan-keluarga
+STATUS 200
+JUDUL: Cantika Wahono Sambut Kunjungan Ketua PKK Jawa Timur, Tinjau Program Gayatri untuk Ketahahan Pangan Keluarga
+TGL_META: 
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/Kb1d8qWI2E6scVrY.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/Kb1d8qWI2E6scVrY.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-07-at-125942.jpeg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-07-at-130001.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png
+ISI:
+Situs Resmi Pemkab Bojonegoro
+Cantika Wahono Sambut Kunjungan Ketua PKK Jawa Timur, Tinjau Program Gayatri untuk Ketahahan Pangan Keluarga
+Cantika Wahono Sambut Kunjungan Ketua PKK Jawa Timur, Tinjau Program Gayatri untuk Ketahahan Pangan Keluarga
+Redaksi
+07 Dec 2026
+74 dilihat
+ Cantika Wahono Sambut Kunjungan Ketua PKK Jawa Timur, Tinjau Program Gayatri untuk Ketahahan Pangan Keluarga
+Bojonegorokab.go.id — Ketua Tim Penggerak Pemberdayaan dan Kesejahteraan Keluarga (TP PKK) sekaligus Ketua Tim Pembina Posyandu Kabupaten Bojonegoro Cantika Wahono menyambut kedatangan Ketua TP PKK Provinsi Jawa Timur Arumi Bachsin Emil Dardak. Kunjungan digelar di Taman Pinggir Gawan, Desa Pilanggede, Kecamatan Balen, Senin (7/12/2026).
+Kunjungan ini bagian dari roadshow Pemerintah Provinsi Jawa Timur ke wilayah 30 kabupaten/kota dengan misi utama percepatan penurunan angka stunting. Yakni melalui Pemberian Makanan Tambahan (PMT) serta penguatan transformasi layanan Posyandu berbasis 6 Standar Pelayanan Minimal (SPM).
+"Kunjungan ini merupakan kehormatan sekaligus kebanggaan bagi kami. Kehadiran dan arahan Ibu Arumi menjadi penguatan semangat bagi kami untuk terus meningkatkan kualitas kelembagaan serta pelayanan Posyandu di Kabupaten Bojonegoro," ujar Cantika Wahono.
+Lebih lanjut, Cantika menjelaskan bahwa sepanjang 2026, Pemkab Bojonegoro bersama Tim Pembina Posyandu terus mengakselerasi implementasi Posyandu 6 SPM hingga ke tingkat kecamatan dan desa. Transformasi ini menempatkan Posyandu tidak lagi sekadar layanan kesehatan ibu dan anak, melainkan pusat pemberdayaan masyarakat yang mencakup enam bidang utama. Yakni pendidikan; kesehatan; pekerjaan umum; perumahan rakyat; ketenteraman dan ketertiban umum serta perlindungan masyarakat (trantibumlinmas); serta sosial.
+Terkait penanganan stunting, Cantika menekankan bahwa persoalan gizi kronis tersebut memerlukan intervensi menyeluruh dan lintas sektor. Selain pemberian PMT bagi balita, edukasi berkelanjutan kepada orang tua mengenai pola asuh, pemenuhan gizi seimbang, hingga perbaikan sanitasi dan akses air bersih menjadi kunci keberhasilan.
+"Pencegahan stunting harus dilakukan secara bersama-sama dan berkelanjutan. Membangun generasi yang sehat dan berkualitas tidak bisa dilakukan sendiri-sendiri, melainkan harus dimulai dari keluarga, diperkuat melalui Posyandu, serta didukung penuh oleh seluruh elemen masyarakat dan pemerintah," tegasnya.
+Di tengah rangkaian acara, kegiatan juga diisi dengan penyerahan bantuan secara simbolis kepada masyarakat sebagai wujud nyata dukungan pemenuhan gizi keluarga dan penguatan pemberdayaan masyarakat desa. Cantika turut memberikan perhatian khusus terhadap peran kader Posyandu sebagai ujung tombak pelayanan, dengan mendorong peningkatan kapasitas, pendampingan, fasilitas, serta apresiasi atas dedikasi mereka.
+Usai acara seremonial berlangsung, Cantika Wahono mendampingi Arumi Bachsin meninjau langsung aktivitas panen telur program Gayatri (Gerakan Beternak Ayam Petelur Mandiri), dilanjutkan memancing ikan bersama warga di kawasan Taman Pinggir Gawan.[fif/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 10.418
+Hari ini : 694
+Bulan ini : 181.974
+Tahun ini : 3.083.670
+Total : 36.043.488
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
+
+## https://bojonegorokab.go.id/berita/10285/campurejo-raih-predikat-desa-informatif-dari-komisi-informasi-jatim-perkuat-keterbukaan-berbasis-digital
+STATUS 200
+JUDUL: Campurejo Raih Predikat Desa Informatif dari Komisi Informasi Jatim, Perkuat Keterbukaan Berbasis Digital
+TGL_META: 
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/yNwAXC0i3SoBVdWD.png
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/yNwAXC0i3SoBVdWD.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/insentif-1.png
+ISI:
+Situs Resmi Pemkab Bojonegoro
+Campurejo Raih Predikat Desa Informatif dari Komisi Informasi Jatim, Perkuat Keterbukaan Berbasis Digital
+Campurejo Raih Predikat Desa Informatif dari Komisi Informasi Jatim, Perkuat Keterbukaan Berbasis Digital
+Redaksi
+07 Dec 2026
+27 dilihat
+ Campurejo Raih Predikat Desa Informatif dari Komisi Informasi Jatim, Perkuat Keterbukaan Berbasis Digital
+Bojonegorokab.go.id – Pemerintah Desa Campurejo, Kecamatan/Kabupaten Bojonegoro berhasil meraih predikat Informatif dengan nilai 90,46. Capaian ini menjadi bentuk komitmen pemerintah desa dalam meningkatkan keterbukaan informasi publik sekaligus memberikan pelayanan yang transparan, cepat, dan akuntabel kepada masyarakat.
+Kepala Desa Campurejo Edi Sampurno menyampaikan bahwa capaian tersebut tidak terlepas dari berbagai upaya dan inovasi yang dilakukan pemerintah desa dalam mengoptimalkan pengelolaan serta penyebarluasan informasi kepada masyarakat.
+Salah satu inovasi yang dikembangkan yakni pemanfaatan data Desa Cantik melalui kolaborasi dengan Badan Pusat Statistik (BPS) Bojonegoro. Data ketenagakerjaan tersebut dimanfaatkan untuk membantu pemerintah desa dalam memenuhi kebutuhan informasi tenaga kerja secara tepat dan cepat.
+Selain itu, Pemerintah Desa Campurejo juga mengembangkan aplikasi pemasaran UMKM digital bernama Radar UMKM. Aplikasi ini memuat data pelaku UMKM di Desa Campurejo sehingga dapat memperluas jangkauan pasar lokal sekaligus mendukung pengembangan usaha masyarakat.
+"Optimalisasi ruang dan layanan PPID juga terus dilakukan. Kami menyediakan beberapa titik akses WiFi bagi masyarakat serta mengoptimalkan berbagai platform informasi, mulai dari website hingga media sosial," ungkap Edi.
+Dalam upaya menjaga transparansi informasi dan mengurangi penyebaran hoaks, Pemerintah Desa Campurejo turut membangun kolaborasi dengan berbagai elemen masyarakat, termasuk Kelompok Informasi Masyarakat (KIM), lembaga desa, serta pihak Pertamina EP.
+Implementasi keterbukaan informasi publik dilakukan secara terpadu melalui berbagai saluran komunikasi. Mulai dari layanan Pejabat Pengelola Informasi dan Dokumentasi (PPID) desa secara tatap muka maupun daring, website resmi campurejo-bjn.desa.id, hingga media sosial Instagram, Facebook, dan TikTok.
+Penyampaian informasi juga dilakukan melalui papan informasi fisik, infografis desa, baliho, papan pengumuman di balai desa, serta papan informasi di sejumlah titik strategis. Selain itu, pemerintah desa memanfaatkan komunikasi langsung, grup komunikasi warga, jaringan kelembagaan, dan forum wilayah untuk memastikan informasi dapat menjangkau masyarakat secara luas.
+Menurut Edi, keterbukaan informasi publik memberikan dampak positif terhadap kualitas pelayanan administrasi dan hubungan pemerintah desa dengan masyarakat. Akses informasi yang terbuka membuat pelayanan menjadi lebih cepat dan akuntabel, sekaligus memperkuat kepercayaan masyarakat kepada pemerintah desa.
+"Melalui keterbukaan informasi, sekat birokrasi dapat dikurangi dan kesalahpahaman antara warga dengan perangkat desa bisa diminimalkan. Hal ini juga turut menjaga stabilitas sosial di lingkungan masyarakat," jelasnya.
+Ke depan, Pemerintah Desa Campurejo berkomitmen mempertahankan sekaligus meningkatkan capaian predikat Informatif. Keterbukaan informasi akan terus didorong menjadi budaya kerja yang berkelanjutan, bukan sekadar untuk mengejar penghargaan.
+Langkah yang disiapkan meliputi pemutakhiran data secara konsisten, penguatan kapasitas petugas pengelola informasi, serta memperluas kolaborasi agar layanan informasi publik dapat menjangkau seluruh lapisan masyarakat secara merata.
+Dengan berbagai inovasi dan komitmen tersebut, Pemerintah Desa Campurejo berharap keterbukaan informasi publik dapat terus meningkatkan kualitas tata kelola pemerintahan desa serta menghadirkan pelayanan yang semakin transparan dan terpercaya. [ai/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 10.418
+Hari ini : 694
+Bulan ini : 181.974
+Tahun ini : 3.083.670
+Total : 36.043.488
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
+
+## https://bojonegorokab.go.id/berita/10286/sapa-warga-dan-kader-posyandu-arumi-bachsin-apresiasi-desa-pilanggede-balen-yang-zero-stunting
+STATUS 200
+JUDUL: Sapa Warga dan Kader Posyandu, Arumi Bachsin Apresiasi Desa Pilanggede-Balen yang Zero Stunting
+TGL_META: 
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/O2pCrEipKbzjMCw7.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/O2pCrEipKbzjMCw7.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-07-at-152715.jpeg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-07-at-152815.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png
+ISI:
+Situs Resmi Pemkab Bojonegoro
+Sapa Warga dan Kader Posyandu, Arumi Bachsin Apresiasi Desa Pilanggede-Balen yang Zero Stunting
+Sapa Warga dan Kader Posyandu, Arumi Bachsin Apresiasi Desa Pilanggede-Balen yang Zero Stunting
+Redaksi
+07 Dec 2026
+229 dilihat
+ Sapa Warga dan Kader Posyandu, Arumi Bachsin Apresiasi Desa Pilanggede-Balen yang Zero Stunting
+ Bojonegorokab.go.id – Suasana hangat dan penuh keceriaan menyelimuti Taman Pinggir Gawan, Desa Pilanggede, Kecamatan Balen, Kabupaten Bojonegoro, Senin (7/12/2026). Ini saat Ketua Tim Penggerak PKK Provinsi Jawa Timur Arumi Bachsin Emil Dardak hadir menyapa para kader Posyandu, orang tua balita, serta warga setempat.
+Kunjungan Arumi bagian dari rangkaian roadshow Pemerintah Provinsi Jawa Timur ke kabupaten/kota dalam misi percepatan penurunan stunting. Di hadapan para ibu yang memadati area taman tepi Bengawan Solo tersebut, Arumi mengapresiasi kondisi tumbuh kembang anak-anak di Desa Pilanggede yang tampak sehat dan menggemaskan. Berdasarkan laporan Dinas Kesehatan, Posyandu di wilayah tersebut berhasil mencatatkan status bebas stunting (zero stunting). 
+"Angka stunting di Jawa Timur saat ini berada di 14,7 persen, sedangkan Kabupaten Bojonegoro sudah lebih baik di angka sekitar 12 persen. Capaian Posyandu di sini yang bebas stunting sangat luar biasa dan patut menjadi percontohan bagi Posyandu lainnya, demi mengejar target nasional di bawah 5 persen pada tahun 2045," ujar Arumi disambut tepuk tangan meriah warga. 
+Arumi juga mengajak warga berdialog, mulai dari nenek pengasuh cucu hingga para ayah yang mendampingi anaknya ke Posyandu. Dalam sesi tersebut, Arumi menekankan pentingnya peran suami dalam mendukung kelancaran ASI eksklusif, termasuk melalui pijat laktasi dan menjaga kebahagiaan ibu. 
+Selain isu kesehatan ibu dan anak, Arumi turut menguji pemahaman kader Posyandu mengenai implementasi 6 SPM. Ia mendorong para kader terus meningkatkan kapasitas diri agar Posyandu benar-benar menjadi pusat layanan terpadu yang mampu menjembatani berbagai keluhan warga, mulai dari persoalan saluran air bersih hingga pengajuan bedah Rumah Tidak Layak Huni (RTLH) yang turut bersinergi dengan Baznas. 
+Menutup kunjungannya, Arumi memberikan motivasi khusus kepada para kader Posyandu yang mengabdi secara sukarela demi kesehatan masyarakat desa. "Pengabdian ibu-ibu kader ini luar biasa, lillahi ta'ala. Semakin tinggi jam terbangnya, semakin jos gandos pelayanannya. Saya berpesan agar para orang tua tetap rajin membawa balitanya ke Posyandu setiap bulan untuk memanfaatkan fasilitas kesehatan dari pemerintah," pungkasnya.[fif/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 10.418
+Hari ini : 694
+Bulan ini : 181.974
+Tahun ini : 3.083.670
+Total : 36.043.488
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
+
+## https://bojonegorokab.go.id/berita/10287/saka-kominfo-bojonegoro-jadi-ruang-generasi-muda-berkreasi-menjawab-tantangan-era-digital
+STATUS 200
+JUDUL: Saka Kominfo Bojonegoro Jadi Ruang Generasi Muda Berkreasi Menjawab Tantangan Era Digital
+TGL_META: 
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/MnwudHgzZqQ60FfK.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/MnwudHgzZqQ60FfK.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-07-at-154650.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
+ISI:
+Situs Resmi Pemkab Bojonegoro
+Saka Kominfo Bojonegoro Jadi Ruang Generasi Muda Berkreasi Menjawab Tantangan Era Digital
+Saka Kominfo Bojonegoro Jadi Ruang Generasi Muda Berkreasi Menjawab Tantangan Era Digital
+Redaksi
+07 Dec 2026
+44 dilihat
+ Saka Kominfo Bojonegoro Jadi Ruang Generasi Muda Berkreasi Menjawab Tantangan Era Digital
+Bojonegorokab.go.id - Rangkaian kegiatan pelatihan Satuan Karya (Saka) Komunikasi dan Informatika (Kominfo) Kabupaten Bojonegoro resmi ditutup pada Sabtu (5/12/2026) malam. Keberadaan Saka Kominfo diharapkan menjadi ruang generasi muda untuk menjawab tantangan era digital, serta berkontribusi pada pembangunan daerah.
+Penutupan kegiatan tersebut dikemas dalam acara Malam Anugerah Warta Pradipa yang berlangsung di Lembaga Pendidikan dan Kaderisasi Pramuka (Lemcadika), Desa Kalianyar, Kecamatan Kapas, Kabupaten Bojonegoro.
+Kegiatan ini menjadi momentum apresiasi sekaligus refleksi atas pelaksanaan berbagai aktivitas Saka Kominfo. Melalui Malam Anugerah Warta Pradipa, para peserta diharapkan dapat menunjukkan kreativitas, keterampilan, serta kontribusi nyata dalam bidang komunikasi dan informatika, khususnya dalam mendukung perkembangan informasi dan komunikasi di Kabupaten Bojonegoro.
+Acara tersebut dihadiri Ketua Harian Kwartir Cabang (Kwarcab) Gerakan Pramuka Bojonegoro Hanafi, Sekretaris Kwarcab Bangun Setiyawan Nugroho, serta Sekretaris Dinas Komunikasi dan Informatika (Dinkominfo) Kabupaten Bojonegoro Setyo Budi Wibowo.  
+Dalam sambutannya, Ketua Harian Kwarcab Gerakan Pramuka Bojonegoro Hanafi menyampaikan ucapan selamat atas terselenggaranya seluruh rangkaian kegiatan Saka Kominfo. Ia berharap kegiatan tersebut tidak hanya menjadi wadah pembelajaran bagi anggota Pramuka, tetapi juga mampu memberikan kontribusi positif bagi pembangunan Kabupaten Bojonegoro.
+“Selamat atas terselenggaranya kegiatan Saka Kominfo. Mudah-mudahan kegiatan ini dapat memberikan kontribusi nyata bagi Kabupaten Bojonegoro, terutama dalam mewujudkan ekosistem informasi dan komunikasi yang Bahagia, Makmur, dan Membanggakan,” ungkap Hanafi.
+Menurutnya, perkembangan teknologi informasi menuntut generasi muda memiliki kemampuan beradaptasi, kreativitas, serta kecakapan dalam memanfaatkan teknologi secara bijak dan bertanggung jawab. Oleh karena itu, keberadaan Saka Kominfo diharapkan dapat menjadi ruang pengembangan potensi generasi muda agar mampu menghadapi tantangan era digital sekaligus menjadi bagian dari masyarakat yang cakap informasi.
+Salah satu rangkaian acara penutupan ditandai dengan penyematan badge Saka Kominfo oleh Ketua Harian Kwarcab Bojonegoro Hanafi. Penyematan tersebut menjadi simbol pengukuhan identitas, semangat pengabdian, serta komitmen anggota dalam mengembangkan keterampilan di bidang komunikasi dan informatika melalui gerakan kepramukaan.
+Melalui penutupan kegiatan dan Malam Anugerah Warta Pradipa ini, Saka Kominfo diharapkan terus berkembang sebagai wadah pembinaan generasi muda yang kreatif, adaptif, dan memiliki literasi digital yang kuat.[rul/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 10.418
+Hari ini : 694
+Bulan ini : 181.974
+Tahun ini : 3.083.670
+Total : 36.043.488
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
+×
+Penataan Pasar Tradisional
+
+## https://bojonegorokab.go.id/berita/10288/rsud-temayang-berstatus-akreditasi-utama-dari-kementerian-kesehatan-pelayanan-makin-maksimal
+STATUS 200
+JUDUL: RSUD Temayang Berstatus Akreditasi Utama dari Kementerian Kesehatan, Pelayanan Makin Maksimal
+TGL_META: 
+OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/CzVQE5wDnaAcHogD.jpg
+GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/CzVQE5wDnaAcHogD.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/insentif-1.png
+ISI:
+Situs Resmi Pemkab Bojonegoro
+RSUD Temayang Berstatus Akreditasi Utama dari Kementerian Kesehatan, Pelayanan Makin Maksimal
+RSUD Temayang Berstatus Akreditasi Utama dari Kementerian Kesehatan, Pelayanan Makin Maksimal
+Redaksi
+07 Dec 2026
+13 dilihat
+ RSUD Temayang Berstatus Akreditasi Utama dari Kementerian Kesehatan, Pelayanan Makin Maksimal
+Bojonegorokab.go.id - RSUD Temayang di Kecamatan Temayang Kabupaten Bojonegoro berhasil meraih status akreditasi Utama setelah melalui survei oleh Lembaga Akreditasi Rumah Sakit Damar Husada Paripurna. Sertifikat akreditasi tersebut diterbitkan Kementerian Kesehatan pada 23 November 2026.
+Capaian ini menjadi tonggak penting bagi rumah sakit milik Pemerintah Kabupaten Bojonegoro tersebut dalam mempersiapkan pelayanan kesehatan bagi masyarakat, khususnya wilayah Bojonegoro bagian selatan.
+Direktur RSUD Temayang, dr.M Lutfi Kurniawan, menjelaskan bahwa akreditasi bukan sekadar pemenuhan persyaratan administratif, melainkan bentuk pengakuan terhadap upaya rumah sakit dalam membangun sistem pelayanan yang berorientasi pada mutu dan keselamatan pasien.
+Menurutnya, keberhasilan meraih akreditasi UTAMA merupakan hasil kerja sama dan komitmen seluruh jajaran rumah sakit, mulai dari manajemen, tenaga medis, tenaga kesehatan hingga staf pendukung. Predikat tersebut sekaligus menjadi motivasi untuk terus mengembangkan kualitas pelayanan.
+"Akreditasi bukan sekadar pemenuhan persyaratan administratif, tetapi merupakan pengakuan atas upaya rumah sakit dalam membangun sistem pelayanan yang berorientasi pada mutu dan keselamatan pasien," jelasnya.
+Dalam proses akreditasi, terdapat sejumlah standar yang harus dipenuhi, mulai dari tata kelola rumah sakit, peningkatan mutu dan keselamatan pasien, pelayanan berfokus pada pasien, pencegahan dan pengendalian infeksi, manajemen sumber daya manusia, hingga kesiapan fasilitas dan keselamatan lingkungan rumah sakit.
+Standar tersebut juga mencakup pelayanan penunjang seperti farmasi, laboratorium, radiologi, gizi, dan rekam medis. Seluruh ketentuan harus diterapkan dalam kegiatan pelayanan sehari-hari agar pasien mendapatkan pelayanan yang aman, terstandar, dan sesuai kebutuhan medis.
+Lutfi menambahkan, setelah memperoleh pengakuan sebagai rumah sakit terakreditasi, RSUD Temayang kini memasuki tahapan berikutnya, yakni proses kredensialing dengan BPJS Kesehatan sebagai salah satu syarat kerja sama pelayanan. Dengan demikian, ke depan masyarakat diharapkan dapat memanfaatkan layanan RSUD Temayang menggunakan BPJS Kesehatan, Kartu Indonesia Sehat (KIS), maupun Jaminan Kesehatan Nasional (JKN).
+Selain itu, rumah sakit juga tengah memproses kerja sama dengan BPJS Ketenagakerjaan dan Jasa Raharja. Tahapan selanjutnya adalah mempersiapkan operasional rumah sakit agar dapat mulai memberikan pelayanan kepada masyarakat.
+Dari sisi fasilitas, RSUD Temayang memiliki kapasitas sebanyak 100 kamar yang mencakup ruang rawat inap VIP sebanyak 4 tempat tidur, kelas I sebanyak 10 tempat tidur, kelas II dengan total 24 tempat tidur, serta kelas III sebanyak 38 tempat tidur. Fasilitas perawatan intensif juga tersedia melalui ICU dengan 9 tempat tidur dan NICU dengan 5 tempat tidur, Isolasi 10 tempat tidur
+Selain itu, rumah sakit dilengkapi ruang instalasi gawat darurat (IGD), kamar operasi, serta fasilitas pelayanan penunjang seperti instalasi farmasi, laboratorium, radiologi, dan instalasi gizi.
+Untuk mendukung pemeriksaan dan tindakan medis, RSUD Temayang memiliki sejumlah peralatan kedokteran, di antaranya CT Scan 128 slice, USG 4 Dimensi, X-ray permanen dan mobile, X-ray Panoramic Dental, serta C-Arm.
+RSUD Temayang juga telah memiliki sejumlah layanan dokter spesialis, meliputi spesialis penyakit dalam, bedah, obstetri dan ginekologi, periodonti (spesialis gigi dewasa), pedodonti (spesialis gigi anak), radiologi, patologi klinik, hingga spesialis mata.
+Adapun layanan yang dipersiapkan meliputi IGD dan pelayanan obstetri neonatal emergensi komprehensif (PONEK) terintegrasi, perawatan intensif NICU dan PICU, kamar bersalin, rawat inap kelas I, II, III dan VIP, ruang isolasi, tiga ruang kamar operasi, serta direncanakan pelayanan hemodialisa.
+Dalam mempersiapkan operasional, RSUD Temayang juga terus melakukan pemenuhan sumber daya manusia, peralatan medis, serta sarana dan prasarana pendukung. Pemenuhan tenaga medis, termasuk dokter spesialis, tenaga keperawatan, dan tenaga kesehatan lainnya, menjadi salah satu perhatian utama.
+"Kami menyadari bahwa kesiapan rumah sakit bukan hanya dilihat dari megahnya bangunan atau lengkapnya peralatan, tetapi juga dari kesiapan seluruh sistem dan sumber daya manusia yang menjalankan pelayanan," ungkapnya.
+Ke depan, RSUD Temayang berkomitmen mempertahankan dan meningkatkan mutu pelayanan, memperkuat pemenuhan tenaga kesehatan, mengembangkan layanan spesialistik, serta meningkatkan sarana prasarana dan sistem informasi rumah sakit.
+Penguatan kerja sama dengan puskesmas, klinik, rumah sakit lain, BPJS Kesehatan, dan institusi pelayanan kesehatan juga menjadi bagian dari rencana pengembangan. Selain itu, budaya pelayanan yang ramah, cepat, tepat, disiplin, dan humanis terus dipersiapkan agar masyarakat mendapatkan pengalaman pelayanan kesehatan yang baik.
+Kehadiran RSUD Temayang diharapkan dapat mendekatkan akses pelayanan kesehatan rujukan bagi masyarakat Bojonegoro bagian selatan, sehingga tidak harus selalu menempuh perjalanan jauh ke pusat kota untuk mendapatkan pelayanan kesehatan lanjutan.
+"Kami ingin membangun kepercayaan masyarakat bukan hanya melalui fasilitas yang tersedia, tetapi melalui bukti nyata kualitas pelayanan dan kepuasan pasien. Sesuai motto RSUD Temayang, Sehatmu Bahagia Kami, kami ingin menjadikan kesehatan dan kebahagiaan masyarakat sebagai tujuan utama dari seluruh pelayanan yang kami berikan," pungkasnya.[zul/nn]
+Pencarian
+Kontak Kami
+Pemerintah Kabupaten Bojonegoro
+Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
+62111
+Telepon
+0353 - 881826
+0353 - 881454
+Fax
+0353 - 884893
+0353 - 882378
+0353 - 887206
+Email
+pemkab@bojonegorokab.go.id
+dinkominfo@bojonegorokab.go.id
+Copyright 2014 PEMKAB BOJONEGORO
+(Redesign 2020)
+Statistik web:
+Kemarin : 10.418
+Hari ini : 694
+Bulan ini : 181.974
+Tahun ini : 3.083.670
+Total : 36.043.488
+×
+17 Program Prioritas
+ Pemodalan UMKM
+ Insentif GTT dan PTT
+ Santunan Duka 2,5 juta
+ Perijinan Satu Atap
+ Festival Budaya Tahunan
+ Revisi PERBUP 35 Tahun 2015
+ Green & Smart City
+ Kenaikan Honor RT/RW
+ Perbaikan Infrastruktur
+ Kartu Tani Mandiri Plus
+ Sekolah Gratis
+ Perda Madin
+ Lingkungan Ramah
+ Layanan Kesehatan
+ 100.000 Lapangan Kerja
+ Program Aladin
+ Penataan Pasar Tradisional
+×
+Pemodalan UMKM
+×
+Insentif GTT dan PTT
+×
+Santunan Duka 2,5 juta
+×
+Perijinan Satu Atap
+×
+Festival Budaya Tahunan
+×
+Revisi PERBUP 35 Tahun 2015
+×
+Green & Smart City
+×
+Kenaikan Honor RT/RW
+Kenaikan Honor RT/RW
+×
+Perbaikan Infrastruktur
+×
+Kartu Tani Mandiri Plus
+×
+Sekolah Gratis
+×
+Perda Madin
+×
+Lingkungan Ramah
+×
+Layanan Kesehatan
+×
+100.000 Lapangan Kerja
+×
+Program Aladin
 ×
 
-## https://kedirikota.go.id/p/berita/10114298/antusiasme-masyarakat-tinggi-komoditas-gerakan-pangan-murah-pemkot-kediri-ludes-kurang-dari-satu-jam
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796358307.jpg | https://live.staticflickr.com/65535/55694853045_c67d11c0aa_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg | https://live.staticflickr.com/65535/55694549978_1264f3bf60_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435874.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Antusiasme Masyarakat Tinggi, Komoditas Gerakan Pangan…
-Antusiasme Masyarakat Tinggi, Komoditas Gerakan Pangan Murah Pemkot Kediri Ludes Kurang dari Satu Jam
- berita | 
- 04/12/2026
- Sebagai langkah antisipasi kenaikan harga sejumlah komoditas pangan menjelang akhir tahun, Pemerintah Kota Kediri melalui Dinas Ketahanan Pangan dan Pertanian melaksanakan kegiatan Gerakan Pangan Murah. Kegiatan ini dilaksanakan di beberapa kelurahan dan dijadwalkan berlangsung selama 5 hari, mulai hari Senin (30/11) hingga Jumat (4/12). Untuk hari ini Kamis (3/12), kegiatan GPM dilaksanakan di Kelurahan Banjarmlati. 
-Dalam keterangannya secara terpisah, Kepala DKPP Kota Kediri Arief Cholisudin mengatakan Pemerintah Kota Kediri berupaya menyediakan bahan pangan dengan harga terjangkau agar masyarakat dapat memenuhi kebutuhan sehari- hari. Dalam pelaksanaannya, GPM digelar di beberapa kelurahan dengan ketersediaan stok komoditas yang merata. Berbagai komoditas pangan yang disediakan mulai dari beras premium, beras SPHP, gula pasir, minyak goreng, telur, cabai, bawang merah, hingga aneka sayuran. 
-“Pelaksanaan GPM diawali dengan rapat koordinasi bersama Tim Pengendalian Inflasi Daerah (TPID). Kegiatan ini dilaksanakan sebagai salah satu langkah intervensi pemerintah ketika terindikasi terjadi kenaikan harga komoditas pangan maupun potensi kelangkaan stok,” ungkapnya.
-Cholis menambahkan, untuk mendukung ketersediaan dan distribusi bahan pangan, dirinya menggandeng sejumlah pihak. Antara lain Bulog, PD Pasar, Pabrik Gula Mrican, Pabrik Gula Pesantren, kelompok wanita tani (KWT) Bangun Sejahtera, Pondok Pesantren Al-Amin serta Superindo. Sementara dari sisi harga komoditas yang dijual dalam GPM rata-rata memiliki selisih sekitar Rp1.000 hingga Rp2.000 lebih murah dibandingkan harga pasaran. Bahkan, dikatakan Cholis untuk komoditas gula, selisih harganya mencapai Rp3.000. “Agar masyarakat dapat menikmati adanya GPM ini, kita menerapkan pembatasan jumlah pembelian. Untuk gula dan minyak goreng, kita batasi setiap pembelian maksimal 2kg atau 2liter. Sementara untuk beras kita batasi maksimal 3 bungkus atau menyesuaikan ketersediaan stok,” jelasnya.
-Jumlah stok komoditas yang disediakan di setiap lokasi pelaksanaan GPM relatif sama. Diantaranya beras SPHP kemasan 5kg sebanyak 1,5 ton, Beras premium kemasan 10kg sebanyak 100 bungkus, telur ayam 150kg, gula pasir 300kg, serta minyak goreng premium merk Sania kemasan 2liter sebanyak 40 karton dan merk Tropika kemasan 1,5liter sebanyak 20 karton. Selain bahan pokok, ada pula berbagai komoditas lainnya seperti mi instan 20 dus, bawang merah dan bawang putih sebanyak 50 bungkus, aneka sayuran 30 bungkus serta tempe mendoan, ikan lele filet, cabai merah besar, cabai rawit masing-masing 20 bungkus. 
-Antusiasme masyarakat dengan adanya GPM ini cukup tinggi. Sejak dibuka pelayanan pukul 08.00 WIB, antrian masyarakat terlihat cukup panjang. Bahkan seluruh komoditas pangan yang disediakan habis terjual dalam waktu kurang dari satu jam. “Rata-rata semua komoditas habis terjual seperti beras, telur, minyak goreng, dan gula. Apalagi komoditas telur saat ini sedang mengalami tren kenaikan harga. Selain itu, cabai dan bawang merah juga menjadi komoditas yang cukup diminati,” terang Cholis.
-Dirinya berharap masyarakat dapat memanfaatkan kegiatan GPM ini dengan sebaik-baiknya untuk memenuhi kebutuhan sehari- hari. Masyarakat diimbau untuk tidak khawatir dalam memenuhi kebutuhan pokok, khususnya menjelang akhir tahun. “Kami berharap masyarakat dapat berbelanja seperlunya sesuai kebutuhan dan tidak melakukan pembelian secara berlebihan atau panic buying. Kami dari Pemerintah Kota Kediri akan terus berupaya untuk menjaga stabilitas harga dan menjamin ketersediaan stok,” pesannya.
-Sementara itu, Diah Ayu warga Kelurahan Banjarmlati yang ditemui usai berbelanja mengatakan sangat terbantu dengan adanya kegiatan GPM. Ia mengatakan, sejumlah bahan pokok yang dijual, seperti beras, telur, gula, dan minyak goreng, dapat membantu memenuhi kebutuhannya sehari-hari. Menurutnya, harga komoditas yang ditawarkan juga lebih terjangkau dibandingkan harga di pasar. Ia berharap kegiatan ini bisa rutin dilaksanakan karena manfaatnya sangat dirasakan masyarakat.
-Hal senada disampaikan Nurul Indasah yang mengaku senang dan terbantu dengan adanya kegiatan GPM. Menurutnya, kegiatan ini memberikan kemudahan bagi masyarakat untuk mendapatkan berbagai kebutuhan pokok dengan harga yang lebih terjangkau. Ia memanfaatkan kesempatan tersebut untuk membeli sejumlah bahan pangan, seperti beras, minyak goreng, gula dan telur. “Harga yang ditawarkan cukup bersaing dibandingkan harga di pasar, sehingga dapat membantu menghemat pengeluaran. Terlebih, tempatnya juga strategis dan mudah dijangkau. Harapannya kegiatan ini bisa lebih sering diadakan, sehingga masyarakat dapat terus merasakan manfaatnya," tuturnya. 
-Berita Terkait
-Data Akurat, Kebijakan Tepat Sasaran: Pemkot Kediri Matangkan Rencana Aksi Satu Data 2026–2029
-Hadir di SYIAR 2026, Gerakan Pangan Murah Pemkot Kediri Ludes Diserbu Pembeli
-Pimpin Apel Pagi, Gus Qowim Ajak Pegawai Pemkot Kediri Nyalakan Kembali Semangat Juang
-Pastikan Kesiapan Penanganan Kebakaran, Pemkot Kediri Lakukan Sidak Hydrant
-Lakukan Monitoring Rutin Harga Komoditas Pangan, Pemkot Kediri Pastikan Harga Komoditas Pangan Relatif Stabil
-×
 
-## https://kedirikota.go.id/p/berita/10114297/bppkad-sabet-juara-i-anugerah-reksa-bandha-kpknl-malang-kategori-lelang-non-eksekusi
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://live.staticflickr.com/65535/55694853045_c67d11c0aa_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg | https://live.staticflickr.com/65535/55694549978_1264f3bf60_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435874.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-BPPKAD Sabet Juara I Anugerah Reksa Bandha KPKNL Malang…
-BPPKAD Sabet Juara I Anugerah Reksa Bandha KPKNL Malang Kategori Lelang Non Eksekusi
- berita | 
- 05/12/2026
- Pemerintah Kota Kediri melalui Badan Pengelola Keuangan dan Aset Daerah (BPPKAD) berhasil meraih Juara I Anugerah Reksa Bandha Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL) Malang kategori Lelang Non Eksekusi pada Senin (16/11/2026). Penghargaan ini menjadi bentuk apresiasi atas kinerja Pemerintah Kota Kediri dalam pengelolaan dan pemindahtanganan Barang Milik Daerah (BMD) melalui mekanisme lelang.
-Dikonfirmasi pada Jumat (4/12/2026), Plt.Kepala BPPKAD Kota Kediri, Tetuko Erwin Sukarno, menjelaskan bahwa capaian tersebut tidak terlepas dari upaya konsisten BPPKAD dalam mengoptimalkan pengelolaan aset daerah. Salah satu strategi yang diterapkan yakni setiap tahun BPPKAD menyampaikan surat kepada seluruh Organisasi Perangkat Daerah (OPD) agar mengusulkan barang-barang yang mengalami kerusakan berat kepada Wali Kota Kediri untuk ditindaklanjuti melalui proses pemindahtanganan dengan cara penjualan.
-Selain itu, pihaknya juga aktif menyosialisasikan informasi lelang kepada masyarakat dan calon peserta melalui berbagai media, seperti Instagram, TikTok, serta papan pengumuman. Upaya tersebut dilakukan untuk memperluas jangkauan informasi sehingga semakin banyak masyarakat yang mengetahui dan berkesempatan mengikuti proses lelang.
-"Indikator penilaian dalam penghargaan ini meliputi jumlah lot lelang yang diusulkan untuk pemindahtanganan melalui penjualan serta jumlah penawar lelang," jelasnya.
-Lebih lanjut, Erwin menyampaikan bahwa pelaksanaan lelang BMD turut berkontribusi terhadap optimalisasi nilai ekonomi aset milik daerah. Penjualan aset yang sudah rusak berat atau tidak lagi digunakan menjadi salah satu langkah untuk mengoptimalkan pemanfaatan aset sekaligus menertibkan administrasi pencatatan barang milik daerah.
-Melalui proses penjualan tersebut, aset yang sudah tidak memiliki manfaat bagi operasional pemerintah dapat dikeluarkan dari daftar inventaris sesuai ketentuan. Dengan demikian, pencatatan aset dalam neraca pemerintah daerah dapat mencerminkan kondisi yang sebenarnya.
-Ia juga menjelaskan bahwa penerapan sistem e-lelang memberikan sejumlah manfaat, terutama dari sisi transparansi dan keterbukaan. Penjual dan pembeli tidak perlu bertemu secara langsung, sementara masyarakat yang telah memenuhi persyaratan pendaftaran memiliki kesempatan untuk mengikuti lelang. Selain itu, keterbukaan informasi harga memungkinkan terjadinya persaingan penawaran secara sehat.
-Dalam memastikan pengelolaan dan pemindahtanganan aset daerah berjalan sesuai ketentuan, BPPKAD berpedoman pada Peraturan Menteri Dalam Negeri Nomor 19 Tahun 2016 tentang Pedoman Pengelolaan Barang Milik Daerah. Regulasi tersebut menjadi acuan dalam memastikan seluruh tahapan pemindahtanganan melalui penjualan dilaksanakan sesuai prosedur dan tidak ada tahapan yang terlewati.
-Ke depan, Erwin berkomitmen untuk mempertahankan capaian tersebut dengan mendorong semakin banyak OPD mengusulkan aset yang sudah tidak digunakan atau mengalami kerusakan berat untuk ditindaklanjuti melalui mekanisme penjualan. Setiap usulan yang masuk juga akan segera diproses agar pelaksanaan pemindahtanganan dapat berjalan lebih optimal.
-"Penghargaan ini menjadi apresiasi sekaligus motivasi bagi kami untuk terus meningkatkan pengelolaan Barang Milik Daerah. Harapannya, ke depan semakin banyak aset daerah yang dapat dikelola dan dimanfaatkan secara optimal sesuai dengan ketentuan yang berlaku," pungkasnya.
-Tidak ada artikel terkait
-×
+## https://kabar.tulungagung.go.id/50-inovasi-mejeng-di-giga-fest-2026-ide-sederhana-bisa-bawa-perubahan-besar/
+STATUS 0 GAGAL: ConnectTimeout: HTTPSConnectionPool(host='kabar.tulungagung.go.id', port=443): Max retries exceeded with url: /50-inovasi-mejeng-di-giga-fest-2026-ide-sederhana-bisa-bawa-perubahan-besar/ (Caus
 
-## https://kedirikota.go.id/p/berita/10114304/kota-kediri-raih-dua-prestasi-di-bidang-digital-mbak-wali-tekankan-transformasi-digital-harus-hadirkan-pelayanan-publik-cepat-dan-responsif
-STATUS 200
-JUDUL: Website Resmi Pemerintah Kota Kediri
-TGL_META: 
-OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55694853035_11b38d4ced_z.jpg | https://live.staticflickr.com/65535/55694853040_e47dca5982_w.jpg | https://live.staticflickr.com/65535/55694448501_d0d99d1ee9.jpg | https://live.staticflickr.com/65535/55694853045_c67d11c0aa_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg | https://live.staticflickr.com/65535/55694549978_1264f3bf60_n.jpg
-ISI:
-Website Resmi Pemerintah Kota Kediri
-Beranda
-berita
-Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak…
-Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik  Cepat dan Responsif
- berita | 
- 03/12/2026
-Komitmen membangun Kota Kediri melalui transformasi digital turut mengantarkan kota ini meraih prestasi di tingkat Jawa Timur. Wali Kota Kediri Vinanda Prameswati menerima penghargaan dalam ajang Jatim Public Relations Award (JPRA) 2026. Capaian ini ditandai dengan keberhasilan Diskominfo Kota Kediri meraih Juara 2 kategori Media Sosial dan KIM Sumber Makmur Ngronggo sebagai Juara 1 kategori Video Kreatif.
-Penghargaan diserahkan oleh Asisten Pemerintahan dan Kesra Sekretariat Daerah Provinsi Jawa Jawa Timur, dalam rangkaian acara Jatim Digital Award Tahun 2026 yang berlangsung di GOR Cahaya Lestari Surabaya (CLS) Kertajaya Surabaya, Kamis (3/12/2026).
-Usai menerima penghargaan, Mbak Wali menyampaikan rasa syukur dan apresiasi kepada seluruh pihak yang telah berkontribusi dalam pengembangan bidang digital di Kota Kediri. Menurutnya, capaian ini menjadi motivasi untuk terus mengembangkan transformasi digital sebagai bagian dari upaya membangun Kota Kediri yang lebih Mapan.
-"Alhamdulillah, kita bersyukur hari ini Kota Kediri kembali mendapatkan penghargaan di bidang digital. Tentunya ini menjadi apresiasi bagi seluruh pihak yang telah memberikan kontribusi. Saya mengajak semuanya untuk terus menjadikan transformasi digital sebagai bagian dari upaya membangun Kota Kediri yang lebih maju, meningkatkan kualitas pelayanan kepada masyarakat agar lebih cepat dan responsif, sehingga kesejahteraan masyarakat juga semakin meningkat," tuturnya.
-Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
-Berita Terkait
-Momentum Hari Pertama Sekolah, Mbak Wali Ajak ASN Seimbangkan Peran sebagai Orang Tua dan Pelayan Publik
-Mbak Wali Tekankan Transparansi dan Akuntabilitas dalam Pelaksanaan Program MERATA
-Apel Senin Pagi, Mbak Wali Tekankan Disiplin ASN dan Optimalisasi Pelayanan Publik Saat WFH-WFO
-Webinar “Kartini: Spirit in Action”, Mbak Wali Tekankan Perempuan Harus Berdaya dan Berdampak
-Serahkan SK Kenaikan Pangkat 76 ASN, Mbak Wali Tekankan Pelayanan Optimal di Bulan Ramadan
-×
-
-## https://www.jombangkab.go.id/berita/puncak-hkn-ke-62-pemkab-jombang-apresiasi-23-insan-kesehatan-berprestasi-dan-perkuat-layanan-prima-26457
-STATUS 200
-JUDUL: Puncak HKN ke-62, Pemkab Jombang Apresiasi 23 Insan Kesehatan Berprestasi dan Perkuat Layanan Prima - Pemerintah Kabupaten Jombang
-TGL_META: 
-OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/12/5be36f73-cb9f-4f29-bb8b-13bdfa70ac7d.jpg
-GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/12/5be36f73-cb9f-4f29-bb8b-13bdfa70ac7d.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/ac3e48b7-acc5-4e9a-a862-cc65be277837.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
-ISI:
-Puncak HKN ke-62, Pemkab Jombang Apresiasi 23 Insan Kesehatan Berprestasi dan Perkuat Layanan Prima - Pemerintah Kabupaten Jombang
-Beranda
-/
-Berita
-/
-Detail
-Detail Berita
-Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
- Kembali ke daftar berita
-Kabupaten
-Puncak HKN ke-62, Pemkab Jombang Apresiasi 23 Insan Kesehatan Berprestasi dan Perkuat Layanan Prima
-Pemerintah Kabupaten Jombang menggelar Puncak Peringatan Hari Kesehatan Nasional (HKN) ke-62 bertema "Sehat untuk Semua" di Lapangan Pemkab Jombang, Minggu (6/12/2026).
- 6 Desember 2026
- Pemerintah Kabupaten Jombang
- 63 views
-#Puncak Peringatan Hari Kesehatan Nasional Ke 62 di Kabupaten...
-#Sehat Untuk Semua
-#Jombang Maju dan Sejahtera Untuk Semua
-#Sehat
-#Produktif
-#Sejahtera
-JOMBANGKAB
- — Pemerintah Kabupaten Jombang menggelar Puncak Peringatan Hari Kesehatan Nasional (HKN) ke-62 bertema 
-"Sehat untuk Semua"
- di Lapangan Pemkab Jombang, Minggu (6/12/2026).
-Acara yang dihadiri Wakil Bupati Jombang Salmanudin, S.Ag., M.Pd., bersama Asisten ,Staf Ahli dan para Kepala OPD terkait lingkup Pemkab Jombang ini menjadi momentum memperkuat kolaborasi peningkatan layanan kesehatan masyarakat sekaligus pemberian penghargaan kepada 
-23 insan kesehatan berprestasi
-.
-Dalam sambutannya, Wakil Bupati Jombang menegaskan bahwa menjaga kesehatan merupakan kebutuhan dasar sekaligus tanggung jawab bersama.
-"Kepada seluruh insan kesehatan di Kabupaten Jombang, saya menyampaikan apresiasi dan terima kasih sebesar-besarnya atas dedikasi dan pengabdian 
-panjenengan
- semua. Teruslah bekerja dengan penuh tanggung jawab, profesional, dan selalu kedepankan pelayanan yang prima serta berkualitas," ujar Salmanudin Wakil Bupati Jombang.
-Gus Wabup juga berharap penghargaan bagi 23 insan kesehatan berprestasi dapat memacu semangat pengabdian tenaga medis di seluruh rumah sakit dan puskesmas.
-"Mari kita jadikan peringatan Hari Kesehatan Nasional ke-62 ini sebagai penguat komitmen bersama untuk mewujudkan masyarakat Jombang yang semakin sehat, produktif, dan sejahtera," pungkasnya.
-↑
-
-## https://www.blitarkab.go.id/2026/12/07/pemkab-blitar-gelar-peringatan-hari-disabilitas-internasional-2026-dengan-tema-satu-asa-sejuta-karya/
-STATUS 200
-JUDUL: Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
-TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261207-WA0022.jpg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261207-WA0022.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261207-WA0020-1024x699.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
-ISI:
-Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
-Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
-Upload by Web Admin - Senin, 07 Desember 2026
-Pemkab Blitar
- – Bupati Blitar Rijanto, M.M., menghadiri peringatan Hari Disabilitas Internasional (HDI) Tahun 2026 bertempat di Pendopo Agung Hand Astasih pada Senin (7/12/2026).
-Kegiatan ini mengusung tema “Satu Asa Sejuta Karya”, acara ini turut dihadiri oleh Wakil Bupati Blitar, perwakilan Forkopimda, Kepala Dinas Sosial, Cabang Dinas Pendidikan, Ketua Baznas, tokoh masyarakat, serta berbagai organisasi penyandang disabilitas seperti PPDI, Pertuni, Gerkatin, Itmi, HWDI, NPCI, dan kelompok batik Rumah Kinasih.
-Dalam sambutannya, Bupati Blitar mengatakan bahwa peringatan Hari Disabilitas Internasional yang diperingati setiap 3 Desember menjadi momentum memperkuat komitmen menghormati, melindungi, dan memenuhi hak penyandang disabilita. Hal ini sesuai Undang-Undang Nomor 8 Tahun 2016.
-“Hak dan kesempatan yang setara tersebut mencakup pendidikan, kesehatan, pekerjaan, aksesibilitas, hingga pelayanan publik, sejalan dengan visi Kabupaten Blitar Berdaya dan Berjaya agar kemajuan daerah dirasakan seluruh warga tanpa terkecuali,”jelasnya.
-Sebagai langkah konkret pada tahun 2026, Pemerintah Kabupaten Blitar telah menyusun Rencana Aksi Daerah Penyandang Disabilitas Tahun 2027–2029 yang rencananya ditindaklanjuti lewat penyusunan rancangan peraturan bupati. Bupati mengapresiasi kepada 11 SLB, para guru, tenaga pendidik, orang tua, keluarga, pendamping, serta berbagai organisasi dan kelompok binaan yang mendampingi anak-anak disabilitas menampilkan seni dan kreativitas.
-Bupati berpesan kepada anak-anak disabilitas agar terus belajar, berlatih, dan berkarya tanpa rasa rendah diri karena setiap individu memiliki keistimewaan serta peluang meraih masa depan yang lebih baik. Melalui peringatan HDI Tahun 2026 Pemerintah Kabupaten Blitar mengajak seluruh pihak untuk terus membangun sinergi dalam menghilangkan stigma dan diskriminasi serta memperluas akses layanan publik yang inklusif.
-“Melalui penyusunan Rencana Aksi Daerah Penyandang Disabilitas (RAT-PD) 2027–2029 dan penyerahan berbagai bantuan sosial, Pemerintah Kabupaten Blitar berkomitmen penuh dalam mewujudkan kemandirian dan kesejahteraan penyandang disabilitas,” Pungkasnya.
-Berita Lainnya
-Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
-Pemkab Blitar Dukung Desa Ngoran dalam Penilaian Lomba Desa Perlindungan PMI
-Wakil Bupati Blitar Hadiri Pengenalan Boxing dan King Boxing di Kesamben
-Pemkab Blitar Gelar Defile Rangkaian HUT Korpri ke 55 dan Peringatan Hakordia
-Bupati Blitar Tekankan Manajemen Talenta dan Disiplin ASN
-
-## https://ponorogo.go.id/2026/12/07/jembatan-garuda-buka-konektivitas-wilayah-empat-dukuh-di-desa-besuki-sambit-ponorogo/
-STATUS 200
-JUDUL: Jembatan Garuda Buka Konektivitas Wilayah Empat Dukuh di Desa Besuki, Sambit, Ponorogo – Pemerintah Kabupaten Ponorogo
-TGL_META: 2026-12-07T08:10:56+00:00
-OG_IMAGE: https://ponorogo.go.id/wp-content/uploads/2026/12/Jembatan-Garuda-Buka-Konektivitas-Wilayah-Empat-Dukuh-di-Desa-Besuki-Sambit-Ponorogo-1170x694.jpg
-GAMBAR: https://ponorogo.go.id/wp-content/themes/warok/assets/logo.png | https://ponorogo.go.id/wp-content/uploads/2026/12/Jembatan-Garuda-Buka-Konektivitas-Wilayah-Empat-Dukuh-di-Desa-Besuki-Sambit-Ponorogo.jpg | https://ponorogo.go.id/wp-content/uploads/2026/12/Jembatan-Garuda-Buka-Konektivitas-Wilayah-Empat-Dukuh-di-Desa-Besuki-Sambit-Ponorogo-2-1170x694.jpg | https://ponorogo.go.id/wp-content/uploads/2026/12/Jembatan-Garuda-Buka-Konektivitas-Wilayah-Empat-Dukuh-di-Desa-Besuki-Sambit-Ponorogo-1-1170x694.jpg
-ISI:
-Jembatan Garuda Buka Konektivitas Wilayah Empat Dukuh di Desa Besuki, Sambit, Ponorogo – Pemerintah Kabupaten Ponorogo
-Jembatan Garuda Buka Konektivitas Wilayah Empat Dukuh di Desa Besuki, Sambit, Ponorogo
- Kominfo 
- 7 December 2026 
- 15:10 WIB
- 103 
-WARGA empat dukuh di Desa Besuki, Sambit, Ponorogo, bersorak bergembira. Sebab, sudah berdiri tegak Jembatan Garuda yang mengoneksikan wilayah Dukuh Pacar, Dukuh Besuki, Dukuh Ngadirojo, dan Dukuh Pogag. Saking bergembiranya, masyarakat menggelar pertunjukan Gajah-gajahan dan Reog Ponorogo saat peresmian jembatan itu, Minggu (6/12/2026).
-Penjabat (Pj) Kepala Desa (Kades) Besuki Farid Sukotjo mengungkapkan bahwa masyarakat sudah lama menantikan tersedianya prasarana transportasi penghubung wilayah empat dukuh yang yang terhalang sungai. Angin segar datang ketika program nasional pembangunan jembatan yang dijalankan Pemerintah Pusat bersama TNI Angkatan Darat (AD) menjawab kebutuhan warga itu. “Keberadaan Jembatan Garuda memberikan manfaat nyata bagi masyarakat Desa Besuki dan wilayah sekitarnya,” terang Farid.
-FOTO: TIM KOMINFO PONOROGO
-Menurut dia, warga tidak lagi harus berkendara memutar sejauh 1 kilometer ketika hendak menuju dukuh di seberang sungai. Jarak tempuh yang semakin singkat itu memperlancar akses warga ke sekolah, ke pasar, serta memudahkan layanan publik. “Terbukanya akses transportasi ini membawa harapan baru bagi kemajuan pendidikan dan perekonomian,” jelas Farid sembari menyampaikan apresiasi kepada TNI AD.
-Sementara itu, Danramil Sambit Kapten (Arm) Edi Suwito menyampaikan bahwa terwujudnya Jembatan Garuda di Desa Besuki tidak lepas dari kerja sama antara TNI dan masyarakat. Edi mengacungi jempol atas dukungan serta gotong royong warga selama proses pembangunan. “Pekerjaan belum berhenti setelah pembangunan selesai. Masyarakat juga memiliki tanggung jawab untuk menjaga dan merawatnya.
-“Sehingga dapat dimanfaatkan dalam jangka panjang. Kalau ditemukan kerusakan kecil, masyarakat perlu segera bergotong royong memperbaikinya. TNI akan terus bekerja bersama masyarakat dalam mendukung program pemerintah, termasuk pembangunan di wilayah desa hingga pelosok,” ungkapnya dalam peresmian yang juga dihadiri Camat Sambit Bobby Aji Antoni Andy Caroli itu. (kominfo/han)
+## https://kabar.tulungagung.go.id/tulungagung-perkuat-tata-kelola-pertanahan-dan-pajak-melalui-sisgita/
+STATUS 0 GAGAL: ConnectTimeout: HTTPSConnectionPool(host='kabar.tulungagung.go.id', port=443): Max retries exceeded with url: /tulungagung-perkuat-tata-kelola-pertanahan-dan-pajak-melalui-sisgita/ (Caused by C
