@@ -15920,6 +15920,156 @@
    "jumlah_kata": 231,
    "file_md": "artikel/2026-12-08_nganjuk_nganjuk-mantu-gedhen.md",
    "status": "butuh_gambar"
+  },
+  {
+   "id": "2026-12-08_banyuwangi_unair-gedung-fikkia",
+   "wilayah": "Tapal Kuda",
+   "kabkota": "Kabupaten Banyuwangi",
+   "judul": "Unair Bangun Gedung Kuliah Rp48,5 Miliar di Banyuwangi",
+   "url_sumber": [
+    "https://banyuwangikab.go.id/berita/investasi-pendidikan-rp48-5-miliar-unair-bangun-gedung-baru-fikkia-banyuwangi"
+   ],
+   "url_foto_sumber": "https://banyuwangikab.go.id/media/berita/thumbnail/thmb_npqavgidz__whatsapp-image-2026-12-07-at-152505.jpeg",
+   "tgl_terbit_sumber": "2026-12-07",
+   "kredit_foto": "Pemkab Banyuwangi",
+   "kategori": "politik",
+   "rubrik": "suara-arek",
+   "tag": [
+    "Unair Banyuwangi",
+    "FIKKIA",
+    "Groundbreaking",
+    "Pendidikan Tinggi",
+    "Bupati Ipuk"
+   ],
+   "catatan": "url_foto_sumber berupa thumbnail dari og:image.",
+   "jumlah_kata": 228,
+   "file_md": "artikel/2026-12-08_banyuwangi_unair-gedung-fikkia.md",
+   "status": "butuh_gambar"
+  },
+  {
+   "id": "2026-12-08_pasuruan_apj-smart-system-kpbu",
+   "wilayah": "Tapal Kuda",
+   "kabkota": "Kabupaten Pasuruan",
+   "judul": "Pasuruan Rencanakan 8.507 Lampu Jalan Lewat Skema KPBU",
+   "url_sumber": [
+    "https://pasuruankab.go.id/berita/8507-titik-apj-smart-system-siap-dibangun-24-kecamatan-bakal-terang-benderang"
+   ],
+   "url_foto_sumber": "https://pasuruankab.go.id/download-image/8507-titik-apj-smart-system-siap-dibangun-24-kecamatan-bakal-terang-benderang/posts/tumbnail",
+   "tgl_terbit_sumber": "2026-12-07",
+   "kredit_foto": "Pemkab Pasuruan",
+   "kategori": "politik",
+   "rubrik": "suara-arek",
+   "tag": [
+    "Pasuruan Terang",
+    "Penerangan Jalan Umum",
+    "Skema KPBU",
+    "Bupati Rusdi Sutejo",
+    "APJ Smart System"
+   ],
+   "catatan": "",
+   "jumlah_kata": 218,
+   "file_md": "artikel/2026-12-08_pasuruan_apj-smart-system-kpbu.md",
+   "status": "butuh_gambar"
+  },
+  {
+   "id": "2026-12-08_pasuruan_apel-nongkojajar-cheng-hoo",
+   "wilayah": "Tapal Kuda",
+   "kabkota": "Kabupaten Pasuruan",
+   "judul": "Petani Apel Nongkojajar Jual Hasil Panen di Pasar Wisata Cheng Hoo",
+   "url_sumber": [
+    "https://pasuruankab.go.id/berita/panen-raya-apel-nongkojajar-bombardir-pasar-wisata-cheng-hoo-pandaan"
+   ],
+   "url_foto_sumber": "https://pasuruankab.go.id/download-image/panen-raya-apel-nongkojajar-bombardir-pasar-wisata-cheng-hoo-pandaan/posts/tumbnail",
+   "tgl_terbit_sumber": "2026-12-07",
+   "kredit_foto": "Pemkab Pasuruan",
+   "kategori": "ekonomi",
+   "rubrik": "cuan-jatim",
+   "tag": [
+    "Apel Nongkojajar",
+    "Pasar Wisata Cheng Hoo",
+    "Petani Apel",
+    "Diskoperindag Pasuruan",
+    "Panen Raya"
+   ],
+   "catatan": "",
+   "jumlah_kata": 239,
+   "file_md": "artikel/2026-12-08_pasuruan_apel-nongkojajar-cheng-hoo.md",
+   "status": "butuh_gambar"
+  },
+  {
+   "id": "2026-12-08_lumajang_dashboard-warta-kim",
+   "wilayah": "Tapal Kuda",
+   "kabkota": "Kabupaten Lumajang",
+   "judul": "Diskominfo Lumajang Kembangkan Dashboard WARTA KIM",
+   "url_sumber": [
+    "https://lumajangkab.go.id/berita-opd/detail/15955"
+   ],
+   "url_foto_sumber": "https://diskominfo.lumajangkab.go.id/storage/news/Pv704zr9Kvt5GwOPmTZbrgZQgtIGVa2spu6V62y4.jpg",
+   "tgl_terbit_sumber": "2026-12-07",
+   "kredit_foto": "Diskominfo Lumajang",
+   "kategori": "politik",
+   "rubrik": "biar-paham",
+   "tag": [
+    "WARTA KIM",
+    "Dashboard Publikasi",
+    "Diskominfo Lumajang",
+    "Komunitas Informasi Masyarakat",
+    "KIM.ID"
+   ],
+   "catatan": "",
+   "jumlah_kata": 210,
+   "file_md": "artikel/2026-12-08_lumajang_dashboard-warta-kim.md",
+   "status": "butuh_gambar"
+  },
+  {
+   "id": "2026-12-08_sumenep_forsekdesi-silaturahmi",
+   "wilayah": "Madura",
+   "kabkota": "Kabupaten Sumenep",
+   "judul": "Bupati Sumenep: Sekretaris Desa Harus Jadi Motor Pemerintahan Desa",
+   "url_sumber": [
+    "https://sumenepkab.go.id/berita/baca/forsekdesi-harus-jadi-motor-penggerak-kemajuan-dan-profesionalisme-pemerintahan-desa"
+   ],
+   "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/d35448ef885448b8d05c3493e1107476a3e6c077.jpg",
+   "tgl_terbit_sumber": "2026-12-07",
+   "kredit_foto": "Pemkab Sumenep",
+   "kategori": "politik",
+   "rubrik": "suara-arek",
+   "tag": [
+    "FORSEKDESI",
+    "Sekretaris Desa",
+    "Pemerintahan Desa",
+    "Bupati Sumenep",
+    "Tata Kelola Desa"
+   ],
+   "catatan": "Kuota Madura (2) terpenuhi dari Sumenep; Pamekasan memuat berita lama, Bangkalan 403, Sampang timeout.",
+   "jumlah_kata": 211,
+   "file_md": "artikel/2026-12-08_sumenep_forsekdesi-silaturahmi.md",
+   "status": "butuh_gambar"
+  },
+  {
+   "id": "2026-12-08_sumenep_kejari-lomba-antikorupsi",
+   "wilayah": "Madura",
+   "kabkota": "Kabupaten Sumenep",
+   "judul": "Kejari Sumenep Gelar Lomba Pidato dan Film Pendek Antikorupsi",
+   "url_sumber": [
+    "https://sumenepkab.go.id/berita/baca/sambut-hakordia-2026-kejari-sumenep-gelar-lomba-pidato-bahasa-inggris-dan-film-pendek-antikorupsi"
+   ],
+   "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/51d77e704ee1b38f5ddbb9240df3155dab1ed0e5.jpg",
+   "tgl_terbit_sumber": "2026-12-07",
+   "kredit_foto": "Pemkab Sumenep",
+   "kategori": "politik",
+   "rubrik": "suara-arek",
+   "tag": [
+    "Hakordia 2026",
+    "Kejari Sumenep",
+    "Lomba Antikorupsi",
+    "Film Pendek",
+    "Pidato Bahasa Inggris"
+   ],
+   "catatan": "",
+   "jumlah_kata": 204,
+   "file_md": "artikel/2026-12-08_sumenep_kejari-lomba-antikorupsi.md",
+   "status": "butuh_gambar"
   }
  ]
 }
