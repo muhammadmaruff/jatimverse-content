@@ -1,165 +1,208 @@
-## DAFTAR https://kedirikota.go.id/kategori/berita/1
+## https://kedirikota.go.id/p/berita/10114299/jelang-akhir-tahun-inflasi-kota-kediri-terkendali-di-angka--022-persen
 STATUS 200
-- Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif | https://kedirikota.go.id/p/berita/10114304/kota-kediri-raih-dua-prestasi-di-bidang-digital-mbak-wali-tekankan-transformasi-digital-harus-hadirkan-pelayanan-publik-cepat-dan-responsif | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- Semarak Jalan Santai Kelurahan Bawang, Mbak Wali Ajak Jadikan Olahraga Bagian dari Keseharian Memeriahkan peringatan Hari AIDS Sedunia, masy | https://kedirikota.go.id/p/berita/10114302/semarak-jalan-santai-kelurahan-bawang-mbak-wali-ajak-jadikan-olahraga-bagian-dari-keseharian | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- Jalan Sehat 2026 Kecamatan Pesantren, Perkuat Kebersamaan dan Budaya Hidup Sehat di Kota Kediri Kolaborasi antara pemerintah, legislatif, da | https://kedirikota.go.id/p/berita/10114301/jalan-sehat-2026-kecamatan-pesantren-perkuat-kebersamaan-dan-budaya-hidup-sehat-di-kota-kediri | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- Konfercab XI PCNU Kota Kediri Jadi Ruang Perumusan Arah Organisasi, Mbak Wali Tekankan Program Responsif bagi Warga Wali Kota Kediri Vinanda | https://kedirikota.go.id/p/berita/10114303/konfercab-xi-pcnu-kota-kediri-jadi-ruang-perumusan-arah-organisasi-mbak-wali-tekankan-program-responsif-bagi-warga | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- BPPKAD Sabet Juara I Anugerah Reksa Bandha KPKNL Malang Kategori Lelang Non Eksekusi Pemerintah Kota Kediri melalui Badan Pengelola Keuangan | https://kedirikota.go.id/p/berita/10114297/bppkad-sabet-juara-i-anugerah-reksa-bandha-kpknl-malang-kategori-lelang-non-eksekusi | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- Pemkot Kediri Dorong Koperasi Kembangkan Peluang Usaha dan Tingkatkan Kepatuhan Pajak Pemerintah Kota Kediri melalui Dinas Koperasi, Usaha M | https://kedirikota.go.id/p/berita/10114296/pemkot-kediri-dorong-koperasi-kembangkan-peluang-usaha-dan-tingkatkan-kepatuhan-pajak | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- Jelang Akhir Tahun, Inflasi Kota Kediri Terkendali di Angka -0,22 Persen Sebagai upaya menjaga stabilitas harga komoditas agar tetap terkend | https://kedirikota.go.id/p/berita/10114299/jelang-akhir-tahun-inflasi-kota-kediri-terkendali-di-angka--022-persen | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- Antusiasme Masyarakat Tinggi, Komoditas Gerakan Pangan Murah Pemkot Kediri Ludes Kurang dari Satu Jam Sebagai langkah antisipasi kenaikan ha | https://kedirikota.go.id/p/berita/10114298/antusiasme-masyarakat-tinggi-komoditas-gerakan-pangan-murah-pemkot-kediri-ludes-kurang-dari-satu-jam | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- Diskominfo Kota Kediri dan KIM Sumber Makmur Ngronggo Raih Juara JPRA 2026 Dinas Komunikasi dan Informatika (Diskominfo) Kota Kediri kembali | https://kedirikota.go.id/p/berita/10114295/diskominfo-kota-kediri-dan-kim-sumber-makmur-ngronggo-raih-juara-jpra-2026 | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
-- Hadapi Potensi Bencana Hidrometeorologi, Mbak Wali Pastikan Personel dan Peralatan Siaga Kesiapsiagaan menghadapi potensi bencana hidrometeo | https://kedirikota.go.id/p/berita/10114294/hadapi-potensi-bencana-hidrometeorologi-mbak-wali-pastikan-personel-dan-peralatan-siaga | List (7243) Kategori berita Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik Cepat dan Responsif Komitmen membangun Kota Kediri melalui transformasi
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796282780.jpg | https://live.staticflickr.com/65535/55694853045_c67d11c0aa_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg | https://live.staticflickr.com/65535/55694549978_1264f3bf60_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435874.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+Jelang Akhir Tahun, Inflasi Kota Kediri Terkendali…
+Jelang Akhir Tahun, Inflasi Kota Kediri Terkendali di Angka -0,22 Persen
+ berita | 
+ 04/12/2026
+ Sebagai upaya menjaga stabilitas harga komoditas agar tetap terkendali, Badan Pusat Statistik (BPS) bersama Tim Pengendalian Inflasi Daerah (TPID) Kota Kediri secara rutin melaksanakan pemantauan Indeks Harga Konsumen (IHK) dan disampaikan dalam Press Release Berita Resmi Statistik (BRS) yang digelar oleh BPS Kota Kediri secara daring pada Selasa (1/12).
+Disampaikan oleh Emil Wahyudiono, Kepala BPS Kota Kediri, pada Bulan November, Kota Kediri mengalami deflasi sebesar -0,22%. Angka tersebut lebih rendah dibandingkan deflasi Jawa Timur yakni -0,12% dan nasional -0,04%. Sedangkan secara tahunan, Kota Kediri mengalami inflasi year-on-year sebesar 2,56%.
+Selanjutnya untuk komoditas yang memberikan andil terhadap deflasi bulan November 2026 di Kota Kediri antara lain: daging ayam ras menyumbang deflasi sebesar -0,21%; emas perhiasan sebesar -0,07%; telur ayam ras sebesar -0,03%; bawang putih, jagung manis, cabai rawit, sawi hijau masing-masing sebesar -0,01%.
+Di sisi lain, sejumlah komoditas turut menahan laju deflasi atau mengalami inflasi yaitu: bawang merah dengan andil inflasi sebesar 0,02%; pisang, kacang panjang, kopi bubuk, ikan nila, pepaya, dan pir masing-masing sebesar 0,01%.
+Selain memaparkan kondisi inflasi Bulan November, di kesempatan tersebut, Emil juga menyampaikan beberapa hal yang perlu diwaspadai terjadi pada bulan Desember karena berpotensi mempengaruhi kenaikan harga berbagai komoditas. Diantaranya: ketersediaan stok dan distribusi komoditas beras, daging ayam dan telur ayam ras, serta komoditas pangan lainnya akibat permintaan konsumen.
+"Kami mengimbau agar TPID perlu memperhatikan ketersediaan stok dan distribusi terutama komoditas bahan pangan. Karena melihat tren yang terjadi pada tahun-tahun sebelumnya, terjadi kenaikan permintaan menjelang Natal, tahun baru, dan libur sekolah. Untuk itu, ketersediaan pasokan dan distribusi perlu diperhatikan," ucapnya. 
+Selain peningkatan komoditas bahan pangan, tren tahun sebelumnya juga menunjukkan peningkatan mobilisasi masyarakat saat libur Natal dan tahun baru. Hal itu akan berdampak pada tarif angkutan kereta api, angkutan udara, dan angkutan antarkota. Dengan demikian, intervensi kebijakan pemerintah melalui penyesuaian tarif angkutan akan memberikan pengaruh terhadap besaran inflasi yang terjadi pada Bulan Desember.
+Menanggapi hal tersebut, Rabu (02/12). Kepala Bagian Administrasi Perekonomian sekaligus Sekretaris TPID Kota Kediri, Noviana Rachmawati menyampaikan bahwa kondisi inflasi Kota Kediri pada November 2026 masih dalam kondisi terkendali dan berada dalam rentang sasaran nasional. 
+"Kami melihat deflasi November ini bukan deflasi karena daya beli melemah, tapi lebih karena pasokan komoditas pangan utama membaik. Misalnya Daging ayam ras, telur ayam ras, serta bawang putih, jagung manis, cabai rawit, dan sawi hijau yang jadi penyumbang deflasi. Ini artinya harga pangan yang sempat tinggi di bulan sebelumnya mulai turun dan kembali terjangkau bagi masyarakat," ujar Novi.
+Menanggapi peringatan BPS terkait potensi kenaikan harga di bulan Desember, pihaknya menegaskan TPID Kota Kediri sudah menyiapkan langkah antisipasi. Menurutnya, Desember memang selalu menjadi bulan rawan karena ada Natal, Tahun Baru, dan libur sekolah yang mendorong kenaikan permintaan dan mobilisasi masyarakat.
+"Kami sependapat dengan BPS. Desember itu tantangannya ada di dua hal, stok pangan dan tarif angkutan. Karena itu, kami sudah meminta seluruh anggota TPID untuk memperketat pemantauan," jelasnya.
+Adapun langkah yang disiapkan TPID Kota Kediri antara lain: 
+Berkoordinasi secara intens dengan lintas sektor melalui High level Meeting baik tingkat provinsi yang dilaksanakan pada tanggal 18 November 2026, tingkat mataraman yang dilaksanakan pada tanggal 24 November 2026 maupun tingkat Kota yang dilaksanakan pada tanggal 27 November 2026. Menjaga Stok dan Distribusi Pangan dengan memastikan stok atau ketersediaan beras, daging ayam ras, telur ayam ras, dan komoditas pangan lainnya aman melalui pemantauan yang dilakukan secara rutin ke pasar tradisional dan modern. Menggelar Gerakan Pangan Murah (GPM) mulai tanggal 30 November s.d 4 Desember 2026 di 5 kelurahan. Pantau harga setiap hari melalui aplikasi www. siasat.kedirikota.go.id, jika ada komoditas yang naik tidak wajar, akan segera ditindaklanjuti.
+"Kami mengimbau masyarakat agar tidak perlu panic buying. Stok pangan kita sejauh ini aman, dan TPID akan terus hadir memastikan harga tetap stabil sampai akhir tahun dan bagi masyarakat yang mau liburan saat Nataru, Kami imbau agar merencanakan perjalanan lebih awal” pungkasnya.
+Berita Terkait
+Stabilitas Harga Terjaga, Inflasi Kota Kediri Oktober 2026 Terendah Se-Jatim
+Wujudkan Akurasi DTSEN, Dinsos Kota Kediri Verifikasi Ulang Ribuan Data
+Jelang Grand Final, Finalis Panji Galuh Kota Kediri Dibekali Dasar Pramuwisata
+Jelang Grand Final, Finalis Panji Galuh Kota Kediri Dibekali Dasar Pramuwisata
+Senyum Ribuan Anak Hiasi Puncak Hari Jadi Kota Kediri ke-1147 dalam Acara Santunan Anak Yatim
+×
 
-## DAFTAR https://www.jombangkab.go.id/berita
+## https://kedirikota.go.id/p/berita/10114298/antusiasme-masyarakat-tinggi-komoditas-gerakan-pangan-murah-pemkot-kediri-ludes-kurang-dari-satu-jam
 STATUS 200
-- Puncak HKN ke-62, Pemkab Jombang Apresiasi 23 Insan Kesehatan Berprestasi dan Perkuat Layanan Prima | https://www.jombangkab.go.id/berita/puncak-hkn-ke-62-pemkab-jombang-apresiasi-23-insan-kesehatan-berprestasi-dan-perkuat-layanan-prima-26457 | 6 Desember 2026 Puncak HKN ke-62, Pemkab Jombang Apresiasi 23 Insan Kesehatan Berprestasi dan Perkuat Layanan Prima Pemerintah Kabupaten Jombang menggelar Puncak Peringatan Hari Kesehatan Nasional (HKN) ke-62 bertema "Se
-- Petik Hasil Kampung Aku Hatinya PKK , Arumi Bachsin Puji Inovasi KALEKO Desa Mojokrapak Jombang | https://www.jombangkab.go.id/berita/petik-hasil-kampung-aku-hatinya-pkk-arumi-bachsin-puji-inovasi-kaleko-desa-mojokrapak-jombang-26456 | 6 Desember 2026 Petik Hasil Kampung Aku Hatinya PKK , Arumi Bachsin Puji Inovasi KALEKO Desa Mojokrapak Jombang Ketua Tim Penggerak (TP) PKK Provinsi Jawa Timur, Arumi Bachsin Emil Dardak, S.E., menghadiri kegiatan Petik
-- Wabup Jombang Gus Salman Sambut Konjen RRT di Museum Wayang Potehi Gudo, Dorong Kerja Sama Lintas Sektor | https://www.jombangkab.go.id/berita/wabup-jombang-gus-salman-sambut-konjen-rrt-di-museum-wayang-potehi-gudo-dorong-kerja-sama-lintas-sektor-26455 | 5 Desember 2026 Wabup Jombang Gus Salman Sambut Konjen RRT di Museum Wayang Potehi Gudo, Dorong Kerja Sama Lintas Sektor JOMBANGKAB - Suasana hangat dan penuh keakraban mewarnai pertemuan silaturahmi budaya antara Konsul
-- Cegah Perundungan di Sekolah, Pemkab Jombang dan Polres Jombang Ikuti Peluncuran Serentak Aplikasi Polisi Peduli Perundungan | https://www.jombangkab.go.id/berita/cegah-perundungan-di-sekolah-pemkab-jombang-dan-polres-jombang-ikuti-peluncuran-serentak-aplikasi-polisi-peduli-perundungan-26454 | 4 Desember 2026 Cegah Perundungan di Sekolah, Pemkab Jombang dan Polres Jombang Ikuti Peluncuran Serentak Aplikasi Polisi Peduli Perundungan Pemerintah Kabupaten (Pemkab) Jombang bersama jajaran Kepolisian Resor (Polres)
-- Puncak Hari Disabilitas Internasional 2026 di Kesamben Jadi Momentum Penguatan Hak dan Potensi Peserta Didik SLB | https://www.jombangkab.go.id/berita/puncak-hari-disabilitas-internasional-2026-di-kesamben-jadi-momentum-penguatan-hak-dan-potensi-peserta-didik-slb-26438 | 3 Desember 2026 Puncak Hari Disabilitas Internasional 2026 di Kesamben Jadi Momentum Penguatan Hak dan Potensi Peserta Didik SLB Pemerintah Kabupaten (Pemkab) Jombang mengajak seluruh elemen masyarakat untuk memperkuat k
-- Wakil Bupati Jombang Sambut Kunjungan Menteri PKP, Dukung Program Presiden Pembangunan 3 Juta Rumah | https://www.jombangkab.go.id/berita/wakil-bupati-jombang-sambut-kunjungan-menteri-pkp-dukung-program-presiden-pembangunan-3-juta-rumah-26381 | 1 Desember 2026 Wakil Bupati Jombang Sambut Kunjungan Menteri PKP, Dukung Program Presiden Pembangunan 3 Juta Rumah Wakil Bupati Jombang Salmanudin, S.Ag., M.Pd., menyambut kunjungan kerja Menteri Perumahan dan Kawasan P
-- Gus Wabup Salmanudin Dampingi Menteri PKP Serahkan Sertipikat Tanah Gratis bagi Penerima Bedah Rumah di Jombang | https://www.jombangkab.go.id/berita/gus-wabup-salmanudin-dampingi-menteri-pkp-serahkan-sertipikat-tanah-gratis-bagi-penerima-bedah-rumah-di-jombang-26380 | 1 Desember 2026 Gus Wabup Salmanudin Dampingi Menteri PKP Serahkan Sertipikat Tanah Gratis bagi Penerima Bedah Rumah di Jombang Menteri Perumahan dan Kawasan Permukiman (PKP), Maruarar Sirait, menyerahkan sertipikat tana
-- Daftar Peraih Penghargaan Jombang Bureaucracy Award 2026, Ini Inovasi Terbaiknya | https://www.jombangkab.go.id/berita/daftar-peraih-penghargaan-jombang-bureaucracy-award-2026-ini-inovasi-terbaiknya-26379 | 1 Desember 2026 Daftar Peraih Penghargaan Jombang Bureaucracy Award 2026, Ini Inovasi Terbaiknya Pemerintah Kabupaten Jombang menyelenggarakan 7th Annual Jombang Bureaucracy Award (JBA) Tahun 2026 bertempat di Pendopo Ka
-- Perda Trantibumlinmas Resmi Disepakati, Pemkab dan DPRD Jombang Perkuat Pelindungan Warga dan Iklim Investasi | https://www.jombangkab.go.id/berita/perda-trantibumlinmas-resmi-disepakati-pemkab-dan-dprd-jombang-perkuat-pelindungan-warga-dan-iklim-investasi-26355 | 30 November 2026 Perda Trantibumlinmas Resmi Disepakati, Pemkab dan DPRD Jombang Perkuat Pelindungan Warga dan Iklim Investasi Pemerintah Kabupaten (Pemkab) Jombang bersama Dewan Perwakilan Rakyat Daerah (DPRD) Kabupaten
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796358307.jpg | https://live.staticflickr.com/65535/55694853045_c67d11c0aa_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg | https://live.staticflickr.com/65535/55694549978_1264f3bf60_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435874.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+Antusiasme Masyarakat Tinggi, Komoditas Gerakan Pangan…
+Antusiasme Masyarakat Tinggi, Komoditas Gerakan Pangan Murah Pemkot Kediri Ludes Kurang dari Satu Jam
+ berita | 
+ 04/12/2026
+ Sebagai langkah antisipasi kenaikan harga sejumlah komoditas pangan menjelang akhir tahun, Pemerintah Kota Kediri melalui Dinas Ketahanan Pangan dan Pertanian melaksanakan kegiatan Gerakan Pangan Murah. Kegiatan ini dilaksanakan di beberapa kelurahan dan dijadwalkan berlangsung selama 5 hari, mulai hari Senin (30/11) hingga Jumat (4/12). Untuk hari ini Kamis (3/12), kegiatan GPM dilaksanakan di Kelurahan Banjarmlati. 
+Dalam keterangannya secara terpisah, Kepala DKPP Kota Kediri Arief Cholisudin mengatakan Pemerintah Kota Kediri berupaya menyediakan bahan pangan dengan harga terjangkau agar masyarakat dapat memenuhi kebutuhan sehari- hari. Dalam pelaksanaannya, GPM digelar di beberapa kelurahan dengan ketersediaan stok komoditas yang merata. Berbagai komoditas pangan yang disediakan mulai dari beras premium, beras SPHP, gula pasir, minyak goreng, telur, cabai, bawang merah, hingga aneka sayuran. 
+“Pelaksanaan GPM diawali dengan rapat koordinasi bersama Tim Pengendalian Inflasi Daerah (TPID). Kegiatan ini dilaksanakan sebagai salah satu langkah intervensi pemerintah ketika terindikasi terjadi kenaikan harga komoditas pangan maupun potensi kelangkaan stok,” ungkapnya.
+Cholis menambahkan, untuk mendukung ketersediaan dan distribusi bahan pangan, dirinya menggandeng sejumlah pihak. Antara lain Bulog, PD Pasar, Pabrik Gula Mrican, Pabrik Gula Pesantren, kelompok wanita tani (KWT) Bangun Sejahtera, Pondok Pesantren Al-Amin serta Superindo. Sementara dari sisi harga komoditas yang dijual dalam GPM rata-rata memiliki selisih sekitar Rp1.000 hingga Rp2.000 lebih murah dibandingkan harga pasaran. Bahkan, dikatakan Cholis untuk komoditas gula, selisih harganya mencapai Rp3.000. “Agar masyarakat dapat menikmati adanya GPM ini, kita menerapkan pembatasan jumlah pembelian. Untuk gula dan minyak goreng, kita batasi setiap pembelian maksimal 2kg atau 2liter. Sementara untuk beras kita batasi maksimal 3 bungkus atau menyesuaikan ketersediaan stok,” jelasnya.
+Jumlah stok komoditas yang disediakan di setiap lokasi pelaksanaan GPM relatif sama. Diantaranya beras SPHP kemasan 5kg sebanyak 1,5 ton, Beras premium kemasan 10kg sebanyak 100 bungkus, telur ayam 150kg, gula pasir 300kg, serta minyak goreng premium merk Sania kemasan 2liter sebanyak 40 karton dan merk Tropika kemasan 1,5liter sebanyak 20 karton. Selain bahan pokok, ada pula berbagai komoditas lainnya seperti mi instan 20 dus, bawang merah dan bawang putih sebanyak 50 bungkus, aneka sayuran 30 bungkus serta tempe mendoan, ikan lele filet, cabai merah besar, cabai rawit masing-masing 20 bungkus. 
+Antusiasme masyarakat dengan adanya GPM ini cukup tinggi. Sejak dibuka pelayanan pukul 08.00 WIB, antrian masyarakat terlihat cukup panjang. Bahkan seluruh komoditas pangan yang disediakan habis terjual dalam waktu kurang dari satu jam. “Rata-rata semua komoditas habis terjual seperti beras, telur, minyak goreng, dan gula. Apalagi komoditas telur saat ini sedang mengalami tren kenaikan harga. Selain itu, cabai dan bawang merah juga menjadi komoditas yang cukup diminati,” terang Cholis.
+Dirinya berharap masyarakat dapat memanfaatkan kegiatan GPM ini dengan sebaik-baiknya untuk memenuhi kebutuhan sehari- hari. Masyarakat diimbau untuk tidak khawatir dalam memenuhi kebutuhan pokok, khususnya menjelang akhir tahun. “Kami berharap masyarakat dapat berbelanja seperlunya sesuai kebutuhan dan tidak melakukan pembelian secara berlebihan atau panic buying. Kami dari Pemerintah Kota Kediri akan terus berupaya untuk menjaga stabilitas harga dan menjamin ketersediaan stok,” pesannya.
+Sementara itu, Diah Ayu warga Kelurahan Banjarmlati yang ditemui usai berbelanja mengatakan sangat terbantu dengan adanya kegiatan GPM. Ia mengatakan, sejumlah bahan pokok yang dijual, seperti beras, telur, gula, dan minyak goreng, dapat membantu memenuhi kebutuhannya sehari-hari. Menurutnya, harga komoditas yang ditawarkan juga lebih terjangkau dibandingkan harga di pasar. Ia berharap kegiatan ini bisa rutin dilaksanakan karena manfaatnya sangat dirasakan masyarakat.
+Hal senada disampaikan Nurul Indasah yang mengaku senang dan terbantu dengan adanya kegiatan GPM. Menurutnya, kegiatan ini memberikan kemudahan bagi masyarakat untuk mendapatkan berbagai kebutuhan pokok dengan harga yang lebih terjangkau. Ia memanfaatkan kesempatan tersebut untuk membeli sejumlah bahan pangan, seperti beras, minyak goreng, gula dan telur. “Harga yang ditawarkan cukup bersaing dibandingkan harga di pasar, sehingga dapat membantu menghemat pengeluaran. Terlebih, tempatnya juga strategis dan mudah dijangkau. Harapannya kegiatan ini bisa lebih sering diadakan, sehingga masyarakat dapat terus merasakan manfaatnya," tuturnya. 
+Berita Terkait
+Data Akurat, Kebijakan Tepat Sasaran: Pemkot Kediri Matangkan Rencana Aksi Satu Data 2026–2029
+Hadir di SYIAR 2026, Gerakan Pangan Murah Pemkot Kediri Ludes Diserbu Pembeli
+Pimpin Apel Pagi, Gus Qowim Ajak Pegawai Pemkot Kediri Nyalakan Kembali Semangat Juang
+Pastikan Kesiapan Penanganan Kebakaran, Pemkot Kediri Lakukan Sidak Hydrant
+Lakukan Monitoring Rutin Harga Komoditas Pangan, Pemkot Kediri Pastikan Harga Komoditas Pangan Relatif Stabil
+×
 
-## DAFTAR https://kabar.tulungagung.go.id/
+## https://kedirikota.go.id/p/berita/10114297/bppkad-sabet-juara-i-anugerah-reksa-bandha-kpknl-malang-kategori-lelang-non-eksekusi
 STATUS 200
-- Plt. Bupati Tulungagung Dorong ASN Salurkan ZIS Melalui Baznas | https://kabar.tulungagung.go.id/plt-bupati-tulungagung-dorong-asn-salurkan-zis-melalui-baznas/ | 
-- Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISGITA | https://kabar.tulungagung.go.id/tulungagung-perkuat-tata-kelola-pertanahan-dan-pajak-melalui-sisgita/ | 
-- 50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Perubahan Besar | https://kabar.tulungagung.go.id/50-inovasi-mejeng-di-giga-fest-2026-ide-sederhana-bisa-bawa-perubahan-besar/ | 
-- Gerak Jalan Kreasi Napak Tilas Ketandan Bonorowo Semarakkan Hari Jadi ke-821 Tulungagung dan Hari Guru Nasional 2026 | https://kabar.tulungagung.go.id/gerak-jalan-kreasi-napak-tilas-ketandan-bonorowo-semarakkan-hari-jadi-ke-821tulungagung-dan-hari-guru-nasional-2026/ | 
-- Plt Bupati Tulungagung Buka Konsultasi Publik I RDTR Wilayah Perencanaan Ngunut, Besuki, dan Sendang | https://kabar.tulungagung.go.id/plt-bupati-tulungagung-buka-konsultasi-publik-i-rdtr-wilayah-perencanaan-ngunut-besukidan-sendang/ | 
-- Sirajapatni Gayatri Terpilih Sebagai Ikon Baru Tulungagung | https://kabar.tulungagung.go.id/sirajapatni-gayatri-terpilih-sebagai-ikon-baru-tulungagung/ | 
-- Pemkab Tulungagung Dukung Sensus Ekonomi 2026, 1.145 Petugas Sisir 143 Ribu Lebih Usaha di Tulungagung | https://kabar.tulungagung.go.id/pemkab-tulungagung-dukung-sensus-ekonomi-2026-1-145-petugas-sisir-143-ribu-lebih-usaha-di-tulungagung/ | 
-- TULUNGAGUNG PERCEPAT DIGITALISASI KEUANGAN DAERAH – SOSIALISASI ELEKTRONIFIKASI KEUANGAN DAERAH (EPTD) 2025 TINJAU IMPLEMENTASI NON-TUNAI | https://kabar.tulungagung.go.id/tulungagung-percepat-digitalisasi-keuangan-daerah-sosialisasi-elektronifikasi-keuangan-daerah-eptd-2025-tinjau-implementasi-non-tunai/ | 
-- GELAR KARYA UMKM 2025 : SEMANGAT EKONOMI KREATIF RAYAKAN HARI JADI KE-820 TULUNGAGUNG | https://kabar.tulungagung.go.id/gelar-karya-umkm-2025-semangat-ekonomi-kreatif-rayakan-hari-jadi-ke-820-tulungagung/ | 
-- RAPAT PARIPURNA DPRD TULUNGAGUNG SAHKAN APBD 2026 DAN UMUMKAN PROPEMDA | https://kabar.tulungagung.go.id/rapat-paripurna-dprd-tulungagung-sahkan-apbd-2026-dan-umumkan-propemda/ | 
-- DANA CUKAI MEMBERI NAPAS SEGAR : DBHCHT TULUNGAGUNG 2025 DIPRIORITASKAN UNTUK KESEJAHTERAAN, KESEHATAN, DAN PEMBANGUNAN MASYARAKAT | https://kabar.tulungagung.go.id/dana-cukai-memberi-napas-segar-dbhcht-tulungagung-2025-diprioritaskan-untuk-kesejahteraan-kesehatan-dan-pembangunan-masyarakat/ | 
-- Pemerintah Kabupaten Tulungagung Kucurkan Reward Bagi 230 Atlet Berprestasi di Peringatan Haornas ke-43 | https://kabar.tulungagung.go.id/pemerintah-kabupaten-tulungagung-kucurkan-reward-bagi-230-atlet-berprestasi-di-peringatan-haornas-ke-43/ | 
-- Pameran Museum Tulungagung 2026 Resmi Dibuka, Jadi Ruang Kenalkan Jejak Sejarah dan Budaya | https://kabar.tulungagung.go.id/pameran-museum-tulungagung-2026-resmi-dibuka-jadi-ruang-kenalkan-jejak-sejarah-dan-budaya/ | 
-- Semarak MTQ XXXII Tulungagung, 470 Peserta dari 19 Kecamatan Berpartisipasi | https://kabar.tulungagung.go.id/semarak-mtq-xxxii-tulungagung-470-peserta-dari-19-kecamatan-berpartisipasi/ | 
-- 40 Pramuka Terbaik Tulungagung Siap Berlaga di Jambore Nasional XII 2026 | https://kabar.tulungagung.go.id/40-pramuka-terbaik-tulungagung-siap-berlaga-di-jambore-nasional-xii-2026/ | 
-- Plt. Bupati Tulungagung Buka Tantingan Calon Paskibraka Tahun 2026 | https://kabar.tulungagung.go.id/plt-bupati-tulungagung-buka-tantingan-calon-paskibraka-tahun-2026/ | 
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://live.staticflickr.com/65535/55694853045_c67d11c0aa_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg | https://live.staticflickr.com/65535/55694549978_1264f3bf60_n.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435874.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+BPPKAD Sabet Juara I Anugerah Reksa Bandha KPKNL Malang…
+BPPKAD Sabet Juara I Anugerah Reksa Bandha KPKNL Malang Kategori Lelang Non Eksekusi
+ berita | 
+ 05/12/2026
+ Pemerintah Kota Kediri melalui Badan Pengelola Keuangan dan Aset Daerah (BPPKAD) berhasil meraih Juara I Anugerah Reksa Bandha Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL) Malang kategori Lelang Non Eksekusi pada Senin (16/11/2026). Penghargaan ini menjadi bentuk apresiasi atas kinerja Pemerintah Kota Kediri dalam pengelolaan dan pemindahtanganan Barang Milik Daerah (BMD) melalui mekanisme lelang.
+Dikonfirmasi pada Jumat (4/12/2026), Plt.Kepala BPPKAD Kota Kediri, Tetuko Erwin Sukarno, menjelaskan bahwa capaian tersebut tidak terlepas dari upaya konsisten BPPKAD dalam mengoptimalkan pengelolaan aset daerah. Salah satu strategi yang diterapkan yakni setiap tahun BPPKAD menyampaikan surat kepada seluruh Organisasi Perangkat Daerah (OPD) agar mengusulkan barang-barang yang mengalami kerusakan berat kepada Wali Kota Kediri untuk ditindaklanjuti melalui proses pemindahtanganan dengan cara penjualan.
+Selain itu, pihaknya juga aktif menyosialisasikan informasi lelang kepada masyarakat dan calon peserta melalui berbagai media, seperti Instagram, TikTok, serta papan pengumuman. Upaya tersebut dilakukan untuk memperluas jangkauan informasi sehingga semakin banyak masyarakat yang mengetahui dan berkesempatan mengikuti proses lelang.
+"Indikator penilaian dalam penghargaan ini meliputi jumlah lot lelang yang diusulkan untuk pemindahtanganan melalui penjualan serta jumlah penawar lelang," jelasnya.
+Lebih lanjut, Erwin menyampaikan bahwa pelaksanaan lelang BMD turut berkontribusi terhadap optimalisasi nilai ekonomi aset milik daerah. Penjualan aset yang sudah rusak berat atau tidak lagi digunakan menjadi salah satu langkah untuk mengoptimalkan pemanfaatan aset sekaligus menertibkan administrasi pencatatan barang milik daerah.
+Melalui proses penjualan tersebut, aset yang sudah tidak memiliki manfaat bagi operasional pemerintah dapat dikeluarkan dari daftar inventaris sesuai ketentuan. Dengan demikian, pencatatan aset dalam neraca pemerintah daerah dapat mencerminkan kondisi yang sebenarnya.
+Ia juga menjelaskan bahwa penerapan sistem e-lelang memberikan sejumlah manfaat, terutama dari sisi transparansi dan keterbukaan. Penjual dan pembeli tidak perlu bertemu secara langsung, sementara masyarakat yang telah memenuhi persyaratan pendaftaran memiliki kesempatan untuk mengikuti lelang. Selain itu, keterbukaan informasi harga memungkinkan terjadinya persaingan penawaran secara sehat.
+Dalam memastikan pengelolaan dan pemindahtanganan aset daerah berjalan sesuai ketentuan, BPPKAD berpedoman pada Peraturan Menteri Dalam Negeri Nomor 19 Tahun 2016 tentang Pedoman Pengelolaan Barang Milik Daerah. Regulasi tersebut menjadi acuan dalam memastikan seluruh tahapan pemindahtanganan melalui penjualan dilaksanakan sesuai prosedur dan tidak ada tahapan yang terlewati.
+Ke depan, Erwin berkomitmen untuk mempertahankan capaian tersebut dengan mendorong semakin banyak OPD mengusulkan aset yang sudah tidak digunakan atau mengalami kerusakan berat untuk ditindaklanjuti melalui mekanisme penjualan. Setiap usulan yang masuk juga akan segera diproses agar pelaksanaan pemindahtanganan dapat berjalan lebih optimal.
+"Penghargaan ini menjadi apresiasi sekaligus motivasi bagi kami untuk terus meningkatkan pengelolaan Barang Milik Daerah. Harapannya, ke depan semakin banyak aset daerah yang dapat dikelola dan dimanfaatkan secara optimal sesuai dengan ketentuan yang berlaku," pungkasnya.
+Tidak ada artikel terkait
+×
 
-## DAFTAR https://www.blitarkab.go.id/
+## https://kedirikota.go.id/p/berita/10114304/kota-kediri-raih-dua-prestasi-di-bidang-digital-mbak-wali-tekankan-transformasi-digital-harus-hadirkan-pelayanan-publik-cepat-dan-responsif
 STATUS 200
-- Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya | https://www.blitarkab.go.id/2026/12/07/pemkab-blitar-gelar-peringatan-hari-disabilitas-internasional-2026-dengan-tema-satu-asa-sejuta-karya/ | Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya Pemkab Blitar – Bupati Blitar Rijanto, M.M., menghadiri peringatan Hari Disabilitas Internasional (HDI) Tahun 2026 ber
-- Pemkab Blitar Dukung Desa Ngoran dalam Penilaian Lomba Desa Perlindungan PMI | https://www.blitarkab.go.id/2026/12/06/pemkab-blitar-dukung-desa-ngoran-dalam-penilaian-lomba-desa-perlindungan-pmi/ | 
-- Wakil Bupati Blitar Hadiri Pengenalan Boxing dan King Boxing di Kesamben | https://www.blitarkab.go.id/2026/12/06/wakil-bupati-blitar-hadiri-pengenalan-boxing-dan-king-boxing-di-kesamben/ | 
-- PENGUMUMAN HASIL SELEKSI ADMINISTRASI CALON DEWAN DIREKSI LPPL RADIO PERSADA FM KABUPATEN BLITAR | https://www.blitarkab.go.id/2026/12/05/pengumuman-hasil-seleksi-administrasi-calon-dewan-direksi-lppl-radio-persada-fm-kabupaten-blitar/ | 
-- PENGUMUMAN HASIL WAWANCARA AKHIR DENGAN BUPATI BLITAR CALON DEWAN PENGAWAS PERUSAHAAN UMUM DAERAH AIR MINUM TIRTA PENATARAN KABUPATEN BLITAR | https://www.blitarkab.go.id/2026/12/03/pengumuman-hasil-wawancara-akhir-dengan-bupati-blitar-dewan-pengawas-perusahaan-umum-daerah-air-minum-tirta-penataran-kabupaten-blitar/ | 
-- Pengumuman Hasil Uji Kelayakan dan Kompetensi Calon Dewan Pengawas Perusahaan Umum Daerah Air Minum Tirta Penataran Kabupaten Blitar | https://www.blitarkab.go.id/2026/11/26/pengumuman-hasil-uji-kelayakan-dan-kompetensi-calon-dewan-pengawas-perusahaan-umum-daerah-air-minum-tirta-penataran-kabupaten-blitar/ | 
-- PENGUMUMAN SELEKSI DEWAN DIREKSI LPPL RADIO PERSADA FM KABUPATEN BLITAR MASA BAKTI 2022-2027 | https://www.blitarkab.go.id/2026/11/25/pengumuman-seleksi-dewan-direksi-lppl-radio-persada-fm-kabupaten-blitar-masa-bakti-2022-2027/ | 
-- HIMBAUAN FORUM KERUKUNAN UMAT BERAGAMA (FKUB) KABUPATEN BLITAR | https://www.blitarkab.go.id/2026/11/06/himbauan-forum-kerukunan-umat-beragama-fkub-kabupaten-blitar/ | 
-- Selamat Hari Raya Idul Adha 2025 | https://saberpungli.blitarkab.go.id/selamat-hari-raya-idul-adha-2025/ | 
-- Selamat Memperingati Hari Kenaikan Yesus Kristus | https://saberpungli.blitarkab.go.id/selamat-memperingati-hari-kenaikan-yesus-kristus/ | 
-- Tim UPP Kabupaten Blitar Mengucapkan Selamat Hari Raya Waisak | https://saberpungli.blitarkab.go.id/tim-upp-kabupaten-blitar-mengucapkan-selamat-hari-raya-waisak/ | 
-- Kegiatan Pantau dan Monitoring Lokasi Wisata hari Raya Idul Fitri 1446 | https://saberpungli.blitarkab.go.id/kegiatan-pantau-dan-monitoring-lokasi-wisata-hari-raya-idul-fitri-1446-2/ | 
-- Kegiatan Pantau dan Monitoring Lokasi Wisata hari Raya Idul Fitri 1446 | https://saberpungli.blitarkab.go.id/kegiatan-pantau-dan-monitoring-lokasi-wisata-hari-raya-idul-fitri-1446/ | 
-- Selamat Hari Raya Idul Fitri 1446H/2025 M | https://saberpungli.blitarkab.go.id/selamat-hari-raya-nyepi-tahun-baru-saka-1947/ | 
-- Pemantauan Arus Mudik di Stasiun Garum | https://saberpungli.blitarkab.go.id/pemantauan-arus-mudik-di-stasiun-garum/ | 
-- Pemantauan arus mudik di stasiun Wlingi | https://saberpungli.blitarkab.go.id/pemantauan-arus-mudik-di-stasiun-wlingi/ | 
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55694853035_11b38d4ced_z.jpg | https://live.staticflickr.com/65535/55694853040_e47dca5982_w.jpg | https://live.staticflickr.com/65535/55694448501_d0d99d1ee9.jpg | https://live.staticflickr.com/65535/55694853045_c67d11c0aa_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg | https://live.staticflickr.com/65535/55694549978_1264f3bf60_n.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak…
+Kota Kediri Raih Dua Prestasi di Bidang Digital, Mbak Wali Tekankan Transformasi Digital Harus Hadirkan Pelayanan Publik  Cepat dan Responsif
+ berita | 
+ 03/12/2026
+Komitmen membangun Kota Kediri melalui transformasi digital turut mengantarkan kota ini meraih prestasi di tingkat Jawa Timur. Wali Kota Kediri Vinanda Prameswati menerima penghargaan dalam ajang Jatim Public Relations Award (JPRA) 2026. Capaian ini ditandai dengan keberhasilan Diskominfo Kota Kediri meraih Juara 2 kategori Media Sosial dan KIM Sumber Makmur Ngronggo sebagai Juara 1 kategori Video Kreatif.
+Penghargaan diserahkan oleh Asisten Pemerintahan dan Kesra Sekretariat Daerah Provinsi Jawa Jawa Timur, dalam rangkaian acara Jatim Digital Award Tahun 2026 yang berlangsung di GOR Cahaya Lestari Surabaya (CLS) Kertajaya Surabaya, Kamis (3/12/2026).
+Usai menerima penghargaan, Mbak Wali menyampaikan rasa syukur dan apresiasi kepada seluruh pihak yang telah berkontribusi dalam pengembangan bidang digital di Kota Kediri. Menurutnya, capaian ini menjadi motivasi untuk terus mengembangkan transformasi digital sebagai bagian dari upaya membangun Kota Kediri yang lebih Mapan.
+"Alhamdulillah, kita bersyukur hari ini Kota Kediri kembali mendapatkan penghargaan di bidang digital. Tentunya ini menjadi apresiasi bagi seluruh pihak yang telah memberikan kontribusi. Saya mengajak semuanya untuk terus menjadikan transformasi digital sebagai bagian dari upaya membangun Kota Kediri yang lebih maju, meningkatkan kualitas pelayanan kepada masyarakat agar lebih cepat dan responsif, sehingga kesejahteraan masyarakat juga semakin meningkat," tuturnya.
+Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
+Berita Terkait
+Momentum Hari Pertama Sekolah, Mbak Wali Ajak ASN Seimbangkan Peran sebagai Orang Tua dan Pelayan Publik
+Mbak Wali Tekankan Transparansi dan Akuntabilitas dalam Pelaksanaan Program MERATA
+Apel Senin Pagi, Mbak Wali Tekankan Disiplin ASN dan Optimalisasi Pelayanan Publik Saat WFH-WFO
+Webinar “Kartini: Spirit in Action”, Mbak Wali Tekankan Perempuan Harus Berdaya dan Berdampak
+Serahkan SK Kenaikan Pangkat 76 ASN, Mbak Wali Tekankan Pelayanan Optimal di Bulan Ramadan
+×
 
-## DAFTAR https://pacitankab.go.id/category/pacitan-hari-ini
+## https://www.jombangkab.go.id/berita/puncak-hkn-ke-62-pemkab-jombang-apresiasi-23-insan-kesehatan-berprestasi-dan-perkuat-layanan-prima-26457
 STATUS 200
-- Kabupaten Pacitan Tuan Rumah Forum Sinergi Perempuan se-Bakorwil 1 Madiun | https://pacitankab.go.id/kabupaten-pacitan-tuan-rumah-forum-sinergi-perempuan-se-bakorwil-1-madiun/ | 3 Desember 2026 Kabupaten Pacitan Tuan Rumah Forum Sinergi Perempuan se-Bakorwil 1 Madiun Kabupaten Pacitan Kembali menjadi tuan rumah dalam acara Forum Sinergi Perempuan se-Bakorwil 1 Madiun. Acara yang juga di rangkaik
-- Kabupaten Pacitan Raih Penghargaan Terbaik Kinerja Pembiayaan UMKM Prima 2026 Dari Gubernur Jatim | https://pacitankab.go.id/kabupaten-pacitan-raih-penghargaan-terbaik-kinerja-pembiayaan-umkm-prima-2026-dari-gubernur-jatim/ | 19 November 2026 Kabupaten Pacitan Raih Penghargaan Terbaik Kinerja Pembiayaan UMKM Prima 2026 Dari Gubernur Jatim Pemerintah Kabupaten Pacitan meraih penghargaan Terbaik dengan kategori Kinerja Pembiayaan UMKM Prima Tah
-- Gelar Bakti sosial Akademi TNI Dan Akpol Bagikan 5000 Sembako | https://pacitankab.go.id/gelar-bakti-sosial-akademi-tni-dan-akpol-bagikan-5000-sembako/ | 9 November 2026 Gelar Bakti sosial Akademi TNI Dan Akpol Bagikan 5000 Sembako Mewakili Bupati Pacitan, Sekretaris Daerah (Sekda) Pacitan Heru Wiwoho hadir dalam acara bakti sosial dalam rangka latihan napak tilas rute ge
-- POPDA Jatim 2026, 82 Atlet Pacitan Bawa Misi Prestasi dan Harga Diri Daerah | https://pacitankab.go.id/popda-jatim-2026-82-atlet-pacitan-bawa-misi-prestasi-dan-harga-diri-daerah/ | 5 November 2026 POPDA Jatim 2026, 82 Atlet Pacitan Bawa Misi Prestasi dan Harga Diri Daerah PACITAN– Sebanyak 82 atlet pelajar Kabupaten Pacitan resmi berangkat menuju Pekan Olahraga Pelajar Daerah (POPDA) Jawa Timur XV 
-- Nyaman Jiwo Beachrun Pacitan 2026 Bidik 1.000 Pelari, Hadirkan Pengalaman Berlari di Jalur Pesisir | https://pacitankab.go.id/nyaman-jiwo-beachrun-pacitan-2026-bidik-1-000-pelari-hadirkan-pengalaman-berlari-di-jalur-pesisir/ | 27 Oktober 2026 Nyaman Jiwo Beachrun Pacitan 2026 Bidik 1.000 Pelari, Hadirkan Pengalaman Berlari di Jalur Pesisir PACITAN – Kabupaten Pacitan bersiap menjadi tuan rumah ajang lari trail bertaraf nasional melalui Nyaman 
-- Jelang Revalidasi UNESCO 2027, Tiga Wilayah Perkuat Kolaborasi Pengelolaan Geopark Gunung Sewu | https://pacitankab.go.id/jelang-revalidasi-unesco-2027-tiga-wilayah-perkuat-kolaborasi-pengelolaan-geopark-gunung-sewu/ | 24 Oktober 2026 Jelang Revalidasi UNESCO 2027, Tiga Wilayah Perkuat Kolaborasi Pengelolaan Geopark Gunung Sewu PACITAN – Pemerintah Kabupaten Pacitan bersama Kabupaten Wonogiri dan Kabupaten Gunungkidul memperkuat koordi
-- Kunker Di Pacitan Gubernur Jatim Gelar Sapa Bansos | https://pacitankab.go.id/kunker-di-pacitan-gubernur-jatim-gelar-sapa-bansos/ | 22 Oktober 2026 Kunker Di Pacitan Gubernur Jatim Gelar Sapa Bansos Pacitan-Dalam rangka Hari Jadi ke-81 Provinsi Jawa Timur dan Hari Santri 2026 pemerintah Provinsi Jawa Timur menggelar Sapa Bansos di Kabupaten Pacitan. 
-- Dipusatkan di Pacitan Gubernur Jatim Pimpin Peringatan Hari Santri Di Pondok Tremas | https://pacitankab.go.id/4507-2/ | 22 Oktober 2026 Dipusatkan di Pacitan Gubernur Jatim Pimpin Peringatan Hari Santri Di Pondok Tremas Pacitan-Peringatan Hari Santri tingkat Provinsi Jawa Timur tahun 2026 digelar di Kabupaten Pacitan. Gubernur Jawa Timur 
-- Mengawali Kunker Di Pacitan Gubernur Jatim Resmikan Proyek Infrastruktur | https://pacitankab.go.id/mengawali-kunker-di-pacitan-gubernur-jatim-resmikan-proyek-infrastruktur/ | 21 Oktober 2026 Mengawali Kunker Di Pacitan Gubernur Jatim Resmikan Proyek Infrastruktur Pacitan-Dalam rangkaian kunjungan kerja di Kabupaten Pacitan, Gubernur Jawa Timur Khofifah Indar Parawansa meresmikan sejumlah infr
+JUDUL: Puncak HKN ke-62, Pemkab Jombang Apresiasi 23 Insan Kesehatan Berprestasi dan Perkuat Layanan Prima - Pemerintah Kabupaten Jombang
+TGL_META: 
+OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/12/5be36f73-cb9f-4f29-bb8b-13bdfa70ac7d.jpg
+GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/12/5be36f73-cb9f-4f29-bb8b-13bdfa70ac7d.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/ac3e48b7-acc5-4e9a-a862-cc65be277837.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
+ISI:
+Puncak HKN ke-62, Pemkab Jombang Apresiasi 23 Insan Kesehatan Berprestasi dan Perkuat Layanan Prima - Pemerintah Kabupaten Jombang
+Beranda
+/
+Berita
+/
+Detail
+Detail Berita
+Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
+ Kembali ke daftar berita
+Kabupaten
+Puncak HKN ke-62, Pemkab Jombang Apresiasi 23 Insan Kesehatan Berprestasi dan Perkuat Layanan Prima
+Pemerintah Kabupaten Jombang menggelar Puncak Peringatan Hari Kesehatan Nasional (HKN) ke-62 bertema "Sehat untuk Semua" di Lapangan Pemkab Jombang, Minggu (6/12/2026).
+ 6 Desember 2026
+ Pemerintah Kabupaten Jombang
+ 63 views
+#Puncak Peringatan Hari Kesehatan Nasional Ke 62 di Kabupaten...
+#Sehat Untuk Semua
+#Jombang Maju dan Sejahtera Untuk Semua
+#Sehat
+#Produktif
+#Sejahtera
+JOMBANGKAB
+ — Pemerintah Kabupaten Jombang menggelar Puncak Peringatan Hari Kesehatan Nasional (HKN) ke-62 bertema 
+"Sehat untuk Semua"
+ di Lapangan Pemkab Jombang, Minggu (6/12/2026).
+Acara yang dihadiri Wakil Bupati Jombang Salmanudin, S.Ag., M.Pd., bersama Asisten ,Staf Ahli dan para Kepala OPD terkait lingkup Pemkab Jombang ini menjadi momentum memperkuat kolaborasi peningkatan layanan kesehatan masyarakat sekaligus pemberian penghargaan kepada 
+23 insan kesehatan berprestasi
+.
+Dalam sambutannya, Wakil Bupati Jombang menegaskan bahwa menjaga kesehatan merupakan kebutuhan dasar sekaligus tanggung jawab bersama.
+"Kepada seluruh insan kesehatan di Kabupaten Jombang, saya menyampaikan apresiasi dan terima kasih sebesar-besarnya atas dedikasi dan pengabdian 
+panjenengan
+ semua. Teruslah bekerja dengan penuh tanggung jawab, profesional, dan selalu kedepankan pelayanan yang prima serta berkualitas," ujar Salmanudin Wakil Bupati Jombang.
+Gus Wabup juga berharap penghargaan bagi 23 insan kesehatan berprestasi dapat memacu semangat pengabdian tenaga medis di seluruh rumah sakit dan puskesmas.
+"Mari kita jadikan peringatan Hari Kesehatan Nasional ke-62 ini sebagai penguat komitmen bersama untuk mewujudkan masyarakat Jombang yang semakin sehat, produktif, dan sejahtera," pungkasnya.
+↑
 
-## DAFTAR https://www.bojonegorokab.go.id/berita
+## https://www.blitarkab.go.id/2026/12/07/pemkab-blitar-gelar-peringatan-hari-disabilitas-internasional-2026-dengan-tema-satu-asa-sejuta-karya/
 STATUS 200
-- Saka Kominfo Bojonegoro Jadi Ruang Generasi Muda Berkreasi Menjawab Tantangan Era Digital | https://bojonegorokab.go.id/berita/10287/saka-kominfo-bojonegoro-jadi-ruang-generasi-muda-berkreasi-menjawab-tantangan-era-digital | 07 Dec 2026 Saka Kominfo Bojonegoro Jadi Ruang Generasi Muda Berkreasi Menjawab Tantangan Era Digital Bojonegorokab.go.id - Rangkaian kegiatan pelatihan Satuan Karya (S...
-- Campurejo Raih Predikat Desa Informatif dari Komisi Informasi Jatim, Perkuat Keterbukaan Berbasis Digital | https://bojonegorokab.go.id/berita/10285/campurejo-raih-predikat-desa-informatif-dari-komisi-informasi-jatim-perkuat-keterbukaan-berbasis-digital | 07 Dec 2026 Campurejo Raih Predikat Desa Informatif dari Komisi Informasi Jatim, Perkuat Keterbukaan Berbasis Digital Bojonegorokab.go.id – Pemerintah Desa Campurejo, Kecamatan/Kabupaten Bojonegoro berhasi...
-- RSUD Temayang Berstatus Akreditasi Utama dari Kementerian Kesehatan, Pelayanan Makin Maksimal | https://bojonegorokab.go.id/berita/10288/rsud-temayang-berstatus-akreditasi-utama-dari-kementerian-kesehatan-pelayanan-makin-maksimal | 07 Dec 2026 RSUD Temayang Berstatus Akreditasi Utama dari Kementerian Kesehatan, Pelayanan Makin Maksimal Bojonegorokab.go.id - RSUD Temayang di Kecamatan Temayang Kabupate...
-- Sapa Warga dan Kader Posyandu, Arumi Bachsin Apresiasi Desa Pilanggede-Balen yang Zero Stunting | https://bojonegorokab.go.id/berita/10286/sapa-warga-dan-kader-posyandu-arumi-bachsin-apresiasi-desa-pilanggede-balen-yang-zero-stunting | 07 Dec 2026 Sapa Warga dan Kader Posyandu, Arumi Bachsin Apresiasi Desa Pilanggede-Balen yang Zero Stunting Bojonegorokab.go.id – Suasana hangat dan penuh keceria...
-- Raih Penghargaan dari KI Jatim, Desa Bareng-Sekar Terus Tingkatkan Kemudahan Akses Layanan Publik | https://bojonegorokab.go.id/berita/10284/raih-penghargaan-dari-ki-jatim-desa-bareng-sekar-terus-tingkatkan-kemudahan-akses-layanan-publik | 07 Dec 2026 Raih Penghargaan dari KI Jatim, Desa Bareng-Sekar Terus Tingkatkan Kemudahan Akses Layanan Publik Bojonegorokab.go.id - Pemerintah Desa Bareng, Kecamatan Sekar, Kabupaten Bojonegoro meraih pr...
-- Cantika Wahono Sambut Kunjungan Ketua PKK Jawa Timur, Tinjau Program Gayatri untuk Ketahahan Pangan Keluarga | https://bojonegorokab.go.id/berita/10283/cantika-wahono-sambut-kunjungan-ketua-pkk-jawa-timur-tinjau-program-gayatri-untuk-ketahahan-pangan-keluarga | 07 Dec 2026 Cantika Wahono Sambut Kunjungan Ketua PKK Jawa Timur, Tinjau Program Gayatri untuk Ketahahan Pangan Keluarga Bojonegorokab.go.id — Ketua Tim Penggerak Pemberdayaan dan K...
-- Bojonegoro Raih Penghargaan Kabupaten Informatif dari Komisi Informasi Jawa Timur | https://bojonegorokab.go.id/berita/10282/bojonegoro-raih-penghargaan-kabupaten-informatif-dari-komisi-informasi-jawa-timur | 06 Dec 2026 Bojonegoro Raih Penghargaan Kabupaten Informatif dari Komisi Informasi Jawa Timur Bojonegorokab.go.id - Keterbukaan informasi publik terus diwujudka...
-- Dorong Ekonomi Produktif, Disnakkan Bojonegoro Jalankan Program Beternak Itik Bagi Warga Miskin | https://bojonegorokab.go.id/berita/10281/dorong-ekonomi-produktif-disnakkan-bojonegoro-jalankan-program-beternak-itik-bagi-warga-miskin | 05 Dec 2026 Dorong Ekonomi Produktif, Disnakkan Bojonegoro Jalankan Program Beternak Itik Bagi Warga Miskin Bojonegorokab.go.id – Satu lagi inovasi Pemkab Bojonegoro un...
-- pemkab@bojonegorokab.go.id | mailto:pemkab@bojonegorokab.go.id | Email pemkab@bojonegorokab.go.id dinkominfo@bojonegorokab.go.id
-- dinkominfo@bojonegorokab.go.id | mailto:dinkominfo@bojonegorokab.go.id | Email pemkab@bojonegorokab.go.id dinkominfo@bojonegorokab.go.id
-- Revisi PERBUP 35 Tahun 2015 | javascript:void(0); | 
+JUDUL: Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
+TGL_META: 
+OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261207-WA0022.jpg?w=625&ssl=1
+GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261207-WA0022.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261207-WA0020-1024x699.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
+ISI:
+Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
+Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
+Upload by Web Admin - Senin, 07 Desember 2026
+Pemkab Blitar
+ – Bupati Blitar Rijanto, M.M., menghadiri peringatan Hari Disabilitas Internasional (HDI) Tahun 2026 bertempat di Pendopo Agung Hand Astasih pada Senin (7/12/2026).
+Kegiatan ini mengusung tema “Satu Asa Sejuta Karya”, acara ini turut dihadiri oleh Wakil Bupati Blitar, perwakilan Forkopimda, Kepala Dinas Sosial, Cabang Dinas Pendidikan, Ketua Baznas, tokoh masyarakat, serta berbagai organisasi penyandang disabilitas seperti PPDI, Pertuni, Gerkatin, Itmi, HWDI, NPCI, dan kelompok batik Rumah Kinasih.
+Dalam sambutannya, Bupati Blitar mengatakan bahwa peringatan Hari Disabilitas Internasional yang diperingati setiap 3 Desember menjadi momentum memperkuat komitmen menghormati, melindungi, dan memenuhi hak penyandang disabilita. Hal ini sesuai Undang-Undang Nomor 8 Tahun 2016.
+“Hak dan kesempatan yang setara tersebut mencakup pendidikan, kesehatan, pekerjaan, aksesibilitas, hingga pelayanan publik, sejalan dengan visi Kabupaten Blitar Berdaya dan Berjaya agar kemajuan daerah dirasakan seluruh warga tanpa terkecuali,”jelasnya.
+Sebagai langkah konkret pada tahun 2026, Pemerintah Kabupaten Blitar telah menyusun Rencana Aksi Daerah Penyandang Disabilitas Tahun 2027–2029 yang rencananya ditindaklanjuti lewat penyusunan rancangan peraturan bupati. Bupati mengapresiasi kepada 11 SLB, para guru, tenaga pendidik, orang tua, keluarga, pendamping, serta berbagai organisasi dan kelompok binaan yang mendampingi anak-anak disabilitas menampilkan seni dan kreativitas.
+Bupati berpesan kepada anak-anak disabilitas agar terus belajar, berlatih, dan berkarya tanpa rasa rendah diri karena setiap individu memiliki keistimewaan serta peluang meraih masa depan yang lebih baik. Melalui peringatan HDI Tahun 2026 Pemerintah Kabupaten Blitar mengajak seluruh pihak untuk terus membangun sinergi dalam menghilangkan stigma dan diskriminasi serta memperluas akses layanan publik yang inklusif.
+“Melalui penyusunan Rencana Aksi Daerah Penyandang Disabilitas (RAT-PD) 2027–2029 dan penyerahan berbagai bantuan sosial, Pemerintah Kabupaten Blitar berkomitmen penuh dalam mewujudkan kemandirian dan kesejahteraan penyandang disabilitas,” Pungkasnya.
+Berita Lainnya
+Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
+Pemkab Blitar Dukung Desa Ngoran dalam Penilaian Lomba Desa Perlindungan PMI
+Wakil Bupati Blitar Hadiri Pengenalan Boxing dan King Boxing di Kesamben
+Pemkab Blitar Gelar Defile Rangkaian HUT Korpri ke 55 dan Peringatan Hakordia
+Bupati Blitar Tekankan Manajemen Talenta dan Disiplin ASN
 
-## DAFTAR https://lamongankab.go.id/portal
+## https://ponorogo.go.id/2026/12/07/jembatan-garuda-buka-konektivitas-wilayah-empat-dukuh-di-desa-besuki-sambit-ponorogo/
 STATUS 200
-- TMMD Akan Kembali Hadir, Perkuat Pembangunan Desa di Lamongan | https://portal.lamongankab.go.id/posting/66130 | TMMD Akan Kembali Hadir, Perkuat Pembangunan Desa di Lamongan Jumat, 04 Desember 2026
-- Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional | https://portal.lamongankab.go.id/posting/66081 | Teruji dan Berdampak, Inovasi Lamongan Teratas di Tingkat Nasional Jumat, 04 Desember 2026
-- Tumbuh di Tengah Keterbatasan | https://portal.lamongankab.go.id/posting/66080 | Tumbuh di Tengah Keterbatasan Jumat, 04 Desember 2026
-- Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI! | https://portal.lamongankab.go.id/posting/66077 | Masih Ingat Gobak Sodor? Yuk, Main Lagi Bareng KORPRI! Jumat, 04 Desember 2026
-- SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel | https://portal.lamongankab.go.id/posting/66076 | Jumat, 04 Desember 2026 SIMAYA, Program Unggulan yang Terbukti Kredibel dan Akuntabel
-- Lamongan Makin Tertata, Makin Megilan! | https://portal.lamongankab.go.id/posting/66075 | Jumat, 04 Desember 2026 Lamongan Makin Tertata, Makin Megilan!
-- Lamongan Sukses Kawal Program IB dan Vaksinasi PMK | https://portal.lamongankab.go.id/posting/66072 | Jumat, 04 Desember 2026 Lamongan Sukses Kawal Program IB dan Vaksinasi PMK
-- Ada Tiga Pondasi Utama di Kota Soto | https://portal.lamongankab.go.id/posting/66128 | Kamis, 03 Desember 2026 Ada Tiga Pondasi Utama di Kota Soto
-- Sekolah Hijau Berprestasi, Adiwiyata Jadi Apresiasi | https://portal.lamongankab.go.id/posting/66074 | Selasa, 01 Desember 2026 Sekolah Hijau Berprestasi, Adiwiyata Jadi Apresiasi
-- KORPRI Tidak Boleh Mager! | https://portal.lamongankab.go.id/posting/65911 | Selasa, 01 Desember 2026 KORPRI Tidak Boleh Mager!
-- KAMPUNG KERAPU LABUHAN, OPTIMIS MENDUNIA | https://portal.lamongankab.go.id/posting/62381 | 
-- LAMONGAN TUAN RUMAH EXTRANAS KE-8 TAHUN 2026 | https://portal.lamongankab.go.id/posting/62379 | 
-- JALAN SEMAKIN MANTAP, JAMULA RAIH PENGHARGAAN DARI IJTI | https://portal.lamongankab.go.id/posting/62375 | 
-- PARADE KEBANGSAAN, GAMBARAN KEHARMONISAN ANTAR ETNIS DI LAMONGAN | https://portal.lamongankab.go.id/posting/62373 | 
-- PERUBAHAN APBD 2026 FOKUS KEBUTUHAN PRIORITAS | https://portal.lamongankab.go.id/posting/62369 | 
-- Edukasi Publik Pelindungan Anak: Tumbuh Aman di Ruang Digital | https://portal.lamongankab.go.id/posting/63047 | 
-- [LIVE] Peringatan Hari Kesatuan Gerak (HKG) ke-54 TP PKK Kabupaten Lamongan Tahun 2026 | https://portal.lamongankab.go.id/posting/63105 | 
-- [LIVE] UPACARA PERINGATAN DETIK DETIK PROKLAMASI HUT KE-81 RI | KABUPATEN LAMONGAN | https://portal.lamongankab.go.id/posting/59675 | 
-- [LIVE ] UPACARA PENURUNAN BENDERA MERAH PUTIH HUT KE-81 | https://portal.lamongankab.go.id/posting/59667 | 
-- [LIVE] Pengukuhan Hafidz Hafidzah | https://portal.lamongankab.go.id/posting/54785 | 
-- Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelola Web Perangkat Daerah Kabupaten Lamongan | https://portal.lamongankab.go.id/posting/56120 | 
-- Keputusan Bupati Kabupaten Lamongan tentang Tim Pengelolaan Pengaduan Pelayanan Publik | https://portal.lamongankab.go.id/posting/54997 | 
-- Pengumuman Resmi Logo Hari Jadi Lamongan (HJL) ke-457 Tahun 2026 | https://portal.lamongankab.go.id/posting/49273 | 
-- Peringatan Keamanan Siber: Domain Spoofing yang Mengatasnamakan Organisasi Perangkat Daerah Pemerintah Kabupaten Lamongan | https://portal.lamongankab.go.id/posting/39839 | 
-- Pengumuman Seleksi Penerimaan Calon Anggota Komisaris PT BPR Bank Daerah Lamongan (Perseroda) Periode Tahun 2025-2030 | https://portal.lamongankab.go.id/posting/37288 | 
-
-## DAFTAR https://tubankab.go.id/berita
-STATUS 0 GAGAL: ConnectTimeout: HTTPSConnectionPool(host='tubankab.go.id', port=443): Max retries exceeded with url: /berita (Caused by ConnectTimeoutError(<HTTPSConnection(host='tubankab.go.id', port=443) at 
-
-## DAFTAR https://ponorogo.go.id/
-STATUS 200
-- Buku Profil 2026 Diluncurkan, Dinas Kominfo dan Statistik Ponorogo Perkuat Fondasi Pembangunan Berbasis Data | https://ponorogo.go.id/2026/12/07/buku-profil-2026-diluncurkan-dinas-kominfo-dan-statistik-ponorogo-perkuat-fondasi-pembangunan-berbasis-data/ | 
-- Jembatan Garuda Buka Konektivitas Wilayah Empat Dukuh di Desa Besuki, Sambit, Ponorogo | https://ponorogo.go.id/2026/12/07/jembatan-garuda-buka-konektivitas-wilayah-empat-dukuh-di-desa-besuki-sambit-ponorogo/ | 
-- Pimpinan DPRD Jatim Turba ke Ponorogo, Ajak Masyarakat Mlaku Bareng | https://ponorogo.go.id/2026/12/06/pimpinan-dprd-jatim-turba-ke-ponorogo-ajak-masyarakat-mlaku-bareng/ | 
-- Klaim Pertama di Indonesia, Kwarcab Pramuka Ponorogo Susun Buku Panduan Kursus Kepramukaan | https://ponorogo.go.id/2026/12/06/klaim-pertama-di-indonesia-kwarcab-pramuka-ponorogo-susun-buku-panduan-kursus-kepramukaan/ | 
-- Kejuaraan Renang Piala Bupati Libatkan Ratusan Atlet Se-Jatim, Pemkab Ponorogo Bidik Potensi Sport Tourism | https://ponorogo.go.id/2026/12/05/kejuaraan-renang-piala-bupati-libatkan-ratusan-atlet-se-jatim-pemkab-ponorogo-bidik-potensi-sport-tourism/ | 
-- Ganti Kata Kasihan dengan Dukungan, Berdayakan Penyandang Disabilitas di Ponorogo agar Mandiri | https://ponorogo.go.id/2026/12/05/ganti-kata-kasihan-dengan-dukungan-berdayakan-penyandang-disabilitas-di-ponorogo-agar-mandiri/ | 
-- Benang Merah Desa Hebat dan Desa Berseri Jawa Timur, 4 Desa di Ponorogo Raih Penghargaan Lingkungan | https://ponorogo.go.id/2026/12/05/benang-merah-desa-hebat-dan-desa-berseri-jawa-timur-4-desa-di-ponorogo-raih-penghargaan-lingkungan/ | 
-- Lagi dan Lagi, Dinas Kominfo Ponorogo Raih Predikat Terbaik Jatim Public Relations Award | https://ponorogo.go.id/2026/12/04/lagi-dan-lagi-dinas-kominfo-ponorogo-raih-predikat-terbaik-jatim-public-relations-award/ | 
-- Redam Gejolak Harga Pangan dan Genjot Transaksi Nontunai, Pemkab Ponorogo Galang Lintas Sektor | https://ponorogo.go.id/2026/12/03/redam-gejolak-harga-pangan-dan-genjot-transaksi-nontunai-pemkab-ponorogo-galang-lintas-sektor/ | 
-- Kearsipan di Dinas Kominfo dan Statistik Ponorogo Sangat Baik, Sisihkan 40 Perangkat Daerah Lainnya | https://ponorogo.go.id/2026/11/30/kearsipan-di-dinas-kominfo-dan-statistik-ponorogo-sangat-baik-sisihkan-40-perangkat-daerah-lainnya/ | 
-- Kabupaten Ponorogo Terbaik Kedua Penyelenggaraan Nama Rupabumi Jawa Timur, Bunda Lisdyarita: Wujud Komitmen Jaga Identitas Daerah | https://ponorogo.go.id/2026/11/10/kabupaten-ponorogo-terbaik-kedua-penyelenggaraan-nama-rupabumi-jawa-timur-bunda-lisdyarita-wujud-komitmen-jaga-identitas-daerah/ | 
-- Karangpatihan dan Bringinan Raih Best Village Government, Ponorogo Borong Penghargaan Radar Madiun Award 2026 | https://ponorogo.go.id/2026/10/02/karangpatihan-dan-bringinan-raih-best-village-government-ponorogo-borong-penghargaan-radar-madiun-award-2026/ | 
-- Plt Bupati Lisdyarita Dapat Hadiah Rp 2 M, Pemkab Ponorogo Terbaik Nasional Layani Akses Pendidikan | https://ponorogo.go.id/2026/08/29/plt-bupati-lisdyarita-dapat-hadiah-rp-2-m-pemkab-ponorogo-terbaik-nasional-layani-akses-pendidikan/ | 
-- Kadinkes Tegaskan Ponorogo Bersih, Aman, Nyaman, Sehat untuk Dihuni | https://ponorogo.go.id/2026/02/05/kadinkes-tegaskan-ponorogo-bersih-aman-nyaman-sehat-untuk-dihuni/ | 
-- Gembok Katresnan Antar Desa Bringinan Juara Nasional Perlindungan Pekerja Migran | https://ponorogo.go.id/2026/01/22/gembok-katresnan-antar-desa-bringinan-juara-nasional-perlindungan-pekerja-migran/ | 
-- Bentuk Posbankum di Seluruh Desa dan Kelurahan, Bunda Lisdyarita Terima Penghargaan | https://ponorogo.go.id/2025/12/12/bentuk-posbankum-di-seluruh-desa-dan-kelurahan-bunda-lisdyarita-terima-penghargaan/ | 
-- Kantor Imigrasi Jadikan Dinas Kominfo dan Statistik Ponorogo Sebagai Mitra Kerja Terbaik | https://ponorogo.go.id/2025/12/11/kantor-imigrasi-jadikan-dinas-kominfo-dan-statistik-ponorogo-sebagai-mitra-kerja-terbaik/ | 
-- Ponorogo Jadi 10 Terbaik di Jatim untuk Coverage Perlindungan Jaminan Sosial Ketenagakerjaan | https://ponorogo.go.id/2025/12/05/ponorogo-jadi-10-terbaik-di-jatim-untuk-coverage-perlindungan-jaminan-sosial-ketenagakerjaan/ | 
-- Pemkab Ponorogo Raih KI Awards Jawa Timur 2025, Lisdyarita Canangkan Naik Peringkat | https://ponorogo.go.id/2025/11/30/pemkab-ponorogo-raih-ki-awards-jawa-timur-2025-lisdyarita-canangkan-naik-peringkat/ | 
-- SADAP (Satu Data Ponorogo) | https://sadap.ponorogo.go.id/ | 
-- JDIH (Jaringan Dokumentasi & Informasi Hukum) | https://jdihprokum.ponorogo.go.id/ | 
-- PPID (Pejabat Pengelola Informasi dan Dokumentasi) | https://ppid.ponorogo.go.id/ | 
-- CSIRT (Computer Security Incident Response Team) Ponorogo | https://csirt.ponorogo.go.id/ | 
-- SP4N-LAPOR! (Layanan Aduan) | https://www.lapor.go.id/ | 
-- LPSE (Layanan Pengadaan Secara Elektronik) | https://spse.inaproc.id/ponorogo | 
-- SIPANDA-UNIK (Sistem Pajak Berbasis NIK) | https://sipandaunik.ponorogo.go.id/ | 
-- SMEP (Sistem Monitoring Evaluasi Pelaporan) | https://smep.ponorogo.go.id/ | 
-- SIMOBI (Sistem Billing Kabupaten Ponorogo) | https://simobi.ponorogo.go.id/ | 
-- Pemerintah Kabupaten Ponorogo | https://facebook.com/pngkab | 
-- Jl. Ir. H Juanda No.198, Tonatan, Kec. Ponorogo, Kabupaten Ponorogo, Jawa Timur 63418 | https://maps.google.com/?q=Jl.+Ir.+H+Juanda+No.198,+Tonatan,+Kec.+Ponorogo,+Kabupaten+Ponorogo,+Jawa+Timur,+63418 | 
-
-## DAFTAR https://ngawikab.go.id/
-STATUS 200
-- Pengumuman Hasil Seleksi Uji Kelayakan dan Kepatutan (UKK) Calon Dewan Pengawas Perusahaan Umum Daerah Sumber Sarana Sentosa Kabupaten Ngawi | https://ngawikab.go.id/2026/11/25/pengumuman-hasil-seleksi-uji-kelayakan-dan-kepatutan-ukk-calon-dewan-pengawas-perusahaan-umum-daerah-sumber-sarana-sentosa-kabupaten-ngawi/ | Pengumuman Hasil Seleksi Uji Kelayakan dan Kepatutan (UKK) Calon Dewan Pengawas Perusahaan Umum Daerah Sumber Sarana Sentosa Kabupaten Ngawi Pengumuman Pemerintah Kabupaten Ngawi menyampaikan pengumuman hasil Seleksi Uji
-- Pengumuman Hasil Seleksi Administrasi dan Jadwal UKK Calon Dewan Pengawas Perusahaan Umum Daerah “Sumber Sarana Sentosa” | https://ngawikab.go.id/2026/11/16/pengumuman-hasil-seleksi-administrasi-dan-jadwal-ukk-calon-dewan-pengawas-perusahaan-umum-daerah-sumber-sarana-sentosa/ | Pengumuman Hasil Seleksi Administrasi dan Jadwal UKK Calon Dewan Pengawas Perusahaan Umum Daerah “Sumber Sarana Sentosa” Pengumuman Pemerintah Kabupaten Ngawi mengumumkan hasil seleksi administrasi dan jadwal Uji Kelayak
-- Pemkab Ngawi Buka Seleksi Calon Dewan Pengawas Perumda Sumber Sarana Sentosa | https://ngawikab.go.id/2026/11/02/pemkab-ngawi-buka-seleksi-calon-dewan-pengawas-perumda-sumber-sarana-sentosa/ | Pemkab Ngawi Buka Seleksi Calon Dewan Pengawas Perumda Sumber Sarana Sentosa Pengumuman Pemerintah Kabupaten Ngawi melalui Panitia Seleksi membuka pendaftaran Calon Dewan Pengawas Perusahaan Umum Daerah (Perumda) Sumber 
-- Pengumuman Hasil Akhir Seleksi Calon Direktur Perumda Air Minum Kabupaten Ngawi “Tirto Kertonegoro” | https://ngawikab.go.id/2026/10/15/pengumuman-hasil-akhir-seleksi-calon-direktur-perumda-air-minum-kabupaten-ngawi-tirto-kertonegoro/ | Pengumuman Hasil Akhir Seleksi Calon Direktur Perumda Air Minum Kabupaten Ngawi “Tirto Kertonegoro” Pengumuman Pemerintah Kabupaten Ngawi menyampaikan pengumuman hasil akhir seleksi Calon Direktur Perusahaan Umum Daerah 
-- Pengumuman Hasil Seleksi Uji Kelayakan dan Kepatutan Calon Direktur Perumda Air Minum Kabupaten Ngawi “Tirto Kertonegoro” | https://ngawikab.go.id/2026/08/27/pengumuman-hasil-seleksi-uji-kelayakan-dan-kepatutan-calon-direktur-perumda-air-minum-kabupaten-ngawi-tirto-kertonegoro/ | Pengumuman Hasil Seleksi Uji Kelayakan dan Kepatutan Calon Direktur Perumda Air Minum Kabupaten Ngawi “Tirto Kertonegoro” Pengumuman Pengumuman Hasil Seleksi Uji Kelayakan dan Kepatutan Calon Direktur Perumda Air Minum K
-- Pengumuman Hasil Seleksi Administrasi Calon Direktur Perumda Air Minum Kabupaten Ngawi “Tirto Kertonegoro” | https://ngawikab.go.id/2026/08/12/pengumuman-hasil-seleksi-administrasi-calon-direktur-perumda-air-minum-kabupaten-ngawi-tirto-kertonegoro/ | Pengumuman Hasil Seleksi Administrasi Calon Direktur Perumda Air Minum Kabupaten Ngawi “Tirto Kertonegoro” Pengumuman Panitia Seleksi Calon Direktur Perumda Air Minum Kabupaten Ngawi “Tirto Kertonegoro” menetapkan 3 pese
-- Instagram 13.4k Followers | https://www.instagram.com/ngawikab/ | 
-- Rumah dr. Krt Radjiman Wedyadiningrat | https://ngawikab.go.id/2018/01/16/rumah-dr-krt-radjiman-widiadiningrat/ | Rumah dr. Krt Radjiman Wedyadiningrat Destinasi Wisata Ngawi , Wisata Ngawi Rumah Peninggalan dr. KRT Radjiman Wediadinngrat ini merupakanm rumah peninggalan tokoh pendiri dan pemrakarsa Badan Pergerakan Usaha Persiapan 
-- Benteng Pendem (Van Den Bosch) Ngawi | https://ngawikab.go.id/2018/01/12/benteng-pendem-van-de-bosch-ngawi/ | Benteng Pendem (Van Den Bosch) Ngawi Destinasi Wisata Ngawi , Wisata Ngawi Benteng Pendem (Van Den Bosch) Ngawi adalah peninggalan pada masa kolonial Belanda, Benteng Pendem ini terletak di Kelurahan Pelem, Kecamatan Nga
-- Sentra Kerajinan Bonggol Jati | https://ngawikab.go.id/2011/08/18/sentra-kerajinan-bonggol-jati/ | Sentra Kerajinan Bonggol Jati Destinasi Wisata Ngawi , Wisata Ngawi Kerajinan yang unik dan mempesona merupakan kesan yang tercipta dan kerajinan gembol kayu jati. Dengan bahan baku berasal dari tonggak kayu jati yang te
+JUDUL: Jembatan Garuda Buka Konektivitas Wilayah Empat Dukuh di Desa Besuki, Sambit, Ponorogo – Pemerintah Kabupaten Ponorogo
+TGL_META: 2026-12-07T08:10:56+00:00
+OG_IMAGE: https://ponorogo.go.id/wp-content/uploads/2026/12/Jembatan-Garuda-Buka-Konektivitas-Wilayah-Empat-Dukuh-di-Desa-Besuki-Sambit-Ponorogo-1170x694.jpg
+GAMBAR: https://ponorogo.go.id/wp-content/themes/warok/assets/logo.png | https://ponorogo.go.id/wp-content/uploads/2026/12/Jembatan-Garuda-Buka-Konektivitas-Wilayah-Empat-Dukuh-di-Desa-Besuki-Sambit-Ponorogo.jpg | https://ponorogo.go.id/wp-content/uploads/2026/12/Jembatan-Garuda-Buka-Konektivitas-Wilayah-Empat-Dukuh-di-Desa-Besuki-Sambit-Ponorogo-2-1170x694.jpg | https://ponorogo.go.id/wp-content/uploads/2026/12/Jembatan-Garuda-Buka-Konektivitas-Wilayah-Empat-Dukuh-di-Desa-Besuki-Sambit-Ponorogo-1-1170x694.jpg
+ISI:
+Jembatan Garuda Buka Konektivitas Wilayah Empat Dukuh di Desa Besuki, Sambit, Ponorogo – Pemerintah Kabupaten Ponorogo
+Jembatan Garuda Buka Konektivitas Wilayah Empat Dukuh di Desa Besuki, Sambit, Ponorogo
+ Kominfo 
+ 7 December 2026 
+ 15:10 WIB
+ 103 
+WARGA empat dukuh di Desa Besuki, Sambit, Ponorogo, bersorak bergembira. Sebab, sudah berdiri tegak Jembatan Garuda yang mengoneksikan wilayah Dukuh Pacar, Dukuh Besuki, Dukuh Ngadirojo, dan Dukuh Pogag. Saking bergembiranya, masyarakat menggelar pertunjukan Gajah-gajahan dan Reog Ponorogo saat peresmian jembatan itu, Minggu (6/12/2026).
+Penjabat (Pj) Kepala Desa (Kades) Besuki Farid Sukotjo mengungkapkan bahwa masyarakat sudah lama menantikan tersedianya prasarana transportasi penghubung wilayah empat dukuh yang yang terhalang sungai. Angin segar datang ketika program nasional pembangunan jembatan yang dijalankan Pemerintah Pusat bersama TNI Angkatan Darat (AD) menjawab kebutuhan warga itu. “Keberadaan Jembatan Garuda memberikan manfaat nyata bagi masyarakat Desa Besuki dan wilayah sekitarnya,” terang Farid.
+FOTO: TIM KOMINFO PONOROGO
+Menurut dia, warga tidak lagi harus berkendara memutar sejauh 1 kilometer ketika hendak menuju dukuh di seberang sungai. Jarak tempuh yang semakin singkat itu memperlancar akses warga ke sekolah, ke pasar, serta memudahkan layanan publik. “Terbukanya akses transportasi ini membawa harapan baru bagi kemajuan pendidikan dan perekonomian,” jelas Farid sembari menyampaikan apresiasi kepada TNI AD.
+Sementara itu, Danramil Sambit Kapten (Arm) Edi Suwito menyampaikan bahwa terwujudnya Jembatan Garuda di Desa Besuki tidak lepas dari kerja sama antara TNI dan masyarakat. Edi mengacungi jempol atas dukungan serta gotong royong warga selama proses pembangunan. “Pekerjaan belum berhenti setelah pembangunan selesai. Masyarakat juga memiliki tanggung jawab untuk menjaga dan merawatnya.
+“Sehingga dapat dimanfaatkan dalam jangka panjang. Kalau ditemukan kerusakan kecil, masyarakat perlu segera bergotong royong memperbaikinya. TNI akan terus bekerja bersama masyarakat dalam mendukung program pemerintah, termasuk pembangunan di wilayah desa hingga pelosok,” ungkapnya dalam peresmian yang juga dihadiri Camat Sambit Bobby Aji Antoni Andy Caroli itu. (kominfo/han)
