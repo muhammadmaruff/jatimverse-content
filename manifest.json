@@ -15870,6 +15870,56 @@
    "jumlah_kata": 208,
    "file_md": "artikel/2026-12-08_ponorogo_jembatan-garuda-besuki.md",
    "status": "butuh_gambar"
+  },
+  {
+   "id": "2026-12-08_ponorogo_buku-profil-2026",
+   "wilayah": "Mataraman",
+   "kabkota": "Kabupaten Ponorogo",
+   "judul": "Pemkab Ponorogo Luncurkan Buku Profil 2026 sebagai Rujukan Data",
+   "url_sumber": [
+    "https://ponorogo.go.id/2026/12/07/buku-profil-2026-diluncurkan-dinas-kominfo-dan-statistik-ponorogo-perkuat-fondasi-pembangunan-berbasis-data/"
+   ],
+   "url_foto_sumber": "https://ponorogo.go.id/wp-content/uploads/2026/12/20275-100kb.jpg",
+   "tgl_terbit_sumber": "2026-12-07",
+   "kredit_foto": "Kominfo Ponorogo",
+   "kategori": "politik",
+   "rubrik": "biar-paham",
+   "tag": [
+    "Buku Profil Ponorogo 2026",
+    "Satu Data Ponorogo",
+    "Kominfo dan Statistik",
+    "Data Pembangunan",
+    "BPS"
+   ],
+   "catatan": "Url sumber disusun dari pola URL situs; judul halaman: Buku Profil 2026 Diluncurkan, Dinas Kominfo dan Statistik Ponorogo Perkuat Fondasi Pembangunan Berbasis Data.",
+   "jumlah_kata": 209,
+   "file_md": "artikel/2026-12-08_ponorogo_buku-profil-2026.md",
+   "status": "butuh_gambar"
+  },
+  {
+   "id": "2026-12-08_nganjuk_nganjuk-mantu-gedhen",
+   "wilayah": "Mataraman",
+   "kabkota": "Kabupaten Nganjuk",
+   "judul": "Nganjuk Mantu Gedhen Pertemukan 40 Pasang Pengantin",
+   "url_sumber": [
+    "https://www.nganjukkab.go.id/detail-kabar/gelar-ajang-nganjuk-mantu-pemkab-nganjuk-hidupkan-ekonomi-kreatif-dan-perkuat-tradisi-budaya"
+   ],
+   "url_foto_sumber": "https://www.nganjukkab.go.id/upload_file/news_image/318569c88efb9d37f8da46e1a68da4e5.jpg",
+   "tgl_terbit_sumber": "2026-12-07",
+   "kredit_foto": "Pemkab Nganjuk",
+   "kategori": "jelajah",
+   "rubrik": "jelajah-jatim",
+   "tag": [
+    "Nganjuk Mantu Gedhen",
+    "Pengantin Massal",
+    "Tradisi Temu Manten",
+    "Ekonomi Kreatif",
+    "Pendopo KRT Sosro Koesoemo"
+   ],
+   "catatan": "",
+   "jumlah_kata": 231,
+   "file_md": "artikel/2026-12-08_nganjuk_nganjuk-mantu-gedhen.md",
+   "status": "butuh_gambar"
   }
  ]
 }
