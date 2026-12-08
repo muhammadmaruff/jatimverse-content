@@ -16413,6 +16413,183 @@
       "jumlah_kata": 288,
       "file_md": "artikel/2026-12-09_malang-kab_bupati-malang-kampus-ub.md",
       "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_kediri-kota_rtlh-faoyan-pojok",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Wali Kota Kediri dan Baznas Perbaiki Rumah Warga Pojok yang Nyaris Roboh",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114308/rumah-faoyan-warga-pojok-tak-lagi-aman-ditempati-mbak-wali-dan-baznas-berikan-bantuan-perbaikan"
+      ],
+      "url_foto_sumber": "https://live.staticflickr.com/65535/55696857419_9b0e69c198.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "RTLH",
+        "Kediri Peduli",
+        "Baznas Kota Kediri",
+        "Vinanda Prameswati",
+        "Kelurahan Pojok"
+      ],
+      "catatan": "Foto Flickr ukuran sedang; cek kualitas saat proses foto.",
+      "jumlah_kata": 234,
+      "file_md": "artikel/2026-12-09_kediri-kota_rtlh-faoyan-pojok.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_kediri-kota_perpustakaan-daerah-baru",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Perpustakaan Daerah Kota Kediri Dibuka Kembali dengan Wajah Baru",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114306/wajah-baru-lebih-modern-perpustakaan-umum-daerah-kota-kediri-resmi-dibuka-dan-tawarkan-ruang-belajar-inklusif"
+      ],
+      "url_foto_sumber": "https://live.staticflickr.com/65535/55696879830_b057363810_z.jpg",
+      "tgl_terbit_sumber": "2026-12-07",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Perpustakaan Umum Daerah",
+        "Literasi",
+        "Kota Kediri",
+        "Ramah Disabilitas",
+        "Vinanda Prameswati"
+      ],
+      "catatan": "Rentang 48 jam: kuota Mataraman tak terpenuhi dalam 24 jam. Terbit 7/12/2026. Foto Flickr ukuran sedang.",
+      "jumlah_kata": 252,
+      "file_md": "artikel/2026-12-09_kediri-kota_perpustakaan-daerah-baru.md",
+      "status": "butuh_gambar",
+      "tanda_48j": true
+    },
+    {
+      "id": "2026-12-09_kediri-kota_apel-atlet-cagar-budaya",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Pemkot Kediri Apresiasi 205 Atlet dan Tetapkan Dua Cagar Budaya",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114307/pimpin-apel-pagi-mbak-wali-tekankan-pembangunan-sdm-literasi-hingga-pelestarian-sejarah"
+      ],
+      "url_foto_sumber": "https://live.staticflickr.com/65535/55696501231_370000cb27.jpg",
+      "tgl_terbit_sumber": "2026-12-07",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "jelajah",
+      "rubrik": "jelajah-jatim",
+      "tag": [
+        "Cagar Budaya",
+        "Popda Jatim",
+        "Peparpeda",
+        "Kormi",
+        "Innovative Government Award 2026"
+      ],
+      "catatan": "Rentang 48 jam. Terbit 7/12/2026. Bagian peluncuran perpustakaan dalam sumber sengaja tidak dimuat (ada di paket tersendiri).",
+      "jumlah_kata": 247,
+      "file_md": "artikel/2026-12-09_kediri-kota_apel-atlet-cagar-budaya.md",
+      "status": "butuh_gambar",
+      "tanda_48j": true
+    },
+    {
+      "id": "2026-12-09_jombang_peringkat-2-pemda-responsif-mbg",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Jombang Raih Peringkat 2 Pemda Responsif Program MBG se-Jatim",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/jombang-raih-peringkat-2-pemda-responsif-program-mbg-tingkat-provinsi-jawa-timur-26489"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/3561342b-70d8-4288-bfe5-87f8b21073cf.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Makan Bergizi Gratis",
+        "BBPMP Jawa Timur",
+        "Kemendikdasmen",
+        "Kabupaten Jombang",
+        "Penghargaan Pendidikan"
+      ],
+      "catatan": "Forum BBPMP Jatim sama dengan paket APS PAUD Surabaya dan nominasi Kabupaten Malang; subjek penghargaan berbeda (MBG). Dipakai karena kuota Mataraman tak terpenuhi dari berita lain berstatus pasti 24 jam.",
+      "jumlah_kata": 263,
+      "file_md": "artikel/2026-12-09_jombang_peringkat-2-pemda-responsif-mbg.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_bojonegoro_dlh-olah-sampah-hijau",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "DLH Bojonegoro Olah Sampah Jadi Kompos untuk Penghijauan",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10291/inovasi-dlh-bojonegoro-menuju-transformasi-green-economy-olah-sampah-untuk-dorong-penghijauan"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/7rjy5xSQcmIhPHyv.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "ekonomi",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Dinas Lingkungan Hidup",
+        "Bank Sampah",
+        "Kompos Bojonegoro",
+        "Green Economy",
+        "Ekonomi Sirkular"
+      ],
+      "catatan": "",
+      "jumlah_kata": 231,
+      "file_md": "artikel/2026-12-09_bojonegoro_dlh-olah-sampah-hijau.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_bojonegoro_jut-swadaya-kaliombo",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Warga Kaliombo Bojonegoro Bangun Jalan Usaha Tani Secara Swadaya",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10292/warga-dusun-jambaran-kaliombo-gotong-royong-bangun-jut-dengan-biaya-mandiri"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/BRLNXxoGQ5jIgTqN.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Jalan Usaha Tani",
+        "Gotong Royong",
+        "Desa Kaliombo",
+        "Purwosari",
+        "Swadaya"
+      ],
+      "catatan": "",
+      "jumlah_kata": 233,
+      "file_md": "artikel/2026-12-09_bojonegoro_jut-swadaya-kaliombo.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_bojonegoro_pembinaan-gayatri-domba",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Penerima GAYATRI dan Domba Kesejahteraan Bojonegoro Dapat Pembinaan",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10293/penerima-program-gayatri-dan-domba-kesejahteraan-ikuti-pembinaan-untuk-tingkatkan-produktivitas"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/4gz2q6BZU28yGOYq.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "GAYATRI",
+        "Domba Kesejahteraan",
+        "Disnakkan Bojonegoro",
+        "Ayam Petelur",
+        "Pengentasan Kemiskinan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 220,
+      "file_md": "artikel/2026-12-09_bojonegoro_pembinaan-gayatri-domba.md",
+      "status": "butuh_gambar"
     }
   ]
 }
