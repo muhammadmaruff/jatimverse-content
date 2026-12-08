@@ -16590,6 +16590,157 @@
       "jumlah_kata": 220,
       "file_md": "artikel/2026-12-09_bojonegoro_pembinaan-gayatri-domba.md",
       "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_pasuruan_operasi-pasar-murah-winongan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Operasi Pasar Murah Diserbu Warga di Tiga Lokasi Kabupaten Pasuruan",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/sediakan-sembako-murah-operasi-pasar-murah-pemkab-pasuruan-diserbu-warga"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/sediakan-sembako-murah-operasi-pasar-murah-pemkab-pasuruan-diserbu-warga/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Operasi Pasar Murah",
+        "Diskoperindag Pasuruan",
+        "Beras SPHP",
+        "Minyakita",
+        "Winongan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 252,
+      "file_md": "artikel/2026-12-09_pasuruan_operasi-pasar-murah-winongan.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_pasuruan_bimtek-ai-bahan-ajar",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Pasuruan Latih 80 Kepala Sekolah dan Guru Memakai AI untuk Bahan Ajar",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/buka-bimtek-pemanfaatan-ai-gus-shobih-dorong-kepala-sekolah-jadi-episentrum-literasi-digital"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/buka-bimtek-pemanfaatan-ai-gus-shobih-dorong-kepala-sekolah-jadi-episentrum-literasi-digital/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Bimtek AI",
+        "SEAMEO SEAMOLEC",
+        "Bahan Ajar Digital",
+        "Shobih Asrori",
+        "Dinas Pendidikan Pasuruan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 245,
+      "file_md": "artikel/2026-12-09_pasuruan_bimtek-ai-bahan-ajar.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_pasuruan_kartu-nip-pedagang-pasar",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Pasuruan Luncurkan Kartu NIP Berbasis QR Code untuk Pedagang Pasar",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/diskoperindag-kabupaten-pasuruan-luncurkan-kartu-nip"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/diskoperindag-kabupaten-pasuruan-luncurkan-kartu-nip/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-07",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Kartu NIP",
+        "Pedagang Pasar",
+        "Diskoperindag Pasuruan",
+        "QR Code",
+        "Retribusi Pasar"
+      ],
+      "catatan": "Rentang 48 jam: kuota Tapal Kuda tak terpenuhi dari berita 24 jam. Terbit 7/12/2026 pukul 18.38.",
+      "jumlah_kata": 230,
+      "file_md": "artikel/2026-12-09_pasuruan_kartu-nip-pedagang-pasar.md",
+      "status": "butuh_gambar",
+      "tanda_48j": true
+    },
+    {
+      "id": "2026-12-09_pasuruan_audit-kearsipan-internal",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Tiga OPD Pasuruan Raih Penghargaan Audit Kearsipan Internal",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/pemkab-pasuruan-apresiasi-opd-mampu-kelola-arsip-secara-tertib-dan-sistematis"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/pemkab-pasuruan-apresiasi-opd-mampu-kelola-arsip-secara-tertib-dan-sistematis/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Audit Kearsipan Internal",
+        "GNSTA",
+        "Sekda Pasuruan",
+        "Dinas Perhubungan",
+        "Tata Kelola Arsip"
+      ],
+      "catatan": "",
+      "jumlah_kata": 228,
+      "file_md": "artikel/2026-12-09_pasuruan_audit-kearsipan-internal.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_sumenep_medco-latih-peternak-petelur",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Medco dan SKK Migas Latih Peternak Ayam Petelur Giligenting",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/perkuat-kemandirian-ekonomi-medco-energi-dan-skk-migas-latih-peternak-ayam-petelur"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/4d0b4b719a138c6913598c473b72e1579fb20c2f.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Peternak Ayam Petelur",
+        "Giligenting",
+        "Medco Energi",
+        "SKK Migas",
+        "Pemberdayaan Masyarakat"
+      ],
+      "catatan": "",
+      "jumlah_kata": 223,
+      "file_md": "artikel/2026-12-09_sumenep_medco-latih-peternak-petelur.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-09_pamekasan_pemulangan-warga-jayapura",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Pamekasan",
+      "judul": "Pemkab Pamekasan Pulangkan Warga yang Mengungsi di Jayapura",
+      "url_sumber": [
+        "https://pamekasankab.go.id/berita/1641/hari-rabu-warga-pamekasan-di-jayapura-dipulangkan"
+      ],
+      "url_foto_sumber": "https://pamekasankab.go.id/img-berita/761796720138.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkab Pamekasan",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Warga Pamekasan",
+        "Jayapura",
+        "Wamena",
+        "Kholilurrahman",
+        "Pemulangan"
+      ],
+      "catatan": "Sumber menyebut 16 warga mengungsi sementara tiket untuk \"14 orang dewasa termasuk 2 balita\"; angka dikutip apa adanya dari sumber.",
+      "jumlah_kata": 200,
+      "file_md": "artikel/2026-12-09_pamekasan_pemulangan-warga-jayapura.md",
+      "status": "butuh_gambar"
     }
   ]
 }
