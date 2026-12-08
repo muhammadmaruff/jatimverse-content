@@ -1,482 +1,155 @@
-## https://www.jombangkab.go.id/berita/jombang-raih-peringkat-2-pemda-responsif-program-mbg-tingkat-provinsi-jawa-timur-26489
-STATUS 200
-JUDUL: Jombang Raih Peringkat 2 Pemda Responsif Program MBG Tingkat Provinsi Jawa Timur - Pemerintah Kabupaten Jombang
-TGL_META: 
-OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/12/3561342b-70d8-4288-bfe5-87f8b21073cf.jpg
-GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/12/3561342b-70d8-4288-bfe5-87f8b21073cf.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/475c0dd8-178f-4fe4-a97f-793829d452ba.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/9dd0e41b-d09f-46a5-bccb-ea51d3dc1285.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
-ISI:
-Jombang Raih Peringkat 2 Pemda Responsif Program MBG Tingkat Provinsi Jawa Timur - Pemerintah Kabupaten Jombang
-Beranda
-/
-Berita
-/
-Detail
-Detail Berita
-Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
- Kembali ke daftar berita
-Kabupaten
-Jombang Raih Peringkat 2 Pemda Responsif Program MBG Tingkat Provinsi Jawa Timur
-Pemerintah Kabupaten (Pemkab) Jombang menorehkan prestasi di tingkat provinsi setelah meraih Peringkat 2 pada kategori Pemerintah Daerah yang Responsif Terhadap Program Makan Bergizi Gratis (MBG) dari Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen). Penghargaan tersebut diberikan dalam ajang "Apresiasi Pemerintah Daerah dan Advokasi Pendidikan Provinsi Jawa Timur Tahun 2026" yang diselenggarakan oleh Balai Besar Penjaminan Mutu Pendidikan (BBPMP) Provinsi Jawa Timur, di Surabaya (8/12/2026).
- 8 Desember 2026
- Pemerintah Kabupaten Jombang
- 31 views
-#Pemerintah Daerah yang Responsif Terhadap Program Makan Berg...
-#Apresiasi
-#Apresiasi Pemerintah Daerah dan Advokasi Pendidikan Provinsi...
-JOMBANGKAB – Pemerintah Kabupaten (Pemkab) Jombang menorehkan prestasi di tingkat provinsi setelah meraih Peringkat 2 pada kategori Pemerintah Daerah yang Responsif Terhadap Program Makan Bergizi Gratis (MBG) dari Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen). Penghargaan tersebut diberikan dalam ajang "Apresiasi Pemerintah Daerah dan Advokasi Pendidikan Provinsi Jawa Timur Tahun 2026" yang diselenggarakan oleh Balai Besar Penjaminan Mutu Pendidikan (BBPMP) Provinsi Jawa Timur, di Surabaya (8/12/2026).
-Piagam penghargaan ditandatangani langsung oleh Kepala BBPMP Provinsi Jawa Timur, Dr. Herdiana, S.T., M.B.A., sebagai bentuk pengakuan atas komitmen dan dukungan nyata Pemkab Jombang dalam mengawal implementasi program prioritas Kemendikdasmen, khususnya pemenuhan gizi peserta didik untuk menunjang kualitas pembelajaran.
-Acara yang diawali penampilan Tari Remo Gagrak Anyar ini dibuka oleh Asisten Pemerintahan dan Kesejahteraan Rakyat (Asisten I) Sekretariat Daerah Provinsi Jawa Timur, Imam Hidayat, yang mewakili Gubernur Jawa Timur sekaligus menyerahkan apresiasi kepada pemerintah daerah berprestasi. Turut hadir jajaran pemangku kepentingan pendidikan se-Jawa Timur, mulai dari unsur DPRD, Sekretaris Daerah, Kepala Dinas Pendidikan dan Kebudayaan, Kepala Badan Perencanaan Pembangunan, Riset, dan Inovasi Daerah (Bapperida), hingga Bunda PAUD dari seluruh kabupaten/kota di Jawa Timur.
-Dr. Herdiana menyampaikan bahwa kegiatan ini menjadi momentum refleksi akhir tahun 2026 sekaligus pijakan menyongsong program pendidikan tahun 2027. Ia menekankan bahwa keberhasilan kebijakan pendidikan diukur dari manfaat nyata yang dirasakan langsung oleh satuan pendidikan, guru, dan peserta didik.
-"Kegiatan ini mempertemukan tiga kebutuhan yang saling menguatkan: menyamakan arah kebijakan, menghargai kerja nyata pemerintah daerah, dan memperluas pilihan pembelajaran yang sesuai dengan kebutuhan sekolah. Penghargaan ini adalah ungkapan terima kasih atas kerja bersama, sekaligus memicu budaya saling belajar antardaerah di Jawa Timur," ujarnya.
-Selain penganugerahan penghargaan, dalam rangkaian kegiatan tersebut, pada (7/12) juga menghadirkan sejumlah diskusi strategis untuk memperkuat koordinasi perencanaan dan pelaksanaan pendidikan daerah. Diantaranya meliputi diskusi panel program pendidikan Jawa Timur bersama jajaran Unit Pelaksana Teknis (UPT) Kemendikdasmen, yakni BBPMP Jatim, Balai Besar Guru dan Tenaga Kependidikan (BBGTK) Jatim, Balai Besar Pengembangan Penjaminan Mutu Pendidikan Vokasi Bidang Otomotif dan Elektronika (BBPPMPV BOE) Malang, serta Balai Bahasa Provinsi Jawa Timur. Diskusi panel perencanaan program pendidikan 2027 guna menyinkronkan kebijakan pusat dan daerah bersama Biro Perencanaan Kemendikdasmen dan Bapperida Provinsi Jawa Timur, serta paparan praktik baik Pembelajaran Kelas Rangkap (PKR) bagi sekolah dengan keterbatasan guru atau jumlah siswa kecil bersama Direktorat PAUD Kemendikdasmen dan Bunda PAUD Kota Surabaya. 
-Melalui capaian Peringkat 2 Pemda Responsif Program MBG ini, Pemkab Jombang diharapkan terus menjaga komitmennya dan menjadi inspirasi bagi daerah lain dalam menghadirkan layanan pendidikan yang bermutu, merata, inklusif, dan berkeadilan bagi anak-anak di Jawa Timur.
-Dari Kabupaten Jombang hadir Kepala Dinas Pendidikan Kabupaten Jombang Dra. Wor Windari, M.Si, bersama perwakilan Pengawas SD, Kepala Sekolah dan Guru, serta Ketua 1 Tim Penggerak PKK Kabupaten Jombang Ning Ema Erfina Salmanudin, yang juga selaku Ketua Pokja Bunda Paud Kabupaten Jombang.
-↑
-
-## https://www.blitarkab.go.id/2026/12/08/pemkab-blitar-perkuat-pengendalian-inflasi-dan-percepatan-digitalisasi-daerah-melalui-high-level-meeting-tpid-dan-tp2dd-2026/
-STATUS 200
-JUDUL: Pemkab Blitar Perkuat Pengendalian Inflasi dan Percepatan Digitalisasi Daerah melalui High Level Meeting TPID dan TP2DD 2026
-TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261208-WA0039.jpg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261208-WA0039.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261208-WA0038-1024x664.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
-ISI:
-Pemkab Blitar Perkuat Pengendalian Inflasi dan Percepatan Digitalisasi Daerah melalui High Level Meeting TPID dan TP2DD 2026
-Pemkab Blitar Perkuat Pengendalian Inflasi dan Percepatan Digitalisasi Daerah melalui High Level Meeting TPID dan TP2DD 2026
-Upload by Web Admin - Selasa, 08 Desember 2026
-Pemkab Blitar
- – Pemerintah Kabupaten Blitar menggelar High Level Meeting Tim Pengendalian Inflasi Daerah (TPID) dan Tim Percepatan dan Perluasan Digitalisasi Daerah (TP2DD) Tahun 2026 yang digelar di Ruang Rapat Candi Penataran Kantor Bupati Blitar di Kanigoro pada Selasa (08/12/2024). Kegiatan ini menjadi langkah strategis untuk memperkuat sinergi dalam menjaga stabilitas harga kebutuhan pokok sekaligus mendorong percepatan digitalisasi transaksi pemerintah daerah.
-Dalam arahannya, Bupati Blitar menyampaikan apresiasi kepada seluruh anggota TPID, TP2DD, dan stakeholder terkait atas kontribusinya. Kabupaten Blitar berhasil memperoleh apresiasi dari Pemerintah Provinsi Jawa Timur sebagai TPID Terkontributif dan daerah dengan Kebijakan Pengendalian Inflasi Terresponsif. Selain itu, Kabupaten Blitar juga meraih penghargaan sebagai kabupaten dengan Indeks Elektronifikasi Transaksi Pemerintah Daerah (ETPD) tertinggi pada Semester I Tahun 2026.
-Bupati Blitar menegaskan bahwa capaian tersebut harus menjadi motivasi untuk terus meningkatkan kinerja dan memberikan manfaat nyata bagi masyarakat. Ia juga meminta TPID memperkuat langkah antisipatif menjelang Natal 2026 dan Tahun Baru 2027 dalam menjaga harga, pasokan, dan kelancaran distribusi bahan pokok. Sementara itu, TP2DD diharapkan terus memperluas digitalisasi pembayaran pajak dan retribusi daerah guna meningkatkan transparansi, akuntabilitas, serta optimalisasi Pendapatan Asli Daerah (PAD).
-Berita Lainnya
-Pemkab Blitar Perkuat Pengendalian Inflasi dan Percepatan Digitalisasi Daerah melalui High Level Meeting TPID dan TP2DD 2026
-Integrity Talks Hakordia 2026, Pemkab Blitar Perkuat Budaya Birokrasi Berintegritas
-Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
-Pemkab Blitar Dukung Desa Ngoran dalam Penilaian Lomba Desa Perlindungan PMI
-Wakil Bupati Blitar Hadiri Pengenalan Boxing dan King Boxing di Kesamben
-
-## https://www.blitarkab.go.id/2026/12/08/integrity-talks-hakordia-2026-pemkab-blitar-perkuat-budaya-birokrasi-berintegritas/
-STATUS 200
-JUDUL: Integrity Talks Hakordia 2026, Pemkab Blitar Perkuat Budaya Birokrasi Berintegritas
-TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261208-WA0034.jpg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261208-WA0034.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/IMG-20261208-WA0032-912x1024.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
-ISI:
-Integrity Talks Hakordia 2026, Pemkab Blitar Perkuat Budaya Birokrasi Berintegritas
-Integrity Talks Hakordia 2026, Pemkab Blitar Perkuat Budaya Birokrasi Berintegritas
-Upload by Web Admin - Selasa, 08 Desember 2026
-Pemkab Blitar
- – Bupati Blitar Drs. H. Rijanto MM menghadiri Forum Integrity Talks dalam rangkaian peringatan Hari Antikorupsi Sedunia (HARKODIA) Tahun 2026 bertempat di Pendopo Hand Asta Sih Kecamatan Srengat, Selasa (08/12/2026).
-Dalam sambutannya, ditekankan bahwa pencegahan korupsi merupakan tanggung jawab seluruh pimpinan perangkat daerah, camat, direktur RSUD, dan direktur BUMD. Setiap proses perencanaan, pengadaan, hingga pelayanan publik harus dilaksanakan secara transparan, akuntabel, profesional, serta bebas dari pungutan liar dan gratifikasi.
-Melalui Integrity Talks, seluruh peserta diajak membangun budaya kerja yang sadar risiko, mengidentifikasi potensi penyimpangan, serta memperkuat pengawasan sejak dini.
-Kegiatan ini diharapkan tidak sekadar menjadi agenda seremonial, tetapi mampu mendorong langkah nyata dalam mewujudkan tata kelola pemerintahan Kabupaten Blitar yang bersih, berintegritas, dan berorientasi pada pelayanan masyarakat. Dengan semangat “Berantas Korupsi untuk Negeri”, Pemkab Blitar terus memperkuat komitmen mewujudkan pemerintahan yang berdaya dan berjaya.
-Berita Lainnya
-Pemkab Blitar Perkuat Pengendalian Inflasi dan Percepatan Digitalisasi Daerah melalui High Level Meeting TPID dan TP2DD 2026
-Integrity Talks Hakordia 2026, Pemkab Blitar Perkuat Budaya Birokrasi Berintegritas
-Pemkab Blitar Gelar Peringatan Hari Disabilitas Internasional 2026 dengan Tema “Satu Asa Sejuta Karya
-Pemkab Blitar Dukung Desa Ngoran dalam Penilaian Lomba Desa Perlindungan PMI
-Wakil Bupati Blitar Hadiri Pengenalan Boxing dan King Boxing di Kesamben
-
-## https://kedirikota.go.id/p/berita/10114306/wajah-baru-lebih-modern-perpustakaan-umum-daerah-kota-kediri-resmi-dibuka-dan-tawarkan-ruang-belajar-inklusif
+## https://kedirikota.go.id/p/berita/10114305/festival-barongan-nusantara-2026-kenalkan-budaya-kepada-generasi-muda
 STATUS 200
 JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
 OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55696879830_b057363810_z.jpg | https://live.staticflickr.com/65535/55696651409_71dc1b9e43_w.jpg | https://live.staticflickr.com/65535/55695481672_4af4bff05f_w.jpg | https://live.staticflickr.com/65535/55696857419_9b0e69c198_n.jpg | https://live.staticflickr.com/65535/55695500277_32db4692f4_n.jpg | https://live.staticflickr.com/65535/55696651389_b88660c910_n.jpg | https://live.staticflickr.com/65535/55696539043_05d45a36e3_n.jpg
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55696837095_c99dff8a4f_w.jpg | https://live.staticflickr.com/65535/55696607574_7e3888d415.jpg | https://live.staticflickr.com/65535/55696836815_c8ec91d700_z.jpg | https://live.staticflickr.com/65535/55696539048_660f93e116_c.jpg | https://live.staticflickr.com/65535/55696857419_9b0e69c198_n.jpg | https://live.staticflickr.com/65535/55695500277_32db4692f4_n.jpg | https://live.staticflickr.com/65535/55696651389_b88660c910_n.jpg
 ISI:
 Website Resmi Pemerintah Kota Kediri
 Beranda
 berita
-Wajah Baru Lebih Modern, Perpustakaan Umum Daerah…
-Wajah Baru Lebih Modern, Perpustakaan Umum Daerah Kota Kediri Resmi Dibuka dan Tawarkan Ruang Belajar Inklusif
+Festival Barongan Nusantara 2026, Kenalkan Budaya…
+Festival Barongan Nusantara 2026, Kenalkan Budaya kepada Generasi Muda
+ berita | 
+ 06/12/2026
+Kesenian tradisional akan terus hidup apabila generasi muda ikut mengenal dan melestarikannya. Hal ini terlihat dalam Festival Barongan Nusantara 2026 bertema Pamor Barong Kediri "Ruwat-Rawat Barong Kediri". Dalam festival ini, generasi muda turut ambil bagian dalam pertunjukan kesenian Barongan.
+Wali Kota Kediri Vinanda Prameswati menyaksikan langsung pertunjukan tersebut, Minggu (6/12/2026) di Uttara Space Pagora Kediri. Mbak Wali mengaku bangga melihat keterlibatan anak-anak muda dalam kegiatan seni budaya. Menurutnya, hal ini menunjukkan bahwa kecintaan terhadap budaya lokal telah tumbuh sejak usia muda. “Festival Barongan ini merupakan wujud kecintaan kita terhadap budaya, khususnya budaya yang ada di Kota Kediri. Ini juga menjadi bentuk komitmen bersama untuk melestarikan sekaligus mewariskannya kepada generasi penerus,” ujarnya.
+Mbak Wali berharap Festival Barongan dapat menjadi ruang bagi para pelaku seni untuk terus berkarya dan mengembangkan kreativitas. Keterlibatan generasi muda juga diharapkan menjadi awal tumbuhnya penerus yang tidak hanya mengenal, tetapi juga memiliki kemauan untuk menjaga kesenian daerah.
+Mbak Wali menambahkan, pertunjukan Barongan tidak hanya menarik dari sisi gerak, kostum, dan musik pengiring. Di dalamnya juga terkandung pesan moral tentang keberanian, kesabaran, dan kebersamaan. Kisah yang ditampilkan mengajarkan bahwa perbedaan bukanlah penghalang untuk bersatu dan melakukan perubahan ke arah yang lebih baik. “Nilai-nilai tersebut hendaknya juga bisa kita terapkan dalam kehidupan sehari-hari. Saya berharap budaya ini terus kita jaga dan kembangkan bersama,” tambahnya.
+Selain sebagai upaya pelestarian budaya, Mbak Wali juga melihat Festival Barongan sebagai kesempatan untuk memperkenalkan kesenian khas Kediri kepada masyarakat yang lebih luas. Semakin banyak budaya lokal ditampilkan dan dikenal, semakin besar pula peluang Kota Kediri menarik minat masyarakat luar daerah untuk berkunjung.
+Pada kesempatan tersebut, Mbak Wali menyampaikan terima kasih dan apresiasi kepada Anggota DPRD Katino beserta seluruh pihak yang telah menginisiasi festival tersebut. Ia berharap kegiatan serupa dapat terus dilaksanakan sebagai upaya menjaga, melestarikan, dan mewariskan budaya lokal kepada generasi penerus.
+Mbak Wali juga menyerahkan hadiah kepada para pemenang sebagai bentuk penghargaan atas penampilan dan kreativitas peserta. Kepada para pemenang, ia berpesan agar terus bersemangat dan tidak berhenti berinovasi. Dengan demikian, para pelaku seni, khususnya generasi muda, dapat terus mengembangkan kemampuan dan memiliki ruang untuk berkarya sehingga kesenian Barongan tetap dikenal serta menjadi bagian dari kebanggaan masyarakat Kota Kediri.
+Turut hadir Wakil Wali Kota Kediri Qowimuddin, Anggota DPRD Katino, Kepala Disbudparpora Un Ahmad Nurdin, Camat Kota Agus Suharyanto, para seniman, budayawan, komunitas jaranan dan barongan, serta tamu undangan lainnya.
+Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
+Berita Terkait
+Semarak Festival Literasi 2026, Mbak Wali Ajak Masyarakat Tingkatkan Budaya Membaca
+Teach to Inspire, Gus Qowim Tanamkan Akhlak dan Optimisme kepada Generasi Muda
+Festival Musik Patrol Malam Takbir 1447 H Meriah, Mbak Wali Dorong Pelestarian Budaya dan Kreativitas Generasi Muda
+Gelar Seminar Kajian Koleksi Museum Airlangga, Disbudparpora Kenalkan Sejarah Pada Generasi Muda
+Festival Sumber Banteng, Cara Kecamatan Pesantren Tarik Wisatawan Masa Depan
+×
+
+## https://kedirikota.go.id/p/berita/10114307/pimpin-apel-pagi-mbak-wali-tekankan-pembangunan-sdm-literasi-hingga-pelestarian-sejarah
+STATUS 200
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55696501231_370000cb27.jpg | https://live.staticflickr.com/65535/55696497631_c30f3ccf48_w.jpg | https://live.staticflickr.com/65535/55695500257_cd640ccf66_z.jpg | https://live.staticflickr.com/65535/55696497621_e611d41cef_z.jpg | https://live.staticflickr.com/65535/55696602148_efecae08e7_c.jpg | https://live.staticflickr.com/65535/55696857419_9b0e69c198_n.jpg | https://live.staticflickr.com/65535/55695500277_32db4692f4_n.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+Pimpin Apel Pagi, Mbak Wali Tekankan Pembangunan SDM,…
+Pimpin Apel Pagi, Mbak Wali Tekankan Pembangunan SDM, Literasi, hingga Pelestarian Sejarah
  berita | 
  07/12/2026
-Suasana baru yang lebih modern dan nyaman kini menyambut masyarakat di Perpustakaan Umum Daerah Kota Kediri, yang berada di Jalan Diponegoro. Wali Kota Kediri Vinanda Prameswati berkeliling untuk melihat koleksi buku dan fasilitas perpustakaan pascarenovasi, Senin (7/12/2026). Hal ini sebagai langkah strategis untuk menarik minat baca sekaligus menumbuhkan budaya literasi sejak dini.
-Wali kota yang akrab disapa Mbak Wali mengungkapkan bahwa rendahnya minat kunjungan generasi muda ke perpustakaan menjadi salah satu tantangan yang mendorong pembaruan fasilitas. Melalui renovasi ini, perpustakaan diharapkan tidak sekadar menjadi tempat singgah atau meminjam buku, melainkan ruang aktivitas bagi pelajar dan masyarakat untuk membaca, mengerjakan tugas, hingga berdiskusi.
-"Alhamdulillah koleksi buku kita saat ini kurang lebih ada 52.000, tidak hanya buku fisik tetapi juga e-book. Di lantai tiga, di pojok, sudah kita sediakan tablet agar pelajar yang ingin membaca lewat gawai juga bisa terfasilitasi," jelas Mbak Wali.
-Ke depan, kenyamanan pengunjung juga akan dilengkapi dengan hadirnya area kafe agar masyarakat dapat bersantai sembari menikmati makanan dan minuman sambil membaca. Seluruh layanan mulai dari masuk ke perpustakaan, membaca, hingga meminjam buku di perpustakaan ini diberikan secara gratis.
-Mbak Wali menambahkan, lantai dua disiapkan untuk mendukung kegiatan diskusi maupun event komunitas dengan fasilitas pendukung seperti LCD guna mendorong kreativitas pengunjung. Perpustakaan ini juga dirancang ramah anak dan ramah disabilitas, sehingga penyandang disabilitas tidak perlu naik ke lantai tiga karena layanan peminjaman buku fisik maupun e-book sudah dapat diakses di lantai satu. Masyarakat dan pelajar sudah dapat berkunjung mulai hari ini dengan jam operasional pukul 08.00 hingga 16.00 WIB, sementara pada akhir pekan (weekend) buka hingga pukul 21.00 WIB.
-"Mari datang ke perpustakaan, adik-adik bisa belajar bersama teman, berdiskusi, dan memanfaatkan koleksi yang ada. Apapun buku yang dicari insyaallah tersedia di sini," ajak Mbak Wali.
-Turut hadir dalam kegiatan tersebut Wakil Wali Kota Kediri Qowimuddin Thoha, Sekretaris Daerah Kota Kediri Endang Kartika Sari, para asisten, staf ahli, kepala OPD, pimpinan BUMD dan BLUD di lingkungan Pemkot Kediri, camat dan lurah se-Kota Kediri, serta jajaran pegawai Pemerintah Kota Kediri.
+Wali Kota Kediri VinandaPrameswati memimpin apel pagi yang diikuti oleh pegawai di lingkungan Pemerintah Kota Kediri, Senin (7/12). Bertempat di Halaman Balaikota Kediri, apel dirangkaikan dengan pelaksanaan delapan agenda strategis Pemerintah Kota Kediri sebagai wujud komitmen dalam membangun sumber daya manusia serta melestarikan warisan sejarah dan budaya.
+Dalam amanatnya, wali kota yang akrab disapa Mbak Wali ini mengawali dengan penyerahan piala dan sertifikat penghargaan Kota Sangat Inovatif yang baru saja diraih Kota Kediri dalam ajang Innovative Government Award (IGA) 2026 dari Kementerian Dalam Negeri. Ia menyampaikan terima kasih atas kerja keras, kolaborasi, dan dukungan seluruh pegawai pemkot serta elemen masyarakat dalam membangun kota.
+Selain prestasi tata kelola pemerintahan, Pemkot Kediri juga memberikan penghargaan kepada 205 atlet berprestasi yang telah mengharumkan nama daerah pada ajang Pekan Olahraga Pelajar Daerah (Popda) XV dan Pekan Paralimpik Pelajar Daerah (Peparpeda) III Jawa Timur. Total dana apresiasi yang dikucurkan mencapai Rp150.000.000 untuk atlet Popda dan Rp27.029.800 untuk atlet Peparpeda.
+"Selamat kepada atlet-atlet kita yang luar biasa telah mengharumkan nama Kota Kediri. Saya berharap apresiasi ini menjadi motivasi untuk terus berlatih dan berjuang, sehingga ke depan tidak hanya berprestasi di tingkat daerah, tetapi juga mampu mengharumkan nama Indonesia di ajang internasional. Selain itu, juga melepas Kontingen Kormi sebanyak 126 atlet ke Forprov III di Jember. Semoga teman-teman atlet membawa nama baik Kota Kediri dan bisa mengantongi banyak medali," ujar Mbak Wali.
+Pada aspek pelestarian sejarah dan budaya, Mbak Wali menyerahkan Surat Keputusan (SK) Wali Kota tentang penetapan cagar budaya kepada dua bangunan bersejarah, yakni Rumah Dinas Residen Kediri (eks Karesidenan Kediri) yang kini difungsikan sebagai gedung kantor UPT PPD Bapenda Jawa Timur Kediri, serta bangunan Lembaga Pemasyarakatan (Lapas) Kediri. Penetapan ini diharapkan menjadi komitmen bersama untuk merawat dan mempertahankan keaslian nilai sejarah bangunan sebagai bagian dari identitas Kota Kediri.
+Penghargaan khusus juga diberikan kepada Soto Pojok atas dedikasinya menjaga kelangsungan kuliner legendaris Kota Kediri selama satu abad. Bertahannya cita rasa selama 100 tahun di dalam bangunan era kolonial tahun 1920 dinilai menjadi perpaduan kekayaan kuliner dan jejak sejarah dalam satu kawasan yang memperkuat potensi wisata kuliner Kediri.
+Di bidang penguatan literasi dan kearsipan, Mbak Wali secara resmi membuka kembali (launching) Perpustakaan Umum Daerah Kota Kediri pascarenovasi fisik dan penataan interior. Dengan wajah baru, perpustakaan ini diproyeksikan menjadi ruang publik yang nyaman, inklusif, dan ramah bagi pelajar maupun keluarga untuk belajar, bertukar pikiran, berkreasi, sekaligus menjadi alternatif rekreasi keluarga yang edukatif serta terjangkau. 
+Bersamaan dengan itu, diserahkan pula bantuan sarana dan prasarana literasi hasil realisasi Musrenbang tahun 2026 berupa masing-masing 202 buku dan satu rak buku untuk Perpustakaan Pustaka Winarta Kelurahan Banaran serta Perpustakaan Umum Kelurahan Ngampel. Pemkot Kediri juga menyerahkan secara simbolis hasil restorasi arsip letter C kelurahan se-Kota Kediri kepada perwakilan lurah, yakni Lurah Ngronggo, guna menyelamatkan catatan sejarah pertanahan dan perkembangan wilayah agar tetap terpelihara dengan baik, mudah dibaca, serta sebagai bagian dari arsip dan sumber informasi pemerintah.
+Menutup arahannya, Mbak Wali menegaskan bahwa pembangunan kota tidak hanya berfokus pada infrastruktur fisik, melainkan juga penguatan kapasitas manusia dan pelestarian pengetahuan serta sejarah. Ia mengajak seluruh Aparatur Sipil Negara (ASN) dan perangkat daerah untuk menutup tahun 2026 dengan kinerja terbaik, semangat pengabdian dan komitmen untuk terus memberikan pelayanan berkualitas kepada masyarakat Kota Kediri.
+"Mari kita perkuat kolaborasi. Jangan bekerja hanya sebatas menggugurkan kewajiban atau menyelesaikan tugas rutin, tetapi hadirkan inovasi dan kerja nyata yang manfaatnya benar-benar dirasakan oleh masyarakat," pungkasnya.
+Selain pegawai di lingkungan Sekretariat Daerah dan DPM PTSP, yang mengikuti apel pagi ini juga pegawai dari Dinas Lingkungan Hidup, Kebersihan, dan Pertamanan (DLHKP), Dinas Perumahan dan Kawasan Permukiman (Perkim), Dinas Kearsipan dan Perpustakaan (Disarpus), serta Kelurahan Mrican, Kelurahan Banjaran, dan Kelurahan Pesantren.
+Turut hadir dalam kegiatan tersebut Wakil Wali Kota Kediri Qowimuddin Thoha, Sekretaris Daerah Kota Kediri Endang Kartika Sari, para asisten, staf ahli, kepala OPD, pimpinan BUMD dan BLUD di lingkungan Pemkot Kediri, camat dan lurah se-Kota Kediri, para atlet Popda dan Peparpeda, serta jajaran pegawai Pemerintah Kota Kediri.
 Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
 Berita Terkait
-Kenalkan Sejarah dan Budaya Sejak Dini, Pemkot Kediri Manfaatkan Museum sebagai Ruang Belajar
-Pekerjaan Rampung Lebih Cepat, Akses Jembatan Kaliombo 1 Kediri Resmi Dibuka Kembali Dua Arah
-Pekerjaan Rampung Lebih Cepat, Akses Jembatan Kaliombo 1 Kediri Resmi Dibuka Kembali Dua Arah
-Pisah Sambut Kepala Kejaksaan Negeri Kota Kediri, Mbak Wali Apresiasi Kinerja dan Perkuat Sinergi
-Mbak Wali Meninjau Operasi Pasar Murni di Kejaksaan Negeri Kota Kediri, Kolaborasi Jaga Stabilitas Harga Jelang Nataru
+Hari Pahlawan 2026, Mbak Wali Ajak Lanjutkan Perjuangan dengan Mewujudkan Kesejahteraan Masyarakat
+Kota Kediri Raih ATM Award 2026, Mbak Wali Tegaskan Pentingnya Deteksi Dini
+Dua Tahun Pemerintahan Prabowo-Gibran, Mbak Wali Harapkan Pembangunan Bermanfaat bagi Masyarakat
+Pimpin Apel Pagi, Mbak Wali Tekankan Percepatan Program dan Penguatan Koordinasi
+Pimpin Upacara Ulang Janji Hari Pramuka ke-65, Gus Qowim Tekankan Pentingnya Adaptasi di Era Digital
 ×
 
-## https://kedirikota.go.id/p/berita/10114308/rumah-faoyan-warga-pojok-tak-lagi-aman-ditempati-mbak-wali-dan-baznas-berikan-bantuan-perbaikan
+## https://kedirikota.go.id/p/berita/10114303/konfercab-xi-pcnu-kota-kediri-jadi-ruang-perumusan-arah-organisasi-mbak-wali-tekankan-program-responsif-bagi-warga
 STATUS 200
 JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
 OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55696857419_9b0e69c198.jpg | https://live.staticflickr.com/65535/55696857429_fea6ab8e74_w.jpg | https://live.staticflickr.com/65535/55697088895_a25c989600_c.jpg | https://live.staticflickr.com/65535/55696686066_10f249126d.jpg | https://live.staticflickr.com/65535/55696857419_9b0e69c198_n.jpg | https://live.staticflickr.com/65535/55695500277_32db4692f4_n.jpg | https://live.staticflickr.com/65535/55696651389_b88660c910_n.jpg
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55694549978_1264f3bf60_z.jpg | https://live.staticflickr.com/65535/55693440137_5594cf7370_w.jpg | https://live.staticflickr.com/65535/55694441046_1998ab1c45.jpg | https://live.staticflickr.com/65535/55696857419_9b0e69c198_n.jpg | https://live.staticflickr.com/65535/55695500277_32db4692f4_n.jpg | https://live.staticflickr.com/65535/55696651389_b88660c910_n.jpg | https://live.staticflickr.com/65535/55696539043_05d45a36e3_n.jpg
 ISI:
 Website Resmi Pemerintah Kota Kediri
 Beranda
 berita
-Rumah Faoyan Warga Pojok Tak Lagi Aman Ditempati,…
-Rumah Faoyan Warga Pojok Tak Lagi Aman Ditempati, Mbak Wali dan Baznas Berikan Bantuan Perbaikan
+Konfercab XI PCNU Kota Kediri Jadi Ruang Perumusan…
+Konfercab XI PCNU Kota Kediri Jadi Ruang Perumusan Arah Organisasi, Mbak Wali Tekankan Program Responsif bagi Warga
  berita | 
- 08/12/2026
-Wali Kota Kediri Vinanda Prameswati melihat langsung kondisi rumah Bapak Faoyan Azhari (42) di Kelurahan Pojok, Kecamatan Mojoroto, yang hampir roboh. Melihat kondisi tersebut, Mbak Wali memberikan bantuan Rumah Tidak Layak Huni (RTLH) senilai Rp20 juta melalui Program Kediri Peduli, hasil kolaborasi Pemerintah Kota Kediri bersama Badan Amil Zakat Nasional (BAZNAS) Kota Kediri. Bantuan tersebut akan digunakan untuk memperbaiki bagian rumah, meliputi atap, dinding, pintu, kusen, jendela, dan sejumlah bagian bangunan lainnya.
-Selama lebih dari dua tahun, Faoyan yang hidup sebatang kara harus tinggal di sebuah gubuk di samping rumah utamanya. Hal ini lantaran, dinding rumahnya banyak yang retak sehingga dikhawatirkan dapat roboh sewaktu-waktu. Rumah tersebut juga belum dilengkapi kamar, dapur, maupun kamar mandi.
-Mbak Wali menyampaikan bahwa rumah merupakan tempat harapan sekaligus ruang pelindung dan tempat beraktivitas sehari-hari. Ia berharap bantuan RTLH ini dapat meningkatkan kenyamanan serta kualitas hidup penerima manfaat seiring upaya bersama mewujudkan hunian yang layak bagi warga Kota Kediri.
-"Kita berharap dengan bantuan ini dapat meningkatkan kenyamanan bagi beliau Bapak Faoyan untuk tinggal di rumahnya sendiri," ujar Mbak Wali.
-Sebagai bentuk kepedulian pribadi, Mbak Wali juga memberikan tambahan bantuan berupa peralatan tidur serta dana sebesar Rp5 juta untuk mendukung pembangunan rumah. Ia menitipkan pesan kepada jajaran camat, lurah, dan tim pelaksana pembangunan agar mengawal proses pembangunan dengan baik sehingga bantuan ini dimanfaatkan sesuai peruntukannya dan menghasilkan bangunan yang berkualitas, aman, serta tidak bocor.
-Kondisi tempat tinggal yang tidak layak dan kebiasaan tidur di luar selama lebih dari dua tahun dinilai berpotensi berdampak pada kesehatan penerima manfaat. Karena itu, Mbak Wali meminta kader kesehatan dan warga sekitar untuk terus mendampingi serta memfasilitasi layanan kesehatan agar penerima manfaat dapat beraktivitas dengan baik.
-Kegiatan tersebut turut dihadiri Plt. Pimpinan BAZNAS, Camat Mojoroto Abdul Rahman, Lurah Pojok Komardiyanto, LSM Saroja Supriyo, penerima manfaat, serta warga sekitar.
+ 05/12/2026
+Wali Kota Kediri Vinanda Prameswati membuka Konferensi Cabang (Konfercab) NU ke-XI PCNU Kota Kediri di Pondok Pesantren HM Al Mahrusiyah III Lirboyo, Kelurahan Ngampel, Sabtu (5/12/2026). Kegiatan yang berlangsung selama dua hari pada 5–6 Desember 2026 ini diikuti ratusan peserta dari berbagai unsur Nahdlatul Ulama di Kota Kediri.
+Pada kesempatan ini, Mbak Wali menuturkan bahwa Konfercab ini menjadi ruang untuk melakukan evaluasi, konsolidasi, sekaligus merumuskan arah perjuangan Nahdlatul Ulama ke depan. Selain menjadi momentum pertanggungjawaban kepengurusan masa khidmat sebelumnya, forum ini juga menjadi kesempatan untuk menyatukan kembali pandangan, gagasan, dan harapan dari seluruh unsur organisasi mulai dari pengurus cabang, MWC, ranting, lembaga, hingga badan otonom.
+?"Tercatat ada 403 peserta yang terlibat dalam Konfercab ini. Hal ini menunjukkan besarnya potensi dan kekuatan organisasi Nahdlatul Ulama di Kota Kediri. Tentu, kekuatan ini akan semakin bermakna apabila diiringi dengan kesatuan visi, soliditas, dan semangat khidmah yang sama," ujarnya.
+?Ia juga mengapresiasi kontribusi besar NU beserta seluruh badan otonomnya dalam kehidupan masyarakat Kota Kediri sejak awal berdirinya hingga kini. Melalui pondok pesantren, madrasah, majelis taklim, lembaga pendidikan, dan berbagai kegiatan sosial keagamaan, NU turut membentuk masyarakat Kediri yang religius, berilmu, serta memiliki kepedulian sosial.
+Pemerintah Kota Kediri, lanjutnya, terbuka untuk terus berkolaborasi dengan PCNU dalam bidang pendidikan, kesehatan, pemberdayaan ekonomi umat, penguatan ketahanan keluarga, hingga kegiatan sosial kemasyarakatan.
+?"Karena kami percaya, semakin kuat sinergi antara pemerintah, ulama, dan masyarakat, maka akan semakin besar pula manfaat yang bisa kita hadirkan bagi warga Kota Kediri. Saya berharap Konfercab ini dapat menjadi ruang untuk merumuskan program-program yang tidak hanya baik di atas kertas, tetapi juga responsif terhadap kebutuhan masyarakat," ujar Mbak Wali.
+Di akhir sambutannya, Mbak Wali menyampaikan terima kasih kepada kepengurusan PCNU masa khidmat 2021–2026 atas pengabdian dan kontribusinya. Ia berharap dari forum ini lahir kepemimpinan yang amanah, berintegritas, dan visioner sehingga mampu memperkuat jam'iyyah, meneguhkan komitmen khidmah, serta menghadirkan kemaslahatan yang lebih luas bagi umat dan Kota Kediri.
+Dalam rangkaian kegiatan tersebut, PCNU Kota Kediri juga memberikan apresiasi kepada sejumlah mitra yang selama ini turut mendukung program-program organisasi. Apresiasi diberikan kepada mitra dari unsur pondok pesantren, lembaga pendidikan, organisasi kemasyarakatan, pengusaha, hingga pemerintahan. Penyerahan apresiasi dilakukan oleh Rais Syuriah PCNU Kota Kediri KH. Abdul Hamid Abdul Qodir.
+Hadir pula Wakil Rais Aam PBNU KH. Anwar Iskandar, Bendahara Umum PBNU KH. Ainun Na'im, Wakil Ketua Rais Syuriah PWNU Jawa Timur KH. Mustaqim Basyari, Dzurriyah Pondok Pesantren Lirboyo KH. An'im Falahuddin Mahrus, KH. Atho'illah Sholahuddin Anwar, Rais Syuriah PCNU Kota Kediri KH. Abdul Hamid Abdul Qodir, Ketua PCNU Kota Kediri KH. Abu Bakar Abdul Jalil, Ketua Panitia Konfercab XI H. Melvien Zainul Asyiqien, para pengasuh pondok pesantren, khususnya keluarga besar Pondok Pesantren Al Mahrusiyah, perwakilan Forkopimda Kota Kediri, Kepala Kantor Kementerian Agama Kota Kediri A. Zamroni, kepala OPD di lingkungan Pemerintah Kota Kediri, segenap pengurus lembaga, badan otonom, MWCNU dan ranting NU se-Kota Kediri, tokoh agama, tokoh masyarakat, serta warga Nahdliyin.
 Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
 Berita Terkait
-Semarak Jalan Santai Kelurahan Bawang, Mbak Wali Ajak Jadikan Olahraga Bagian dari Keseharian
-Bantu Warga Miliki Hunian Layak, Mbak Wali Serahkan Bantuan Sosial RTLH
-Serahkan SK Kenaikan Pangkat ASN, Mbak Wali Ajak Teladani Semangat Juang Pahlawan
-Bangun Kesadaran Jaga Sungai, Mbak Wali Pimpin Kerja Bakti Bersihkan Sungai Kedak
-Semarak Festival Literasi 2026, Mbak Wali Ajak Masyarakat Tingkatkan Budaya Membaca
+Formasya KORMI Kota Kediri Jadi Ruang Masyarakat Kenali dan Nikmati Beragam Olahraga
+Gus Qowim Ajak IPNU-IPPNU Kota Kediri Bangun Organisasi yang Solid dan Berdampak
+Kota Kediri Raih ATM Award 2026, Mbak Wali Tegaskan Pentingnya Deteksi Dini
+Dua Tahun Pemerintahan Prabowo-Gibran, Mbak Wali Harapkan Pembangunan Bermanfaat bagi Masyarakat
+KKA 2026 Jadi Ruang Pelajar Asah Kemampuan dan Raih Prestasi, Mbak Wali Beri Apresiasi Semangat Juang Para Finalis
 ×
 
-## https://kedirikota.go.id/p/berita/10114299/jelang-akhir-tahun-inflasi-kota-kediri-terkendali-di-angka--022-persen
+## https://kedirikota.go.id/p/berita/10114297/bppkad-sabet-juara-i-anugerah-reksa-bandha-kpknl-malang-kategori-lelang-non-eksekusi
 STATUS 200
 JUDUL: Website Resmi Pemerintah Kota Kediri
 TGL_META: 
 OG_IMAGE: 
-GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796282780.jpg | https://live.staticflickr.com/65535/55696857419_9b0e69c198_n.jpg | https://live.staticflickr.com/65535/55695500277_32db4692f4_n.jpg | https://live.staticflickr.com/65535/55696651389_b88660c910_n.jpg | https://live.staticflickr.com/65535/55696539043_05d45a36e3_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796435636.jpg | https://live.staticflickr.com/65535/55696857419_9b0e69c198_n.jpg | https://live.staticflickr.com/65535/55695500277_32db4692f4_n.jpg | https://live.staticflickr.com/65535/55696651389_b88660c910_n.jpg | https://live.staticflickr.com/65535/55696539043_05d45a36e3_n.jpg | https://live.staticflickr.com/65535/55694829155_a23010232e_n.jpg | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_n.jpg
 ISI:
 Website Resmi Pemerintah Kota Kediri
 Beranda
 berita
-Jelang Akhir Tahun, Inflasi Kota Kediri Terkendali…
-Jelang Akhir Tahun, Inflasi Kota Kediri Terkendali di Angka -0,22 Persen
+BPPKAD Sabet Juara I Anugerah Reksa Bandha KPKNL Malang…
+BPPKAD Sabet Juara I Anugerah Reksa Bandha KPKNL Malang Kategori Lelang Non Eksekusi
  berita | 
- 04/12/2026
- Sebagai upaya menjaga stabilitas harga komoditas agar tetap terkendali, Badan Pusat Statistik (BPS) bersama Tim Pengendalian Inflasi Daerah (TPID) Kota Kediri secara rutin melaksanakan pemantauan Indeks Harga Konsumen (IHK) dan disampaikan dalam Press Release Berita Resmi Statistik (BRS) yang digelar oleh BPS Kota Kediri secara daring pada Selasa (1/12).
-Disampaikan oleh Emil Wahyudiono, Kepala BPS Kota Kediri, pada Bulan November, Kota Kediri mengalami deflasi sebesar -0,22%. Angka tersebut lebih rendah dibandingkan deflasi Jawa Timur yakni -0,12% dan nasional -0,04%. Sedangkan secara tahunan, Kota Kediri mengalami inflasi year-on-year sebesar 2,56%.
-Selanjutnya untuk komoditas yang memberikan andil terhadap deflasi bulan November 2026 di Kota Kediri antara lain: daging ayam ras menyumbang deflasi sebesar -0,21%; emas perhiasan sebesar -0,07%; telur ayam ras sebesar -0,03%; bawang putih, jagung manis, cabai rawit, sawi hijau masing-masing sebesar -0,01%.
-Di sisi lain, sejumlah komoditas turut menahan laju deflasi atau mengalami inflasi yaitu: bawang merah dengan andil inflasi sebesar 0,02%; pisang, kacang panjang, kopi bubuk, ikan nila, pepaya, dan pir masing-masing sebesar 0,01%.
-Selain memaparkan kondisi inflasi Bulan November, di kesempatan tersebut, Emil juga menyampaikan beberapa hal yang perlu diwaspadai terjadi pada bulan Desember karena berpotensi mempengaruhi kenaikan harga berbagai komoditas. Diantaranya: ketersediaan stok dan distribusi komoditas beras, daging ayam dan telur ayam ras, serta komoditas pangan lainnya akibat permintaan konsumen.
-"Kami mengimbau agar TPID perlu memperhatikan ketersediaan stok dan distribusi terutama komoditas bahan pangan. Karena melihat tren yang terjadi pada tahun-tahun sebelumnya, terjadi kenaikan permintaan menjelang Natal, tahun baru, dan libur sekolah. Untuk itu, ketersediaan pasokan dan distribusi perlu diperhatikan," ucapnya. 
-Selain peningkatan komoditas bahan pangan, tren tahun sebelumnya juga menunjukkan peningkatan mobilisasi masyarakat saat libur Natal dan tahun baru. Hal itu akan berdampak pada tarif angkutan kereta api, angkutan udara, dan angkutan antarkota. Dengan demikian, intervensi kebijakan pemerintah melalui penyesuaian tarif angkutan akan memberikan pengaruh terhadap besaran inflasi yang terjadi pada Bulan Desember.
-Menanggapi hal tersebut, Rabu (02/12). Kepala Bagian Administrasi Perekonomian sekaligus Sekretaris TPID Kota Kediri, Noviana Rachmawati menyampaikan bahwa kondisi inflasi Kota Kediri pada November 2026 masih dalam kondisi terkendali dan berada dalam rentang sasaran nasional. 
-"Kami melihat deflasi November ini bukan deflasi karena daya beli melemah, tapi lebih karena pasokan komoditas pangan utama membaik. Misalnya Daging ayam ras, telur ayam ras, serta bawang putih, jagung manis, cabai rawit, dan sawi hijau yang jadi penyumbang deflasi. Ini artinya harga pangan yang sempat tinggi di bulan sebelumnya mulai turun dan kembali terjangkau bagi masyarakat," ujar Novi.
-Menanggapi peringatan BPS terkait potensi kenaikan harga di bulan Desember, pihaknya menegaskan TPID Kota Kediri sudah menyiapkan langkah antisipasi. Menurutnya, Desember memang selalu menjadi bulan rawan karena ada Natal, Tahun Baru, dan libur sekolah yang mendorong kenaikan permintaan dan mobilisasi masyarakat.
-"Kami sependapat dengan BPS. Desember itu tantangannya ada di dua hal, stok pangan dan tarif angkutan. Karena itu, kami sudah meminta seluruh anggota TPID untuk memperketat pemantauan," jelasnya.
-Adapun langkah yang disiapkan TPID Kota Kediri antara lain: 
-Berkoordinasi secara intens dengan lintas sektor melalui High level Meeting baik tingkat provinsi yang dilaksanakan pada tanggal 18 November 2026, tingkat mataraman yang dilaksanakan pada tanggal 24 November 2026 maupun tingkat Kota yang dilaksanakan pada tanggal 27 November 2026. Menjaga Stok dan Distribusi Pangan dengan memastikan stok atau ketersediaan beras, daging ayam ras, telur ayam ras, dan komoditas pangan lainnya aman melalui pemantauan yang dilakukan secara rutin ke pasar tradisional dan modern. Menggelar Gerakan Pangan Murah (GPM) mulai tanggal 30 November s.d 4 Desember 2026 di 5 kelurahan. Pantau harga setiap hari melalui aplikasi www. siasat.kedirikota.go.id, jika ada komoditas yang naik tidak wajar, akan segera ditindaklanjuti.
-"Kami mengimbau masyarakat agar tidak perlu panic buying. Stok pangan kita sejauh ini aman, dan TPID akan terus hadir memastikan harga tetap stabil sampai akhir tahun dan bagi masyarakat yang mau liburan saat Nataru, Kami imbau agar merencanakan perjalanan lebih awal” pungkasnya.
+ 05/12/2026
+ Pemerintah Kota Kediri melalui Badan Pengelola Keuangan dan Aset Daerah (BPPKAD) berhasil meraih Juara I Anugerah Reksa Bandha Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL) Malang kategori Lelang Non Eksekusi pada Senin (16/11/2026). Penghargaan ini menjadi bentuk apresiasi atas kinerja Pemerintah Kota Kediri dalam pengelolaan dan pemindahtanganan Barang Milik Daerah (BMD) melalui mekanisme lelang.
+Dikonfirmasi pada Jumat (4/12/2026), Plt.Kepala BPPKAD Kota Kediri, Tetuko Erwin Sukarno, menjelaskan bahwa capaian tersebut tidak terlepas dari upaya konsisten BPPKAD dalam mengoptimalkan pengelolaan aset daerah. Salah satu strategi yang diterapkan yakni setiap tahun BPPKAD menyampaikan surat kepada seluruh Organisasi Perangkat Daerah (OPD) agar mengusulkan barang-barang yang mengalami kerusakan berat kepada Wali Kota Kediri untuk ditindaklanjuti melalui proses pemindahtanganan dengan cara penjualan.
+Selain itu, pihaknya juga aktif menyosialisasikan informasi lelang kepada masyarakat dan calon peserta melalui berbagai media, seperti Instagram, TikTok, serta papan pengumuman. Upaya tersebut dilakukan untuk memperluas jangkauan informasi sehingga semakin banyak masyarakat yang mengetahui dan berkesempatan mengikuti proses lelang.
+"Indikator penilaian dalam penghargaan ini meliputi jumlah lot lelang yang diusulkan untuk pemindahtanganan melalui penjualan serta jumlah penawar lelang," jelasnya.
+Lebih lanjut, Erwin menyampaikan bahwa pelaksanaan lelang BMD turut berkontribusi terhadap optimalisasi nilai ekonomi aset milik daerah. Penjualan aset yang sudah rusak berat atau tidak lagi digunakan menjadi salah satu langkah untuk mengoptimalkan pemanfaatan aset sekaligus menertibkan administrasi pencatatan barang milik daerah.
+Melalui proses penjualan tersebut, aset yang sudah tidak memiliki manfaat bagi operasional pemerintah dapat dikeluarkan dari daftar inventaris sesuai ketentuan. Dengan demikian, pencatatan aset dalam neraca pemerintah daerah dapat mencerminkan kondisi yang sebenarnya.
+Ia juga menjelaskan bahwa penerapan sistem e-lelang memberikan sejumlah manfaat, terutama dari sisi transparansi dan keterbukaan. Penjual dan pembeli tidak perlu bertemu secara langsung, sementara masyarakat yang telah memenuhi persyaratan pendaftaran memiliki kesempatan untuk mengikuti lelang. Selain itu, keterbukaan informasi harga memungkinkan terjadinya persaingan penawaran secara sehat.
+Dalam memastikan pengelolaan dan pemindahtanganan aset daerah berjalan sesuai ketentuan, BPPKAD berpedoman pada Peraturan Menteri Dalam Negeri Nomor 19 Tahun 2016 tentang Pedoman Pengelolaan Barang Milik Daerah. Regulasi tersebut menjadi acuan dalam memastikan seluruh tahapan pemindahtanganan melalui penjualan dilaksanakan sesuai prosedur dan tidak ada tahapan yang terlewati.
+Ke depan, Erwin berkomitmen untuk mempertahankan capaian tersebut dengan mendorong semakin banyak OPD mengusulkan aset yang sudah tidak digunakan atau mengalami kerusakan berat untuk ditindaklanjuti melalui mekanisme penjualan. Setiap usulan yang masuk juga akan segera diproses agar pelaksanaan pemindahtanganan dapat berjalan lebih optimal.
+"Penghargaan ini menjadi apresiasi sekaligus motivasi bagi kami untuk terus meningkatkan pengelolaan Barang Milik Daerah. Harapannya, ke depan semakin banyak aset daerah yang dapat dikelola dan dimanfaatkan secara optimal sesuai dengan ketentuan yang berlaku," pungkasnya.
+Tidak ada artikel terkait
+×
+
+## https://kedirikota.go.id/p/berita/10114301/jalan-sehat-2026-kecamatan-pesantren-perkuat-kebersamaan-dan-budaya-hidup-sehat-di-kota-kediri
+STATUS 200
+JUDUL: Website Resmi Pemerintah Kota Kediri
+TGL_META: 
+OG_IMAGE: 
+GAMBAR: https://kedirikota.go.id/assets/templ/img/logo-pemkot.png | https://live.staticflickr.com/65535/55694414516_c2a6f2613e_z.jpg | https://live.staticflickr.com/65535/55694414521_366e8de7ef_w.jpg | https://live.staticflickr.com/65535/55694414526_64920f2a45.jpg | https://live.staticflickr.com/65535/55696857419_9b0e69c198_n.jpg | https://live.staticflickr.com/65535/55695500277_32db4692f4_n.jpg | https://live.staticflickr.com/65535/55696651389_b88660c910_n.jpg | https://live.staticflickr.com/65535/55696539043_05d45a36e3_n.jpg
+ISI:
+Website Resmi Pemerintah Kota Kediri
+Beranda
+berita
+Jalan Sehat 2026 Kecamatan Pesantren, Perkuat Kebersamaan…
+Jalan Sehat 2026 Kecamatan Pesantren, Perkuat Kebersamaan dan Budaya Hidup Sehat di Kota Kediri
+ berita | 
+ 06/12/2026
+Kolaborasi antara pemerintah, legislatif, dan masyarakat dapat menghadirkan kegiatan yang sesuai dengan kebutuhan warga. Salah satunya melalui Jalan Sehat 2026 Kecamatan Pesantren dalam rangka memperingati Hari Pahlawan. Kegiatan ini berawal dari aspirasi masyarakat yang disampaikan melalui reses anggota DPRD, kemudian diwujudkan melalui kolaborasi berbagai pihak.
+Wali Kota Kediri Vinanda Prameswati memberangkatkan peserta jalan sehat tersebut, Minggu (6/12/2026), di Lapangan Gajah Mada. Kegiatan ini menjadi puncak rangkaian Jalan Sehat 2026 Kecamatan Pesantren yang sebelumnya juga digelar di empat kelurahan di wilayah Kecamatan Pesantren.
+Dalam sambutannya, Mbak Wali menyampaikan bahwa kegiatan jalan sehat tersebut merupakan salah satu bentuk tindak lanjut hasil reses anggota DPRD. Dari berbagai aspirasi yang disampaikan masyarakat, kegiatan jalan sehat menjadi salah satu yang banyak diusulkan. Aspirasi tersebut kemudian diwujudkan melalui kolaborasi berbagai pihak sehingga dapat dinikmati bersama oleh masyarakat.
+Menurut Mbak Wali, kegiatan ini menunjukkan kesadaran masyarakat akan pentingnya hidup sehat. Terlebih, jalan sehat merupakan olahraga sederhana, murah, dan mudah dilakukan oleh siapa saja. “Kesehatan merupakan fondasi dasar dalam melaksanakan pembangunan daerah. Kalau mayoritas masyarakatnya sehat, Insya Allah kotanya juga akan maju. Oleh karena itu, saya berharap kegiatan ini tidak hanya dilaksanakan hari ini, tetapi bisa berlanjut menjadi kebiasaan masyarakat dalam kehidupan sehari-hari,” ujarnya.
+Mbak Wali juga mengajak masyarakat membiasakan berjalan kaki dalam aktivitas sehari-hari, seperti saat pergi ke pasar atau mengantar anak ke sekolah, selama jaraknya memungkinkan. Dengan demikian, jalan sehat tidak hanya menjadi agenda dalam rangka memperingati Hari Pahlawan, tetapi juga menjadi momentum untuk membiasakan masyarakat lebih aktif menjaga kesehatan.
+“Semoga kegiatan ini memberikan banyak manfaat sekaligus memperkuat persatuan dan gotong royong, agar kita dapat terus memberikan kontribusi positif bagi kota kita tercinta,” pungkasnya.
+Dalam kesempatan tersebut, Mbak Wali juga menyerahkan santunan kepada anak-anak yatim. Pada kesempatan itu, Mbak Wali berpesan agar anak-anak rajin belajar dan berdoa, serta menaati nasihat orang tua dan guru di sekolah. Ia juga memberikan motivasi agar mereka terus semangat dalam meraih cita-cita. “Mbak Wali yakin, adik-adik yang hadir di sini Insya Allah semuanya bisa menjadi orang sukses. Serta nantinya mampu membawa perubahan positif, baik bagi Indonesia maupun bagi Kota Kediri tercinta,” pesannya.
+Turut hadir Wakil Ketua DPRD Sudjono Teguh, Ketua Komisi C DPRD Agung Purnomo, Anggota DPRD Yuni Kuswulandari, Sekretaris DPRD Anang Kurniawan, perwakilan LDII, Camat Pesantren beserta tiga pilar kecamatan, para lurah se-Kecamatan Pesantren, serta tamu undangan lainnya.
+Bagian Protokol dan Komunikasi Pimpinan Sekretariat Daerah Kota Kediri
 Berita Terkait
-Stabilitas Harga Terjaga, Inflasi Kota Kediri Oktober 2026 Terendah Se-Jatim
-Wujudkan Akurasi DTSEN, Dinsos Kota Kediri Verifikasi Ulang Ribuan Data
-Jelang Grand Final, Finalis Panji Galuh Kota Kediri Dibekali Dasar Pramuwisata
-Jelang Grand Final, Finalis Panji Galuh Kota Kediri Dibekali Dasar Pramuwisata
-Senyum Ribuan Anak Hiasi Puncak Hari Jadi Kota Kediri ke-1147 dalam Acara Santunan Anak Yatim
+Banaran Bersholawat Perkuat Kerukunan dan Kebersamaan Masyarakat Kota Kediri
+Matapanah Cup Race 2026 Hadirkan Peluang Ekonomi bagi Masyarakat, Perkuat Pembinaan Atlet Balap Motor Kediri
+FKUB Kecamatan Pesantren Dikukuhkan, Kerukunan Antarumat Beragama di Kota Kediri Terus Diperkuat
+Tak Sekadar Suntik Vaksin, BIAS 2026 Jadi Gerakan Bersama Lindungi Anak Kota Kediri
+Festival Kali Brantas V, Mbak Wali: Perguruan Tinggi Berperan Melestarikan Budaya dan Menguatkan Identitas Kota Kediri
 ×
-
-## https://bojonegorokab.go.id/berita/10291/inovasi-dlh-bojonegoro-menuju-transformasi-green-economy-olah-sampah-untuk-dorong-penghijauan
-STATUS 200
-JUDUL: Inovasi DLH Bojonegoro Menuju Transformasi Green Economy, Olah Sampah untuk Dorong Penghijauan
-TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/7rjy5xSQcmIhPHyv.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/7rjy5xSQcmIhPHyv.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/insentif-1.png
-ISI:
-Situs Resmi Pemkab Bojonegoro
-Inovasi DLH Bojonegoro Menuju Transformasi Green Economy, Olah Sampah untuk Dorong Penghijauan
-Inovasi DLH Bojonegoro Menuju Transformasi Green Economy, Olah Sampah untuk Dorong Penghijauan
-Redaksi
-08 Dec 2026
-39 dilihat
- Inovasi DLH Bojonegoro Menuju Transformasi Green Economy, Olah Sampah untuk Dorong Penghijauan
-Bojonegorokab.go.id - Berbagai inovasi dilakukan oleh Dinas Lingkungan Hidup (DLH) Kabupaten Bojonegoro untuk mendukung transformasi green economy dan sustainability. Di antaranya membangun keterpaduan pengelolaan sampah, pemberdayaan masyarakat, dan pengembangan ekosistem penghijauan yang berkelanjutan.
-Kepala DLH Kabupaten Bojonegoro Agus Susetyo memaparkan tiga klasifikasi inovasi yang dilakukan. Pertama, melalui program Satu Desa Satu Bank Sampah (SDSB). Program ini merupakan upaya mendorong pengelolaan sampah berbasis masyarakat. Selain mengurangi timbulan sampah yang berakhir di TPA, program ini juga membuka peluang pemberdayaan ekonomi masyarakat. 
-Kedua, mengintegrasikan pengelolaan sampah organik dengan kegiatan pembibitan tanaman. Salah satu pengembangan inovasi tersebut adalah pemanfaatan sampah daun dan dedaunan hasil kegiatan kebersihan untuk diolah menjadi Kompos Bojonegoro atau Kombo. 
-Kompos tersebut selanjutnya dimanfaatkan untuk pemupukan tanaman di taman-taman RTH serta mendukung kebutuhan pusat pembibitan tanaman di Desa Sukowati, Kecamatan Kapas. 
-"Jadi, terdapat keterkaitan antara pengelolaan sampah dengan upaya penghijauan. Sampah organik yang sebelumnya menjadi residu dapat diolah kembali menjadi sumber daya yang bermanfaat. Inilah salah satu bentuk penerapan ekonomi sirkular di sektor lingkungan," jelasnya, Selasa (8/12/2026).
-Ketiga, membangun ekosistem penghijauan secara berkesinambungan dan kolaboratif melalui penanaman pohon dan peningkatan tutupan ruang terbuka hijau. 
-Melalui berbagai upaya tersebut, lanjutnya, cita-cita besar membangun sebuah ekosistem yang saling terintegrasi. Mulai dari sampah dikelola menjadi sumber daya yang bernilai ekonomi. Lalu hasil pengolahan sampah organik dimanfaatkan kembali untuk pembibitan. Bibit tanaman digunakan untuk memperluas penghijauan.
-"Masyarakat menjadi bagian penting dalam menjaga keberlanjutannya," imbuhnya. 
-Berbagai inovasi yang membentuk peta besar ekosistem hijau ini mengantarkan DLH Kabupaten Bojonegoro meraih penghargaan kategori Inovasi Kebijakan Terbaik Menuju Transformasi Green Economy dan Sustainability saat HUT ke-37 Harian SURYA: Talkshow Sampah dan Green Economy di Jawa Timur. [cs/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 8.741
-Hari ini : 622
-Bulan ini : 190.022
-Tahun ini : 3.091.716
-Total : 36.051.540
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
-
-## https://bojonegorokab.go.id/berita/10292/warga-dusun-jambaran-kaliombo-gotong-royong-bangun-jut-dengan-biaya-mandiri
-STATUS 200
-JUDUL: Warga Dusun Jambaran-Kaliombo Gotong Royong Bangun JUT dengan Biaya Mandiri
-TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/BRLNXxoGQ5jIgTqN.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/BRLNXxoGQ5jIgTqN.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-08-at-153831.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
-ISI:
-Situs Resmi Pemkab Bojonegoro
-Warga Dusun Jambaran-Kaliombo Gotong Royong Bangun JUT dengan Biaya Mandiri
-Warga Dusun Jambaran-Kaliombo Gotong Royong Bangun JUT dengan Biaya Mandiri
-Redaksi
-08 Dec 2026
-78 dilihat
- Warga Dusun Jambaran-Kaliombo Gotong Royong Bangun JUT dengan Biaya Mandiri
-Bojonegorokab.go.id - Semangat gotong royong begitu terasa di Dusun Jambaran, Desa Kaliombo, Kecamatan Purwosari, Kabupaten Bojonegoro. Warga bergotong royong membangun Jalan Usaha Tani (JUT) sepanjang 110 meter dengan mengandalkan swadaya masyarakat, tanpa menggunakan anggaran pemerintah.
-Pembangunan JUT ini berawal dari kebutuhan warga akan akses jalan yang memadai. Jalan tersebut sangat dibutuhkan petani untuk memperlancar mobilitas menuju petak sawahnya sekaligus mengangkut hasil panen. JUT dibangun menggunakan konstruksi precast dengan ukuran panjang 100 sentimeter, lebar 70 sentimeter, dan tinggi 10 sentimeter. 
-Kepala RT 22 Dusun Jambaran, Sunyadin, menjelaskan bahwa pembangunan jalan tersebut merupakan kebutuhan mendesak bagi sekitar 90 kepala keluarga (KK) di wilayahnya. Selama ini, akses jalan menuju lahan pertanian sulit dilalui, terutama ketika musim hujan karena kondisi jalan menjadi becek.
-Menurutnya, lokasi jalan tersebut berada di kawasan Perhutani sehingga pembangunan JUT melalui pengajuan anggaran APBD tidak dapat dilakukan. Kondisi itu mendorong masyarakat berinisiatif mencari solusi dengan membangun jalan secara swadaya.
-“Jalan ini sangat dibutuhkan masyarakat karena menjadi akses utama menuju lahan pertanian. Kalau hujan, jalan yang ada sulit dilewati karena becek. Akhirnya warga sepakat bergotong royong membuat precast dan memasangnya bersama-sama,” ungkap Sunyadin.
-Ia menambahkan, keterlibatan masyarakat dalam pembangunan bukan sekadar untuk mewujudkan akses jalan yang lebih baik, tetapi juga menjadi bentuk investasi bersama bagi kelancaran aktivitas pertanian mereka sendiri.
-Camat Purwosari, Ike Widyaningrum, mengapresiasi inisiatif dan semangat gotong royong masyarakat Dusun Jambaran. Menurutnya, pembangunan JUT secara swadaya tersebut menunjukkan bahwa partisipasi aktif masyarakat menjadi modal sosial yang sangat berharga dalam mendukung pembangunan desa.
-“Ini merupakan contoh positif bagaimana masyarakat mampu mengidentifikasi kebutuhan di lingkungannya, kemudian bersama-sama mencari solusi. Semangat gotong royong seperti ini perlu terus dijaga dan dikembangkan karena manfaatnya dapat dirasakan langsung oleh masyarakat, khususnya para petani,” tuturnya.
-Ia berharap, inisiatif warga Dusun Jambaran dapat menjadi inspirasi bagi desa-desa lain untuk mengoptimalkan potensi kebersamaan dan partisipasi masyarakat dalam pembangunan sesuai kebutuhan dan kemampuan masing-masing wilayah.
-Keberadaan jalan usaha tani tidak hanya berkaitan dengan pembangunan infrastruktur, tetapi juga memiliki dampak terhadap produktivitas dan kesejahteraan petani. Akses yang lebih baik akan memudahkan pengangkutan sarana produksi maupun hasil panen, memperlancar distribusi, serta membantu menekan biaya angkut yang selama ini menjadi salah satu kendala petani.
-Semangat warga Dusun Jambaran menjadi pengingat bahwa pembangunan tidak selalu harus dimulai dari proyek besar. Dari kepedulian, kebersamaan, dan kerja nyata masyarakat, akses pertanian yang bermanfaat bagi banyak keluarga dapat diwujudkan. Gotong royong pun menjadi kekuatan untuk mendukung pertanian dan ketahanan pangan dari tingkat desa.[fif/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 8.741
-Hari ini : 622
-Bulan ini : 190.022
-Tahun ini : 3.091.716
-Total : 36.051.540
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
-
-## https://bojonegorokab.go.id/berita/10293/penerima-program-gayatri-dan-domba-kesejahteraan-ikuti-pembinaan-untuk-tingkatkan-produktivitas
-STATUS 200
-JUDUL: Penerima Program GAYATRI dan Domba Kesejahteraan Ikuti Pembinaan untuk Tingkatkan Produktivitas
-TGL_META: 
-OG_IMAGE: https://bojonegorokab.go.id/storage/uploads/artikel/4gz2q6BZU28yGOYq.jpg
-GAMBAR: https://bojonegorokab.go.id/portal/assets/img/logo-kabupaten.png | https://bojonegorokab.go.id/portal/assets/img/indonesia.png | https://bojonegorokab.go.id/portal/assets/img/english.png | https://bojonegorokab.go.id/storage/uploads/artikel/4gz2q6BZU28yGOYq.jpg | https://bojonegorokab.go.id/storage/photos/shares/whatsapp-image-2026-12-08-at-203225.jpeg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/pemodalan-umkm.jpg | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/Baru/pemodalan-umkm.png | https://bojonegorokab.go.id/storage/photos/shares/ProgramUnggulan/insentif.jpg
-ISI:
-Situs Resmi Pemkab Bojonegoro
-Penerima Program GAYATRI dan Domba Kesejahteraan Ikuti Pembinaan untuk Tingkatkan Produktivitas
-Penerima Program GAYATRI dan Domba Kesejahteraan Ikuti Pembinaan untuk Tingkatkan Produktivitas
-Redaksi
-08 Dec 2026
-24 dilihat
- Penerima Program GAYATRI dan Domba Kesejahteraan Ikuti Pembinaan untuk Tingkatkan Produktivitas
-Bojonegorokab.go.id – Berbagai program pemberdayaan ekonomi produktif terus dilakukan Pemkab Bojonegoro. Salah satunya peningkatan pengetahuan dan keterampilan penerima manfaat program melalui
-Pembinaan Penerima Manfaat Program Gerakan Beternak Ayam Petelur Mandiri (GAYATRI) dan Program Domba Kesejahteraan (PDKT) Tahun 2026.
-Kegiatan Dinas Peternakan dan Perikanan (Disnakkan) tersebut dilaksanakan di Balai Desa Guyangan, Kecamatan Trucuk, Selasa (8/12/2026). Acara ini dihadiri Kepala Disnakkan Bojonegoro Catur Rahayu, Camat Bojonegoro dan Trucuk, serta para Keluarga Penerima Manfaat (KPM) program GAYATRI dan Domba Kesejahteraan dari perwakilan dua kecamatan tersebut.
-Kepala Disnakkan Bojonegoro Catur Rahayu menyampaikan terima kasih kepada seluruh KPM yang telah menjalankan program dengan baik. Ia mengajak para penerima manfaat untuk bersyukur sekaligus memanfaatkan bantuan yang diberikan dengan sebaik-baiknya.
-Menurutnya, program GAYATRI dan Domba Kesejahteraan menyasar masyarakat yang masuk dalam desil 1 hingga 5. Program ini menjadi salah satu upaya pemerintah daerah dalam menurunkan angka kemiskinan sekaligus meningkatkan produktivitas peternakan di Kabupaten Bojonegoro.
-"Kita patut bersyukur karena program ini bisa diterima masyarakat pada desil 1 sampai 5. Tujuannya untuk menurunkan kemiskinan di Bojonegoro. Selain itu, kami berharap program ini bisa meningkatkan produksi telur dan produksi daging," ungkapnya.
-Catur menjelaskan, kebutuhan telur di Kabupaten Bojonegoro pada 2024 tercatat lebih dari 8.000 ton. Melalui berbagai dukungan program, baik dari Disnakkan, pemerintah desa maupun CSR, pemenuhan produksi telur terus didorong. Pada periode 2025–2026, produksi telur disebut telah mencapai lebih dari 6.000 ton atau sekitar 6.800 ton.
-Ia juga menyampaikan bahwa kontribusi produksi telur dari program GAYATRI mencapai 93,62 persen dari produksi telur yang diperoleh KPM.
-Untuk itu, pihaknya berharap para penerima manfaat tetap bersemangat dalam mengembangkan usaha peternakan, sebagaimana KPM pada periode sebelumnya yang telah menjalankan program tersebut.
-"Harapan kami, Bapak Ibu penerima GAYATRI tetap bersemangat seperti KPM-KPM sebelumnya. Semoga setelah menerima program dari Pemkab ini, masyarakat yang berada di desil 1 sampai 5 bisa meningkat desilnya," tambahnya.
-Sementara itu, Camat Trucuk, Adi Santoso, mengajak seluruh penerima manfaat untuk bersama-sama menyukseskan program Pemerintah Kabupaten Bojonegoro, baik GAYATRI maupun Domba Kesejahteraan.
-Ia menyampaikan bahwa bantuan yang diberikan pemerintah tersebut merupakan aset bagi keluarga penerima manfaat yang diharapkan dapat dikembangkan untuk meningkatkan perekonomian keluarga.
-"Melalui kegiatan di Balai Desa Guyangan ini, mari kita bersama-sama menyukseskan program Pemkab Bojonegoro. Baik GAYATRI maupun Domba Kesejahteraan merupakan aset bagi keluarga untuk meningkatkan perekonomian. Harapannya, cita-cita Bojonegoro Bahagia, Makmur, dan Membanggakan dapat tercapai," pungkasnya. [ai/nn]
-Pencarian
-Kontak Kami
-Pemerintah Kabupaten Bojonegoro
-Jl. P. Mas Tumapel No. 1, Bojonegoro - Jawa Timur
-62111
-Telepon
-0353 - 881826
-0353 - 881454
-Fax
-0353 - 884893
-0353 - 882378
-0353 - 887206
-Email
-pemkab@bojonegorokab.go.id
-dinkominfo@bojonegorokab.go.id
-Copyright 2014 PEMKAB BOJONEGORO
-(Redesign 2020)
-Statistik web:
-Kemarin : 8.741
-Hari ini : 622
-Bulan ini : 190.022
-Tahun ini : 3.091.716
-Total : 36.051.540
-×
-17 Program Prioritas
- Pemodalan UMKM
- Insentif GTT dan PTT
- Santunan Duka 2,5 juta
- Perijinan Satu Atap
- Festival Budaya Tahunan
- Revisi PERBUP 35 Tahun 2015
- Green & Smart City
- Kenaikan Honor RT/RW
- Perbaikan Infrastruktur
- Kartu Tani Mandiri Plus
- Sekolah Gratis
- Perda Madin
- Lingkungan Ramah
- Layanan Kesehatan
- 100.000 Lapangan Kerja
- Program Aladin
- Penataan Pasar Tradisional
-×
-Pemodalan UMKM
-×
-Insentif GTT dan PTT
-×
-Santunan Duka 2,5 juta
-×
-Perijinan Satu Atap
-×
-Festival Budaya Tahunan
-×
-Revisi PERBUP 35 Tahun 2015
-×
-Green & Smart City
-×
-Kenaikan Honor RT/RW
-Kenaikan Honor RT/RW
-×
-Perbaikan Infrastruktur
-×
-Kartu Tani Mandiri Plus
-×
-Sekolah Gratis
-×
-Perda Madin
-×
-Lingkungan Ramah
-×
-Layanan Kesehatan
-×
-100.000 Lapangan Kerja
-×
-Program Aladin
-×
-Penataan Pasar Tradisional
