@@ -1,23 +1,43 @@
-## https://www.surabaya.go.id/id/berita/26033
-STATUS 404 
+## DAFTAR https://batukota.go.id/Portal/berita
+STATUS 403 
 
-## https://www.surabaya.go.id/id/berita/26034
-STATUS 404 
+## DAFTAR https://malangkota.go.id/category/highlight/
+STATUS 403 
 
-## https://www.surabaya.go.id/id/berita/26035
-STATUS 404 
+## DAFTAR https://malangkab.go.id/
+STATUS 200
+- Wakil Bupati Malang Hadiri Apresiasi Pemerintah Daerah dan Advokasi Pendidikan Jawa Timur 2026, Kabupaten Malang Raih Tiga Nominasi | https://malangkab.go.id/Content/detail/wakil-bupati-malang-hadiri-apresiasi-pemerintah-daerah-dan-advokasi-pendidikan-jawa-timur-2026-kabupaten-malang-raih-tiga-nominasi | Wakil Bupati Malang Hadiri Apresiasi Pemerintah Daerah dan Advokasi Pendidikan Jawa Timur 2026, Kabupaten Malang Raih Tiga Nominasi BY ADMIN 08 Dec 2026 20 MINS
+- Dari Desa Menembus Panggung Inovasi, Bupati Malang Ajak Kampus Bersinergi Wujudkan Daerah Mandiri dan Sejahtera | https://malangkab.go.id/Content/detail/dari-desa-menembus-panggung-inovasi-bupati-malang-ajak-kampus-bersinergi-wujudkan-daerah-mandiri-dan-sejahtera | Kabupaten Malang Dari Desa Menembus Panggung Inovasi, Bupati Malang Ajak Kampus Bersinergi Wujudkan Daerah Mandiri dan Sejahtera BY ADMIN 08 Dec 2026
+- Bupati Malang Bersama Wabup dan Sekda Melayat Korban Tragedi Pasar Singosari, Dua Nyawa Melayang dalam Musibah Runtuhnya Balkon Beton | https://malangkab.go.id/Content/detail/bupati-malang-bersama-wabup-dan-sekda-melayat-korban-tragedi-pasar-singosari-dua-nyawa-melayang-dalam-musibah-runtuhnya-balkon-beton | Kabupaten Malang Bupati Malang Bersama Wabup dan Sekda Melayat Korban Tragedi Pasar Singosari, Dua Nyawa Melayang dalam Musibah Runtuhnya Balkon Beton BY ADMIN 08 Dec 2026
+- Bupati Malang Dampingi Gubernur Jatim Takziah ke Rumah Duka Korban Ambruknya Pasar Singosari di Singosari dan Karangploso | https://malangkab.go.id/Content/detail/bupati-malang-dampingi-gubernur-jatim-takziah-ke-rumah-duka-korban-ambruknya-pasar-singosari-di-singosari-dan-karangploso | Kabupaten Malang Bupati Malang Dampingi Gubernur Jatim Takziah ke Rumah Duka Korban Ambruknya Pasar Singosari di Singosari dan Karangploso BY ADMIN 07 Dec 2026
+- Bupati Malang Dampingi Gubernur Jatim Tinjau Pasar Singosari, Pedagang Terdampak Disiapkan Tempat Jualan Sementara | https://malangkab.go.id/Content/detail/bupati-malang-dampingi-gubernur-jatim-tinjau-pasar-singosari-pedagang-terdampak-disiapkan-tempat-jualan-sementara | Kabupaten Malang Bupati Malang Dampingi Gubernur Jatim Tinjau Pasar Singosari, Pedagang Terdampak Disiapkan Tempat Jualan Sementara BY ADMIN 07 Dec 2026
+- Sampaikan Apresiasi dan Penghargaan, Bupati Malang Optimis Perumda Tirta Kanjuruhan Terus Berkembang dan Berkontribusi Besar Pembangunan Kab | https://malangkab.go.id/Content/detail/sampaikan-apresiasi-dan-penghargaan-bupati-malang-optimis-perumda-tirta-kanjuruhan-terus-berkembang-dan-berkontribusi-besar-pembangunan-kabupaten-malang | Kabupaten Malang Sampaikan Apresiasi dan Penghargaan, Bupati Malang Optimis Perumda Tirta Kanjuruhan Terus Berkembang dan Berkontribusi Besar Pembangunan Kabupaten Malang BY ADMIN 07 Dec 2026
+- Usulan Wilayah Pertambangan Rakyat (WPR) | https://drive.google.com/file/d/1pUQ7PJG7XgvzapFc7ZcGYAzqf0q-Ju06/view?usp=sharing | 06 Aug 2025 Usulan Wilayah Pertambangan Rakyat (WPR) Lihat Pengumuman
 
-## https://www.surabaya.go.id/id/berita/26036
-STATUS 404 
+## DAFTAR https://mojokertokota.go.id/
+STATUS 200
+- DINAS KOMUNIKASI DAN INFORMATIKA | https://diskominfo.mojokertokota.go.id/ | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH | https://bapperida.mojokertokota.go.id/ | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA | https://bkd.mojokertokota.go.id | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH | https://bpkpd.mojokertokota.go.id | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- Bagian Kesejahteraan Rakyat | https://bag-kesra.mojokertokota.go.id | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- Bagian Pengadaan Barang/Jasa dan Pembangunan | https://bag-pbjp.mojokertokota.go.id | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- Bagian Perekonomian dan Sumber Daya Alam | https://bag-perkomsumda.mojokertokota.go.id | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- DINAS KETAHANAN PANGAN DAN PERTANIAN | https://dkpp.mojokertokota.go.id/ | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- DINAS PEKERJAAN UMUM, PENATAAN RUANG, PERUMAHAN RAKYAT DAN KAWASAN PERMUKIMAN | https://dpupr.mojokertokota.go.id/ | Sekretariat DPRD DINAS KOMUNIKASI DAN INFORMATIKA BADAN PERENCANAAN PEMBANGUNAN, RISET DAN INOVASI DAERAH BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA BADAN PENGELOLAAN KEUANGAN DAN PENDAPATAN DAERAH Inspektora
+- DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL | https://dispenduk.mojokertokota.go.id/ | DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL DINAS KOPERASI, USAHA KECIL DAN MENENGAH, PERINDUSTRIAN DAN PERDAGANGAN PPID KOTA MOJOKERTO DINAS PENANAMAN MODAL, PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA DINAS SOSIAL, PEMBE
+- DINAS KOPERASI, USAHA KECIL DAN MENENGAH, PERINDUSTRIAN DAN PERDAGANGAN | https://disperindag.mojokertokota.go.id/ | DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL DINAS KOPERASI, USAHA KECIL DAN MENENGAH, PERINDUSTRIAN DAN PERDAGANGAN PPID KOTA MOJOKERTO DINAS PENANAMAN MODAL, PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA DINAS SOSIAL, PEMBE
+- DINAS PENANAMAN MODAL, PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA | https://dpmptsp.mojokertokota.go.id/site/ | DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL DINAS KOPERASI, USAHA KECIL DAN MENENGAH, PERINDUSTRIAN DAN PERDAGANGAN PPID KOTA MOJOKERTO DINAS PENANAMAN MODAL, PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA DINAS SOSIAL, PEMBE
+- DINAS SOSIAL, PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK | https://dinsos.mojokertokota.go.id | DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL DINAS KOPERASI, USAHA KECIL DAN MENENGAH, PERINDUSTRIAN DAN PERDAGANGAN PPID KOTA MOJOKERTO DINAS PENANAMAN MODAL, PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA DINAS SOSIAL, PEMBE
+- SATUAN POLISI PAMONG PRAJA | https://satpolpp.mojokertokota.go.id | DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL DINAS KOPERASI, USAHA KECIL DAN MENENGAH, PERINDUSTRIAN DAN PERDAGANGAN PPID KOTA MOJOKERTO DINAS PENANAMAN MODAL, PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA DINAS SOSIAL, PEMBE
+- DINAS PERPUSTAKAAN DAN KEARSIPAN | https://dispusip.mojokertokota.go.id  | DINAS PERPUSTAKAAN DAN KEARSIPAN DINAS PENDIDIKAN DAN KEBUDAYAAN DINAS KESEHATAN, PENGENDALIAN PENDUDUK DAN KELUARGA BERENCANA DINAS LINGKUNGAN HIDUP DINAS KEPEMUDAAN, OLAHRAGA DAN PARIWISATA
+- DINAS PENDIDIKAN DAN KEBUDAYAAN | https://disdikbud.mojokertokota.go.id/ | DINAS PERPUSTAKAAN DAN KEARSIPAN DINAS PENDIDIKAN DAN KEBUDAYAAN DINAS KESEHATAN, PENGENDALIAN PENDUDUK DAN KELUARGA BERENCANA DINAS LINGKUNGAN HIDUP DINAS KEPEMUDAAN, OLAHRAGA DAN PARIWISATA
+- DINAS KESEHATAN, PENGENDALIAN PENDUDUK DAN KELUARGA BERENCANA | https://dinkesppkb.mojokertokota.go.id | DINAS PERPUSTAKAAN DAN KEARSIPAN DINAS PENDIDIKAN DAN KEBUDAYAAN DINAS KESEHATAN, PENGENDALIAN PENDUDUK DAN KELUARGA BERENCANA DINAS LINGKUNGAN HIDUP DINAS KEPEMUDAAN, OLAHRAGA DAN PARIWISATA
+- DINAS KEPEMUDAAN, OLAHRAGA DAN PARIWISATA | https://disporapar.mojokertokota.go.id/ | DINAS PERPUSTAKAAN DAN KEARSIPAN DINAS PENDIDIKAN DAN KEBUDAYAAN DINAS KESEHATAN, PENGENDALIAN PENDUDUK DAN KELUARGA BERENCANA DINAS LINGKUNGAN HIDUP DINAS KEPEMUDAAN, OLAHRAGA DAN PARIWISATA
+- TOURISM INFORMATION CENTRE (TIC) | https://disporapar.mojokertokota.go.id/tourism/ | TOURISM INFORMATION CENTRE (TIC) GUIDE BOOK WISATA
 
-## https://www.surabaya.go.id/id/berita/26037
-STATUS 404 
+## DAFTAR https://www.sidoarjokab.go.id/berita?page=1
+STATUS 403 
 
-## https://www.surabaya.go.id/id/berita/26038
-STATUS 404 
-
-## https://www.surabaya.go.id/id/berita/26039
-STATUS 404 
-
-## https://www.surabaya.go.id/id/berita/26040
-STATUS 404 
+## DAFTAR https://gresikkab.go.id/berita
+STATUS 403 
