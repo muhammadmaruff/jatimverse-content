@@ -3090,7 +3090,7 @@
       "file_md": "artikel/2026-11-09_mataraman_wisata-petik-jeruk-ngampungan-jombang.md",
       "jumlah_kata": 270,
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: RuntimeError: tidak bisa ≤100 KB"
     },
     {
       "id": "2026-11-09_pantura_udeng-semolo-gandring-lamongan",
@@ -4896,7 +4896,7 @@
       "file_md": "artikel/2026-11-13_pantura_ucapan-hari-jadi-tuban-tanaman-rth.md",
       "kredit_foto": "Pemkab Tuban",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: RuntimeError: tidak bisa ≤100 KB",
       "kategori": "politik",
       "rubrik": "suara-arek",
       "tag": [
@@ -10740,7 +10740,7 @@
         "DBH CHT",
         "Sukosewu"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/S3Q4PPTdKYifFrkd.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "judul": "Operasi Cukai Ilegal di Sukosewu Bojonegoro Tak Temukan Rokok Tanpa Pita",
       "jumlah_kata": 224,
       "file_md": "artikel/2026-11-28_pantura_operasi-cukai-ilegal-sukosewu.md",
@@ -10766,7 +10766,7 @@
         "Disbudpar Bojonegoro",
         "UMKM"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/FwID62u688C76pSe.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "judul": "80 Siswa SMKN Purwosari Belajar Membuat Ledre Khas Bojonegoro",
       "jumlah_kata": 233,
       "file_md": "artikel/2026-11-28_pantura_pelatihan-ledre-smkn-purwosari.md",
@@ -10829,7 +10829,7 @@
         "Kedewan",
         "Pelayanan publik"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/jsnj85toucP4brl9.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "judul": "Pemkab Bojonegoro Tindak Lanjuti Keluhan Aspal Jembatan di Desa Beji",
       "jumlah_kata": 214,
       "file_md": "artikel/2026-11-28_pantura_aspal-jembatan-beji-kedewan.md",
@@ -10855,7 +10855,7 @@
         "BPS",
         "Satu Data Indonesia"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/d0G2fF85va4NgkFv.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "judul": "Bojonegoro Raih Predikat Baik pada Evaluasi Statistik Sektoral 2026",
       "jumlah_kata": 212,
       "file_md": "artikel/2026-11-28_pantura_epss-2026-bojonegoro-ips-289.md",
@@ -11772,7 +11772,7 @@
       "jumlah_kata": 236,
       "file_md": "artikel/2026-11-30_pantura_pasar-rakyat-pass-isya-gondang-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/AyYeQcSaVBtUB4H4.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-11-30_pantura_batik-gejabaleng-motif-baru-bojonegoro",
@@ -11798,7 +11798,7 @@
       "jumlah_kata": 236,
       "file_md": "artikel/2026-11-30_pantura_batik-gejabaleng-motif-baru-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/HJYvm8xWwSFoSbN0.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-11-30_pantura_tanam-pohon-perhutani-temayang-bojonegoro",
@@ -11824,7 +11824,7 @@
       "jumlah_kata": 241,
       "file_md": "artikel/2026-11-30_pantura_tanam-pohon-perhutani-temayang-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/hu2HVZgk5JQV2wqy.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-11-30_mataraman_mamamia-kolase-2026-pendopo-jombang",
@@ -11924,7 +11924,7 @@
       "jumlah_kata": 237,
       "file_md": "artikel/2026-11-30_pantura_haul-akbar-al-khidmat-kapas-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/1rrb4S9ys80rsV2G.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-11-30_madura_danrem-084-kdkmp-sumenep-progres-70-persen",
@@ -12983,7 +12983,7 @@
       "jumlah_kata": 201,
       "file_md": "artikel/2026-12-02_pantura_apresiasi-13-perusahaan-tsp-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/t8DpuU6MSTcAJlwp.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-12-02_pantura_porkorpri-lamongan-2026",
@@ -13335,7 +13335,7 @@
       "jumlah_kata": 229,
       "file_md": "artikel/2026-12-03_pantura_sembilan-sekolah-adiwiyata-bojonegoro-2026.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/NiE0GxfshcW92apL.png (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-12-03_pantura_bea-cukai-bojonegoro-musnahkan-rokok-ilegal",
@@ -13361,7 +13361,7 @@
       "jumlah_kata": 279,
       "file_md": "artikel/2026-12-03_pantura_bea-cukai-bojonegoro-musnahkan-rokok-ilegal.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/3jl5MeHR22AmGyDg.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-12-03_pantura_fgd-cegah-perundungan-sekolah-bojonegoro",
@@ -13387,7 +13387,7 @@
       "jumlah_kata": 253,
       "file_md": "artikel/2026-12-03_pantura_fgd-cegah-perundungan-sekolah-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/nOfJDVXWoCTwL2Jl.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-12-03_mataraman_puting-beliung-bagor-wilangan-nganjuk",
@@ -13450,7 +13450,7 @@
       "jumlah_kata": 236,
       "file_md": "artikel/2026-12-03_mataraman_pppk-paruh-waktu-disdik-kota-kediri-dibina.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg"
     },
     {
       "id": "2026-12-03_mataraman_mapan-bestari-kelurahan-rejomulyo-kota-kediri",
@@ -13476,7 +13476,7 @@
       "jumlah_kata": 232,
       "file_md": "artikel/2026-12-03_mataraman_mapan-bestari-kelurahan-rejomulyo-kota-kediri.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685388539_3eec833d4f_z.jpg"
     },
     {
       "id": "2026-12-03_pantura_khofifah-tanam-pohon-tebar-ikan-sman-3-bojonegoro",
@@ -13502,7 +13502,7 @@
       "jumlah_kata": 241,
       "file_md": "artikel/2026-12-03_pantura_khofifah-tanam-pohon-tebar-ikan-sman-3-bojonegoro.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/rT2E4AyUf3tneXti.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif"
     },
     {
       "id": "2026-12-03_tapal-kuda_ipuk-lantik-13-lurah-banyuwangi",
@@ -13963,7 +13963,7 @@
       ],
       "file_md": "artikel/2026-12-04_pantura_evaluasi-ckg-asn-bojonegoro.md",
       "jumlah_kata": 249,
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/px6UQ9eA4pGomnL1.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "status": "butuh_gambar"
     },
     {
@@ -13989,7 +13989,7 @@
       ],
       "file_md": "artikel/2026-12-04_pantura_penghargaan-p2dd-sinyal-bojonegoro.md",
       "jumlah_kata": 263,
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/cVbNKuuFuOPmModV.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "status": "butuh_gambar"
     },
     {
@@ -14013,7 +14013,7 @@
         "Kecamatan Bubulan",
         "Barang Kena Cukai"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/622oR2co3sdSHjRn.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "file_md": "artikel/2026-12-04_pantura_operasi-rokok-ilegal-bubulan-bojonegoro.md",
       "jumlah_kata": 222,
       "status": "butuh_gambar"
@@ -14078,7 +14078,7 @@
       ],
       "file_md": "artikel/2026-12-04_tapal-kuda_wisuda-sekolah-lansia-selantang-ceria-bondowoso.md",
       "jumlah_kata": 261,
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: ConnectTimeout: HTTPSConnectionPool(host='bondowosokab.go.id', port=443): Max retries exceeded with url: /uploads/thumbs/thumbs_31391809ba18b8bb1555068bd30adc5d.jpg (Caused by ConnectTimeoutError(<HTTPSConnection(host='bondowosokab.go.id', port=443) at 0x78acc9837bf0>, 'Connection to bon",
       "status": "butuh_gambar"
     },
     {
@@ -14472,7 +14472,7 @@
         "Kesiapsiagaan Bencana",
         "BMKG"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689178841_80a5200ef0_z.jpg",
       "file_md": "artikel/2026-12-05_mataraman_apel-siaga-bencana-kota-kediri.md",
       "jumlah_kata": 235,
       "status": "butuh_gambar"
@@ -14498,7 +14498,7 @@
         "PBVSI Kota Kediri",
         "Pembinaan Atlet"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689324314_cae19bb896.jpg",
       "file_md": "artikel/2026-12-05_mataraman_kejuaraan-voli-pelajar-kota-kediri.md",
       "jumlah_kata": 228,
       "status": "butuh_gambar"
@@ -14598,7 +14598,7 @@
         "Harga Pangan",
         "Minyakita"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/C1qWYyPXHBT6Ux1C.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "file_md": "artikel/2026-12-05_pantura_gerakan-pangan-murah-natal-bojonegoro.md",
       "jumlah_kata": 220,
       "status": "butuh_gambar"
@@ -14919,7 +14919,7 @@
         "Qowimuddin",
         "HUT ke-151"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689336539_d2d682963c.jpg",
       "jumlah_kata": 268,
       "file_md": "artikel/2026-12-06_mataraman_minisoccer-hut-rsud-gambiran-kediri.md",
       "status": "butuh_gambar",
@@ -15058,7 +15058,7 @@
       ],
       "jumlah_kata": 202,
       "file_md": "artikel/2026-12-06_pantura_gembira-itik-petelur-bojonegoro.md",
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/S0LqikQ0VSyZ1W4U.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "status": "butuh_gambar",
       "tanda_48j": true
     },
@@ -15121,7 +15121,7 @@
       ],
       "jumlah_kata": 243,
       "file_md": "artikel/2026-12-06_pantura_podcast-gempur-rokok-ilegal-bojonegoro.md",
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/RgSNnlr2kiGffxRS.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "status": "butuh_gambar",
       "tanda_48j": true
     },
@@ -15824,7 +15824,7 @@
         "TP PKK Jatim",
         "Program Gayatri"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/O2pCrEipKbzjMCw7.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "jumlah_kata": 280,
       "file_md": "artikel/2026-12-08_bojonegoro_posyandu-zero-stunting-pilanggede.md",
       "status": "butuh_gambar"
@@ -15849,7 +15849,7 @@
         "Layanan Kesehatan",
         "Bojonegoro Selatan"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/CzVQE5wDnaAcHogD.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "jumlah_kata": 243,
       "file_md": "artikel/2026-12-08_bojonegoro_rsud-temayang-akreditasi-utama.md",
       "status": "butuh_gambar"
@@ -15874,7 +15874,7 @@
         "Warta Pradipa",
         "Generasi Muda"
       ],
-      "catatan": "judul > ~70 karakter; jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/MnwudHgzZqQ60FfK.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "jumlah_kata": 208,
       "file_md": "artikel/2026-12-08_bojonegoro_saka-kominfo-warta-pradipa.md",
       "status": "butuh_gambar"
@@ -16489,7 +16489,7 @@
         "Vinanda Prameswati",
         "Kelurahan Pojok"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696857419_9b0e69c198.jpg",
       "jumlah_kata": 234,
       "file_md": "artikel/2026-12-09_kediri-kota_rtlh-faoyan-pojok.md",
       "status": "butuh_gambar"
@@ -16514,7 +16514,7 @@
         "Ramah Disabilitas",
         "Vinanda Prameswati"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696879830_b057363810_z.jpg",
       "jumlah_kata": 252,
       "file_md": "artikel/2026-12-09_kediri-kota_perpustakaan-daerah-baru.md",
       "status": "butuh_gambar",
@@ -16540,7 +16540,7 @@
         "Kormi",
         "Innovative Government Award 2026"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696501231_370000cb27.jpg",
       "jumlah_kata": 247,
       "file_md": "artikel/2026-12-09_kediri-kota_apel-atlet-cagar-budaya.md",
       "status": "butuh_gambar",
@@ -16602,7 +16602,7 @@
         "Green Economy",
         "Ekonomi Sirkular"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/7rjy5xSQcmIhPHyv.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "jumlah_kata": 231,
       "file_md": "artikel/2026-12-09_bojonegoro_dlh-olah-sampah-hijau.md",
       "status": "butuh_gambar"
@@ -16627,7 +16627,7 @@
         "Purwosari",
         "Swadaya"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/BRLNXxoGQ5jIgTqN.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "jumlah_kata": 233,
       "file_md": "artikel/2026-12-09_bojonegoro_jut-swadaya-kaliombo.md",
       "status": "butuh_gambar"
@@ -16652,7 +16652,7 @@
         "Ayam Petelur",
         "Pengentasan Kemiskinan"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/4gz2q6BZU28yGOYq.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certif",
       "jumlah_kata": 220,
       "file_md": "artikel/2026-12-09_bojonegoro_pembinaan-gayatri-domba.md",
       "status": "butuh_gambar"
