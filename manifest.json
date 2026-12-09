@@ -16899,6 +16899,82 @@
       "file_md": "artikel/2026-12-10_surabaya_lima-penghargaan-kemendikdasmen.md",
       "status": "butuh_gambar",
       "tanda_48j": true
+    },
+    {
+      "id": "2026-12-10_kediri-kota_ucj-bpjs-ketenagakerjaan",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Kediri Lindungi 66.464 Pekerja, Luncurkan Aplikasi MAPAN Terlindungi",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114310/catat-capaian-ucj-membanggakan-pemkot-kediri-perluas-perlindungan-66464-pekerja-dan-luncurkan-mapan-terlindungi"
+      ],
+      "url_foto_sumber": "https://live.staticflickr.com/65535/55698198391_d6587dd26e.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "BPJS Ketenagakerjaan",
+        "Universal Coverage Jamsostek",
+        "Pekerja Rentan",
+        "Vinanda Prameswati",
+        "MAPAN Terlindungi"
+      ],
+      "catatan": "Rentang 48 jam (terbit 8 Des).",
+      "jumlah_kata": 292,
+      "file_md": "artikel/2026-12-10_kediri-kota_ucj-bpjs-ketenagakerjaan.md",
+      "status": "butuh_gambar",
+      "tanda_48j": true
+    },
+    {
+      "id": "2026-12-10_kediri-kota_ui-greenmetric-2026",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Kota Kediri Raih Tiga Penghargaan UI GreenMetric 2026",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114311/kota-kediri-sabet-tiga-penghargaan-ui-greenmetric-sustainable-city-rankings-2026"
+      ],
+      "url_foto_sumber": "https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796780129.jpg",
+      "tgl_terbit_sumber": "2026-12-09",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "jelajah",
+      "rubrik": "jelajah-jatim",
+      "tag": [
+        "UI GreenMetric",
+        "Kota Berkelanjutan",
+        "DLHKP Kediri",
+        "Hery Purnomo",
+        "Lingkungan"
+      ],
+      "catatan": "Foto utama diambil dari urutan gambar halaman (tanpa og:image); verifikasi saat proses foto.",
+      "jumlah_kata": 213,
+      "file_md": "artikel/2026-12-10_kediri-kota_ui-greenmetric-2026.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-10_kediri-kota_evaluasi-portal-satu-data",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Pemkot Kediri Evaluasi Keterisian Portal Satu Data",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114312/dorong-opd-percepat-input-data-2026-pemkot-kediri-evaluasi-keterisian-portal-satu-data"
+      ],
+      "url_foto_sumber": "https://diskominfo.kedirikota.go.id/storage/images/berita/berita-1796780450.jpg",
+      "tgl_terbit_sumber": "2026-12-09",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Satu Data",
+        "Dinas Kominfo Kediri",
+        "Sugeng Wahyu Purba Kelana",
+        "Data Statistik Sektoral",
+        "Tata Kelola Data"
+      ],
+      "catatan": "Foto utama diambil dari urutan gambar halaman (tanpa og:image); verifikasi saat proses foto.",
+      "jumlah_kata": 230,
+      "file_md": "artikel/2026-12-10_kediri-kota_evaluasi-portal-satu-data.md",
+      "status": "butuh_gambar"
     }
   ]
 }
