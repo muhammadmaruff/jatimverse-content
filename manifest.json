@@ -16873,6 +16873,32 @@
       "catatan_wp": "",
       "sidik_meta": "038c60f7b0c7d6bd7f8490f08c6d93263586ab35",
       "tgl_tayang": "2026-12-10T04:25+07:00"
+    },
+    {
+      "id": "2026-12-10_surabaya_lima-penghargaan-kemendikdasmen",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Surabaya Raih Lima Penghargaan dari Kemendikdasmen",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26039/pemkot-surabaya-boyong-lima-penghargaan-kemendikdasmen-sekaligus"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26039/blob_7316_0.jpg",
+      "tgl_terbit_sumber": "2026-12-08",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Kemendikdasmen",
+        "Penghargaan Pendidikan",
+        "Wajib Belajar 13 Tahun",
+        "Dispendik Surabaya",
+        "Achmad Zaini"
+      ],
+      "catatan": "Rentang 48 jam (terbit 8 Des). Kuota Surabaya Raya hanya terpenuhi 1 paket: Sidoarjo (403, berita 3 Des), Gresik (403), Mojokerto tak terbaca/tak ada berita baru; topik PAUD HI dilewati karena tumpang tindih dengan paket APS PAUD 9 Des.",
+      "jumlah_kata": 347,
+      "file_md": "artikel/2026-12-10_surabaya_lima-penghargaan-kemendikdasmen.md",
+      "status": "butuh_gambar",
+      "tanda_48j": true
     }
   ]
 }
