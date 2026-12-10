@@ -16931,7 +16931,7 @@
         "Vinanda Prameswati",
         "MAPAN Terlindungi"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "jumlah_kata": 292,
       "file_md": "artikel/2026-12-10_kediri-kota_ucj-bpjs-ketenagakerjaan.md",
       "status": "butuh_gambar",
@@ -17029,7 +17029,7 @@
         "BPJS Ketenagakerjaan",
         "Nurul Azizah"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "jumlah_kata": 247,
       "file_md": "artikel/2026-12-10_bojonegoro_insentif-takmir-marbot.md",
       "status": "butuh_gambar"
@@ -17054,7 +17054,7 @@
         "Setyo Wahono",
         "Literasi Digital"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-10_bojonegoro_talkshow-hari-ibu-anak-digital.md",
       "status": "butuh_gambar"
@@ -17079,7 +17079,7 @@
         "Pertamina EP",
         "SKK Migas"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "jumlah_kata": 206,
       "file_md": "artikel/2026-12-10_bojonegoro_green-action-smpn1-kepohbaru.md",
       "status": "butuh_gambar"
@@ -17104,7 +17104,7 @@
         "SAKIP",
         "Setyo Wahono"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "jumlah_kata": 205,
       "file_md": "artikel/2026-12-10_bojonegoro_puncak-hakordia-2026.md",
       "status": "butuh_gambar"
@@ -17230,9 +17230,20 @@
       ],
       "jumlah_kata": 271,
       "file_md": "artikel/2026-12-11_surabaya-raya_ott-sampah.md",
-      "status": "butuh_gambar",
+      "status": "lengkap",
       "tanda_48j": false,
-      "catatan": "Kuota Malang Raya (3) dialihkan: situs malangkota/malangkab/batukota tidak terbaca; Sidoarjo/Gresik/Mojokerto 403 atau tanpa tanggal."
+      "catatan": "",
+      "file_jpg": "foto/2026-12-11_surabaya-raya_ott-sampah.jpg",
+      "ukuran_kb": 98.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2964,
+      "wp_post_id": 2965,
+      "wp_url": "https://jatimverse.id/?p=2965",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:39:12+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "10a270ddb77ab8e9e962a3701bd0b7ff201ab81f",
+      "tgl_tayang": "2026-12-11T07:24+07:00"
     },
     {
       "id": "2026-12-11_surabaya-raya_parahita-ekapraya",
@@ -17255,9 +17266,20 @@
       ],
       "jumlah_kata": 274,
       "file_md": "artikel/2026-12-11_surabaya-raya_parahita-ekapraya.md",
-      "status": "butuh_gambar",
+      "status": "lengkap",
       "tanda_48j": false,
-      "catatan": "Kuota Malang Raya (3) dialihkan: situs malangkota/malangkab/batukota tidak terbaca; Sidoarjo/Gresik/Mojokerto 403 atau tanpa tanggal."
+      "catatan": "",
+      "file_jpg": "foto/2026-12-11_surabaya-raya_parahita-ekapraya.jpg",
+      "ukuran_kb": 96.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 2966,
+      "wp_post_id": 2967,
+      "wp_url": "https://jatimverse.id/?p=2967",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:39:17+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "816ef3ba5eca81dff76f2cdc1706e3d3372eeeda",
+      "tgl_tayang": "2026-12-11T08:09+07:00"
     },
     {
       "id": "2026-12-11_surabaya-raya_hari-ibu-aksi-nyata",
@@ -17280,9 +17302,20 @@
       ],
       "jumlah_kata": 301,
       "file_md": "artikel/2026-12-11_surabaya-raya_hari-ibu-aksi-nyata.md",
-      "status": "butuh_gambar",
+      "status": "lengkap",
       "tanda_48j": false,
-      "catatan": "Kuota Malang Raya (3) dialihkan: situs malangkota/malangkab/batukota tidak terbaca; Sidoarjo/Gresik/Mojokerto 403 atau tanpa tanggal."
+      "catatan": "",
+      "file_jpg": "foto/2026-12-11_surabaya-raya_hari-ibu-aksi-nyata.jpg",
+      "ukuran_kb": 92.9,
+      "dimensi": "1280x720",
+      "wp_media_id": 2968,
+      "wp_post_id": 2969,
+      "wp_url": "https://jatimverse.id/?p=2969",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:39:22+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "11524b2da9e50f7360129d5b1859c16f2e0d979b",
+      "tgl_tayang": "2026-12-11T08:54+07:00"
     },
     {
       "id": "2026-12-11_surabaya-raya_energi-terbarukan-eri",
@@ -17305,9 +17338,20 @@
       ],
       "jumlah_kata": 291,
       "file_md": "artikel/2026-12-11_surabaya-raya_energi-terbarukan-eri.md",
-      "status": "butuh_gambar",
+      "status": "lengkap",
       "tanda_48j": false,
-      "catatan": "Kuota Malang Raya (3) dialihkan: situs malangkota/malangkab/batukota tidak terbaca; Sidoarjo/Gresik/Mojokerto 403 atau tanpa tanggal."
+      "catatan": "",
+      "file_jpg": "foto/2026-12-11_surabaya-raya_energi-terbarukan-eri.jpg",
+      "ukuran_kb": 96.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2970,
+      "wp_post_id": 2971,
+      "wp_url": "https://jatimverse.id/?p=2971",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:39:29+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "1bdaa0515d981c10296ab04f02463f9ccaa3d5d9",
+      "tgl_tayang": "2026-12-11T09:39+07:00"
     },
     {
       "id": "2026-12-11_surabaya-raya_pohon-pulai-diponegoro",
@@ -17330,9 +17374,20 @@
       ],
       "jumlah_kata": 279,
       "file_md": "artikel/2026-12-11_surabaya-raya_pohon-pulai-diponegoro.md",
-      "status": "butuh_gambar",
+      "status": "lengkap",
       "tanda_48j": false,
-      "catatan": "Kuota Malang Raya (3) dialihkan: situs malangkota/malangkab/batukota tidak terbaca; Sidoarjo/Gresik/Mojokerto 403 atau tanpa tanggal."
+      "catatan": "",
+      "file_jpg": "foto/2026-12-11_surabaya-raya_pohon-pulai-diponegoro.jpg",
+      "ukuran_kb": 96.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2972,
+      "wp_post_id": 2973,
+      "wp_url": "https://jatimverse.id/?p=2973",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:39:34+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "96df2e2103903d23a2ead50da26b2c47c20cd2c1",
+      "tgl_tayang": "2026-12-11T10:24+07:00"
     },
     {
       "id": "2026-12-11_pantura_rokok-ilegal-bojonegoro",
@@ -17357,7 +17412,7 @@
       "file_md": "artikel/2026-12-11_pantura_rokok-ilegal-bojonegoro.md",
       "status": "butuh_gambar",
       "tanda_48j": false,
-      "catatan": ""
+      "catatan": "jpg hilang"
     },
     {
       "id": "2026-12-11_pantura_kabel-rajekwesi-bojonegoro",
@@ -17382,7 +17437,7 @@
       "file_md": "artikel/2026-12-11_pantura_kabel-rajekwesi-bojonegoro.md",
       "status": "butuh_gambar",
       "tanda_48j": false,
-      "catatan": ""
+      "catatan": "jpg hilang"
     },
     {
       "id": "2026-12-11_mataraman_angin-kencang-balong-ponorogo",
@@ -17406,9 +17461,20 @@
       ],
       "jumlah_kata": 283,
       "file_md": "artikel/2026-12-11_mataraman_angin-kencang-balong-ponorogo.md",
-      "status": "butuh_gambar",
+      "status": "lengkap",
       "tanda_48j": false,
-      "catatan": ""
+      "catatan": "",
+      "file_jpg": "foto/2026-12-11_mataraman_angin-kencang-balong-ponorogo.jpg",
+      "ukuran_kb": 94.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2974,
+      "wp_post_id": 2975,
+      "wp_url": "https://jatimverse.id/?p=2975",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:39:41+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "881c39a3d37e6c3fcec4b1965acf066a7337324a",
+      "tgl_tayang": "2026-12-11T11:09+07:00"
     },
     {
       "id": "2026-12-11_mataraman_kpbu-raker-apkasi-magetan",
@@ -17431,10 +17497,21 @@
         "Magetan"
       ],
       "tanda_48j": true,
-      "catatan": "Kuota 24 jam tak terpenuhi; memakai rentang 48 jam. Kuota Pantura 1 paket tak terpenuhi (Tuban/Lamongan tidak punya berita terbaru yang terbaca).",
+      "catatan": "",
       "jumlah_kata": 277,
       "file_md": "artikel/2026-12-11_mataraman_kpbu-raker-apkasi-magetan.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-11_mataraman_kpbu-raker-apkasi-magetan.jpg",
+      "ukuran_kb": 93.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 2976,
+      "wp_post_id": 2977,
+      "wp_url": "https://jatimverse.id/?p=2977",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:39:47+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "a0d6bfa07bfab2d634c4c4d2575f6e9b77e838af",
+      "tgl_tayang": "2026-12-11T11:54+07:00"
     },
     {
       "id": "2026-12-11_mataraman_jenazah-warga-magetan-papua",
@@ -17456,10 +17533,13 @@
         "Nanik Endang Rusminiarti"
       ],
       "tanda_48j": true,
-      "catatan": "Kuota 24 jam tak terpenuhi; memakai rentang 48 jam. Kuota Pantura 1 paket tak terpenuhi (Tuban/Lamongan tidak punya berita terbaru yang terbaca).",
+      "catatan": "judul > ~70 karakter",
       "jumlah_kata": 214,
       "file_md": "artikel/2026-12-11_mataraman_jenazah-warga-magetan-papua.md",
-      "status": "butuh_gambar"
+      "status": "draf",
+      "file_jpg": "foto/2026-12-11_mataraman_jenazah-warga-magetan-papua.jpg",
+      "ukuran_kb": 99.6,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-11_mataraman_pengajian-akbar-pesantren-kediri",
@@ -17482,7 +17562,7 @@
         "Rajab 1448 H"
       ],
       "tanda_48j": true,
-      "catatan": "Kuota 24 jam tak terpenuhi; memakai rentang 48 jam. Kuota Pantura 1 paket tak terpenuhi (Tuban/Lamongan tidak punya berita terbaru yang terbaca).",
+      "catatan": "judul > ~70 karakter; jpg hilang",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-11_mataraman_pengajian-akbar-pesantren-kediri.md",
       "status": "butuh_gambar"
@@ -17511,7 +17591,18 @@
       "catatan": "",
       "jumlah_kata": 246,
       "file_md": "artikel/2026-12-11_tapal-kuda_blug-gebluk-awbi-pasuruan.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-11_tapal-kuda_blug-gebluk-awbi-pasuruan.jpg",
+      "ukuran_kb": 94.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 2978,
+      "wp_post_id": 2979,
+      "wp_url": "https://jatimverse.id/?p=2979",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:39:56+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "ad6cb0dda6b58c9186d4327036cfdcade1ddd6e5",
+      "tgl_tayang": "2026-12-11T12:39+07:00"
     },
     {
       "id": "2026-12-11_tapal-kuda_koordinator-donor-darah-pasuruan",
@@ -17536,7 +17627,18 @@
       "catatan": "",
       "jumlah_kata": 255,
       "file_md": "artikel/2026-12-11_tapal-kuda_koordinator-donor-darah-pasuruan.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-11_tapal-kuda_koordinator-donor-darah-pasuruan.jpg",
+      "ukuran_kb": 96.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 2980,
+      "wp_post_id": 2981,
+      "wp_url": "https://jatimverse.id/?p=2981",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:40:02+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0ea5b5399bbc6900300152a5016f895836c9d365",
+      "tgl_tayang": "2026-12-11T13:24+07:00"
     },
     {
       "id": "2026-12-11_tapal-kuda_sim-pkk-pasuruan",
@@ -17558,10 +17660,13 @@
         "Digitalisasi"
       ],
       "tanda_48j": true,
-      "catatan": "Memakai rentang 48 jam.",
+      "catatan": "judul > ~70 karakter",
       "jumlah_kata": 263,
       "file_md": "artikel/2026-12-11_tapal-kuda_sim-pkk-pasuruan.md",
-      "status": "butuh_gambar"
+      "status": "draf",
+      "file_jpg": "foto/2026-12-11_tapal-kuda_sim-pkk-pasuruan.jpg",
+      "ukuran_kb": 93.5,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-11_madura_apel-kesiapsiagaan-bencana-sumenep",
@@ -17586,7 +17691,18 @@
       "catatan": "",
       "jumlah_kata": 250,
       "file_md": "artikel/2026-12-11_madura_apel-kesiapsiagaan-bencana-sumenep.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-11_madura_apel-kesiapsiagaan-bencana-sumenep.jpg",
+      "ukuran_kb": 96.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2982,
+      "wp_post_id": 2983,
+      "wp_url": "https://jatimverse.id/?p=2983",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:40:10+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "c5e14e53aecde0bb8f3e1004351cb73a4cecbbdd",
+      "tgl_tayang": "2026-12-11T14:09+07:00"
     },
     {
       "id": "2026-12-11_madura_sertijab-kasat-resnarkoba-sumenep",
@@ -17611,7 +17727,18 @@
       "catatan": "",
       "jumlah_kata": 240,
       "file_md": "artikel/2026-12-11_madura_sertijab-kasat-resnarkoba-sumenep.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-11_madura_sertijab-kasat-resnarkoba-sumenep.jpg",
+      "ukuran_kb": 96.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 2984,
+      "wp_post_id": 2985,
+      "wp_url": "https://jatimverse.id/?p=2985",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:40:15+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "4b31c84b8b141e51334696011066852dfce49404",
+      "tgl_tayang": "2026-12-11T14:54+07:00"
     },
     {
       "id": "2026-12-11_tapal-kuda_evaluasi-data-ekonomi-lumajang",
@@ -17633,10 +17760,21 @@
         "Pelaporan Data"
       ],
       "tanda_48j": true,
-      "catatan": "Memakai rentang 48 jam. Kuota Tapal Kuda terisi Pasuruan 3 + Lumajang 1; Jember, Banyuwangi, Probolinggo, Situbondo, Bondowoso tidak terbaca (403/gagal).",
+      "catatan": "",
       "jumlah_kata": 205,
       "file_md": "artikel/2026-12-11_tapal-kuda_evaluasi-data-ekonomi-lumajang.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-11_tapal-kuda_evaluasi-data-ekonomi-lumajang.jpg",
+      "ukuran_kb": 98.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 2986,
+      "wp_post_id": 2987,
+      "wp_url": "https://jatimverse.id/?p=2987",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-11T06:40:22+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "3c611d9fcee9de4c151c9c689b2eb1c51b9d1687",
+      "tgl_tayang": "2026-12-11T15:39+07:00"
     }
   ]
 }
