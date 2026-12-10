@@ -17333,6 +17333,159 @@
       "status": "butuh_gambar",
       "tanda_48j": false,
       "catatan": "Kuota Malang Raya (3) dialihkan: situs malangkota/malangkab/batukota tidak terbaca; Sidoarjo/Gresik/Mojokerto 403 atau tanpa tanggal."
+    },
+    {
+      "id": "2026-12-11_pantura_rokok-ilegal-bojonegoro",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Operasi Rokok Ilegal di Kota Bojonegoro Tak Temukan Pelanggaran",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10300/pedagang-aktif-bertanya-operasi-gabungan-pemberantasan-rokok-ilegal-jadi-ruang-edukatif"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/4frfgaZfusfn9Pn1.jpg",
+      "tgl_terbit_sumber": "2026-12-10",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Rokok Ilegal",
+        "Satpol PP Bojonegoro",
+        "Bea Cukai Bojonegoro",
+        "Pita Cukai"
+      ],
+      "jumlah_kata": 279,
+      "file_md": "artikel/2026-12-11_pantura_rokok-ilegal-bojonegoro.md",
+      "status": "butuh_gambar",
+      "tanda_48j": false,
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-11_pantura_kabel-rajekwesi-bojonegoro",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Wabup Bojonegoro Minta Kabel Semrawut di Jalan Rajekwesi Ditata",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10301/tak-hanya-soal-estetika-penataan-kabel-di-jalan-rajekwesi-untuk-keselamatan-warga"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/WZrOe542jJi6mkRP.jpg",
+      "tgl_terbit_sumber": "2026-12-10",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Kabel Semrawut",
+        "Jalan Rajekwesi",
+        "Nurul Azizah",
+        "Keselamatan Warga"
+      ],
+      "jumlah_kata": 250,
+      "file_md": "artikel/2026-12-11_pantura_kabel-rajekwesi-bojonegoro.md",
+      "status": "butuh_gambar",
+      "tanda_48j": false,
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-11_mataraman_angin-kencang-balong-ponorogo",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Ponorogo",
+      "judul": "Angin Kencang Rusak 294 Titik di Balong, Pemkab Ponorogo Aktifkan Komando",
+      "url_sumber": [
+        "https://ponorogo.go.id/2026/12/10/pemkab-ponorogo-satukan-komando-hadapi-bencana-pasca-angin-kencang-terjang-balong/"
+      ],
+      "url_foto_sumber": "https://ponorogo.go.id/wp-content/uploads/2026/12/Pemkab-Ponorogo-Satukan-Komando-Hadapi-Bencana-Pasca-Angin-Kencang-Terjang-Balong-2.jpg",
+      "tgl_terbit_sumber": "2026-12-10",
+      "kredit_foto": "Pemkab Ponorogo",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Angin Kencang",
+        "Balong Ponorogo",
+        "BPBD Ponorogo",
+        "Bencana Hidrometeorologi",
+        "Cuaca Ekstrem"
+      ],
+      "jumlah_kata": 283,
+      "file_md": "artikel/2026-12-11_mataraman_angin-kencang-balong-ponorogo.md",
+      "status": "butuh_gambar",
+      "tanda_48j": false,
+      "catatan": ""
+    },
+    {
+      "id": "2026-12-11_mataraman_kpbu-raker-apkasi-magetan",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Magetan",
+      "judul": "Wamendagri Dorong Bupati Se-Jatim Manfaatkan KPBU untuk Ekonomi Daerah",
+      "url_sumber": [
+        "https://magetan.go.id/bangun-ekonomi-daerah-by-design-wamendagri-dorong-pemkab-manfaatkan-kpbu-di-raker-apkasi-jatim/"
+      ],
+      "url_foto_sumber": "https://magetan.go.id/wp-content/uploads/2026/12/1-13.webp",
+      "tgl_terbit_sumber": "2026-12-09",
+      "kredit_foto": "Pemkab Magetan",
+      "kategori": "ekonomi",
+      "rubrik": "biar-paham",
+      "tag": [
+        "KPBU",
+        "APKASI Jatim",
+        "Bima Arya",
+        "Pembiayaan Daerah",
+        "Magetan"
+      ],
+      "tanda_48j": true,
+      "catatan": "Kuota 24 jam tak terpenuhi; memakai rentang 48 jam. Kuota Pantura 1 paket tak terpenuhi (Tuban/Lamongan tidak punya berita terbaru yang terbaca).",
+      "jumlah_kata": 277,
+      "file_md": "artikel/2026-12-11_mataraman_kpbu-raker-apkasi-magetan.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-11_mataraman_jenazah-warga-magetan-papua",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Magetan",
+      "judul": "Bupati Magetan Layat Warga Korban Kerusuhan Mimika, Pemkab Buka Posko Krisis",
+      "url_sumber": [
+        "https://magetan.go.id/bupati-magetan-dampingi-kedatangan-jenazah-warga-magetan-korban-kerusuhan-di-papua-tengah/"
+      ],
+      "url_foto_sumber": "https://magetan.go.id/wp-content/uploads/2026/12/1-9.webp",
+      "tgl_terbit_sumber": "2026-12-09",
+      "kredit_foto": "Pemkab Magetan",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Kerusuhan Mimika",
+        "Papua Tengah",
+        "Posko Krisis Magetan",
+        "Nanik Endang Rusminiarti"
+      ],
+      "tanda_48j": true,
+      "catatan": "Kuota 24 jam tak terpenuhi; memakai rentang 48 jam. Kuota Pantura 1 paket tak terpenuhi (Tuban/Lamongan tidak punya berita terbaru yang terbaca).",
+      "jumlah_kata": 214,
+      "file_md": "artikel/2026-12-11_mataraman_jenazah-warga-magetan-papua.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-11_mataraman_pengajian-akbar-pesantren-kediri",
+      "wilayah": "Mataraman",
+      "kabkota": "Kota Kediri",
+      "judul": "Wawali Kediri Hadiri Pengajian Akbar Bersama Gus Iqdam di Kecamatan Pesantren",
+      "url_sumber": [
+        "https://kedirikota.go.id/p/berita/10114313/pengajian-akbar-bersama-gus-iqdam-gus-qowim-tekankan-kolaborasi-untuk-kerukunan-masyarakat"
+      ],
+      "url_foto_sumber": "https://live.staticflickr.com/65535/55700547715_c4c8247550_z.jpg",
+      "tgl_terbit_sumber": "2026-12-09",
+      "kredit_foto": "Pemkot Kediri",
+      "kategori": "jelajah",
+      "rubrik": "jelajah-jatim",
+      "tag": [
+        "Pengajian Akbar",
+        "Gus Iqdam",
+        "Gus Qowim",
+        "Kecamatan Pesantren",
+        "Rajab 1448 H"
+      ],
+      "tanda_48j": true,
+      "catatan": "Kuota 24 jam tak terpenuhi; memakai rentang 48 jam. Kuota Pantura 1 paket tak terpenuhi (Tuban/Lamongan tidak punya berita terbaru yang terbaca).",
+      "jumlah_kata": 257,
+      "file_md": "artikel/2026-12-11_mataraman_pengajian-akbar-pesantren-kediri.md",
+      "status": "butuh_gambar"
     }
   ]
 }
