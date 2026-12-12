@@ -17412,7 +17412,7 @@
       "file_md": "artikel/2026-12-11_pantura_rokok-ilegal-bojonegoro.md",
       "status": "butuh_gambar",
       "tanda_48j": false,
-      "catatan": "jpg hilang"
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-11_pantura_kabel-rajekwesi-bojonegoro",
@@ -17437,7 +17437,7 @@
       "file_md": "artikel/2026-12-11_pantura_kabel-rajekwesi-bojonegoro.md",
       "status": "butuh_gambar",
       "tanda_48j": false,
-      "catatan": "jpg hilang"
+      "catatan": "jpg hilang; di luar rentang waktu"
     },
     {
       "id": "2026-12-11_mataraman_angin-kencang-balong-ponorogo",
@@ -17533,7 +17533,7 @@
         "Nanik Endang Rusminiarti"
       ],
       "tanda_48j": true,
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "jumlah_kata": 214,
       "file_md": "artikel/2026-12-11_mataraman_jenazah-warga-magetan-papua.md",
       "status": "draf",
@@ -17562,7 +17562,7 @@
         "Rajab 1448 H"
       ],
       "tanda_48j": true,
-      "catatan": "judul > ~70 karakter; jpg hilang",
+      "catatan": "judul > ~70 karakter; jpg hilang; di luar rentang waktu",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-11_mataraman_pengajian-akbar-pesantren-kediri.md",
       "status": "butuh_gambar"
@@ -17660,7 +17660,7 @@
         "Digitalisasi"
       ],
       "tanda_48j": true,
-      "catatan": "judul > ~70 karakter",
+      "catatan": "judul > ~70 karakter; di luar rentang waktu",
       "jumlah_kata": 263,
       "file_md": "artikel/2026-12-11_tapal-kuda_sim-pkk-pasuruan.md",
       "status": "draf",
