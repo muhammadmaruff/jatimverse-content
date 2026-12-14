@@ -3089,8 +3089,11 @@
       "judul": "Bupati Jombang Tinjau Wisata Petik Jeruk Frienda Farm",
       "file_md": "artikel/2026-11-09_mataraman_wisata-petik-jeruk-ngampungan-jombang.md",
       "jumlah_kata": 270,
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-11-09_mataraman_wisata-petik-jeruk-ngampungan-jombang.jpg",
+      "ukuran_kb": 91.6,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-09_pantura_udeng-semolo-gandring-lamongan",
@@ -4895,8 +4898,8 @@
       "jumlah_kata": 209,
       "file_md": "artikel/2026-11-13_pantura_ucapan-hari-jadi-tuban-tanaman-rth.md",
       "kredit_foto": "Pemkab Tuban",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
       "kategori": "politik",
       "rubrik": "suara-arek",
       "tag": [
@@ -4905,7 +4908,10 @@
         "Penghijauan",
         "Budi Wiyana",
         "Guyub Rukun"
-      ]
+      ],
+      "file_jpg": "foto/2026-11-13_pantura_ucapan-hari-jadi-tuban-tanaman-rth.jpg",
+      "ukuran_kb": 93.5,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-13_tapal-kuda_raperda-pajak-retribusi-pasuruan",
@@ -14200,9 +14206,20 @@
       ],
       "file_md": "artikel/2026-12-04_tapal-kuda_wisuda-sekolah-lansia-selantang-ceria-bondowoso.md",
       "jumlah_kata": 261,
-      "catatan": "jpg hilang",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "catatan": "",
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-04_tapal-kuda_wisuda-sekolah-lansia-selantang-ceria-bondowoso.jpg",
+      "ukuran_kb": 96.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 3044,
+      "wp_post_id": 3045,
+      "wp_url": "https://jatimverse.id/?p=3045",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:15:56+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "9df002d8b825b988378a73e1597cad4e3db36b79",
+      "tgl_tayang": "2026-12-15T01:22+07:00"
     },
     {
       "wilayah": "Tapal Kuda",
@@ -16060,14 +16077,22 @@
         "Warta Pradipa",
         "Generasi Muda"
       ],
-      "catatan": "judul > ~70 karakter",
+      "catatan": "",
       "jumlah_kata": 208,
       "file_md": "artikel/2026-12-08_bojonegoro_saka-kominfo-warta-pradipa.md",
-      "status": "draf",
+      "status": "lengkap",
       "rentang_jam_khusus": 480,
       "file_jpg": "foto/2026-12-08_bojonegoro_saka-kominfo-warta-pradipa.jpg",
       "ukuran_kb": 97.5,
-      "dimensi": "1280x720"
+      "dimensi": "1280x720",
+      "wp_media_id": 3046,
+      "wp_post_id": 3047,
+      "wp_url": "https://jatimverse.id/?p=3047",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:16:05+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "1083933a15aa5cff7101414c8ce4f86cad739939",
+      "tgl_tayang": "2026-12-15T02:07+07:00"
     },
     {
       "id": "2026-12-08_blitar-kab_hari-disabilitas-internasional",
@@ -17864,7 +17889,7 @@
         "Rajab 1448 H"
       ],
       "tanda_48j": true,
-      "catatan": "judul > ~70 karakter; jpg hilang",
+      "catatan": "jpg hilang",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-11_mataraman_pengajian-akbar-pesantren-kediri.md",
       "status": "butuh_gambar",
