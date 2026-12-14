@@ -10,6 +10,7 @@ import argparse
 import io
 import json
 import sys
+from urllib.parse import urlparse
 from pathlib import Path
 
 import requests
@@ -23,8 +24,17 @@ MAKS_BYTE = 100 * 1024
 UA = {"User-Agent": "Mozilla/5.0 (compatible; JatimverseBot/1.0)"}
 
 
+# Host dengan rantai sertifikat tidak lengkap; verifikasi TLS dimatikan HANYA untuk host ini.
+HOST_TANPA_VERIFIKASI = {"bojonegorokab.go.id"}
+
+
 def unduh(url):
-    r = requests.get(url, headers=UA, timeout=45)
+    host = urlparse(url).hostname or ""
+    verif = host not in HOST_TANPA_VERIFIKASI
+    if not verif:
+        import urllib3
+        urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+    r = requests.get(url, headers=UA, timeout=45, verify=verif)
     r.raise_for_status()
     return r.content
 
