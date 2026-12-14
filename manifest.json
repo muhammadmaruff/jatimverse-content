@@ -10740,12 +10740,15 @@
         "DBH CHT",
         "Sukosewu"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "di luar rentang waktu",
       "judul": "Operasi Cukai Ilegal di Sukosewu Bojonegoro Tak Temukan Rokok Tanpa Pita",
       "jumlah_kata": 224,
       "file_md": "artikel/2026-11-28_pantura_operasi-cukai-ilegal-sukosewu.md",
-      "status": "butuh_gambar",
-      "tanda_48j": false
+      "status": "draf",
+      "tanda_48j": false,
+      "file_jpg": "foto/2026-11-28_pantura_operasi-cukai-ilegal-sukosewu.jpg",
+      "ukuran_kb": 95.6,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-28_pantura_pelatihan-ledre-smkn-purwosari",
@@ -10766,12 +10769,15 @@
         "Disbudpar Bojonegoro",
         "UMKM"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "di luar rentang waktu",
       "judul": "80 Siswa SMKN Purwosari Belajar Membuat Ledre Khas Bojonegoro",
       "jumlah_kata": 233,
       "file_md": "artikel/2026-11-28_pantura_pelatihan-ledre-smkn-purwosari.md",
-      "status": "butuh_gambar",
-      "tanda_48j": false
+      "status": "draf",
+      "tanda_48j": false,
+      "file_jpg": "foto/2026-11-28_pantura_pelatihan-ledre-smkn-purwosari.jpg",
+      "ukuran_kb": 94.9,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-28_pantura_kik-lima-kuliner-khas-lamongan",
@@ -10829,12 +10835,15 @@
         "Kedewan",
         "Pelayanan publik"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "di luar rentang waktu",
       "judul": "Pemkab Bojonegoro Tindak Lanjuti Keluhan Aspal Jembatan di Desa Beji",
       "jumlah_kata": 214,
       "file_md": "artikel/2026-11-28_pantura_aspal-jembatan-beji-kedewan.md",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "draf",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-11-28_pantura_aspal-jembatan-beji-kedewan.jpg",
+      "ukuran_kb": 98.0,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-28_pantura_epss-2026-bojonegoro-ips-289",
@@ -10855,12 +10864,15 @@
         "BPS",
         "Satu Data Indonesia"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "di luar rentang waktu",
       "judul": "Bojonegoro Raih Predikat Baik pada Evaluasi Statistik Sektoral 2026",
       "jumlah_kata": 212,
       "file_md": "artikel/2026-11-28_pantura_epss-2026-bojonegoro-ips-289.md",
-      "status": "butuh_gambar",
-      "tanda_48j": false
+      "status": "draf",
+      "tanda_48j": false,
+      "file_jpg": "foto/2026-11-28_pantura_epss-2026-bojonegoro-ips-289.jpg",
+      "ukuran_kb": 99.3,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-28_tapal-kuda_sapi-perah-australia-1100-ekor",
@@ -11771,8 +11783,11 @@
       "tanda_48j": true,
       "jumlah_kata": 236,
       "file_md": "artikel/2026-11-30_pantura_pasar-rakyat-pass-isya-gondang-bojonegoro.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-11-30_pantura_pasar-rakyat-pass-isya-gondang-bojonegoro.jpg",
+      "ukuran_kb": 92.0,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-30_pantura_batik-gejabaleng-motif-baru-bojonegoro",
@@ -11797,8 +11812,11 @@
       "tanda_48j": true,
       "jumlah_kata": 236,
       "file_md": "artikel/2026-11-30_pantura_batik-gejabaleng-motif-baru-bojonegoro.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-11-30_pantura_batik-gejabaleng-motif-baru-bojonegoro.jpg",
+      "ukuran_kb": 89.4,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-30_pantura_tanam-pohon-perhutani-temayang-bojonegoro",
@@ -11823,8 +11841,11 @@
       "tanda_48j": true,
       "jumlah_kata": 241,
       "file_md": "artikel/2026-11-30_pantura_tanam-pohon-perhutani-temayang-bojonegoro.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-11-30_pantura_tanam-pohon-perhutani-temayang-bojonegoro.jpg",
+      "ukuran_kb": 95.7,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-30_mataraman_mamamia-kolase-2026-pendopo-jombang",
@@ -11923,8 +11944,11 @@
       "tanda_48j": true,
       "jumlah_kata": 237,
       "file_md": "artikel/2026-11-30_pantura_haul-akbar-al-khidmat-kapas-bojonegoro.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu"
+      "status": "draf",
+      "catatan": "di luar rentang waktu",
+      "file_jpg": "foto/2026-11-30_pantura_haul-akbar-al-khidmat-kapas-bojonegoro.jpg",
+      "ukuran_kb": 95.7,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-11-30_madura_danrem-084-kdkmp-sumenep-progres-70-persen",
@@ -12982,9 +13006,20 @@
       "tanda_48j": false,
       "jumlah_kata": 201,
       "file_md": "artikel/2026-12-02_pantura_apresiasi-13-perusahaan-tsp-bojonegoro.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "catatan": "",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-02_pantura_apresiasi-13-perusahaan-tsp-bojonegoro.jpg",
+      "ukuran_kb": 96.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3000,
+      "wp_post_id": 3001,
+      "wp_url": "https://jatimverse.id/?p=3001",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:07:52+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "36b53c6261bb420e08b79fdafda720a67fe581e4",
+      "tgl_tayang": "2026-12-14T08:52+07:00"
     },
     {
       "id": "2026-12-02_pantura_porkorpri-lamongan-2026",
@@ -13335,9 +13370,20 @@
       "tanda_48j": false,
       "jumlah_kata": 229,
       "file_md": "artikel/2026-12-03_pantura_sembilan-sekolah-adiwiyata-bojonegoro-2026.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "catatan": "",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-03_pantura_sembilan-sekolah-adiwiyata-bojonegoro-2026.jpg",
+      "ukuran_kb": 99.9,
+      "dimensi": "1280x720",
+      "wp_media_id": 3002,
+      "wp_post_id": 3003,
+      "wp_url": "https://jatimverse.id/?p=3003",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:08:01+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "375b24ef8b5d6f9374a37940ad60e9855d903ed8",
+      "tgl_tayang": "2026-12-14T09:37+07:00"
     },
     {
       "id": "2026-12-03_pantura_bea-cukai-bojonegoro-musnahkan-rokok-ilegal",
@@ -13362,9 +13408,20 @@
       "tanda_48j": false,
       "jumlah_kata": 279,
       "file_md": "artikel/2026-12-03_pantura_bea-cukai-bojonegoro-musnahkan-rokok-ilegal.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "catatan": "",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-03_pantura_bea-cukai-bojonegoro-musnahkan-rokok-ilegal.jpg",
+      "ukuran_kb": 98.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 3004,
+      "wp_post_id": 3005,
+      "wp_url": "https://jatimverse.id/?p=3005",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:08:09+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0cc8440f563ae2824447ad1c98b7654418cd46fe",
+      "tgl_tayang": "2026-12-14T10:22+07:00"
     },
     {
       "id": "2026-12-03_pantura_fgd-cegah-perundungan-sekolah-bojonegoro",
@@ -13389,9 +13446,20 @@
       "tanda_48j": false,
       "jumlah_kata": 253,
       "file_md": "artikel/2026-12-03_pantura_fgd-cegah-perundungan-sekolah-bojonegoro.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "catatan": "",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-03_pantura_fgd-cegah-perundungan-sekolah-bojonegoro.jpg",
+      "ukuran_kb": 93.9,
+      "dimensi": "1280x720",
+      "wp_media_id": 3006,
+      "wp_post_id": 3007,
+      "wp_url": "https://jatimverse.id/?p=3007",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:08:19+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "42aec5382adc294c9553c9778edd33aa0a8f278d",
+      "tgl_tayang": "2026-12-14T11:07+07:00"
     },
     {
       "id": "2026-12-03_mataraman_puting-beliung-bagor-wilangan-nganjuk",
@@ -13507,9 +13575,20 @@
       "tanda_48j": false,
       "jumlah_kata": 241,
       "file_md": "artikel/2026-12-03_pantura_khofifah-tanam-pohon-tebar-ikan-sman-3-bojonegoro.md",
-      "status": "butuh_gambar",
-      "catatan": "jpg hilang",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "catatan": "",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-03_pantura_khofifah-tanam-pohon-tebar-ikan-sman-3-bojonegoro.jpg",
+      "ukuran_kb": 97.3,
+      "dimensi": "1280x720",
+      "wp_media_id": 3008,
+      "wp_post_id": 3009,
+      "wp_url": "https://jatimverse.id/?p=3009",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:08:27+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "9af461bac25b338b25abe6d4d03b0751fd530f80",
+      "tgl_tayang": "2026-12-14T11:52+07:00"
     },
     {
       "id": "2026-12-03_tapal-kuda_ipuk-lantik-13-lurah-banyuwangi",
@@ -13970,9 +14049,20 @@
       ],
       "file_md": "artikel/2026-12-04_pantura_evaluasi-ckg-asn-bojonegoro.md",
       "jumlah_kata": 249,
-      "catatan": "jpg hilang",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "catatan": "",
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-04_pantura_evaluasi-ckg-asn-bojonegoro.jpg",
+      "ukuran_kb": 94.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 3010,
+      "wp_post_id": 3011,
+      "wp_url": "https://jatimverse.id/?p=3011",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:08:34+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "49d63a386308078b38d775603d1b2f6bbbddbc3d",
+      "tgl_tayang": "2026-12-14T12:37+07:00"
     },
     {
       "wilayah": "Pantura",
@@ -13997,9 +14087,20 @@
       ],
       "file_md": "artikel/2026-12-04_pantura_penghargaan-p2dd-sinyal-bojonegoro.md",
       "jumlah_kata": 263,
-      "catatan": "jpg hilang",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "catatan": "",
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-04_pantura_penghargaan-p2dd-sinyal-bojonegoro.jpg",
+      "ukuran_kb": 92.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 3012,
+      "wp_post_id": 3013,
+      "wp_url": "https://jatimverse.id/?p=3013",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:08:42+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "cadc94ce68f066905c06b89df2a425ac46e8f4ab",
+      "tgl_tayang": "2026-12-14T13:22+07:00"
     },
     {
       "wilayah": "Pantura",
@@ -14022,11 +14123,22 @@
         "Kecamatan Bubulan",
         "Barang Kena Cukai"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "file_md": "artikel/2026-12-04_pantura_operasi-rokok-ilegal-bubulan-bojonegoro.md",
       "jumlah_kata": 222,
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-04_pantura_operasi-rokok-ilegal-bubulan-bojonegoro.jpg",
+      "ukuran_kb": 99.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 3014,
+      "wp_post_id": 3015,
+      "wp_url": "https://jatimverse.id/?p=3015",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:08:48+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "26655ed3952f37eca9bfe2894c19f329bf734799",
+      "tgl_tayang": "2026-12-14T14:07+07:00"
     },
     {
       "wilayah": "Tapal Kuda",
@@ -14611,11 +14723,22 @@
         "Harga Pangan",
         "Minyakita"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "file_md": "artikel/2026-12-05_pantura_gerakan-pangan-murah-natal-bojonegoro.md",
       "jumlah_kata": 220,
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-05_pantura_gerakan-pangan-murah-natal-bojonegoro.jpg",
+      "ukuran_kb": 97.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 3016,
+      "wp_post_id": 3017,
+      "wp_url": "https://jatimverse.id/?p=3017",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:08:55+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "45eb90c3aa82c178216284cf92b8ac802d5b70c6",
+      "tgl_tayang": "2026-12-14T14:52+07:00"
     },
     {
       "wilayah": "Pantura",
@@ -15073,10 +15196,21 @@
       ],
       "jumlah_kata": 202,
       "file_md": "artikel/2026-12-06_pantura_gembira-itik-petelur-bojonegoro.md",
-      "catatan": "jpg hilang",
-      "status": "butuh_gambar",
+      "catatan": "",
+      "status": "lengkap",
       "tanda_48j": true,
-      "rentang_jam_khusus": 480
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-06_pantura_gembira-itik-petelur-bojonegoro.jpg",
+      "ukuran_kb": 97.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 3018,
+      "wp_post_id": 3019,
+      "wp_url": "https://jatimverse.id/?p=3019",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:09:03+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "97e509444dd07abec1d96a3becd0dd897f87f8a9",
+      "tgl_tayang": "2026-12-14T15:37+07:00"
     },
     {
       "id": "2026-12-06_pantura_simaya-pbb-lamongan",
@@ -15137,10 +15271,21 @@
       ],
       "jumlah_kata": 243,
       "file_md": "artikel/2026-12-06_pantura_podcast-gempur-rokok-ilegal-bojonegoro.md",
-      "catatan": "jpg hilang",
-      "status": "butuh_gambar",
+      "catatan": "",
+      "status": "lengkap",
       "tanda_48j": true,
-      "rentang_jam_khusus": 480
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-06_pantura_podcast-gempur-rokok-ilegal-bojonegoro.jpg",
+      "ukuran_kb": 96.6,
+      "dimensi": "1280x720",
+      "wp_media_id": 3020,
+      "wp_post_id": 3021,
+      "wp_url": "https://jatimverse.id/?p=3021",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:09:08+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "339001eb6c844e5d82f8313fe9fc674b8b92921e",
+      "tgl_tayang": "2026-12-14T16:22+07:00"
     },
     {
       "id": "2026-12-06_madura_kabupaten-informatif-sumenep",
@@ -15841,11 +15986,22 @@
         "TP PKK Jatim",
         "Program Gayatri"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 280,
       "file_md": "artikel/2026-12-08_bojonegoro_posyandu-zero-stunting-pilanggede.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-08_bojonegoro_posyandu-zero-stunting-pilanggede.jpg",
+      "ukuran_kb": 93.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3022,
+      "wp_post_id": 3023,
+      "wp_url": "https://jatimverse.id/?p=3023",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:09:15+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "f74ce098a518fd98147c2a50b41b9906f2dc4767",
+      "tgl_tayang": "2026-12-14T17:07+07:00"
     },
     {
       "id": "2026-12-08_bojonegoro_rsud-temayang-akreditasi-utama",
@@ -15867,11 +16023,22 @@
         "Layanan Kesehatan",
         "Bojonegoro Selatan"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 243,
       "file_md": "artikel/2026-12-08_bojonegoro_rsud-temayang-akreditasi-utama.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-08_bojonegoro_rsud-temayang-akreditasi-utama.jpg",
+      "ukuran_kb": 99.3,
+      "dimensi": "1280x720",
+      "wp_media_id": 3024,
+      "wp_post_id": 3025,
+      "wp_url": "https://jatimverse.id/?p=3025",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:09:23+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "a1fffb9af52fd762cd9a771a8d5a740d1980e45f",
+      "tgl_tayang": "2026-12-14T17:52+07:00"
     },
     {
       "id": "2026-12-08_bojonegoro_saka-kominfo-warta-pradipa",
@@ -15893,11 +16060,14 @@
         "Warta Pradipa",
         "Generasi Muda"
       ],
-      "catatan": "judul > ~70 karakter; jpg hilang",
+      "catatan": "judul > ~70 karakter",
       "jumlah_kata": 208,
       "file_md": "artikel/2026-12-08_bojonegoro_saka-kominfo-warta-pradipa.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "draf",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-08_bojonegoro_saka-kominfo-warta-pradipa.jpg",
+      "ukuran_kb": 97.5,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-08_blitar-kab_hari-disabilitas-internasional",
@@ -16625,11 +16795,22 @@
         "Green Economy",
         "Ekonomi Sirkular"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 231,
       "file_md": "artikel/2026-12-09_bojonegoro_dlh-olah-sampah-hijau.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-09_bojonegoro_dlh-olah-sampah-hijau.jpg",
+      "ukuran_kb": 96.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3026,
+      "wp_post_id": 3027,
+      "wp_url": "https://jatimverse.id/?p=3027",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:09:31+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "63f9cc292849debbae7038e5ee9030eb6d5a4b8c",
+      "tgl_tayang": "2026-12-14T18:37+07:00"
     },
     {
       "id": "2026-12-09_bojonegoro_jut-swadaya-kaliombo",
@@ -16651,11 +16832,22 @@
         "Purwosari",
         "Swadaya"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 233,
       "file_md": "artikel/2026-12-09_bojonegoro_jut-swadaya-kaliombo.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-09_bojonegoro_jut-swadaya-kaliombo.jpg",
+      "ukuran_kb": 99.9,
+      "dimensi": "1280x720",
+      "wp_media_id": 3028,
+      "wp_post_id": 3029,
+      "wp_url": "https://jatimverse.id/?p=3029",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:09:42+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "ce7444580df92db311846f9c1a4121b17902e6ab",
+      "tgl_tayang": "2026-12-14T19:22+07:00"
     },
     {
       "id": "2026-12-09_bojonegoro_pembinaan-gayatri-domba",
@@ -16677,11 +16869,22 @@
         "Ayam Petelur",
         "Pengentasan Kemiskinan"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 220,
       "file_md": "artikel/2026-12-09_bojonegoro_pembinaan-gayatri-domba.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-09_bojonegoro_pembinaan-gayatri-domba.jpg",
+      "ukuran_kb": 99.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 3030,
+      "wp_post_id": 3031,
+      "wp_url": "https://jatimverse.id/?p=3031",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:09:50+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "9dad9e79e905b3c497be940ef73bc2bb079f2bc2",
+      "tgl_tayang": "2026-12-14T20:07+07:00"
     },
     {
       "id": "2026-12-09_pasuruan_operasi-pasar-murah-winongan",
@@ -17056,11 +17259,22 @@
         "BPJS Ketenagakerjaan",
         "Nurul Azizah"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 247,
       "file_md": "artikel/2026-12-10_bojonegoro_insentif-takmir-marbot.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-10_bojonegoro_insentif-takmir-marbot.jpg",
+      "ukuran_kb": 95.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3032,
+      "wp_post_id": 3033,
+      "wp_url": "https://jatimverse.id/?p=3033",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:09:56+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "32193cfe3d7467041f2542e39db22023f0d0b349",
+      "tgl_tayang": "2026-12-14T20:52+07:00"
     },
     {
       "id": "2026-12-10_bojonegoro_talkshow-hari-ibu-anak-digital",
@@ -17082,11 +17296,22 @@
         "Setyo Wahono",
         "Literasi Digital"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-10_bojonegoro_talkshow-hari-ibu-anak-digital.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-10_bojonegoro_talkshow-hari-ibu-anak-digital.jpg",
+      "ukuran_kb": 91.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 3034,
+      "wp_post_id": 3035,
+      "wp_url": "https://jatimverse.id/?p=3035",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:10:03+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "39f7b97b857752a5d2f6d946c3223482db13136a",
+      "tgl_tayang": "2026-12-14T21:37+07:00"
     },
     {
       "id": "2026-12-10_bojonegoro_green-action-smpn1-kepohbaru",
@@ -17108,11 +17333,22 @@
         "Pertamina EP",
         "SKK Migas"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 206,
       "file_md": "artikel/2026-12-10_bojonegoro_green-action-smpn1-kepohbaru.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-10_bojonegoro_green-action-smpn1-kepohbaru.jpg",
+      "ukuran_kb": 62.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 3036,
+      "wp_post_id": 3037,
+      "wp_url": "https://jatimverse.id/?p=3037",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:10:11+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "db8da6c0eb3609c64377e6dff88274af6823cc17",
+      "tgl_tayang": "2026-12-14T22:22+07:00"
     },
     {
       "id": "2026-12-10_bojonegoro_puncak-hakordia-2026",
@@ -17134,11 +17370,22 @@
         "SAKIP",
         "Setyo Wahono"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "",
       "jumlah_kata": 205,
       "file_md": "artikel/2026-12-10_bojonegoro_puncak-hakordia-2026.md",
-      "status": "butuh_gambar",
-      "rentang_jam_khusus": 480
+      "status": "lengkap",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-10_bojonegoro_puncak-hakordia-2026.jpg",
+      "ukuran_kb": 95.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3038,
+      "wp_post_id": 3039,
+      "wp_url": "https://jatimverse.id/?p=3039",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:10:16+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "6d155066e20699bc4b568194cc5f3b94e792444a",
+      "tgl_tayang": "2026-12-14T23:07+07:00"
     },
     {
       "id": "2026-12-10_sumenep_e-voting-pilkades-2027",
@@ -17441,10 +17688,21 @@
       ],
       "jumlah_kata": 279,
       "file_md": "artikel/2026-12-11_pantura_rokok-ilegal-bojonegoro.md",
-      "status": "butuh_gambar",
+      "status": "lengkap",
       "tanda_48j": false,
-      "catatan": "jpg hilang",
-      "rentang_jam_khusus": 480
+      "catatan": "",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-11_pantura_rokok-ilegal-bojonegoro.jpg",
+      "ukuran_kb": 96.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 3040,
+      "wp_post_id": 3041,
+      "wp_url": "https://jatimverse.id/?p=3041",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:10:20+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0c6e7874dee390c04b9dc4d39fac52998d0ec576",
+      "tgl_tayang": "2026-12-14T23:52+07:00"
     },
     {
       "id": "2026-12-11_pantura_kabel-rajekwesi-bojonegoro",
@@ -17467,10 +17725,21 @@
       ],
       "jumlah_kata": 250,
       "file_md": "artikel/2026-12-11_pantura_kabel-rajekwesi-bojonegoro.md",
-      "status": "butuh_gambar",
+      "status": "lengkap",
       "tanda_48j": false,
-      "catatan": "jpg hilang",
-      "rentang_jam_khusus": 480
+      "catatan": "",
+      "rentang_jam_khusus": 480,
+      "file_jpg": "foto/2026-12-11_pantura_kabel-rajekwesi-bojonegoro.jpg",
+      "ukuran_kb": 99.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 3042,
+      "wp_post_id": 3043,
+      "wp_url": "https://jatimverse.id/?p=3043",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-14T08:10:36+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "8bdc180eaaf7ddc6c5658af2c9ae8ee1eca2b8f7",
+      "tgl_tayang": "2026-12-15T00:37+07:00"
     },
     {
       "id": "2026-12-11_mataraman_angin-kencang-balong-ponorogo",
