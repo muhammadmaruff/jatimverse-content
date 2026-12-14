@@ -1,4 +1,4 @@
-# Wawali Kediri Hadiri Pengajian Akbar Bersama Gus Iqdam di Kecamatan Pesantren
+# Wawali Kediri Hadiri Pengajian Akbar Gus Iqdam di Kecamatan Pesantren
 
 KEDIRI – Wakil Wali Kota Kediri Qowimuddin menghadiri Pengajian Akbar memperingati Hari Pahlawan Kecamatan Pesantren Tahun 2026 bersama Gus Iqdam di Lapangan Gajah Mada, Rabu (9/12/2026). Masyarakat memadati lapangan untuk mengikuti kegiatan tersebut.
 

@@ -1,4 +1,4 @@
-# Pelatihan Saka Kominfo Bojonegoro Ditutup, Pramuka Disiapkan Hadapi Era Digital
+# Pelatihan Saka Kominfo Bojonegoro Ditutup, Pramuka Siap Hadapi Era Digital
 
 BOJONEGORO – Rangkaian pelatihan Satuan Karya (Saka) Komunikasi dan Informatika (Kominfo) Kabupaten Bojonegoro resmi ditutup pada Sabtu (5/12/2026) malam. Penutupan dikemas dalam Malam Anugerah Warta Pradipa di Lembaga Pendidikan dan Kaderisasi Pramuka (Lemcadika), Desa Kalianyar, Kecamatan Kapas.
 

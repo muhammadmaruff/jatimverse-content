@@ -53,7 +53,7 @@ def olah(data, tujuan):
         img = img.crop((0, atas, w, atas + nh))
     for ukuran in ((1280, 720), (1200, 675)):
         kecil = img.resize(ukuran, Image.LANCZOS)
-        for q in range(88, 29, -4):
+        for q in range(88, 11, -4):
             buf = io.BytesIO()
             kecil.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
             if buf.tell() <= MAKS_BYTE:
