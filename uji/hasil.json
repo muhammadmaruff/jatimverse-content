@@ -1,11 +1,18 @@
 [
   {
-    "url": "https://adminweb.sidoarjokab.go.id/upload/post/1781658102.jpeg",
-    "byte_asli": 448710,
-    "ukuran_kb": 99.5,
-    "dimensi": "1280x720",
-    "kualitas": 68,
-    "asal": "800x534",
-    "status": "ok"
+    "url": "https://bojonegorokab.go.id/storage/uploads/artikel/t8DpuU6MSTcAJlwp.jpg",
+    "status": "gagal",
+    "galat": "SSLError: HTTPSConnectionPool(host='bojonegorokab.go.id', port=443): Max retries exceeded with url: /storage/uploads/artikel/t8DpuU6MSTcAJlwp.jpg (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+  },
+  {
+    "url": "https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg",
+    "status": "gagal",
+    "galat": "HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg"
+  },
+  {
+    "url": "https://bondowosokab.go.id/uploads/thumbs/thumbs_31391809ba18b8bb1555068bd30adc5d.jpg",
+    "byte_asli": 226848,
+    "status": "gagal",
+    "galat": "RuntimeError: tidak bisa ≤100 KB"
   }
 ]
