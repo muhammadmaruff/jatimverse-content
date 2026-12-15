@@ -1,11 +1,7 @@
 [
   {
-    "url": "https://adminweb.sidoarjokab.go.id/upload/post/1781658102.jpeg",
-    "byte_asli": 448710,
-    "ukuran_kb": 99.5,
-    "dimensi": "1280x720",
-    "kualitas": 68,
-    "asal": "800x534",
-    "status": "ok"
+    "url": "https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg",
+    "status": "gagal",
+    "galat": "HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg"
   }
 ]
