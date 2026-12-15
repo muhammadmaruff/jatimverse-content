@@ -18103,6 +18103,106 @@
       "catatan_wp": "",
       "sidik_meta": "3c611d9fcee9de4c151c9c689b2eb1c51b9d1687",
       "tgl_tayang": "2026-12-11T15:39+07:00"
+    },
+    {
+      "id": "2026-12-15_tapal-kuda_banggar-dpr-kunker-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Wabup Pasuruan Minta Banggar DPR Longgarkan Aturan DBHCHT",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/terima-kunjungan-kerja-banggar-dpr-ri-wabup-shobih-pasuruan-paparkan-capaian-ekonomi-dan-usulkan-intervensi-apbn"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/terima-kunjungan-kerja-banggar-dpr-ri-wabup-shobih-pasuruan-paparkan-capaian-ekonomi-dan-usulkan-intervensi-apbn/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-14",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "Banggar DPR RI",
+        "DBHCHT",
+        "Shobih Asrori",
+        "Transfer ke Daerah",
+        "APBN 2027"
+      ],
+      "catatan": "",
+      "jumlah_kata": 294,
+      "file_md": "artikel/2026-12-15_tapal-kuda_banggar-dpr-kunker-pasuruan.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-15_tapal-kuda_egrang-terompah-forprov-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Pasuruan Pertahankan Juara Egrang dan Terompah Panjang di Forprov III",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/kabupaten-pasuruan-pertahankan-juara-egrang-dan-terompah-forprov-iii-jatim-2026"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/kabupaten-pasuruan-pertahankan-juara-egrang-dan-terompah-forprov-iii-jatim-2026/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-14",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "bola",
+      "rubrik": "derbi-jatim",
+      "tag": [
+        "FORPROV III Jatim 2026",
+        "Egrang",
+        "Terompah Panjang",
+        "PORTINA",
+        "KORMI Pasuruan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 241,
+      "file_md": "artikel/2026-12-15_tapal-kuda_egrang-terompah-forprov-pasuruan.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-15_madura_humas-kemenag-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Kemenag Sumenep Latih Humas Madrasah dan KUA di Era Digital",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/tingkatkan-kualitas-publikasi-kemenag-sumenep-gelar-penguatan-kompetensi-humas-satker-dan-kua"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/99d602ccb838f778646538b7b5fc79d3f5ab2d23.jpg",
+      "tgl_terbit_sumber": "2026-12-14",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Kemenag Sumenep",
+        "Kehumasan",
+        "Keterbukaan Informasi",
+        "Madrasah",
+        "KUA"
+      ],
+      "catatan": "",
+      "jumlah_kata": 244,
+      "file_md": "artikel/2026-12-15_madura_humas-kemenag-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-15_madura_ziarah-hari-juang-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Hari Juang TNI AD, Kodim Sumenep Ziarah ke TMP Jokotole",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/hari-juang-tni-ad-2026-kodim-sumenep-ziarah-ke-tmp-jokotole"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/6347f086db5bb4f6882827e8417681dbf85ad4a4.jpg",
+      "tgl_terbit_sumber": "2026-12-14",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "jelajah",
+      "rubrik": "jelajah-jatim",
+      "tag": [
+        "Hari Juang TNI AD",
+        "Kodim 0827/Sumenep",
+        "TMP Jokotole",
+        "Persit KCK",
+        "Ziarah Pahlawan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 221,
+      "file_md": "artikel/2026-12-15_madura_ziarah-hari-juang-sumenep.md",
+      "status": "butuh_gambar"
     }
   ]
 }
