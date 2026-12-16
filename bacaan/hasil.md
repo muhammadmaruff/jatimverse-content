@@ -1,281 +1,231 @@
-## https://sumenepkab.go.id/berita/baca/tp-pkk-sumenep-raih-juara-i-kategori-kriya-up2k-pkk-got-talent-2026-jawa-timur
+## https://www.jombangkab.go.id/berita/wabup-salmanudin-apresiasi-wisuda-tahfidz-2510-siswa-mi-di-jombang-dorong-pengamalan-nilai-al-quran-26576
 STATUS 200
-JUDUL: TP-PKK Sumenep Raih Juara I Kategori Kriya UP2K PKK Got Talent 2026 Jawa Timur
+JUDUL: Wabup Salmanudin Apresiasi Wisuda Tahfidz 2.510 Siswa MI di Jombang, Dorong Pengamalan Nilai Al-Qur’an - Pemerintah Kabupaten Jombang
 TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/e48e7f142797d9e59753c17a2875575b9a89bfd8.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/e48e7f142797d9e59753c17a2875575b9a89bfd8.jpg | https://sumenepkab.go.id/uploads/images/news_news/129420824802ebcbf0266088501a23efc8343646.jpg | https://sumenepkab.go.id/uploads/images/news_news/d0870be804add2ea0b92a7a7758a7b27653f9655.jpg | https://sumenepkab.go.id/uploads/images/news_news/0b9a973a8c8b3221d847c6eea3b7b98ca863c053.jpg | https://sumenepkab.go.id/uploads/images/news_news/95bde66ea2054eba3e6735ddaf179dd98b9123f8.jpg | https://sumenepkab.go.id/uploads/images/news_news/e725d2c3a0db5e56d16c8030aa1e3b57c15a8fe6.jpg
+OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/12/21c3de47-871f-4cf7-867c-cef72b4b8ba2.jpg
+GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/12/21c3de47-871f-4cf7-867c-cef72b4b8ba2.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/34361816-65df-41c6-bbad-0f8603cc3c46.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/1b9af6cd-937c-4fd0-99c1-ec25f6bc2065.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
 ISI:
-TP-PKK Sumenep Raih Juara I Kategori Kriya UP2K PKK Got Talent 2026 Jawa Timur | Kabupaten Sumenep
-ADMIN
-15-12-2026
-89 Kali
-TP-PKK Sumenep Raih Juara I Kategori Kriya UP2K PKK Got Talent 2026 Jawa Timur
-Media Center, Selasa ( 15/12 ) Prestasi membanggakan kembali ditorehkan Kabupaten Sumenep di tingkat Provinsi Jawa Timur. Tim Penggerak Pemberdayaan dan Kesejahteraan Keluarga (TP PKK) Kabupaten Sumenep berhasil meraih juara pertama kategori kriya dalam ajang UP2K PKK Got Talent 2026, dengan mengungguli peserta dari 37 kabupaten dan kota lainnya.
-Penghargaan tersebut diserahkan dalam rangkaian Gelar Produk Usaha Peningkatan Pendapatan Keluarga (UP2K) PKK yang digelar TP-PKK Provinsi Jawa Timur, di Kantor Bappeda Provinsi Jawa Timur, Surabaya, Selasa (15/12/2026).
-Keberhasilan ini menunjukkan potensi produk kerajinan lokal Kabupaten Sumenep yang terus berkembang melalui kreativitas dan keterampilan kader PKK. Selain menjadi bentuk apresiasi terhadap hasil karya masyarakat, prestasi tersebut juga membuka peluang lebih luas bagi produk unggulan daerah untuk dikenal di tingkat regional.
-Ketua TP-PKK Kabupaten Sumenep, Nia Kurnia Fauzi, mengungkapkan rasa bangga dan syukur atas pencapaian tersebut. Menurutnya, keberhasilan ini merupakan hasil kerja bersama seluruh kader yang selama ini konsisten mengembangkan kreativitas dan kegiatan pemberdayaan keluarga.
-Ia menegaskan, penghargaan tersebut bukan semata-mata tentang kemenangan dalam sebuah perlombaan, melainkan juga menjadi bukti kekompakan, kerja keras, serta semangat kebersamaan seluruh jajaran TP-PKK Kabupaten Sumenep.
-"Alhamdulillah, tentu perasaan saya sangat bahagia, bangga, dan bersyukur. Bagi saya, juara pertama ini bukan sekadar sebuah penghargaan, tetapi merupakan buah dari kerja keras, kekompakan, dan semangat kebersamaan seluruh kader PKK Kabupaten Sumenep," ujarnya.
-Nia Kurnia Fauzi berharap, capaian tersebut dapat menjadi motivasi bagi kader PKK untuk terus meningkatkan inovasi, kualitas, dan daya saing produk kerajinan lokal. Dengan demikian, kegiatan UP2K tidak hanya menghasilkan prestasi, tetapi juga memberikan kontribusi terhadap peningkatan pendapatan dan kesejahteraan keluarga.
-Ia juga mengingatkan seluruh kader agar tidak cepat berpuas diri, tetapi menjadikan keberhasilan tersebut sebagai dorongan untuk menghadirkan program pemberdayaan ekonomi keluarga yang semakin produktif dan memberikan manfaat langsung bagi masyarakat.
-"Juara ini bukan kemenangan saya pribadi, tetapi kemenangan kita semua. Terima kasih kepada seluruh pihak yang telah mendukung dan berjuang bersama, semoga menjadi berkah dan penyemangat bagi kita semua," ungkapnya.
-Prestasi ini diharapkan semakin memperkuat peran TP-PKK Kabupaten Sumenep dalam mendorong tumbuhnya usaha kreatif berbasis potensi lokal, sekaligus memperluas kesempatan bagi keluarga untuk meningkatkan kemandirian ekonomi melalui sektor kerajinan. ( Ren, Fer )
-Berita Terbaru
-15-12-2026
-Hari Juang TNI AD, Kodim Sumenep Ajak Warga Berbagi Lewat Donor Darah
-15-12-2026
-Kenalkan Dunia Perpustakaan Sejak Dini, Dispusip Sumenep Gelar Kunjungan Edukasi Literasi bersama Santri MDTU Al-Alim
-15-12-2026
-Cegah Penipuan Aset Kripto, Kemkomdigi Perluas Layanan CekRekening.id
-15-12-2026
-Rutan Sumenep Manfaatkan Lahan Sempit Jadi Kebun, Bisa Panen Sayur hingga Melon
-15-12-2026
-49 Pelanggar Ditindak, Satlantas Polresta Sumenep Gencarkan Tilang Manual
+Wabup Salmanudin Apresiasi Wisuda Tahfidz 2.510 Siswa MI di Jombang, Dorong Pengamalan Nilai Al-Qur’an - Pemerintah Kabupaten Jombang
+Beranda
+/
+Berita
+/
+Detail
+Detail Berita
+Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
+ Kembali ke daftar berita
+Kabupaten
+Wabup Salmanudin Apresiasi Wisuda Tahfidz 2.510 Siswa MI di Jombang, Dorong Pengamalan Nilai Al-Qur’an
+Wakil Bupati Jombang, Salmanudin, S.Ag., M.Pd., mengapresiasi terselenggaranya Wisuda Tahfidz Al-Qur’an bagi 2.510 siswa Madrasah Ibtidaiyah (MI) se-Kabupaten Jombang Tahun 2026. Kegiatan yang digelar di Masjid Agung Baitul Mukminin Jombang, Selasa (15/12/2026), tersebut diikuti peserta dengan capaian hafalan Juz 30, Juz 29, Juz 1, serta surat-surat masyhurah.
+ 15 Desember 2026
+ Pemerintah Kabupaten Jombang
+ 38 views
+#Wisuda Tahfidz Al-Qur’an bagi 2.510 siswa Madrasah Ibtidaiya...
+#Masjid Agung Baitul Mukminin Jombang
+#Generasi Qurani
+#Jombang Maju dan Sejahtera untuk Semua
+JOMBANGKAB – Wakil Bupati Jombang, Salmanudin, S.Ag., M.Pd., mengapresiasi terselenggaranya Wisuda Tahfidz Al-Qur’an bagi 2.510 siswa Madrasah Ibtidaiyah (MI) se-Kabupaten Jombang Tahun 2026. Kegiatan yang digelar di Masjid Agung Baitul Mukminin Jombang, Selasa (15/12/2026), tersebut diikuti peserta dengan capaian hafalan Juz 30, Juz 29, Juz 1, serta surat-surat masyhurah.
+Hadir mewakili Bupati Jombang, Wakil Bupati yang akrab disapa Gus Wabup Salmanudin menyampaikan bahwa wisuda tahfidz merupakan bentuk penghargaan atas kesungguhan anak-anak dalam menjalani proses panjang menghafal Al-Qur’an. Proses tersebut—mulai dari belajar membaca, mengulang hafalan, hingga menjaga kelancarannya—dinilai membutuhkan kedisiplinan, kesabaran, dan ketekunan.
+"Wisuda Tahfidz merupakan bentuk penghargaan atas kesungguhan anak-anak kita, di mana mereka telah melalui proses panjang dalam menghafal Al-Qur’an. Semua itu tentunya membutuhkan kedisiplinan, kesabaran, dan ketekunan. Karena itu, capaian hari ini patut kita syukuri dan kita banggakan," demikian petikan sambutan Bupati Jombang yang dibacakan Gus Wabup.
+Pemerintah Kabupaten Jombang berharap wisuda ini menjadi titik awal bagi para siswa untuk semakin mencintai Al-Qur’an dan tidak berhenti menambah hafalan. Gus Wabup juga menekankan pentingnya perbaikan bacaan, pemahaman makna, serta pengamalan nilai-nilai Al-Qur’an dalam kehidupan sehari-hari demi mewujudkan Jombang yang maju dan sejahtera untuk semua. Menurutnya, kemuliaan seorang penghafal Al-Qur’an tercermin dari akhlak dan perilakunya. Selain kepada para wisudawan dan wisudawati, apresiasi juga disampaikan kepada kepala madrasah, guru, ustaz, dan ustazah yang sabar membimbing, serta orang tua yang terus memberi doa, perhatian, dan dukungan. Pemkab Jombang berharap madrasah terus meningkatkan kualitas pendidikan guna melahirkan generasi yang kuat dalam ilmu pengetahuan, berakhlak mulia, dan dekat dengan Al-Qur’an.
+Peran Gus Wabup Salmanudin dalam rangkaian kegiatan ini tidak hanya sebatas menyampaikan sambutan, tetapi juga terlibat langsung dalam tahap akhir evaluasi hafalan. Dalam kesempatan tersebut, ia turut melaksanakan uji publik hafalan Al-Qur’an kepada para wisudawan dan wisudawati bersama Ketua dan anggota Jam'iyyatul Qurra' wal Huffazh Nahdlatul Ulama (JQHNU) Jombang, KH. M. Wafiyul Ahdi, sebagai bentuk apresiasi atas semangat dan kesungguhan para siswa.
+Kepala Kantor Kementerian Agama (Kemenag) Kabupaten Jombang, Muhajir, menjelaskan bahwa pengujian hafalan (munaqasyah) tersebut memang dilaksanakan secara berjenjang, mulai dari tingkat madrasah, kecamatan, hingga kabupaten sebelum memasuki tahap uji publik.
+Muhajir menambahkan, seluruh 2.510 santriwan dan santriwati MI telah menghafal Juz 30, bahkan sebagian di antaranya menuntaskan Juz 1, Juz 29, dan surat-surat masyhurah. Capaian ini menjadi wujud komitmen bersama untuk menyukseskan program Pemkab Jombang agar peserta didik kelas VI MI hafal Juz 30 sekaligus menumbuhkan masyarakat baldatun thayyibatun wa rabbun ghafur.
+Sementara itu, Ketua JQHNU Jombang, KH. M. Wafiyul Ahdi, menyebut menghafal Al-Qur’an sebagai anugerah yang bertumpu pada kemauan, kemampuan, dan kesempatan, serta memerlukan pendampingan orang tua agar semangat anak tetap terjaga.
+Rangkaian acara ditutup dengan pengukuhan oleh Kepala Kemenag Jombang dan pembacaan ikrar wisudawan yang dipimpin Kepala Seksi Pendidikan Madrasah Kemenag Jombang, Nur Khojin. Kegiatan ini turut dihadiri jajaran Kepala OPD terkait lingkup Pemkab Jombang, Kasi Pendidikan Madrasah, Kasi Pendidikan Agama Islam, pengawas madrasah, pengurus LP Ma'arif, pengurus JQHNU Jombang, kepala madrasah, guru, ustaz dan ustazah, serta wali murid.
+↑
 
-## https://sumenepkab.go.id/berita/baca/49-pelanggar-ditindak-satlantas-polresta-sumenep-gencarkan-tilang-manual
+## https://pasuruankab.go.id/berita/pelayanan-publik-pemkab-pasuruan-raih-opini-kualitas-tertinggi-dan-10-besar-pemda-terbaik-nasional
 STATUS 200
-JUDUL: 49 Pelanggar Ditindak, Satlantas Polresta Sumenep Gencarkan Tilang Manual
+JUDUL: Pelayanan Publik Pemkab Pasuruan Raih Opini Kualitas Tertinggi dan 10 Besar Pemda Terbaik Nasional
 TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/e725d2c3a0db5e56d16c8030aa1e3b57c15a8fe6.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/e725d2c3a0db5e56d16c8030aa1e3b57c15a8fe6.jpg | https://sumenepkab.go.id/uploads/images/news_news/129420824802ebcbf0266088501a23efc8343646.jpg | https://sumenepkab.go.id/uploads/images/news_news/d0870be804add2ea0b92a7a7758a7b27653f9655.jpg | https://sumenepkab.go.id/uploads/images/news_news/0b9a973a8c8b3221d847c6eea3b7b98ca863c053.jpg | https://sumenepkab.go.id/uploads/images/news_news/95bde66ea2054eba3e6735ddaf179dd98b9123f8.jpg | https://sumenepkab.go.id/uploads/images/news_news/e725d2c3a0db5e56d16c8030aa1e3b57c15a8fe6.jpg
+OG_IMAGE: https://pasuruankab.go.id/download-image/pelayanan-publik-pemkab-pasuruan-raih-opini-kualitas-tertinggi-dan-10-besar-pemda-terbaik-nasional/posts/tumbnail
+GAMBAR: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Lambang_Kabupaten_Pasuruan.png/250px-Lambang_Kabupaten_Pasuruan.png | https://pasuruankab.go.id/download-file/eyJpdiI6InlzVmZvakgyM0I5U2VodkVLdytnN1E9PSIsInZhbHVlIjoiNWFQWWEvRFd6NnlxTnpZejFpdWlvZz09IiwibWFjIjoiYTJmOWViYWU2ODNiMDE1MmFjMzZmZjMzNDIwODQwOTAxOWViZGY0YzQ3ZWYzODFiNjBkYTBlMWM5MTBiMDdjMyIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6InBOY08zaVg5QndpZUFhUkRvaDF0MlE9PSIsInZhbHVlIjoiZktDNTNGV014dVREbS9USTdvcEhtZz09IiwibWFjIjoiMjkxNjcyMmEzZTI4OTIwYjFjMDg4N2Q2YTgyNDZjZDg4Mjc5NWQxNzY5YTgxZGQwYmU5M2JlM2NmODI3ODllMCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6InpwRnVoN1FNam1HNTRvSmJVRnFCaWc9PSIsInZhbHVlIjoiQ1RkQmU0QngyS0RFRENRSUJLdjY0dz09IiwibWFjIjoiNmM2ZjIyYjM3N2ZkNDczM2M1YTVhNmU4MGJmOTBhMTJhNWFjMjYxZDNhOWEzNjU1OGM0OWE5OTIyYzQ2YWYzMyIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6Ilhzbk44d29sQldGRE9mMitNMElYUFE9PSIsInZhbHVlIjoiZy9tVzB2cEYvNnJNZlpQR0JZbnNmQT09IiwibWFjIjoiNWU0MzhjZTE0NTMxNDc1MWUwYjdjMmI1OGRlOTcyYmFiZWYyYTUyY2IxYTk1ZGM2ZTkxNmY0Y2VmMDk3MDczNCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IjV1cFhqV2VrRlZPakRGVk1weHBUbEE9PSIsInZhbHVlIjoidDVjMXdCRlp5VEY5M2lwZFY1Qkx5Zz09IiwibWFjIjoiNDNiODc4ZGVmZDdmMDA5ZjdlMmVlMzY1MjdlMDg3ZDc5NmRmYTU1NzQ5YTJkYzNiM2JhZmVlNDE5YzJiNmIyYiIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IkNtSzdINnNjYmtPcHNsY3liRjFhcWc9PSIsInZhbHVlIjoibm83ek82N0srYVpTVkg0dnd3aXVxUT09IiwibWFjIjoiZjUzMmY5MzU0MWMzNWVjOWZhNDBmNmM5YjI4MTIwZDY3YmViZDY4OTM3N2NlYWJjMDZjZDVlMTMyNmU3YjliNCIsInRhZyI6IiJ9/posts/gambar_posts/berita
 ISI:
-49 Pelanggar Ditindak, Satlantas Polresta Sumenep Gencarkan Tilang Manual | Kabupaten Sumenep
-ADMIN
-15-12-2026
-114 Kali
-49 Pelanggar Ditindak, Satlantas Polresta Sumenep Gencarkan Tilang Manual
-Media Center, Selasa ( 15/12 ) Satuan Lalu Lintas (Satlantas) Polresta Sumenep kembali mengintensifkan penindakan pelanggaran lalu lintas kasat mata melalui tilang manual. Kegiatan dipimpin langsung Wakasat Lantas Afandy Dwi Takdir, Selasa (15/12/2026).
-Langkah ini dilakukan untuk meningkatkan kedisiplinan pengendara sekaligus menjaga keamanan, ketertiban, dan kelancaran lalu lintas di Kabupaten Sumenep.
-Dalam pelaksanaannya, petugas menindak 49 pelanggar yang seluruhnya merupakan pelanggaran kasat mata, di antaranya pengendara sepeda motor yang tidak menggunakan helm.
-Dari hasil penindakan tersebut, polisi mengamankan 13 barang bukti kendaraan bermotor, termasuk tiga unit kendaraan dengan knalpot brong, serta 36 dokumen STNK.
-Wakasat Lantas Polresta Sumenep AKP Afandy Dwi Takdir menjelaskan, tilang manual kembali dilakukan, karena jajaran Polresta Sumenep belum memiliki akses maupun unit Electronic Traffic Law Enforcement (ETLE).
-“Untuk tilang manual saat ini kami kembali menggunakannya, karena saat ini kami di jajaran Polresta Sumenep belum memiliki akses atau memiliki unit ETLE. Sehingga salah satu penegakan hukum yang bisa kami lakukan untuk mencegah terjadinya pelanggaran yaitu menggunakan tilang manual,” ujarnya.
-Ia menegaskan, penindakan akan terus dilakukan sampai masyarakat semakin disiplin dan tertib berlalu lintas. Menurutnya, imbauan dan edukasi sudah diberikan, namun masih banyak pengendara yang melakukan pelanggaran.
-“Kami dari Satlantas Polresta Sumenep sangat mengharapkan dukungan dari seluruh masyarakat untuk tertib berlalu lintas, karena pelaksanaan tindakan tilang manual ini adalah penggunaan terakhir dari kami,” ucapnya.
-Afandy Dwi Takdir berharap, masyarakat semakin sadar mematuhi aturan lalu lintas, termasuk menggunakan helm berstandar SNI dan melengkapi dokumen kendaraan. (Res/Ren,Fer)
-Berita Terbaru
-15-12-2026
-Hari Juang TNI AD, Kodim Sumenep Ajak Warga Berbagi Lewat Donor Darah
-15-12-2026
-Kenalkan Dunia Perpustakaan Sejak Dini, Dispusip Sumenep Gelar Kunjungan Edukasi Literasi bersama Santri MDTU Al-Alim
-15-12-2026
-Cegah Penipuan Aset Kripto, Kemkomdigi Perluas Layanan CekRekening.id
-15-12-2026
-Rutan Sumenep Manfaatkan Lahan Sempit Jadi Kebun, Bisa Panen Sayur hingga Melon
-15-12-2026
-49 Pelanggar Ditindak, Satlantas Polresta Sumenep Gencarkan Tilang Manual
-
-## https://sumenepkab.go.id/berita/baca/rutan-sumenep-manfaatkan-lahan-sempit-jadi-kebun-bisa-panen-sayur-hingga-melon
-STATUS 200
-JUDUL: Rutan Sumenep Manfaatkan Lahan Sempit Jadi Kebun, Bisa Panen Sayur hingga Melon
-TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/95bde66ea2054eba3e6735ddaf179dd98b9123f8.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/95bde66ea2054eba3e6735ddaf179dd98b9123f8.jpg | https://sumenepkab.go.id/uploads/images/news_news/129420824802ebcbf0266088501a23efc8343646.jpg | https://sumenepkab.go.id/uploads/images/news_news/d0870be804add2ea0b92a7a7758a7b27653f9655.jpg | https://sumenepkab.go.id/uploads/images/news_news/0b9a973a8c8b3221d847c6eea3b7b98ca863c053.jpg | https://sumenepkab.go.id/uploads/images/news_news/95bde66ea2054eba3e6735ddaf179dd98b9123f8.jpg | https://sumenepkab.go.id/uploads/images/news_news/e725d2c3a0db5e56d16c8030aa1e3b57c15a8fe6.jpg
-ISI:
-Rutan Sumenep Manfaatkan Lahan Sempit Jadi Kebun, Bisa Panen Sayur hingga Melon | Kabupaten Sumenep
-ADMIN
-15-12-2026
-145 Kali
-Rutan Sumenep Manfaatkan Lahan Sempit Jadi Kebun, Bisa Panen Sayur hingga Melon
-Media Center, Selasa ( 15/12 ) Keterbatasan lahan tidak menghalangi Rumah Tahanan Negara (Rutan) Kelas IIB Sumenep untuk mengembangkan kegiatan pertanian. Area kosong di lingkungan Rutan kini dimanfaatkan menjadi lahan produktif dengan membudidayakan berbagai tanaman pangan dan hortikultura.
-Sejumlah komoditas ditanam di area tersebut, mulai dari cabai, kangkung, bayam, sawi, hingga melon. Pemanfaatan lahan ini menjadi upaya mengoptimalkan ruang yang tersedia agar tidak hanya menjadi area terbuka, tetapi juga mampu menghasilkan berbagai jenis tanaman yang bermanfaat.
-Kepala Rutan Sumenep, Taufiqul Hidayatullah, mengatakan, program tersebut sekaligus menjadi bagian dari dukungan Rutan Sumenep terhadap kebijakan pemerintah dalam memperkuat ketahanan pangan. Melalui pengelolaan lahan secara produktif, lingkungan Rutan diharapkan dapat berkontribusi dalam penyediaan komoditas pangan.
-"Kegiatan ini tidak semata-mata berorientasi pada hasil panen. Pertanian juga dimanfaatkan sebagai sarana pembinaan kemandirian bagi warga binaan. Mereka memperoleh kesempatan untuk terlibat dalam kegiatan bercocok tanam, sekaligus mempelajari keterampilan praktis di bidang pertanian," ujarnya, Selasa (15/12/2026).
-Menurutnya, pemanfaatan lahan kosong tersebut merupakan langkah untuk mengoptimalkan potensi yang tersedia di lingkungan Rutan. Selain mendukung ketahanan pangan, kegiatan ini juga diarahkan untuk menghadirkan aktivitas positif bagi warga binaan.
-“Kami berupaya memanfaatkan lahan yang tersedia agar lebih produktif. Selain mendukung program ketahanan pangan pemerintah, kegiatan ini juga menjadi sarana pembinaan bagi warga binaan untuk belajar dan mengembangkan keterampilan di bidang pertanian,” katanya.
-Menurut Taufiqul, keterampilan pertanian dapat menjadi salah satu bekal bagi warga binaan ketika kembali ke masyarakat. Pengalaman dalam mengelola tanaman diharapkan dapat menumbuhkan kemandirian, sekaligus membuka peluang bagi mereka untuk melakukan kegiatan produktif setelah menyelesaikan masa pidana.
-“Harapannya, warga binaan tidak hanya mendapatkan pengalaman selama mengikuti kegiatan ini, tetapi juga memiliki keterampilan yang bisa dikembangkan setelah kembali ke masyarakat. Karena itu, kegiatan pertanian seperti ini perlu terus didorong agar memberikan manfaat yang berkelanjutan,” ujarnya.
-Pengembangan pertanian di lingkungan Rutan Sumenep tersebut menjadi bagian dari dukungan terhadap program aksi Menteri Imigrasi dan Pemasyarakatan serta Asta Cita Presiden Republik Indonesia, khususnya dalam penguatan ketahanan pangan. ( Ren, Fer )
-Berita Terbaru
-15-12-2026
-Hari Juang TNI AD, Kodim Sumenep Ajak Warga Berbagi Lewat Donor Darah
-15-12-2026
-Kenalkan Dunia Perpustakaan Sejak Dini, Dispusip Sumenep Gelar Kunjungan Edukasi Literasi bersama Santri MDTU Al-Alim
-15-12-2026
-Cegah Penipuan Aset Kripto, Kemkomdigi Perluas Layanan CekRekening.id
-15-12-2026
-Rutan Sumenep Manfaatkan Lahan Sempit Jadi Kebun, Bisa Panen Sayur hingga Melon
-15-12-2026
-49 Pelanggar Ditindak, Satlantas Polresta Sumenep Gencarkan Tilang Manual
-
-## https://sumenepkab.go.id/berita/baca/kenalkan-dunia-perpustakaan-sejak-dini-dispusip-sumenep-gelar-kunjungan-edukasi-literasi-bersama-santri-mdtu-al-alim
-STATUS 200
-JUDUL: Kenalkan Dunia Perpustakaan Sejak Dini, Dispusip Sumenep Gelar Kunjungan Edukasi Literasi bersama Santri MDTU Al-Alim
-TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/d0870be804add2ea0b92a7a7758a7b27653f9655.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/d0870be804add2ea0b92a7a7758a7b27653f9655.jpg | https://sumenepkab.go.id/uploads/images/news_news/129420824802ebcbf0266088501a23efc8343646.jpg | https://sumenepkab.go.id/uploads/images/news_news/d0870be804add2ea0b92a7a7758a7b27653f9655.jpg | https://sumenepkab.go.id/uploads/images/news_news/0b9a973a8c8b3221d847c6eea3b7b98ca863c053.jpg | https://sumenepkab.go.id/uploads/images/news_news/95bde66ea2054eba3e6735ddaf179dd98b9123f8.jpg | https://sumenepkab.go.id/uploads/images/news_news/e725d2c3a0db5e56d16c8030aa1e3b57c15a8fe6.jpg
-ISI:
-Kenalkan Dunia Perpustakaan Sejak Dini, Dispusip Sumenep Gelar Kunjungan Edukasi Literasi bersama Santri MDTU Al-Alim | Kabupaten Sumenep
-ADMIN
-15-12-2026
-92 Kali
-Kenalkan Dunia Perpustakaan Sejak Dini, Dispusip Sumenep Gelar Kunjungan Edukasi Literasi bersama Santri MDTU Al-Alim
-Media Center, Selasa (15/12) Dinas Perpustakaan dan
-Kearsipan (Dispusip) Kabupaten Sumenep menggelar kunjungan edukasi literasi
-bersama santri Madrasah Diniyah Takmiliyah Ula (MDTU) Al-Alim Kepanjin. Acara
-yang mengusung tema “Menumbuhkan Minat Baca dan Mengenal Dunia Perpustakaan
-Sejak Dini” tersebut berlangsung di Sekretariat Dispusip Sumenep, Selasa
-(15/12/2026).
-Menurut  Pustakawan
-Ahli Muda Dispusip Sumenep, Drs. Syaiful Bahri, program tersebut menjadi
-langkah konkret memperkenalkan perpustakaan sebagai ruang belajar yang
-menyenangkan sekaligus pusat pengetahuan bagi generasi muda. Pengenalan
-perpustakaan sejak dini dinilainya juga merupakan investasi penting bagi masa
-depan anak.
-“Anak-anak perlu dikenalkan dengan buku sejak dini.
-Perpustakaan harus menjadi tempat menyenangkan untuk belajar dan menemukan
-pengetahuan.” kata Syaiful Bahri kepada Media Center Diskominfo Sumenep.
-Lebih lanjut, Syaiful menegaskan bahwa membangun budaya
-membaca juga membutuhkan proses berkelanjutan, yakni diperlukan pendekatan yang
-menyenangkan agar anak-anak tumbuh dengan kecintaan terhadap buku.
-“Membaca jangan dipandang sebagai beban. Kami ingin
-anak-anak menikmati buku dengan gembira, sehingga minat baca tumbuh menjadi
-kebiasaan positif.” ujarnya.
-Melalui kegiatan tersebut, para santri memperoleh pemahaman
-mengenai fungsi perpustakaan, koleksi bacaan, serta pemanfaatan fasilitas untuk
-memperluas wawasan.
-Syaiful Bahri juga berharap kolaborasi dengan lembaga
-pendidikan dapat memperluas jangkauan gerakan literasi di tengah masyarakat
-Kabupaten Sumenep.
-“Sinergi dengan lembaga pendidikan sangat penting. Kami
-berharap semakin banyak anak mengenal perpustakaan dan menjadikannya tempat
-untuk terus belajar,” imbuhnya.
-Sementara Kepala MDTU Al-Alim, Ustad Moh. Anwar, SE
-menyampaikan apresiasi dan terima kasih kepada Dispusip Sumenep atas
-terselenggaranya kegiatan edukasi literasi tersebut.
-Ia menilai kegiatan pengenalan perpustakaan memberikan
-pengalaman baru sekaligus memperluas wawasan para santri mengenai pentingnya
-membaca.
-“Kami menyampaikan terima kasih dan apresiasi kepada
-Dispusip Sumenep. Kegiatan ini memberikan pengalaman serta wawasan baru bagi
-para santri.” ungkapnya.
-Menurut Moh. Anwar, kegiatan positif tersebut diharapkan
-mampu menumbuhkan ketertarikan anak-anak terhadap buku sekaligus membangun
-semangat belajar.
-“Kami berharap kegiatan seperti ini terus berlanjut. Semoga
-anak-anak semakin mencintai buku dan memiliki semangat belajar yang lebih
-tinggi,” pungkas Ustad Moh. Anwar, SE.
-Selama kegiatan berlangsung, para santri tampak antusias
-mengikuti pemaparan, mengenal koleksi buku, serta berinteraksi langsung dengan
-lingkungan perpustakaan.
-(Farhan)
-Berita Terbaru
-15-12-2026
-Hari Juang TNI AD, Kodim Sumenep Ajak Warga Berbagi Lewat Donor Darah
-15-12-2026
-Kenalkan Dunia Perpustakaan Sejak Dini, Dispusip Sumenep Gelar Kunjungan Edukasi Literasi bersama Santri MDTU Al-Alim
-15-12-2026
-Cegah Penipuan Aset Kripto, Kemkomdigi Perluas Layanan CekRekening.id
-15-12-2026
-Rutan Sumenep Manfaatkan Lahan Sempit Jadi Kebun, Bisa Panen Sayur hingga Melon
-15-12-2026
-49 Pelanggar Ditindak, Satlantas Polresta Sumenep Gencarkan Tilang Manual
-
-## https://www.blitarkab.go.id/2026/12/15/pemkab-blitar-terima-kunjungan-pt-berdikari-bahas-rencana-pembangunan-pabrik-tepung-telur/
-STATUS 200
-JUDUL: Pemkab Blitar Terima Kunjungan PT Berdikari, Bahas Rencana Pembangunan Pabrik Tepung Telur
-TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/kunjungan-dari-PT-Berdikari-rencana-kerja-sama-pembangunan-pabrik-tepung-telur.jpeg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/kunjungan-dari-PT-Berdikari-rencana-kerja-sama-pembangunan-pabrik-tepung-telur.jpeg | https://www.blitarkab.go.id/assets/files/logo-kab.png
-ISI:
-Pemkab Blitar Terima Kunjungan PT Berdikari, Bahas Rencana Pembangunan Pabrik Tepung Telur
-Pemkab Blitar Terima Kunjungan PT Berdikari, Bahas Rencana Pembangunan Pabrik Tepung Telur
-Upload by Web Admin - Selasa, 15 Desember 2026
-Pemkab Blitar
- – Pemerintah Kabupaten Blitar menerima kunjungan dari PT Berdikari dalam rangka rencana kerja sama pembangunan pabrik tepung telur di Kabupaten Blitar. Wakil Bupati Blitar, H. Beky Herdihansah menerima kunjungan ini di Ruang Transit Kantor Bupati Blitar pada Selasa (15/12).
-PT berdikari memilih Blitar karena dinilai sebagai salah satu sentra produksi telur terbesar di Indonesia, sehingga pembangunan pabrik ini menjadi proyek pertama yang sangat penting. Dalam kunjungan tersebut, PT Berdikari menyampaikan rencana pembangunan pabrik dengan kapasitas serap sekitar 250 ribu butir telur per hari. Jumlah tersebut diperkirakan dapat menghasilkan 2,5 ton tepung telur per hari atau sekitar 60 ton per bulan. Pemkab Blitar menyambut baik rencana tersebut. Dengan daya serap sebesar itu, diharapkan membantu para peternak.
-Selain itu, telur segar tidak bisa disimpan lama, sementara tepung telur selama ini masih diimpor. Berdasarkan data resmi yang disampaikan, impor tepung telur Indonesia mencapai 3.000 ton per tahun. Sementara satu pabrik dengan kapasitas 250 ribu butir per hari dapat memproduksi sekitar 720 ton per tahun. Artinya, dibutuhkan setidaknya empat pabrik untuk menutup kebutuhan impor tersebut.
-Untuk tahap awal, PT Berdikari akan membangun satu pabrik terlebih dahulu di Blitar. Pabrik ini membutuhkan pasokan dari sekitar 300 ribu ayam petelur yang berproduksi agar mendapatkan produksi telur yang konsisten setiap hari. Ke depan, kapasitas pabrik berpotensi ditingkatkan hingga dua kali lipat jika mesin spray dryer dari China mampu menekan biaya produksi.
-Saat ini, PT Berdikari sedang memproses pengadaan tanah. Selanjutnya, tim surveyor Indonesia akan melakukan feasibility study atau studi kelayakan. Setelah studi kelayakan keluar dan lahan didapatkan, pembangunan ditargetkan dimulai tahun 2027. Persiapan pabrik diperkirakan hanya membutuhkan waktu sekitar enam bulan hingga siap plug and play, dimana seluruh peralatan tinggal dipasang di lokasi seperti menyusun Lego. Dengan begitu, pabrik ditargetkan sudah mulai berproduksi pada Oktober 2027.
-Selain bernilai ekonomi, pengolahan telur menjadi tepung telur dinilai lebih higienis. Hotel-hotel besar idealnya tidak lagi menggunakan telur mentah, melainkan tepung telur karena dapat mengurangi risiko kontaminasi patogen bakteri seperti Salmonella yang menyebabkan gangguan pencernaan seperti diare.
-Pemkab Blitar berharap, rencana pembangunan pabrik tepung telur ini dapat segera terwujud dan memberikan manfaat bagi peternak, masyarakat, serta perekonomian daerah.
+Pelayanan Publik Pemkab Pasuruan Raih Opini Kualitas Tertinggi dan 10 Besar Pemda Terbaik Nasional | Website Pemerintah Kabupaten Pasuruan
+ Pelayanan Publik Pemkab Pasuruan Raih Opini Kualitas Tertinggi dan 10 Besar Pemda Terbaik Nasional
+16 Desember 2026 (08:30)
+Pelayanan Publik
+158x Dilihat
+0 Komentar
+Emil Akbar
+ E-Paper PDF
+ E-Paper JPG
+Di Penghujung tahun 2026, penghargaan di level nasional kembali diterima oleh Pemerintah Kabupaten Pasuruan 
+Kali ini, Kabupaten Pasuruan berhasil meraih Opini Kualitas Tertinggi dalam Penilaian Maladministrasi Pelayanan Publik Tahun 2026 yang diselenggarakan Ombudsman Republik Indonesia (RI). Capaian tersebut menempatkan Pemkab Pasuruan dalam kategori tertinggi berdasarkan penilaian kualitas penyelenggaraan pelayanan publik sekaligus masuk dalam jajaran 10 besar pemerintah daerah terbaik secara nasional.
+Penghargaan tersebut diterima secara langsung oleh Asisten Administrasi Umum Sekretariat Daerah Kabupaten Pasuruan, Diana Lukita Rahayu yang hadir mewakili Bupati Pasuruan. dalam acara Penganugerahan Hasil Opini Pengawasan Penyelenggaraan Pelayanan Publik Tahun 2026 di Hotel Pullman, Jakarta, selasa (15/12/2026) siang. 
+Usai menerima penghargaan, Ir. Diana Lukita Rahayu menyampaikan rasa syukur dan apresiasi kepada seluruh aparatur sipil negara (ASN), perangkat daerah, serta unit penyelenggara pelayanan publik di lingkungan Pemerintah Kabupaten Pasuruan yang telah berkontribusi dalam pencapaian tersebut.
+Menurutnya, penghargaan ini merupakan hasil kerja bersama sekaligus menjadi motivasi untuk terus meningkatkan kualitas pelayanan kepada masyarakat. 
+"Kami mewakili Bupati Pasuruan, Bapak Rusdi Sutejo sangat bersyukur dengan penghargaan yang diterima Pemkab Pasuruan dari Ombudsman RI. Penghargaan ini hasil kerja bersama seluruh ASN, Perangkat Daerah dan UPP yang berkontribusi banyak dalam urusan pelayanan publik di Kabupaten Pasuruan," katanya. 
+Keberhasilan menembus 10 besar nasional sekaligus meraih predikat tertinggi kata Diana mencerminkan upaya berkelanjutan pemerintah daerah dalam meningkatkan kualitas penyelenggaraan pelayanan publik. Mulai dari kompetensi dan profesionalitas aparatur, pemenuhan standar pelayanan, ketersediaan sarana dan prasarana, hingga efektivitas pengelolaan pengaduan masyarakat.
+"Capaian ini menjadi bentuk pengakuan atas komitmen Pemerintah Kabupaten Pasuruan dalam mewujudkan tata kelola pemerintahan yang bersih, transparan, akuntabel, serta berorientasi pada kepentingan masyarakat," imbuhnya. 
+Lebih lanjut Diana menegaskan bahwa prestasi ini diharapkan tidak menjadikan jajaran Pemerintah Kabupaten Pasuruan berpuas diri. Sebaliknya, capaian tersebut harus menjadi dorongan untuk terus menghadirkan inovasi, memperkuat integritas aparatur, serta memastikan setiap layanan pemerintah semakin mudah diakses, cepat, responsif, dan memberikan manfaat nyata bagi masyarakat.
+"Karena keberhasilan pelayanan publik bukan semata-mata tentang penghargaan yang diraih, melainkan tentang seberapa besar masyarakat merasakan kemudahan, kepastian, dan kualitas pelayanan dari pemerintah," tutupnya. 
+Diketahui, penilaian tahun 2026 mengacu pada Peraturan Ombudsman RI Nomor 61 Tahun 2025. Secara nasional, evaluasi ini mencakup 581 penyelenggara pelayanan publik, terdiri atas 40 kementerian, 45 lembaga, 21 BUMN/BHMN/PTN-BH, 38 pemerintah provinsi, 351 pemerintah kabupaten, dan 81 pemerintah kota.
+Cakupan penilaian tahun ini juga diperluas dengan melibatkan BUMN, BHMN, dan PTN-BH. Proses penilaian serta survei kepercayaan masyarakat berlangsung sejak Agustus hingga November 2026, sebelum hasilnya diserahkan dan diumumkan pada Desember 2026. 
+Dalam klasifikasinya, Ombudsman menetapkan lima kategori opini. Kualitas Tertinggi berada pada rentang nilai 88,00–100,00, Kualitas Tinggi 78,00–87,99, Kualitas Sedang 54,00–77,99, Kualitas Rendah 32,00–53,99, dan Kualitas Terendah 0,00–31,99.
+Sementara itu, sejumlah pejabat tinggi negara hadir dalam acara ini. Diantaranya Wakil Ketua DPR RI Bidang Politik dan Keamanan Prof. Dr. Ir. H. Sufmi Dasco Ahmad, S.H., M.H., Menteri Dalam Negeri Republik Indonesia Jenderal Polisi (Purn.) Prof. Drs. H. Muhammad Tito Karnavian, M.A., Ph.D., serta Ketua Ombudsman Republik Indonesia H. Nuzran Joher, S.Ag., M.Si. (emil)
+Bagikan :
+11
+9
+Ringkasan AI 
+Beta
+ Ringkasan AI adalah alat untuk mempermudah Anda membaca berita dalam bentuk poin-poin
+ penting. Ringkasan ini dibuat oleh kecerdasan buatan (AI), dan kami tidak menjamin
+ keakuratan sepenuhnya.
+ Silakan klik tombol di bawah ini untuk menghasilkan ringkasan berita oleh AI.
+ Generate Ringkasan oleh AI 
+ Komentar
+ Belum ada komentar. Jadilah yang pertama berkomentar!
+Tinggalkan Komentar:
 Berita Lainnya
-Pemkab Blitar Terima Kunjungan PT Berdikari, Bahas Rencana Pembangunan Pabrik Tepung Telur
-Program RTLH Kabupaten Blitar Tahun 2026 Sasar 396 Rumah, Wabup Beky Tinjau Bantuan di Wonodadi
-Bupati Blitar Temui Mensos, Usulkan Sekolah Rakyat dan Tambah Kuota PBI JK
-Pemkab Blitar Terus Dampingi Pemulangan Warga Terdampak Konflik Sosial di Papua
-Bupati Blitar Buka Turnamen Domino di RTH Kanigoro, Tekankan Sportivitas dan Tanpa Judi
+ Pelayanan Publik Pemkab Pasuruan Raih Opini Kualitas Tertinggi dan 10 Besar Pemda Terbaik Nasional
+ Di Penghujung tahun 2026, penghargaan di level nasional kembali diterima oleh Pe...
+16 Desember 2026
+ Pelayanan Publik
+ Cargill, Cempaka Foundation dan Pemkab Pasuruan Apresiasi Stake Holder Ikut Jaga Konservasi Air dan Hutan Gunung Arjuno-Welirang
+ PT Sorini Agro Asia Corporindo bersama Cempaka Foundation dan Pemerintah Kabupat...
+15 Desember 2026
+ Lingkungan
+ Terima Kunjungan Kerja Banggar DPR RI, Wabup Shobih Pasuruan Paparkan Capaian Ekonomi dan Usulkan Intervensi APBN
+ Pemerintah Kabupaten Pasuruan menyambut langsung kunjungan kerja Pimpinan dan An...
+14 Desember 2026
+ Pemerintahan
+ Kabupaten Pasuruan Pertahankan Juara Egrang dan Terompah FORPROV III Jatim 2026
+ Tambahan medali kembali diperoleh kontingen Kabupaten Pasuruan dalam ajang Festi...
+14 Desember 2026
+ Olahraga
+ Bekuk Persikutim Patriot United 2-0. Manajemen Persekabpas Targetkan Sapu Bersih 6 Pertandingan Selanjutnya
+ Persekabpas berhasil memetik kemenangan melawan Persikutim Patriot United pada p...
+13 Desember 2026
+ Olahraga
+Kategori
+Agrowisata
+Bantuan
+Budaya
+Ekonomi
+Kepegawaian
+Kesehatan
+Lingkungan
+Nasionalisme
+Olahraga
+Pariwisata
+Pelayanan Publik
+Pemerintahan
+Pendidikan
+Politik
+Umum
+Wisata Budaya 
+ Home
+ Profil
+ Profil Daerah
+ Arti Lambang
+ Peta Pasuruan
+ Visi dan Misi
+ Sejarah Kabupaten Pasuruan
+ Gambaran Umum Kabupaten Pasuruan
+ Pimpinan Daerah
+ Bupati & Wakil Bupati
+ Lembaga Legislatif
+ Lembaga Eksekutif
+ Perangkat Daerah
+ Layanan
+ Kependudukan
+ Perizinan & Investasi
+ Perpajakan & Retribusi
+ Kesehatan
+ Pendidikan
+ Transportasi dan Perhubungan
+ Perikanan
+ Keolahragaan
+ Tanaga Kerja
+ Lingkungan Hidup & Persampahan
+ Informasi
+ Berita
+ Agenda
+ Galeri
+ Galeri Foto
+ Galeri Video
+ PPID
+ Jelajah
+ Fasilitas Umum
+ Potensi Daerah
+ Kontak
 
-## https://www.blitarkab.go.id/2026/12/15/program-rtlh-kabupaten-blitar-tahun-2026-sasar-396-rumah-wabup-beky-tinjau-bantuan-di-wonodadi/
+## https://pasuruankab.go.id/berita/cargill-cempaka-foundation-dan-pemkab-pasuruan-apresiasi-stake-holder-ikut-jaga-konservasi-air-dan-hutan-gunung-arjuno-welirang
 STATUS 200
-JUDUL: Program RTLH Kabupaten Blitar Tahun 2026 Sasar 396 Rumah, Wabup Beky Tinjau Bantuan di Wonodadi
+JUDUL: Cargill, Cempaka Foundation dan Pemkab Pasuruan Apresiasi Stake Holder Ikut Jaga Konservasi Air dan Hutan Gunung Arjuno-Welirang
 TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/penyerahan-bantuan-pembangunan-rumah-layak-huni.jpeg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/penyerahan-bantuan-pembangunan-rumah-layak-huni.jpeg | https://www.blitarkab.go.id/assets/files/logo-kab.png
+OG_IMAGE: https://pasuruankab.go.id/download-image/cargill-cempaka-foundation-dan-pemkab-pasuruan-apresiasi-stake-holder-ikut-jaga-konservasi-air-dan-hutan-gunung-arjuno-welirang/posts/tumbnail
+GAMBAR: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Lambang_Kabupaten_Pasuruan.png/250px-Lambang_Kabupaten_Pasuruan.png | https://pasuruankab.go.id/download-file/eyJpdiI6IllicEVqQzVhN2VWMHJOQ1B3KzBGbXc9PSIsInZhbHVlIjoiUXZwZTBNeHNtdU5zd3ZFS0l6b1lnZz09IiwibWFjIjoiMGEyNTA3Y2Q4ZGJkNjA5Y2E5Zjk1YTQ4YTFiODNiNWEwMTI5NWU3MzFjYWQ0N2Q3ODBkNzE4Zjc4NjBhNDEzZCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IlorelA4NjZwdkhPb1RLM1VaYTV6Q2c9PSIsInZhbHVlIjoiODYrVVVCMTBuckZuQmdldzhtUUJNQT09IiwibWFjIjoiZTcwY2NiMzE2NzM2YjJiYmMwYzM2MjNlMTIwN2ViMTdlOTFiZDhhOTY4N2I4YmNhOWM2OTNmYmY0ZjU5NmJhYSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6Img3eDMzMDFwWjVtVUFpeTE1cGdKcHc9PSIsInZhbHVlIjoiTXNDTDlxMFVkOFUxT1FTdDVSZWcwdz09IiwibWFjIjoiZTNiN2YwZDI1OTFjZWUwZWU4ZDZiMDZlMTRlZjIwNDlmZjc5OGIwODc3ZTcwYzA5Zjk4YzEwZDA0ODE0NzZjOCIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6InhtZ096VnpkVVpZNnBtcGJBVVNuc1E9PSIsInZhbHVlIjoiMVVibllzMjZiaFVZZTVrWld0amNXUT09IiwibWFjIjoiODUwZGIwMTViZTMxMDRmMzk3NTIwNTM1ZTZkZmJkOTIxNjI5YjdiMzVmYmVlOGYxNmU2ZDEyMjg2ZDJjOTQzMiIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IjZkc1krVU9QZ0p1aEJLbnd2ekVvUUE9PSIsInZhbHVlIjoidTdRcE9iRU5PeDFaYjhyZnRVYVRuZz09IiwibWFjIjoiMTc5OTI4NjlkZGM3Nzk1ZjU0YzBhNGNkMzU3YTVkMzY1MGJhMDhiZmM0ZTI4YWRjZWQ2ODBiNmNhMWJmNTA4YSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6ImRCVXp5WWQwT242WlhCOXNJUGVnSkE9PSIsInZhbHVlIjoiLzdISTlDNDhKTnEvVW9QSHNlbDg0QT09IiwibWFjIjoiZTRiODIxOTJkNDYzMzc5ODY0OWI0ZWVlZTBkYzFhYTJhZDk5M2MxZjIyMzE3NTdjYzA5NWIzMTJjNDAyMzRlMCIsInRhZyI6IiJ9/posts/gambar_posts/berita
 ISI:
-Program RTLH Kabupaten Blitar Tahun 2026 Sasar 396 Rumah, Wabup Beky Tinjau Bantuan di Wonodadi
-Program RTLH Kabupaten Blitar Tahun 2026 Sasar 396 Rumah, Wabup Beky Tinjau Bantuan di Wonodadi
-Upload by Web Admin - Selasa, 15 Desember 2026
-Pemkab Blitar
- – Pemkab Blitar kembali menyerahkan bantuan Rumah Tidak Layak Huni (RTLH). Wakil Bupati Blitar, H. Beky Herdihansah menyerahkan bantuan ini, Selasa (15/12) pada Slamet Rahadi, warga Desa Salam, Kecamatan Wonodadi.
-Pada kesempatan ini Wakil Bupati Blitar meninjau langsung progres pelaksanaan pembangunan dan memastikan bantuan dapat dimanfaatkan sesuai peruntukannya. Wakil Bupati Blitar, Beky Herdihansah menyampaikan program perbaikan RTLH menjadi salah satu bentuk perhatian pemerintah daerah terhadap kebutuhan dasar masyarakat, khususnya dalam mendapatkan tempat tinggal yang layak.
-Sementara itu, Kepala Dinas Perumahan dan Kawasan Permukiman (Perkimtan) Kabupaten Blitar, Nanang Adi Putranto menjelaskan, dari total 396 unit rumah yang direncanakan mendapatkan bantuan, sebanyak 177 rumah berada di kawasan kumuh, sedangkan 219 rumah lainnya berada di kawasan nonkumuh. Nanang menyampaikan, seluruh dana bantuan kepada penerima telah ditransfer dan material bangunan sebagian telah tiba. Untuk memastikan pelaksanaan perbaikan berjalan sesuai ketentuan, Dinas Perkimtan melakukan monitoring dan evaluasi (monev) secara rutin. Tenaga Fasilitator Lapangan (TFL) turut dilibatkan untuk membantu pendampingan serta evaluasi pengerjaan di lapangan.
-Melalui program ini, Pemkab Blitar berharap kualitas hunian masyarakat semakin meningkat. Selain memastikan bantuan tersalurkan, pemerintah daerah juga terus mengawal pelaksanaan perbaikan agar manfaat program dapat dirasakan langsung oleh masyarakat penerima.
-Sebagai informasi, program ini menyasar 396 unit rumah yang tersebar di 84 desa dan kelurahan pada 20 kecamatan.
+Cargill, Cempaka Foundation dan Pemkab Pasuruan Apresiasi Stake Holder Ikut Jaga Konservasi Air dan Hutan Gunung Arjuno-Welirang | Website Pemerintah Kabupaten Pasuruan
+ Cargill, Cempaka Foundation dan Pemkab Pasuruan Apresiasi Stake Holder Ikut Jaga Konservasi Air dan Hutan Gunung Arjuno-Welirang
+15 Desember 2026 (17:52)
+Lingkungan
+147x Dilihat
+0 Komentar
+Emil Akbar
+ E-Paper PDF
+ E-Paper JPG
+PT Sorini Agro Asia Corporindo bersama Cempaka Foundation dan Pemerintah Kabupaten Pasuruan memberikan apresiasi kepada ratusan petani hutan di 5 desa di wilayah Kecamatan Prigen yang telah berkontribusi besar pada upaya konservasi di wilayah daerah aliran sungai (DAS) Arjuno–Welirang.
+Apresiasi tersebut diwujudkan dalam bentuk trophy dan piagam penghargaan yang diserahkan oleh Wakil Bupati Pasuruan, Shobih Asrori bersama Director, Plant Manager PT Sorini Agro Asia Corporindo, serta Direktur Ekesekutif Cempaka Foundation, Sarifudin Lathif di sela-sela acara CITASAMA Stakeholder Forum and Awards 2026 di Hotel Royal Senyiur, Prigen, Senin (15/12) siang.
+Dari ratusan petani hutan, ada 6 petani yang kontribusinya besar pada upaya konservasi hutan Gunung Arjuno-Welirang dan mendapatkan apresiasi. Diantaranya Ayatin, Petani Perempuan KTH Sekar Arabika dari Kelurahan Ledug. Kemudian UMKM Produsen Kopi Prigen merk "Sukmojati", Jumali; Penggerak Ekowisata ”Coffee Education” di Wisata Alas Pinggan Prigen, Mochamad Alfi Dahlan.
+Kemudian Sucipto selaku Petani Hutan dengan penerapan regeneratif agriculture terbaik dari Kelurahan Prigen; Suprapto, Peraih juara 4 Kompetisi Kopi Spesialti Indonesia (KKSI)  XXVII - 2026 Kategori Arabika Natural dari  Kelurahan Ledug  serta Priya Kusuma, seorang Koordinator Aliansi Gerakan Masyarakat Peduli Hutan (GEMA DUTA) Tretes.
+Direktur Cempaka Foundation, Sarifudin Lathif mengatakan peran serta para penerima penghargaan sangat penting. Terutama dalam pemeliharaan tutupan hutan dan penerapan praktik agroforestri. Sehingga hasilnya dapat dimanfaatkan oleh lebih dari 36.000 warga di desa-desa sekitar Kawasan Gunung Arjuno - Welirang, yakni Dayurejo, Sukolelo, Ledug, Pecalukan, dan Prigen.
+Ia berpendapat bahwa hutan yang dikelola dengan baik di Gunung Arjuno dan Gunung Welirang jelas akan mendukung ketersediaan sumber daya air yang penting bagi wilayah Pasuruan.
+"CITASAMA Awards merupakan bentuk apresiasi atas kerja keras para petani di lima desa. Upaya mereka membantu menjaga tutupan hutan dan sumber air di Kawasan Gunung Arjuno - Welirang luar biasa," katanya.
+Dijelaskan Sarifudin, Sejak 2024, CITASAMA yang merupakan kependekan dari Climate Action and Sustainability Landscape in Mount Arjuno ini sangat mendukung rehabilitasi hutan dan penghidupan masyarakat setempat melalui penanaman pohon, pelibatan petani, serta upaya untuk memperkuat sumber daya air.
+Sampai saat ini, program CITASAMA telah mendukung penanaman lebih dari 64.000 pohon di wilayah DAS Kedunglarangan. Dengan rincian pada tahun 2024 menanam 14.000 pohon dan pada 2026 menyalurkan 50.150 bibit kopi, tanaman buah, dan pohon lokal kepada 138 petani hutan.
+"Program ini turut mendukung kegiatan persemaian lokal sekaligus juga melatih petani dalam pertanian kopi regeneratif serta mendukung penelitian mahasiswa mengenai rehabilitasi hutan, keanekaragaman hayati, dan dampak terhadap masyarakat," tandasnya.
+Sementara itu, Wakil Bupati Pasuruan, Shobih Asriri mengacungi jempol program CITASAMA. Menurutnya, program ini mendukung pemulihan ekosistem di area seluas 20 hektare di Blok Ringgit, TAHURA R. Soerjo, yang berada dalam bentang alam Arjuno–Welirang.
+Selain itu, program ini juga mendukung upaya pencegahan dan penanggulangan kebakaran hutan dan lahan. Oleh sebab itu, ia berterima kasih kepada Cargill, PT Sorini Agro Asia Corporindo dan seluruh kelompok tani hutan dan para petani maupun stake holder terkait lainnya yang telah berupaya sekuat tenaga untuk menjaga konservasi air dan hutan Gunung Arjuno-Welirang. 
+“Pemerintah Kabupaten Pasuruan mengapresiasi kolaborasi Cargill, Cempaka Foundation, dan seluruh pemangku kepentingan dalam mendukung konservasi di Gunung Arjuno. Kemitraan ini mendukung sumber daya air, berkontribusi pada upaya mengurangi risiko kebakaran hutan, dan membantu memperkuat penghidupan petani hutan,” tegasnya. 
+Diketahui, CITASAMA Forum telah mempertemukan perwakilan pemerintah, sektor swasta, akademisi dan masyarakat untuk berbagi perkembangan program sekaligus mengapresiasi peran petani hutan. Yusuf Ronzy selaku Direktur, Plant Management, Cargill dalam sambutannya menyampaikan Forum Pemangku Kepentingan (Stakeholder Forum) dengan agenda utama Apresiasi Petani Hutan Penerima Manfaat program dan Pemangku Kepentingan terbukti membagikan capaian dan pembelajaran Program CITASAMA serta menjadi ruang dialog antar pemangku kepentingan mengenai keberlanjutan konservasi Gunung Arjuna-Welirang.
+“Bekerja sama dengan masyarakat lokal dan petani merupakan bagian penting dari program CITASAMA. Kami akan terus mendukung upaya untuk melindungi dan memperkuat bentang alam ini. Sebab kami menyaksikan langsung bagaimana upaya pemulihan ekosistem Gunung Arjuno semakin berkembang ketika petani hutan dilibatkan sebagai aktor utama yang . Mereka juga menunjukkan bahwa konservasi dapat berjalan seiring dengan penguatan penghidupan masyarakat setempat,” tutupnya. (emil)
+Bagikan :
+18
+17
+Ringkasan AI 
+Beta
+ Ringkasan AI adalah alat untuk mempermudah Anda membaca berita dalam bentuk poin-poin
+ penting. Ringkasan ini dibuat oleh kecerdasan buatan (AI), dan kami tidak menjamin
+ keakuratan sepenuhnya.
+ Silakan klik tombol di bawah ini untuk menghasilkan ringkasan berita oleh AI.
+ Generate Ringkasan oleh AI 
+ Komentar
+ Belum ada komentar. Jadilah yang pertama berkomentar!
+Tinggalkan Komentar:
 Berita Lainnya
-Pemkab Blitar Terima Kunjungan PT Berdikari, Bahas Rencana Pembangunan Pabrik Tepung Telur
-Program RTLH Kabupaten Blitar Tahun 2026 Sasar 396 Rumah, Wabup Beky Tinjau Bantuan di Wonodadi
-Bupati Blitar Temui Mensos, Usulkan Sekolah Rakyat dan Tambah Kuota PBI JK
-Pemkab Blitar Terus Dampingi Pemulangan Warga Terdampak Konflik Sosial di Papua
-Bupati Blitar Buka Turnamen Domino di RTH Kanigoro, Tekankan Sportivitas dan Tanpa Judi
-
-## https://www.blitarkab.go.id/2026/12/15/bupati-blitar-temui-mensos-usulkan-sekolah-rakyat-dan-tambah-kuota-pbi-jk/
-STATUS 200
-JUDUL: Bupati Blitar Temui Mensos, Usulkan Sekolah Rakyat dan Tambah Kuota PBI JK
-TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/Desain-Tanpa-Judul-4-scaled.jpg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/Desain-Tanpa-Judul-4-scaled.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
-ISI:
-Bupati Blitar Temui Mensos, Usulkan Sekolah Rakyat dan Tambah Kuota PBI JK
-Bupati Blitar Temui Mensos, Usulkan Sekolah Rakyat dan Tambah Kuota PBI JK
-Upload by Web Admin - Selasa, 15 Desember 2026
-Pemkab Blitar
- – Pemerintah Kabupaten Blitar melaksanakan kunjungan kerja ke Kementerian Sosial RI. Kegiatan ini dipimpin oleh Bupati Blitar, Drs. H. Rijanto. MM pada Senin (14/12) dan diterima langsung langsung oleh Menteri Sosial RI, Saifullah Yusuf. Kunjungan ini dilaksanakan dalam rangka menyampaikan dua usulan penting, yakni pembentukan Sekolah Rakyat di Kabupaten Blitar serta penambahan kuota Penerima Bantuan Iuran Jaminan Kesehatan (PBI JK).
-Bupati Blitar menyampaikan, Sekolah Rakyat diharapkan menjadi upaya strategis memutus mata rantai kemiskinan melalui pendidikan. Hal ini sejalan dengan amanat UUD 1945 bahwa setiap warga negara berhak memperoleh pendidikan yang layak dan berkualitas. Melalui Sekolah Rakyat, anak-anak dari keluarga miskin, miskin ekstrem, dan kelompok rentan sosial di Kabupaten Blitar diharapkan dapat mengakses pendidikan bermutu dengan fasilitas berasrama dan tanpa dipungut biaya.
-Selain itu, Bupati Blitar juga mengusulkan penambahan kuota PBI JK untuk memperluas perlindungan jaminan kesehatan bagi masyarakat kurang mampu yang belum terakomodasi, dengan dukungan pembiayaan APBN.
-Pemkab Blitar berharap kedua usulan tersebut mendapat perhatian dan dukungan pemerintah pusat, sehingga akses masyarakat terhadap pendidikan dan layanan kesehatan yang layak semakin luas.
-Sebagai informasi, kunjungan ini turut dihadiri anggota Komisi IV DPRD Kabupaten Blitar, Sekretaris Daerah, dan Kepala Perangkat Daerah terkait.
-Berita Lainnya
-Pemkab Blitar Terima Kunjungan PT Berdikari, Bahas Rencana Pembangunan Pabrik Tepung Telur
-Program RTLH Kabupaten Blitar Tahun 2026 Sasar 396 Rumah, Wabup Beky Tinjau Bantuan di Wonodadi
-Bupati Blitar Temui Mensos, Usulkan Sekolah Rakyat dan Tambah Kuota PBI JK
-Pemkab Blitar Terus Dampingi Pemulangan Warga Terdampak Konflik Sosial di Papua
-Bupati Blitar Buka Turnamen Domino di RTH Kanigoro, Tekankan Sportivitas dan Tanpa Judi
-
-## https://pamekasankab.go.id/berita/1642/bupati-pamekasan-ajak-investor-kembangkan-destinasi-wisata
-STATUS 200
-JUDUL: Pemerintah Kabupaten Pamekasan
-TGL_META: 
-OG_IMAGE: https://pamekasankab.go.id/img-berita/131797306664.jpg
-GAMBAR: https://pamekasankab.go.id/img/lambang.jpg | https://pamekasankab.go.id//img-berita/131797306664.jpg | https://pamekasankab.go.id/img-berita/small_761796720138.jpg | https://pamekasankab.go.id/img-berita/small_431796609851.jpg | https://pamekasankab.go.id/img-berita/small_211796466663.jpg | https://pamekasankab.go.id/img-berita/small_281796179977.jpg | https://pamekasankab.go.id/img-berita/small_391795506781.jpg | https://pamekasankab.go.id/img-berita/small_51795415926.jpg
-ISI:
-Pemerintah Kabupaten Pamekasan
- diskominfo@pamekasankab.go.id
- Jl. Jokotole Gg IV No.01 Pamekasan, Jawa Timur.
-Bupati Pamekasan Ajak Investor Kembangkan Destinasi Wisata
- Selasa, 15 Desember 2026 
- 76  
-Pemkab Pamekasan- Bupati Pamekasan, Madura, Jawa Timur, Dr. KH. Kholilurrahman mengajak para investor untuk bersama-sama mengembangkan destinasi wisata guna mendongkrak perekonomian masyarakat.
-Salah satu destinasi wisata yang dianggap memiliki daya tarik masyarakat dengan view estetik adalah api tak kunjung padam yang ada di Desa Larangan Tokol Kecamatan Tlanakan, dan Pantai Jumiang yang ada di Kecamatan Pademawu.
-"Sektor wisata juga tidak lepas dari fokus dan perhatian kami, sehingga sektor wisata untuk bersama-sama kita mencarikan investor. Destinasi yang paling bagus dan strategis adalah Pantai Jumiang atas dan Pantai Jumiang bawah, itu kita akan menghidupkan kembali," kata Kyai Kholil saat acara CSR award di Azana Style Hotel Pamekasan, Senin (14/12/2026).
-Dia berharap, ada investor yang bersedia mengelola destinasi wisata agar mampu meningkatkan perekonomian daerah. Mengingat beberapa destinasi wisata di Pamekasan tidak kalah bersaing dengan tempat wisata lain apabila dikelola secara serius.
-"Kami meminta para pengusaha atau perbankan yang memiliki jaringan dan tertarik mengelola wisata. Kami sangat berterima kasih kalau itu bisa direalisasikan," harapnya.
-Dokumentasi Kegiatan
- Sebelumnya
- Hari Rabu Warga Pamekasan di Jayapura Dipulangkan 
-Selanjutnya 
-BERITA LAINNYA
-Hari Rabu Warga Pamekasan di Jayapura Dipulangkan
- Selasa, 08 Desember 2026 
-Pemkab Pamekasan Raih Peringkat 6 Kabupaten/Kota Informatif dalam KI Jatim Awards 202
- Senin, 07 Desember 2026 
-Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat
- Sabtu, 05 Desember 2026 
-HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi
- Selasa, 01 Desember 2026 
-Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat
- Selasa, 24 November 2026 
-Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim
- Senin, 23 November 2026 
-Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasa
- Kamis, 19 November 2026
+ Pelayanan Publik Pemkab Pasuruan Raih Opini Kualitas Tertinggi dan 10 Besar Pemda Terbaik Nasional
+ Di Penghujung tahun 2026, penghargaan di level nasional kembali diterima oleh Pe...
+16 Desember 2026
+ Pelayanan Publik
+ Cargill, Cempaka Foundation dan Pemkab Pasuruan Apresiasi Stake Holder Ikut Jaga Konservasi Air dan Hutan Gunung Arjuno-Welirang
+ PT Sorini Agro Asia Corporindo bersama Cempaka Foundation dan Pemerintah Kabupat...
+15 Desember 2026
+ Lingkungan
+ Terima Kunjungan Kerja Banggar DPR RI, Wabup Shobih Pasuruan Paparkan Capaian Ekonomi dan Usulkan Intervensi APBN
+ Pemerintah Kabupaten Pasuruan menyambut langsung kunjungan kerja Pimpinan dan An...
+14 Desember 2026
+ Pemerintahan
+ Kabupaten Pasuruan Pertahankan Juara Egrang dan Terompah FORPROV III Jatim 2026
+ Tambahan medali kembali diperoleh kontingen Kabupaten Pasuruan dalam ajang Festi...
+14 Desember 2026
+ Olahraga
+ Bekuk Persikutim Patriot United 2-0. Manajemen Persekabpas Targetkan Sapu Bersih 6 Pertandingan Selanjutnya
+ Persekabpas berhasil memetik kemenangan melawan Persikutim Patriot United pada p...
+13 Desember 2026
+ Olahraga
+Kategori
+Agrowisata
+Bantuan
+Budaya
+Ekonomi
+Kepegawaian
+Kesehatan
+Lingkungan
+Nasionalisme
+Olahraga
+Pariwisata
+Pelayanan Pu
