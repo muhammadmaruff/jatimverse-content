@@ -18647,6 +18647,131 @@
       "catatan_wp": "",
       "sidik_meta": "8fbb13924973a15b9bd7eac090d6b8774a35b7c3",
       "tgl_tayang": "2026-12-16T15:22+07:00"
+    },
+    {
+      "id": "2026-12-17_madura_apel-akbar-satlinmas-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Bupati Sumenep: Apel Akbar Satlinmas Momentum Aktifkan Peran Linmas",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/bupati-sumenep-apel-akbar-jadi-momentum-aktifkan-kembali-peran-satlinmas-di-masyarakat"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/0d723a63bb984163d6112533a90f1709ea3c80c0.jpg",
+      "tgl_terbit_sumber": "2026-12-16",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Satlinmas",
+        "Apel Akbar",
+        "Achmad Fauzi Wongsojudo",
+        "Stadion Delta Sidoarjo",
+        "Keamanan Desa"
+      ],
+      "catatan": "",
+      "jumlah_kata": 231,
+      "file_md": "artikel/2026-12-17_madura_apel-akbar-satlinmas-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-17_madura_road-safety-pesantren-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Satlantas Sumenep Edukasi Santri Ar-Raudah soal Tertib Lalu Lintas",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/satlantas-polresta-sumenep-sasar-kalangan-santri-tanamkan-budaya-tertib-berlalu-lintas"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/37c352b8af45f445717f51df986505c0af270e09.jpg",
+      "tgl_terbit_sumber": "2026-12-16",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Pondok Pesantren Road Safety",
+        "Satlantas Polresta Sumenep",
+        "Keselamatan Berlalu Lintas",
+        "Santri",
+        "Ar-Raudah"
+      ],
+      "catatan": "",
+      "jumlah_kata": 220,
+      "file_md": "artikel/2026-12-17_madura_road-safety-pesantren-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-17_mataraman_jombang-juara-3-aslinmas",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Jombang Juara 3 Keanggotaan ASLINMAS.ID se-Jatim, 20.742 Linmas Terdata",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/jombang-raih-juara-3-keanggotaan-aslinmasid-se-jatim-26589"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/2bd0f74f-b109-4d00-8518-c3e4bc646183.jpg",
+      "tgl_terbit_sumber": "2026-12-16",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "ASLINMAS.ID",
+        "Satlinmas",
+        "Kejaksaan Agung",
+        "Salmanudin",
+        "Bakesbangpol Jombang"
+      ],
+      "catatan": "",
+      "jumlah_kata": 205,
+      "file_md": "artikel/2026-12-17_mataraman_jombang-juara-3-aslinmas.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-17_tapal-kuda_reward-atlet-popda-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Pemkab Pasuruan Beri Reward ke 110 Atlet dan Pelatih Peraih Medali",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/ratusan-atlet-popda-peparpeda-dan-porwaprov-berprestasi-terima-bonus-dari-pemkab-pasuruan"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/ratusan-atlet-popda-peparpeda-dan-porwaprov-berprestasi-terima-bonus-dari-pemkab-pasuruan/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-16",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "bola",
+      "rubrik": "derbi-jatim",
+      "tag": [
+        "POPDA XV Jatim",
+        "PEPARPEDA III",
+        "PORWAPROV II",
+        "Dispora Pasuruan",
+        "Bonus Atlet"
+      ],
+      "catatan": "",
+      "jumlah_kata": 265,
+      "file_md": "artikel/2026-12-17_tapal-kuda_reward-atlet-popda-pasuruan.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-17_tapal-kuda_ildi-iespa-forprov-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "ILDI dan IESPA Pasuruan Sumbang 2 Perak dan 1 Perunggu di Forprov III",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/forprov-iii-jatim-ildi-dan-iespa-kabupaten-pasuruan-sumbang-2-perak-dan-1-perunggu"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/forprov-iii-jatim-ildi-dan-iespa-kabupaten-pasuruan-sumbang-2-perak-dan-1-perunggu/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-16",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "bola",
+      "rubrik": "derbi-jatim",
+      "tag": [
+        "FORPROV III Jatim 2026",
+        "ILDI",
+        "IESPA",
+        "E-Sports",
+        "Free Fire"
+      ],
+      "catatan": "",
+      "jumlah_kata": 248,
+      "file_md": "artikel/2026-12-17_tapal-kuda_ildi-iespa-forprov-pasuruan.md",
+      "status": "butuh_gambar"
     }
   ]
 }
