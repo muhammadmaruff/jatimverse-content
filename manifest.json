@@ -18851,7 +18851,10 @@
       "catatan": "",
       "jumlah_kata": 272,
       "file_md": "artikel/2026-12-18_madura_wajib-belajar-prasekolah-sumenep.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-18_madura_wajib-belajar-prasekolah-sumenep.jpg",
+      "ukuran_kb": 99.4,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-18_madura_rapor-digital-madrasah-ra-sumenep",
@@ -18876,7 +18879,10 @@
       "catatan": "",
       "jumlah_kata": 220,
       "file_md": "artikel/2026-12-18_madura_rapor-digital-madrasah-ra-sumenep.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-18_madura_rapor-digital-madrasah-ra-sumenep.jpg",
+      "ukuran_kb": 95.4,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-18_madura_baiti-jannati-kemenag-baznas-sumenep",
@@ -18898,11 +18904,14 @@
         "KUA",
         "Sruji Bahtiar"
       ],
-      "catatan": "rentang 48 jam diizinkan pengguna",
+      "catatan": "",
       "jumlah_kata": 249,
       "file_md": "artikel/2026-12-18_madura_baiti-jannati-kemenag-baznas-sumenep.md",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-18_madura_baiti-jannati-kemenag-baznas-sumenep.jpg",
+      "ukuran_kb": 95.9,
+      "dimensi": "1280x720"
     }
   ]
 }
