@@ -18827,6 +18827,82 @@
       "catatan_wp": "",
       "sidik_meta": "405fdc52333603856019d2a4695706d20b906b9c",
       "tgl_tayang": "2026-12-17T13:03+07:00"
+    },
+    {
+      "id": "2026-12-18_madura_wajib-belajar-prasekolah-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Sumenep Siapkan Wajib Belajar 1 Tahun Prasekolah untuk Anak 5–6 Tahun",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/dinas-pendidikan-sumenep-gelar-sosialisasi-strategi-percepatan-wajib-belajar-prasekolah"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/f52e85c55de95f7812753a64e4133d852d653fb9.jpg",
+      "tgl_terbit_sumber": "2026-12-17",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Wajib Belajar Prasekolah",
+        "PAUD",
+        "Dinas Pendidikan Sumenep",
+        "Surat Edaran Bupati",
+        "Anak Usia Dini"
+      ],
+      "catatan": "",
+      "jumlah_kata": 272,
+      "file_md": "artikel/2026-12-18_madura_wajib-belajar-prasekolah-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-18_madura_rapor-digital-madrasah-ra-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Kemenag Sumenep Latih Operator RA Pakai Rapor Digital Madrasah",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/tingkatkan-layanan-pendidikan-kemenag-sumenep-sosialisasikan-rapor-digital-madrasah-untukra"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/a885cd9336d116b32bf13e638580ec828a69e9a6.jpg",
+      "tgl_terbit_sumber": "2026-12-17",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Rapor Digital Madrasah",
+        "Raudhatul Athfal",
+        "Kemenag Sumenep",
+        "Abdul Wasid",
+        "Digitalisasi Pendidikan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 220,
+      "file_md": "artikel/2026-12-18_madura_rapor-digital-madrasah-ra-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-18_madura_baiti-jannati-kemenag-baznas-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Kemenag dan BAZNAS Sumenep Salurkan Bantuan Baiti Jannati",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/kemenag-sumenep-gandeng-baznas-salurkan-bantuan-baiti-jannati-pada-kick-off-hab-ke-81"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/c6503512b07a7818ac60d4ebd32547cbf77873ae.jpg",
+      "tgl_terbit_sumber": "2026-12-16",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Baiti Jannati",
+        "BAZNAS Sumenep",
+        "HAB ke-81 Kemenag",
+        "KUA",
+        "Sruji Bahtiar"
+      ],
+      "catatan": "rentang 48 jam diizinkan pengguna",
+      "jumlah_kata": 249,
+      "file_md": "artikel/2026-12-18_madura_baiti-jannati-kemenag-baznas-sumenep.md",
+      "status": "butuh_gambar",
+      "tanda_48j": true
     }
   ]
 }
