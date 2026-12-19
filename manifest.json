@@ -19032,7 +19032,18 @@
       "catatan": "",
       "jumlah_kata": 262,
       "file_md": "artikel/2026-12-19_tapal-kuda_workshop-mutu-pendidikan-lumajang.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-19_tapal-kuda_workshop-mutu-pendidikan-lumajang.jpg",
+      "ukuran_kb": 99.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 3146,
+      "wp_post_id": 3147,
+      "wp_url": "https://jatimverse.id/?p=3147",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-19T08:14:08+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "7207e43589e904c685fc699f27079c9946d3754f",
+      "tgl_tayang": "2026-12-19T10:21+07:00"
     },
     {
       "id": "2026-12-19_tapal-kuda_penutupan-mtq-33-bondowoso",
@@ -19054,7 +19065,7 @@
         "MTQ Jatim Tulungagung",
         "Tilawatil Quran"
       ],
-      "catatan": "",
+      "catatan": "jpg hilang",
       "jumlah_kata": 230,
       "file_md": "artikel/2026-12-19_tapal-kuda_penutupan-mtq-33-bondowoso.md",
       "status": "butuh_gambar"
@@ -19079,7 +19090,7 @@
         "Swasembada Pangan",
         "Petani"
       ],
-      "catatan": "rentang 48 jam diizinkan pengguna",
+      "catatan": "jpg hilang",
       "jumlah_kata": 251,
       "file_md": "artikel/2026-12-19_tapal-kuda_pengadaan-gabah-bulog-bondowoso.md",
       "status": "butuh_gambar",
@@ -19105,7 +19116,7 @@
         "Lembaga Pendidikan",
         "Bantuan Listrik"
       ],
-      "catatan": "rentang 48 jam diizinkan pengguna",
+      "catatan": "jpg hilang",
       "jumlah_kata": 226,
       "file_md": "artikel/2026-12-19_tapal-kuda_tjsl-pln-17-lembaga-pendidikan-bondowoso.md",
       "status": "butuh_gambar",
@@ -19131,11 +19142,22 @@
         "Food Station",
         "Gerakan Tanam Padi"
       ],
-      "catatan": "rentang 48 jam diizinkan pengguna",
+      "catatan": "",
       "jumlah_kata": 267,
       "file_md": "artikel/2026-12-19_pantura_bojonegoro-penghasil-padi-tertinggi-jatim.md",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-19_pantura_bojonegoro-penghasil-padi-tertinggi-jatim.jpg",
+      "ukuran_kb": 96.3,
+      "dimensi": "1280x720",
+      "wp_media_id": 3148,
+      "wp_post_id": 3149,
+      "wp_url": "https://jatimverse.id/?p=3149",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-19T08:14:15+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "dce13c0c521b19bbade5bb348678a6a50c2e4fa8",
+      "tgl_tayang": "2026-12-19T11:06+07:00"
     }
   ]
 }
