@@ -18936,6 +18936,56 @@
       "catatan_wp": "",
       "sidik_meta": "6e98ae89b6f4a005492be777bd2c31efddd3abfd",
       "tgl_tayang": "2026-12-18T12:42+07:00"
+    },
+    {
+      "id": "2026-12-19_mataraman_cipta-kondisi-nataru-jombang",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Pemkab Jombang Siapkan Pengamanan Nataru, 185 Ibadah Natal Didata",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/pemkab-jombang-perkuat-sinergi-lintas-sektor-satukan-langkah-ciptakan-nataru-2026-2027-yang-aman-dan-damai-26624"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/45f3e84c-0dee-4bcb-99e2-ef417a61cd1a.jpg",
+      "tgl_terbit_sumber": "2026-12-18",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Nataru 2026-2027",
+        "Forkopimda Jombang",
+        "Kerukunan Beragama",
+        "Salmanudin",
+        "Perguruan Silat"
+      ],
+      "catatan": "",
+      "jumlah_kata": 264,
+      "file_md": "artikel/2026-12-19_mataraman_cipta-kondisi-nataru-jombang.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-19_madura_rwt-bkm-barokah-kepanjin-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "BKM Barokah Kepanjin Sumenep Catat Aset Rp919 Juta Selama 19 Tahun",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/bkm-barokah-kepanjin-gelar-rwt-2026-aset-hampir-1-miliar-eksis-selama-19-tahun"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/0d9f38cc447b3bf479d902a17b2bed39fd64ca3a.jpg",
+      "tgl_terbit_sumber": "2026-12-18",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "BKM Barokah",
+        "Rembuk Warga Tahunan",
+        "Dana Bergulir",
+        "UPK",
+        "Kepanjin"
+      ],
+      "catatan": "",
+      "jumlah_kata": 251,
+      "file_md": "artikel/2026-12-19_madura_rwt-bkm-barokah-kepanjin-sumenep.md",
+      "status": "butuh_gambar"
     }
   ]
 }
