@@ -1,187 +1,89 @@
-## https://sumenepkab.go.id/berita/baca/babinsa-saronggi-dan-warga-gotong-royong-perbaiki-dinding-saluran-irigasi-di-kambingan-timur
+## DAFTAR https://kedirikota.go.id/kategori/berita/1
 STATUS 200
-JUDUL: Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur
-TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/c48eafc8792de279b42f69b190e440b2e54665d6.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/c48eafc8792de279b42f69b190e440b2e54665d6.jpg | https://sumenepkab.go.id/uploads/images/news_news/0d9f38cc447b3bf479d902a17b2bed39fd64ca3a.jpg | https://sumenepkab.go.id/uploads/images/news_news/c48eafc8792de279b42f69b190e440b2e54665d6.jpg | https://sumenepkab.go.id/uploads/images/news_news/3b91a092dbca8883209acf9184d672a2e44c655a.jpg | https://sumenepkab.go.id/uploads/images/news_news/44b53d4b3c256ee66c8168b1c456a8f9f71c790b.jpg | https://sumenepkab.go.id/uploads/images/news_news/cd9a65e4cfd0e75df0a1026e7e9ca46b0781c29b.jpg
-ISI:
-Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur | Kabupaten Sumenep
-ADMIN
-18-12-2026
-126 Kali
-Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur
-Media Center, Jumat ( 18/12 ) Dalam upaya mendukung kelancaran pengairan lahan pertanian dan meningkatkan kepedulian masyarakat terhadap fasilitas umum, Babinsa Koramil 0827/06 Saronggi, Jakfar, bersama warga melaksanakan gotong royong perbaikan dinding saluran irigasi di Desa Kambingan Timur, Kecamatan Saronggi, Kabupaten Sumenep, Jumat (18/12/2026).
-Kegiatan tersebut dilakukan sebagai bentuk kepedulian Babinsa terhadap kondisi infrastruktur desa, khususnya saluran irigasi yang berperan penting menunjang kebutuhan pengairan lahan pertanian milik warga.
-Jakfar mengatakan, kerja bakti bersama masyarakat merupakan salah satu bentuk kemanunggalan TNI dengan rakyat. Melalui kebersamaan dan semangat gotong royong, pekerjaan diharapkan dapat berjalan lebih ringan dan cepat selesai.
-“Kerja bakti bersama masyarakat ini merupakan wujud kemanunggalan TNI dengan rakyat. Kalau dikerjakan bersama-sama, pekerjaan yang berat menjadi lebih ringan dan cepat selesai,” ujarnya.
-Selain itu, perbaikan dinding saluran irigasi ini diharapkan dapat menjaga kelancaran aliran air sehingga kebutuhan pengairan sawah masyarakat tetap terpenuhi.
-“Saluran irigasi ini sangat penting bagi petani. Kalau dindingnya sudah diperbaiki, aliran air menjadi lancar dan pengairan sawah warga tetap terpenuhi,” tambahnya.
-Warga setempat menyambut baik kehadiran Babinsa yang turut membantu secara langsung dalam kegiatan tersebut. Kebersamaan ini sekaligus mempererat silaturahmi dan meningkatkan semangat gotong royong di lingkungan masyarakat.
-Melalui kegiatan ini, Babinsa Jakfar berharap, budaya gotong royong terus terpelihara sebagai wujud kepedulian bersama dalam menjaga dan membangun fasilitas desa demi kepentingan masyarakat. ( Ren, Fer )
-Berita Terbaru
-18-12-2026
-BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun
-18-12-2026
-Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur
-17-12-2026
-Dandim Sumenep Dukung Modernisasi Pertanian Lewat Tanam Padi Serentak
-17-12-2026
-Sekda Sumenep: Dharma Wanita Tingkatkan Partisipasi Anggota Melalui Kegiatan Inovatif dan Bermanfaat
-17-12-2026
-HUT Kodam V/Brawijaya ke-78, Kodim Sumenep Gelar Baksos dan Peleton Ranting di Manding
+- Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam | https://kedirikota.go.id/p/berita/10114365/pengajian-malam-jumat-di-balai-kota-kediri-perkuat-keimanan-dan-kerukunan-masyarakat | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- Pemkot Kediri Raih Dua Penghargaan dari BBPMP Jatim, Apresiasi Pelaksanaan Revitalisasi Sekolah dan Capaian TKA SD Pemerintah Kota (Pemkot)  | https://kedirikota.go.id/p/berita/10114360/pemkot-kediri-raih-dua-penghargaan-dari-bbpmp-jatim-apresiasi-pelaksanaan-revitalisasi-sekolah-dan-capaian-tka-sd | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- Optimalkan Publikasi Kegiatan, Diskominfo Kota Kediri Evaluasi Kinerja PIC Si Malik Sebagai upaya meningkatkan optimalisasi pemanfaatan apli | https://kedirikota.go.id/p/berita/10114359/optimalkan-publikasi-kegiatan-diskominfo-kota-kediri-evaluasi-kinerja-pic-si-malik | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- Pemkot Kediri Dampingi Penyaluran Bapang untuk 33.364 Penerima Manfaat Pemerintah Kota Kediri melalui Dinas Ketahanan Pangan dan Pertanian ( | https://kedirikota.go.id/p/berita/10114358/pemkot-kediri-dampingi-penyaluran-bapang-untuk-33364-penerima-manfaat | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- 151 Tahun RSUD Gambiran, Gus Qowim Apresiasi Dedikasi Pegawai dan Perkembangan Layanan Kesehatan Perjalanan panjang selama 151 tahun menjadi | https://kedirikota.go.id/p/berita/10114335/151-tahun-rsud-gambiran-gus-qowim-apresiasi-dedikasi-pegawai-dan-perkembangan-layanan-kesehatan | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- Gus Qowim Dukung Pengelolaan Sampah dan Ekonomi Kreatif Jadi Fokus TPAKD 2027 Wakil Wali Kota Kediri Qowimuddin Thoha mendorong Tim Percepat | https://kedirikota.go.id/p/berita/10114336/gus-qowim-dukung-pengelolaan-sampah-dan-ekonomi-kreatif-jadi-fokus-tpakd-2027 | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- Jelang Nataru, Pemkot Kediri Jaga Keamanan dan Ketersediaan Bahan Pokok dengan Harga Terjangkau Menjelang perayaan Natal 2026 dan Tahun Baru | https://kedirikota.go.id/p/berita/10114333/jelang-nataru-pemkot-kediri-jaga-keamanan-dan-ketersediaan-bahan-pokok-dengan-harga-terjangkau | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- Mbak Wali Arahkan Penguatan Peran Bank Kota Kediri dalam Mendukung UMKM dan Perekonomian Daerah Wali Kota Kediri Vinanda Prameswati menghadi | https://kedirikota.go.id/p/berita/10114332/mbak-wali-arahkan-penguatan-peran-bank-kota-kediri-dalam-mendukung-umkm-dan-perekonomian-daerah | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- Sambut Masa Pensiun dengan Tenang, Mbak Wali Bekali ASN Hadapi Fase Baru Kehidupan Menjelang masa purna tugas, para Aparatur Sipil Negara (A | https://kedirikota.go.id/p/berita/10114331/sambut-masa-pensiun-dengan-tenang-mbak-wali-bekali-asn-hadapi-fase-baru-kehidupan | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
+- Mbak Wali Ajak Pemuda Pancasila Perkuat Persatuan dan Berikan Manfaat Nyata bagi Masyarakat Wali Kota Kediri Vinanda Prameswati mengajak Pem | https://kedirikota.go.id/p/berita/10114330/mbak-wali-ajak-pemuda-pancasila-perkuat-persatuan-dan-berikan-manfaat-nyata-bagi-masyarakat | List (7279) Kategori berita Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam Pengajian Malam Jumat (PMJ) bersama K.H. Anang Daru
 
-## https://sumenepkab.go.id/berita/baca/bkm-barokah-kepanjin-gelar-rwt-2026-aset-hampir-1-miliar-eksis-selama-19-tahun
+## DAFTAR https://bondowosokab.go.id/
 STATUS 200
-JUDUL: BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun
-TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/0d9f38cc447b3bf479d902a17b2bed39fd64ca3a.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/0d9f38cc447b3bf479d902a17b2bed39fd64ca3a.jpg | https://sumenepkab.go.id/uploads/images/news_news/0d9f38cc447b3bf479d902a17b2bed39fd64ca3a.jpg | https://sumenepkab.go.id/uploads/images/news_news/c48eafc8792de279b42f69b190e440b2e54665d6.jpg | https://sumenepkab.go.id/uploads/images/news_news/3b91a092dbca8883209acf9184d672a2e44c655a.jpg | https://sumenepkab.go.id/uploads/images/news_news/44b53d4b3c256ee66c8168b1c456a8f9f71c790b.jpg | https://sumenepkab.go.id/uploads/images/news_news/cd9a65e4cfd0e75df0a1026e7e9ca46b0781c29b.jpg
-ISI:
-BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun | Kabupaten Sumenep
-ADMIN
-18-12-2026
-154 Kali
-BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun
-Media Center, Jum'at ( 18/12 ) Badan Keswadayaan Masyarakat (BKM) Barokah Kelurahan Kepanjin Kecamantan Kota Kabupaten Sumenep, kembali menggelar Rembuk Warga Tahunan (RWT) 2025, di Sekretariat BKM setempat, Jum'at (18/12/2026).
-Koordinator BKM Barokah, Eko Budi Santoso, menyampaikan terima kasih atas kerja sama seluruh relawan anggota BKM, serta para pengelola Unit Pengelola Keuangan (UPK), Unit Pengelola Lingkungan (UPL) dan Unit Pengelola Sosial (UPS), khususnya juga Kelompok Swadaya Masyarakat (KSM), sebagai ujung tombak sehingga BKM Barokah terus berkembang dengan baik.
-“Tentunya kami sangat berterima kasih kepada seluruh relawan yang ada mulai  KSM, UPK, UPL, UPS serta pengawas dan dari Kelurahan Kepanjin sehingga BKM Barokah bisa terus eksis hingga saat ini," ungkapnya.
-Diakui Eko, jika RWT merupakan agenda tahunan yang dilaksanakan setiap akhir tahun sebagai bentuk pertanggungjawaban kepada warga Kelurahan Kepanjin.
-Diakui dalam kegiatan RWT BKM Barokah tahun ini, merupakan hal penting dalam mempertanggungjawabkan program yang dilaksanakan BKM Barokah khususnya dalam setahun ini.
-"Dengan pertanggungjawaban melalui RWT ini juga akan dievaluasi untuk melakukan program di 2027 mendatang," tandasnya.
-Selanjutnya anggota BKM Barokah lainnya, Rosida Agustina, juga menyampaikan bahwa, BKM Barokah sejak dibentuk 2007 hingga tahun ini, tetap eksis dan berkembang dengan baik selama 19 tahun  sudah banyak dirasakan manfaatnya oleh masyarakat.
-"Kita syukuri bersama BKM Barokah Kelurahan Kepanjin ini satu-satunya BKM yang tetap eksis berjalan sejak dibentuk 2007 di Kecamatan Kalianget dan Kecamatan Kota," ujarnya.
-Dikatakan, BKM Barokah dalam kurun waktu 19 tahun semakin maju, utamanya dengan dana bergulir yang dikelola UPK sangat bermanfaat dalam membantu perekonomian masyarakat yang kesulitan mendapatkan dana pinjaman perbankan, karena harus memiliki jaminan dan sebagainya.
-"Berkat kekompakan seluruh anggota BKM Barokah serta para Unit Pengelola hingga pengawas serta dukungan Kelurahan Kepanjin, program pembangunan dan pemberdayaan pada masyarakat sudah banyak yang dilakukan," tandasnya.
-Selanjutnya Sekretaris BKM Barokah, Aminullah juga menyampaikan laporan pertanggungjawaban keuangan berupa penerimaan maupun pengeluaran dari UPK, UPS maupun UPL, termasuk beberapa program BKM yang dilaksanakan selama 2026.
-Kemudian Laporan Ketua UPK BKM Barokah, Chairil Anwar, menjelaskan, modal awal yang dikelola Unit Pengelola Keuangan (UPK) BKM Barokah di 2007 hanya Rp27.600.000,-, ditambah 2014 kembali mendapat bantuan dari pemerintah Rp89.500.000,- sehingga dari total modal dari pemerintah itu Rp117.100.000,- dan saat ini sudah hampir satu miliar rupiah.
-"Syukurlah dari laporan hingga November 2026, BKM Barokah sudah memiliki aset mencapai Rp919 juta lebih," jelasnya.
-Diakui, dari hasil kelola UPK tersebut bisa melaksanakan berbagai program BKM seperti kegiatan lingkungan dan sosial. Bahkan, tahun ini sudah bisa mengalokasikan untuk usaha budidaya lele sebagai bentuk kemandirian modal yang diharapkan ke depan semakin berkembang. 
-Sementara Lurah Kepanjin, Ruslan diwakili Plt Sekretaris Kelurahan, Didik Supriyadi, menyampaikan apresiasi terhadap upaya yang dilakukan para pengurus BKM Barokah khususnya para pengelola UPK, UPL, UPS hingga para KSM, sehingga bisa berkembang dan menjadi BKM yang tetap eksis melaksanakan kegiatan pemberdayaan masyarakat.
-“Selama ini anggota BKM Barokah hingga para unit pengelolanya bersinergi bersama kelurahan dan telah banyak memberikan manfaat pada masyarakat khususnya di Kelurahan Kepanjin,” ungkapnya.
-Karenanya Lurah Kepanjin berpesan agar BKM tetap solid dan terus memberikan manfaat kepada masyarakat, serta terus bersinergi dengan kelurahan seperti halnya yang sudah berjalan selama beberapa tahun sebelumnya.
-Didik Supriyadi berharap, ke depannya BKM Barokah bisa mempertahankan dan meningkatkan program dengan baik lagi dan hasilnya benar-benar dirasakan masyarakat lebih banyak lagi. 
-"Semoga BKM Barokah terus berkembang dan bermanfaat bagi masyarakat dan terus berinovasi serta eksis melaksanakan program dengan baik" tandasnya. ( Ren, Fer )
-Berita Terbaru
-18-12-2026
-BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun
-18-12-2026
-Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur
-17-12-2026
-Dandim Sumenep Dukung Modernisasi Pertanian Lewat Tanam Padi Serentak
-17-12-2026
-Sekda Sumenep: Dharma Wanita Tingkatkan Partisipasi Anggota Melalui Kegiatan Inovatif dan Bermanfaat
-17-12-2026
-HUT Kodam V/Brawijaya ke-78, Kodim Sumenep Gelar Baksos dan Peleton Ranting di Manding
+- Penutupan MTQ Ke-33 Bondowoso, 214 Peserta Terima Penghargaan | https://bondowosokab.go.id/berita/penutupan-mtq-ke-33-bondowoso-214-peserta-terima-penghargaan | 
+- Evaluasi Pengadaan Gabah dan Beras 2026, Pemkab Bondowoso Dorong Penguatan Cadangan Pangan dan Kesejahteraan Petani | https://bondowosokab.go.id/berita/evaluasi-pengadaan-gabah-dan-beras-2026-pemkab-bondowoso-dorong-penguatan-cadangan-pangan-dan-kesejahteraan-petani | 
+- Pemkab Bondowoso Apresiasi Program TJSL PLN, 17 Lembaga Pendidikan Terima Bantuan Listrik Dan Sarana Pembelajaran | https://bondowosokab.go.id/berita/pemkab-bondowoso-apresiasi-program-tjsl-pln-17-lembaga-pendidikan-terima-bantuan-listrik-dan-sarana-pembelajaran | 
+- 700 Personel Bondowoso Ikuti Apel Akbar Satlinmas Se-Jatim Perkuat Sinergi Jaga Trantibmas | https://bondowosokab.go.id/berita/700-personel-bondowoso-ikuti-apel-akbar-satlinmas-se-jatim-perkuat-sinergi-jaga-trantibmas | 
+- HUT Ke-27 DWP Kabupaten Bondowoso "Perempuan Berkarakter, Berdaya, Dan Inspiratif Untuk Keluarga Dan Masyarakat Menuju Indonesia Emas 2045" | https://bondowosokab.go.id/berita/hut-ke-27-dwp-kabupaten-bondowoso-perempuan-berkarakter-berdaya-dan-inspiratif-untuk-keluarga-dan-masyarakat-menuju-indonesia-emas-2045 | 
+- Rapat Evaluasi Kinerja Tahunan Serta Percepatan Pelaksanaan Aksi Konvergensi Pencegahan Dan Percepatan Penurunan Stunting Tahun 2027 | https://bondowosokab.go.id/berita/rapat-evaluasi-kinerja-tahunan-serta-percepatan-pelaksanaan-aksi-konvergensi-pencegahan-dan-percepatan-penurunan-stunting-tahun-2027 | 
+- Rapat Koordinasi Forum Kerukunan Umat Beragama, Dukungan Berkelanjutan Pemkab Bondowoso | https://bondowosokab.go.id/berita/rapat-koordinasi-forum-kerukunan-umat-beragama-dukungan-berkelanjutan-pemkab-bondowoso | 
+- SIPD | Kementerian Dalam Negeri | https://sipd-ri.kemendagri.go.id | 
+- Sistem Administrasi dan Informasi Desa (SAID) | https://said-v1.bondowosokab.go.id | 
+- Sistem Elektronik Layanan Adminduk Sinergi dengan Instansi Kesehatan (SELASIH) | https://selasih.bondowosokab.go.id | 
+- Sistem Informasi Manajemen Pegawai (SIMPEG) | http://simpeg.bondowosokab.go.id | 
+- Sistem Informasi Presensi Pegawai (SIPP) | https://play.google.com/store/apps/details?id=id.go.bondowosokab.siapp&hl=id | 
+- Sistem Integrasi Kedisiplinan ASN | http://sinka.bondowosokab.go.id | 
+- Pelayanan Publik 15 Aplikasi | https://bondowosokab.go.id/#tab_1 | 
+- Web Dinas & Badan 20 Aplikasi | https://bondowosokab.go.id/#tab_3 | 
+- JDIH (Jaringan Dokumentasi dan Informasi Hukum) | https://jdih.bondowosokab.go.id | 
+- JDIH DPRD (Jaringan Dokumentasi dan Informasi Hukum Dewan Perwakilan Rakyat Daerah) | https://jdihdprd.bondowosokab.go.id | 
+- LPSE Pemerintah Kabupaten Bondowoso | https://lpse.bondowosokab.go.id | 
+- Pejabat Pengelola Informasi dan Dokumentasi (PPID) | https://ppid.bondowosokab.go.id | 
+- Satu Data Bondowoso (SADAB) | https://sadab.bondowosokab.go.id/ | 
+- SIGABAN (Sistem Informasi tangGAp BencANa) | https://play.google.com/store/apps/details?id=id.go.bondowosokab.sigaban&pcampaignid=web_share | 
+- Sistem Informasi Aplikasi Perijinan Online Kabupaten Bondowoso | https://siapo.bondowosokab.go.id/main/login.php | 
+- Survey Kepuasan Masyarakat dan Buku Tamu Digital | https://skmv2.bondowosokab.go.id | 
+- WEBSITE TOURISM BONDOWOSO | https://tourism.bondowosokab.go.id | 
+- BADAN KEPEGAWAIAN DAN PENGEMBANGAN SUMBER DAYA MANUSIA | https://bkpsdm.bondowosokab.go.id | 
+- Badan Kesatuan Bangsa dan Politik (BAKESBANGPOL) | https://bakesbangpol.bondowosokab.go.id | 
+- BADAN PENANGGULANGAN BENCANA DAERAH | https://bpbd.bondowosokab.go.id | 
+- BADAN PENGELOLAAN KEUANGAN DAN ASET DAERAH | https://bpkad.bondowosokab.go.id | 
+- Badan Perencanaan Pembangunan Penelitian dan Pengembangan Daerah (BP4D) | https://bp4d.bondowosokab.go.id | 
+- DINAS BINA MARGA, SUMBER DAYA AIR, DAN BINA KONSTRUKSI | https://bsbk.bondowosokab.go.id | 
+- DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL | https://dispendukpencapil.bondowosokab.go.id | 
+- DINAS KOMUNIKASI DAN INFORMATIKA | https://kominfo.bondowosokab.go.id | 
+- DINAS KOPERASI, PERINDUSTRIAN, DAN PERDAGANGAN | https://diskoperindag.bondowosokab.go.id | 
+- DINAS PENANAMAN MODAL,PELAYANAN TERPADU SATU PINTU DAN TENAGA KERJA | https://siapo.bondowosokab.go.id/main1/index.php | 
+- Dinas Perpustakaan dan Kearsipan (DISPUSIP) | https://dispusip.bondowosokab.go.id | 
+- DINAS PERTANIAN DAN KETAHANAN PANGAN | https://pertanian.bondowosokab.go.id | 
+- DINAS PERUMAHAN, KAWASAN PERMUKIMAN, CIPTA KARYA, DAN TATA RUANG | https://perkimciptaru.bondowosokab.go.id | 
+- DINAS SOSIAL, PEMBERDAYAAN PEREMPUAN, PERLINDUNGAN ANAK, DAN KELUARGA BERENCANA | https://dinsosp3akb.bondowosokab.go.id | 
+- SATUAN POLISI PAMONG PRAJA | https://satpolpp.bondowosokab.go.id | 
 
-## https://sumenepkab.go.id/berita/baca/babinsa-raas-bantu-perbaiki-plafon-kelas-rusak-smk-al-ittihad-ketupat
-STATUS 200
-JUDUL: Babinsa Raas Bantu Perbaiki Plafon Kelas Rusak SMK Al-Ittihad Ketupat
-TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/791a9866b8842348c733168b304267a664308f22.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/791a9866b8842348c733168b304267a664308f22.jpg | https://sumenepkab.go.id/uploads/images/news_news/0d9f38cc447b3bf479d902a17b2bed39fd64ca3a.jpg | https://sumenepkab.go.id/uploads/images/news_news/c48eafc8792de279b42f69b190e440b2e54665d6.jpg | https://sumenepkab.go.id/uploads/images/news_news/3b91a092dbca8883209acf9184d672a2e44c655a.jpg | https://sumenepkab.go.id/uploads/images/news_news/44b53d4b3c256ee66c8168b1c456a8f9f71c790b.jpg | https://sumenepkab.go.id/uploads/images/news_news/cd9a65e4cfd0e75df0a1026e7e9ca46b0781c29b.jpg
-ISI:
-Babinsa Raas Bantu Perbaiki Plafon Kelas Rusak SMK Al-Ittihad Ketupat | Kabupaten Sumenep
-ADMIN
-17-12-2026
-94 Kali
-Babinsa Raas Bantu Perbaiki Plafon Kelas Rusak SMK Al-Ittihad Ketupat
-Media Center, Kamis ( 17/12 ) Kondisi plafon ruang kelas SMK Al-Ittihad di Desa Ketupat, Kecamatan Raas, Kabupaten Sumenep, yang mengalami kerusakan mendapat perhatian Babinsa Koramil 0827/21 Raas.
-Bersama warga, Babinsa Dani Andri turun langsung membantu perbaikan yang difokuskan pada plafon ruang kelas yang sudah rusak.
-Kehadiran Babinsa dalam kegiatan itu menjadi bentuk kepedulian terhadap fasilitas pendidikan sekaligus mendorong semangat gotong royong di tengah masyarakat.
-Dani Andri mengatakan, kondisi fasilitas sekolah perlu mendapat perhatian bersama, karena berkaitan langsung dengan kenyamanan siswa saat belajar.
-“Kalau melihat fasilitas sekolah yang rusak, tentu kita ikut prihatin. Ini tempat anak-anak belajar, jadi sebisa mungkin kita bantu agar kondisinya lebih baik,” ujarnya.
-Menurutnya, kepedulian terhadap pendidikan tidak selalu harus dilakukan melalui hal besar. Membantu memperbaiki sarana sekolah juga menjadi bagian dari kontribusi nyata bagi masyarakat.
-“Kami hadir untuk membantu sesuai kemampuan. Harapannya, setelah diperbaiki, ruang kelas bisa lebih nyaman digunakan dan anak-anak semakin semangat belajar,” tambahnya.
-Aksi gotong royong tersebut sekaligus mencerminkan kedekatan Babinsa dengan masyarakat. Melalui keterlibatan langsung di wilayah binaan, TNI berupaya hadir bukan hanya dalam menjaga keamanan, tetapi juga membantu kebutuhan sosial masyarakat. (Dim/Ren,Fer)
-Berita Terbaru
-18-12-2026
-BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun
-18-12-2026
-Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur
-17-12-2026
-Dandim Sumenep Dukung Modernisasi Pertanian Lewat Tanam Padi Serentak
-17-12-2026
-Sekda Sumenep: Dharma Wanita Tingkatkan Partisipasi Anggota Melalui Kegiatan Inovatif dan Bermanfaat
-17-12-2026
-HUT Kodam V/Brawijaya ke-78, Kodim Sumenep Gelar Baksos dan Peleton Ranting di Manding
+## DAFTAR https://probolinggokab.go.id/
+STATUS 403 
 
-## https://sumenepkab.go.id/berita/baca/hut-78-kodam-vbrawijaya-dandim-sumenep-terima-kejutan-wakapolresta
+## DAFTAR https://tubankab.go.id/
 STATUS 200
-JUDUL: HUT 78 Kodam V/Brawijaya, Dandim Sumenep Terima Kejutan Wakapolresta
-TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/e1d61d277d1bd29b4e273d9cef901b5a561c5bd2.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/e1d61d277d1bd29b4e273d9cef901b5a561c5bd2.jpg | https://sumenepkab.go.id/uploads/images/news_news/0d9f38cc447b3bf479d902a17b2bed39fd64ca3a.jpg | https://sumenepkab.go.id/uploads/images/news_news/c48eafc8792de279b42f69b190e440b2e54665d6.jpg | https://sumenepkab.go.id/uploads/images/news_news/3b91a092dbca8883209acf9184d672a2e44c655a.jpg | https://sumenepkab.go.id/uploads/images/news_news/44b53d4b3c256ee66c8168b1c456a8f9f71c790b.jpg | https://sumenepkab.go.id/uploads/images/news_news/cd9a65e4cfd0e75df0a1026e7e9ca46b0781c29b.jpg
-ISI:
-HUT 78 Kodam V/Brawijaya, Dandim Sumenep Terima Kejutan Wakapolresta | Kabupaten Sumenep
-ADMIN
-17-12-2026
-108 Kali
-HUT 78 Kodam V/Brawijaya, Dandim Sumenep Terima Kejutan Wakapolresta
-Media Center, Kamis (17/12) Peringatan HUT ke-78 Kodam V/Brawijaya di Makodim 0827/Sumenep Goresan sederhana dari jajaran Polresta Sumenep. Wakapolresta Sumenep AKBP Wibowo, SIK, MH, datang membawa nasi tumpeng untuk diberikan kepada Dandim 0827/Sumenep Letkol Inf Citra Persada, Kamis (17/12/2026).
-Kejutan tersebut menjadi bentuk perhatian sekaligus mempererat hubungan kekeluargaan antara TNI dan Polri di Kabupaten Sumenep.
-Kedatangan Wakapolresta disambut hangat oleh Dandim. Suasana penuh keakraban terlihat saat keduanya bersama jajaran masing-masing mengikuti momen penyerahan nasi tumpeng di Makodim 0827/Sumenep, Kecamatan Kota.
-Turut hadir dalam kegiatan tersebut Kasdim 0827/Sumenep Mayor Cpl Suwandi, sejumlah pejabat utama (PJU) Polresta Sumenep, dan perwira staf Kodim 0827/Sumenep.
-Sementara Letkol Inf Citra Persada menyampaikan apresiasi atas perhatian dan kejutan yang diberikan jajaran Polresta Sumenep.
-“Ini menjadi kejutan yang sangat berarti bagi kami. Terima kasih atas perhatian dan kebersamaan dari keluarga besar Polresta Sumenep,” ujarnya.
-Menurutnya, keharmonisan TNI-Polri merupakan modal penting dalam mendukung pelaksanaan tugas, terutama menjaga keamanan dan memberikan pelayanan terbaik kepada masyarakat.
-Sinergi TNI-Polri harus terus kita rawat. Kalau hubungan dan komunikasi terjaga dengan baik, pelaksanaan tugas di lapangan juga akan semakin solid, terutama dalam memberikan rasa aman kepada masyarakat, katanya.
-Momentum tersebut menjadi salah satu wujud kedekatan TNI-Polri dalam menjaga keharmonisan dan mendukung kondusivitas wilayah Kabupaten Sumenep.
-(Dim, Farhan)
-Berita Terbaru
-18-12-2026
-BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun
-18-12-2026
-Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur
-17-12-2026
-Dandim Sumenep Dukung Modernisasi Pertanian Lewat Tanam Padi Serentak
-17-12-2026
-Sekda Sumenep: Dharma Wanita Tingkatkan Partisipasi Anggota Melalui Kegiatan Inovatif dan Bermanfaat
-17-12-2026
-HUT Kodam V/Brawijaya ke-78, Kodim Sumenep Gelar Baksos dan Peleton Ranting di Manding
 
-## https://www.jombangkab.go.id/berita/pemkab-jombang-perkuat-sinergi-lintas-sektor-satukan-langkah-ciptakan-nataru-2026-2027-yang-aman-dan-damai-26624
+
+## DAFTAR https://bojonegorokab.go.id/berita
 STATUS 200
-JUDUL: Pemkab Jombang Perkuat Sinergi Lintas Sektor, Satukan Langkah Ciptakan Nataru 2026-2027 yang Aman dan Damai - Pemerintah Kabupaten Jombang
-TGL_META: 
-OG_IMAGE: https://resources.jombangkab.go.id/berita/uploads/2026/12/45f3e84c-0dee-4bcb-99e2-ef417a61cd1a.jpg
-GAMBAR: https://www.jombangkab.go.id/kabupaten/assets/images/logo-white.png | https://resources.jombangkab.go.id/berita/uploads/2026/12/45f3e84c-0dee-4bcb-99e2-ef417a61cd1a.jpg | https://resources.jombangkab.go.id/berita/content/2026/12/2e65f613-71e6-42ca-8601-a37053d36121.jpg | https://www.jombangkab.go.id/kabupaten/assets/images/logo-kabupaten.png
-ISI:
-Pemkab Jombang Perkuat Sinergi Lintas Sektor, Satukan Langkah Ciptakan Nataru 2026-2027 yang Aman dan Damai - Pemerintah Kabupaten Jombang
-Beranda
-/
-Berita
-/
-Detail
-Detail Berita
-Informasi resmi seputar kegiatan pemerintah, pembangunan, layanan publik, dan dinamika Kabupaten Jombang.
- Kembali ke daftar berita
-Kabupaten
-Pemkab Jombang Perkuat Sinergi Lintas Sektor, Satukan Langkah Ciptakan Nataru 2026-2027 yang Aman dan Damai
-Pemerintah Kabupaten (Pemkab) Jombang bersama Forum Koordinasi Pimpinan Daerah (Forkopimda) dan Forum Koordinasi Pimpinan Kecamatan (Forkopimcam) menggelar acara silaturahmi dengan tokoh agama, tokoh masyarakat, organisasi kemasyarakatan (ormas), serta pimpinan perguruan pencak silat. Kegiatan dalam rangka cipta kondisi menjelang perayaan Natal 2026 dan Tahun Baru 2027 (Nataru) ini berlangsung di Ruang Bung Tomo, Sekretariat Daerah Kabupaten Jombang, pada Jumat (18/12/2026) pagi.
- 18 Desember 2026
- Pemerintah Kabupaten Jombang
- 34 views
-#cipta kondisi menjelang perayaan Natal 2026 dan Tahun Baru 2...
-#Jombang Maju dan Sejahtera Untuk Semua
-#Keamanan
-#Ketertiban
-#Kerukunan
-#Harmoni
-#Kondusif
-JOMBANGKAB – Pemerintah Kabupaten (Pemkab) Jombang bersama Forum Koordinasi Pimpinan Daerah (Forkopimda) dan Forum Koordinasi Pimpinan Kecamatan (Forkopimcam) menggelar acara silaturahmi dengan tokoh agama, tokoh masyarakat, organisasi kemasyarakatan (ormas), serta pimpinan perguruan pencak silat. Kegiatan dalam rangka cipta kondisi menjelang perayaan Natal 2026 dan Tahun Baru 2027 (Nataru) ini berlangsung di Ruang Bung Tomo, Sekretariat Daerah Kabupaten Jombang, pada Jumat (18/12/2026) pagi.
-Hadir mewakili Bupati Jombang Warsubi, S.H., M.Si., Wakil Bupati Jombang Salmanudin, S.Ag., M.Pd., menyampaikan enam poin penekanan untuk menjaga keamanan, ketertiban, dan kerukunan di Kabupaten Jombang pada forum yang dipandu oleh Asisten Pemerintahan dan Kesejahteraan Rakyat Setdakab Jombang, Drs. Purwanto, M.Si., selaku moderator.
-Dalam arahannya, Wakil Bupati Salmanudin mengungkapkan bahwa berdasarkan pendataan, terdapat 185 kegiatan ibadah dan perayaan Natal yang akan dilaksanakan di wilayah Kabupaten Jombang. Sinergi lintas sektor dihadirkan untuk memastikan saudara-saudara umat Kristiani dapat menjalankan ibadah dengan aman, nyaman, dan penuh kedamaian.
-"Sebagaimana kita ketahui, dalam waktu dekat umat Kristiani akan merayakan Natal 2026 yang dilanjutkan dengan perayaan Tahun Baru 2027. Mari kita berikan ruang dan kesempatan agar seluruh rangkaian ibadah dapat berlangsung dengan aman, nyaman, khidmat, dan penuh kedamaian," ujar Salmanudin.
-Salmanudin juga mengapresiasi peran aktif ormas dan perguruan silat sebagai mitra strategis pemerintah dalam merawat kerukunan. Beliau mengajak seluruh pimpinan perguruan silat untuk membina anggotanya agar menjadi teladan dalam menjaga kedisiplinan, persaudaraan, dan ketenteraman masyarakat.
-"Mari bersama-sama kita jaga nama baik perguruan serta wujudkan suasana Kabupaten Jombang yang senantiasa sejuk dan rukun," pesannya.
-Selain itu, jajaran Pemerintah Kabupaten Jombang bersama TNI, Polri, Dinas Kesehatan, Pemadam Kebakaran, dan BPBD terus memperkuat kesiapsiagaan pelayanan publik serta langkah mitigasi menghadapi dinamika cuaca di musim hujan demi menjamin keselamatan dan kenyamanan warga.
-Pada sektor ekonomi dan pelayanan publik, Salmanudin mendorong perangkat daerah terkait perdagangan dan ketahanan pangan untuk aktif memantau kelancaran distribusi serta ketersediaan barang kebutuhan pokok dan barang penting (bapokting). Apabila diperlukan, langkah stabilisasi seperti operasi pasar atau pasar murah siap digelar guna menjaga daya beli masyarakat. Di sisi lain, Dinas Perhubungan bersama Polres Jombang dan Satpol PP bersinergi memastikan kelancaran arus lalu lintas di jalur utama, kawasan wisata, dan pusat keramaian.
-Menyambut malam pergantian tahun baru 2027, masyarakat diajak mengisi dengan kegiatan yang positif, sederhana, dan penuh kebersamaan. Secara khusus, beliau berharap satuan pendidikan tingkat SMA sederajat dapat memfasilitasi peserta didiknya dengan aktivitas bermanfaat, seperti doa bersama dan perkemahan di lingkungan sekolah.
-"Atas nama Pemerintah Kabupaten Jombang, saya menyampaikan terima kasih dan apresiasi kepada seluruh unsur Forkopimda, Forkopimcam, tokoh agama, tokoh masyarakat, serta seluruh elemen masyarakat yang selama ini telah berkontribusi dalam menjaga keamanan, ketertiban, dan kerukunan di Kabupaten Jombang," tutupnya.
-Sebelumnya, Kepala Badan Kesatuan Bangsa dan Politik (Bakesbangpol) Kabupaten Jombang, Budi Winarno, S.T., M.Si., melaporkan bahwa kegiatan ini bertujuan membangun sinergi dan menyatukan langkah antara Pemkab Jombang, aparat keamanan, dan seluruh elemen masyarakat demi mewujudkan daerah yang harmonis.
-Melalui forum ini, diharapkan terbangun kesamaan persepsi dan komitmen bersama, tersusunnya pembagian peran pengamanan yang optimal di tempat ibadah hingga pusat keramaian, serta meningkatnya kesiapan pos pengamanan, pos pelayanan, dan layanan kesehatan bagi masyarakat.
-"Kegiatan cipta kondisi menjelang perayaan Natal tahun 2026 dan malam Tahun Baru 2027 ini menjadi langkah koordinatif Pemerintah Kabupaten Jombang bersama seluruh instansi vertikal, tokoh agama, tokoh masyarakat, dan ormas untuk menjaga stabilitas wilayah, layanan publik, serta kerukunan di Kabupaten Jombang," jelas Budi Winarno.
-Dengan semangat kebersamaan ini, Pemkab Jombang optimistis seluruh rangkaian perayaan Natal 2026 dan Tahun Baru 2027 dapat berlangsung dengan aman, tertib, lancar, serta semakin mempererat persatuan masyarakat Jombang.
-Turut hadir memberikan materi diantaranya Dandim 0814/Jombang Letkol Kav Dicky Prasojo, S.H., M.Han., Wakapolres Jombang Kompol Syarlis, S.I.K., M.I.K. mewakili Kapolres Jombang, perwakilan Dansatradar 405/Ploso, perwakilan Kejaksaan Negeri Jombang.
-Sejumlah undangan yang hadir diantaranya jajaran kepala perangkat daerah Pemerintah Kabupaten Jombang, pimpinan instansi vertikal, Kepala Kantor Kemenag Jombang, Kepala Bulog Cabang Jombang, serta ketua FKDM, FKUB, FPK, dan seluruh camat se-Kabupaten Jombang.
-↑
+- Agar Aman dan Estetik, Penyedia Jasa Internet Tata dan Rapikan Kabel Fiber Optik | https://bojonegorokab.go.id/berita/10335/agar-aman-dan-estetik-penyedia-jasa-internet-tata-dan-rapikan-kabel-fiber-optik | 18 Dec 2026 Agar Aman dan Estetik, Penyedia Jasa Internet Tata dan Rapikan Kabel Fiber Optik Bojonegorokab.go.id - Sejumlah Internet Service Provider (ISP) ata...
+- Penghargaan BLUD Award Tingkat Nasional Jadi Momen Terus Tingkatkan Mutu Layanan RSUD Sosodoro | https://bojonegorokab.go.id/berita/10334/penghargaan-blud-award-tingkat-nasional-jadi-momen-terus-tingkatkan-mutu-layanan-rsud-sosodoro | 18 Dec 2026 Penghargaan BLUD Award Tingkat Nasional Jadi Momen Terus Tingkatkan Mutu Layanan RSUD Sosodoro Bojonegorokab.go.id - Penghargaan BLUD Awards Terbaik I kategori R...
+- Membanggakan, PORSI Bojonegoro Raih Tiga Medali di FORPROV III Jawa Timur 2026 | https://bojonegorokab.go.id/berita/10333/membanggakan-porsi-bojonegoro-raih-tiga-medali-di-forprov-iii-jawa-timur-2026 | 18 Dec 2026 Membanggakan, PORSI Bojonegoro Raih Tiga Medali di FORPROV III Jawa Timur 2026 Bojonegorokab.go.id – Pegiat olahraga Persatuan Olahraga Sen...
+- Penghargaan dari Ombudsman RI Jadi Penyemangat Bojonegoro Terus Beri Layanan Publik Terbaik | https://bojonegorokab.go.id/berita/10331/penghargaan-dari-ombudsman-ri-jadi-penyemangat-bojonegoro-terus-beri-layanan-publik-terbaik | 18 Dec 2026 Penghargaan dari Ombudsman RI Jadi Penyemangat Bojonegoro Terus Beri Layanan Publik Terbaik Bojonegorokab.go.id - Keberhasilan Bojonegoro meraih Predikat Opini Kualitas Tertinggi Pering...
+- Workshop Nasional Bojonegoro Excellent Teacher 2026 Digelar, Dorong Inovasi Menuju Generasi Berkualitas | https://bojonegorokab.go.id/berita/10332/workshop-nasional-bojonegoro-excellent-teacher-2026-digelar-dorong-inovasi-menuju-generasi-berkualitas | 18 Dec 2026 Workshop Nasional Bojonegoro Excellent Teacher 2026 Digelar, Dorong Inovasi Menuju Generasi Berkualitas Bojonegorokab.go.id - Wakil Bupati Bojonegoro Nurul Azizah bersama...
+- Gubernur Khofifah Hadiri Gerakan Percepatan Tanam Padi, Beri Apresiasi Bojonegoro Penghasil Padi Tertinggi Jatim | https://bojonegorokab.go.id/berita/10328/gubernur-khofifah-hadiri-gerakan-percepatan-tanam-padi-beri-apresiasi-bojonegoro-penghasil-padi-tertinggi-jatim | 17 Dec 2026 Gubernur Khofifah Hadiri Gerakan Percepatan Tanam Padi, Beri Apresiasi Bojonegoro Penghasil Padi Tertinggi Jatim Bojonegorokab.go.id – Untuk pertama kalinya, Kabupaten Bojon...
+- Bupati Setyo Wahono Pimpin Langsung Pasukan Satlinmas Bojonegoro, Ikuti Apel Akbar di Stadion Gelora Sidoarjo | https://bojonegorokab.go.id/berita/10325/bupati-setyo-wahono-pimpin-langsung-pasukan-satlinmas-bojonegoro-ikuti-apel-akbar-di-stadion-gelora-sidoarjo | 17 Dec 2026 Bupati Setyo Wahono Pimpin Langsung Pasukan Satlinmas Bojonegoro, Ikuti Apel Akbar di Stadion Gelora Sidoarjo Bojonegorokab.go,id - Bupati Bojonegoro Setyo Wahono memimpin bari...
+- Bangun Sinergi Antardaerah, Dekranasda Bojonegoro Kunjungan ke Sentra Kerajinan Kota Kediri | https://bojonegorokab.go.id/berita/10324/bangun-sinergi-antardaerah-dekranasda-bojonegoro-kunjungan-ke-sentra-kerajinan-kota-kediri | 17 Dec 2026 Bangun Sinergi Antardaerah, Dekranasda Bojonegoro Kunjungan ke Sentra Kerajinan Kota Kediri Bojonegorokab.go.id – Dewan Kerajinan Nasional Daerah (Dekra...
+- pemkab@bojonegorokab.go.id | mailto:pemkab@bojonegorokab.go.id | Email pemkab@bojonegorokab.go.id dinkominfo@bojonegorokab.go.id
+- dinkominfo@bojonegorokab.go.id | mailto:dinkominfo@bojonegorokab.go.id | Email pemkab@bojonegorokab.go.id dinkominfo@bojonegorokab.go.id
+- Revisi PERBUP 35 Tahun 2015 | javascript:void(0); | 
+
+## DAFTAR https://www.surabaya.go.id/id/berita
+STATUS 200
+
+
+## DAFTAR https://web.situbondokab.go.id/
+STATUS 403 
+
+## DAFTAR https://lumajangkab.go.id/
+STATUS 200
+- Sekretariat DPRD Lumajang Evaluasi Kinerja dan Tingkatkan Pelayanan Baca | https://lumajangkab.go.id/berita-opd/detail/16134 | 19 Desember 2026 | SETWAN Sekretariat DPRD Lumajang Evaluasi Kinerja dan Tingkatkan Pelayanan Baca
+- Tindak Lanjut Laporan Masyarakat, Dishub Lumajang Cek dan Perbaiki Traffic Light Simpang 3 Wonorejo Baca | https://lumajangkab.go.id/berita-opd/detail/16133 | 18 Desember 2026 | DISHUB Tindak Lanjut Laporan Masyarakat, Dishub Lumajang Cek dan Perbaiki Traffic Light Simpang 3 Wonorejo Baca
+- Atasi Kesenjangan Mutu hingga Ruang Kelas, Dindikbud Lumajang Bersama INOVASI Gelar Workshop Penguatan Ekosistem Pendidikan Baca | https://lumajangkab.go.id/berita-opd/detail/16129 | 18 Desember 2026 | DINDIKBUD Atasi Kesenjangan Mutu hingga Ruang Kelas, Dindikbud Lumajang Bersama INOVASI Gelar Workshop Penguatan Ekosistem Pendidikan Baca
+- Agam Abdillah, Pembalap Cilik Lumajang yang Menginspirasi dan Menjaga Etika Berkendara 13 Maret 2025 Lainnya | https://e-gallery.lumajangkab.go.id/main/detail_foto/5227/agam-abdillah-pembalap-cilik-lumajang-yang-menginspirasi-dan-menjaga-etika-berkendara | 
