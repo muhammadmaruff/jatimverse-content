@@ -13528,7 +13528,7 @@
       "jumlah_kata": 236,
       "file_md": "artikel/2026-12-03_mataraman_pppk-paruh-waktu-disdik-kota-kediri-dibina.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg",
       "rentang_jam_khusus": 480
     },
     {
@@ -13555,7 +13555,7 @@
       "jumlah_kata": 232,
       "file_md": "artikel/2026-12-03_mataraman_mapan-bestari-kelurahan-rejomulyo-kota-kediri.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685388539_3eec833d4f_z.jpg",
       "rentang_jam_khusus": 480
     },
     {
@@ -14612,7 +14612,7 @@
         "Kesiapsiagaan Bencana",
         "BMKG"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689178841_80a5200ef0_z.jpg",
       "file_md": "artikel/2026-12-05_mataraman_apel-siaga-bencana-kota-kediri.md",
       "jumlah_kata": 235,
       "status": "butuh_gambar",
@@ -14639,7 +14639,7 @@
         "PBVSI Kota Kediri",
         "Pembinaan Atlet"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689324314_cae19bb896.jpg",
       "file_md": "artikel/2026-12-05_mataraman_kejuaraan-voli-pelajar-kota-kediri.md",
       "jumlah_kata": 228,
       "status": "butuh_gambar",
@@ -15073,7 +15073,7 @@
         "Qowimuddin",
         "HUT ke-151"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689336539_d2d682963c.jpg",
       "jumlah_kata": 268,
       "file_md": "artikel/2026-12-06_mataraman_minisoccer-hut-rsud-gambiran-kediri.md",
       "status": "butuh_gambar",
@@ -16704,7 +16704,7 @@
         "Vinanda Prameswati",
         "Kelurahan Pojok"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696857419_9b0e69c198.jpg",
       "jumlah_kata": 234,
       "file_md": "artikel/2026-12-09_kediri-kota_rtlh-faoyan-pojok.md",
       "status": "butuh_gambar",
@@ -16730,7 +16730,7 @@
         "Ramah Disabilitas",
         "Vinanda Prameswati"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696879830_b057363810_z.jpg",
       "jumlah_kata": 252,
       "file_md": "artikel/2026-12-09_kediri-kota_perpustakaan-daerah-baru.md",
       "status": "butuh_gambar",
@@ -16757,7 +16757,7 @@
         "Kormi",
         "Innovative Government Award 2026"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696501231_370000cb27.jpg",
       "jumlah_kata": 247,
       "file_md": "artikel/2026-12-09_kediri-kota_apel-atlet-cagar-budaya.md",
       "status": "butuh_gambar",
@@ -17185,7 +17185,7 @@
         "Vinanda Prameswati",
         "MAPAN Terlindungi"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55698198391_d6587dd26e.jpg",
       "jumlah_kata": 292,
       "file_md": "artikel/2026-12-10_kediri-kota_ucj-bpjs-ketenagakerjaan.md",
       "status": "butuh_gambar",
@@ -17889,7 +17889,7 @@
         "Rajab 1448 H"
       ],
       "tanda_48j": true,
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55700547715_c4c8247550_z.jpg",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-11_mataraman_pengajian-akbar-pesantren-kediri.md",
       "status": "butuh_gambar",
@@ -19065,10 +19065,13 @@
         "MTQ Jatim Tulungagung",
         "Tilawatil Quran"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto diproses, menunggu verifikasi",
       "jumlah_kata": 230,
       "file_md": "artikel/2026-12-19_tapal-kuda_penutupan-mtq-33-bondowoso.md",
-      "status": "butuh_gambar"
+      "status": "draf",
+      "file_jpg": "foto/2026-12-19_tapal-kuda_penutupan-mtq-33-bondowoso.jpg",
+      "ukuran_kb": 99.2,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-19_tapal-kuda_pengadaan-gabah-bulog-bondowoso",
@@ -19090,11 +19093,14 @@
         "Swasembada Pangan",
         "Petani"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto diproses, menunggu verifikasi",
       "jumlah_kata": 251,
       "file_md": "artikel/2026-12-19_tapal-kuda_pengadaan-gabah-bulog-bondowoso.md",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "draf",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-19_tapal-kuda_pengadaan-gabah-bulog-bondowoso.jpg",
+      "ukuran_kb": 98.1,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-19_tapal-kuda_tjsl-pln-17-lembaga-pendidikan-bondowoso",
@@ -19116,11 +19122,14 @@
         "Lembaga Pendidikan",
         "Bantuan Listrik"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "foto diproses, menunggu verifikasi",
       "jumlah_kata": 226,
       "file_md": "artikel/2026-12-19_tapal-kuda_tjsl-pln-17-lembaga-pendidikan-bondowoso.md",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "draf",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-19_tapal-kuda_tjsl-pln-17-lembaga-pendidikan-bondowoso.jpg",
+      "ukuran_kb": 95.7,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-19_pantura_bojonegoro-penghasil-padi-tertinggi-jatim",
