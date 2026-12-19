@@ -1,7 +1,11 @@
 [
   {
-    "url": "https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg",
-    "status": "gagal",
-    "galat": "HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685209521_98df98fd4d.jpg"
+    "url": "https://bondowosokab.go.id/uploads/thumbs/thumbs_da0389bb778e116be8050ec0d9951c24.jpg",
+    "byte_asli": 98024,
+    "ukuran_kb": 99.2,
+    "dimensi": "1280x720",
+    "kualitas": 76,
+    "asal": "700x500",
+    "status": "ok"
   }
 ]
