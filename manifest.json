@@ -19540,8 +19540,8 @@
       "ukuran_kb": 99.4,
       "dimensi": "1280x720",
       "kredit_foto": "Dokumentasi Jatimverse.ID",
-      "status": "butuh_gambar",
-      "catatan": "Sumber: bahan dari pengguna (teks dan foto), bukan situs .go.id.",
+      "status": "lengkap",
+      "catatan": "",
       "kategori": "jelajah",
       "rubrik": "jelajah-jatim",
       "tag": [
@@ -19551,7 +19551,15 @@
         "Hikayat Gelombang",
         "Ekologi",
         "Blitar"
-      ]
+      ],
+      "wp_media_id": 3190,
+      "wp_post_id": 3191,
+      "wp_url": "https://jatimverse.id/?p=3191",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-21T14:40:23+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "b9dd9a5e09f3010af5217677c9fdc6828076ec62",
+      "tgl_tayang": "2026-12-21T15:25+07:00"
     }
   ]
 }
