@@ -19756,6 +19756,107 @@
       "catatan_wp": "",
       "sidik_meta": "2590ac290ec2f8e0d509c04d2bc771714ffa039c",
       "tgl_tayang": "2026-12-22T13:18+07:00"
+    },
+    {
+      "id": "2026-12-23_mataraman_banpang-170-ribu-keluarga-blitar",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Blitar",
+      "judul": "Blitar Salurkan Bantuan Pangan Beras ke 170.229 Penerima",
+      "url_sumber": [
+        "https://www.blitarkab.go.id/2026/12/21/bupati-blitar-salurkan-simbolis-bantuan-pangan-untuk-170-229-keluarga-penerima/"
+      ],
+      "url_foto_sumber": "https://www.blitarkab.go.id/wp-content/uploads/2026/12/penyerahan-bantuan-pangan-garum-scaled.jpeg",
+      "tgl_terbit_sumber": "2026-12-21",
+      "kredit_foto": "Pemkab Blitar",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Bantuan Pangan",
+        "Beras 10 Kilogram",
+        "Perum Bulog",
+        "Rijanto",
+        "Ketahanan Pangan"
+      ],
+      "catatan": "rentang 48 jam diizinkan pengguna",
+      "jumlah_kata": 206,
+      "file_md": "artikel/2026-12-23_mataraman_banpang-170-ribu-keluarga-blitar.md",
+      "status": "butuh_gambar",
+      "tanda_48j": true
+    },
+    {
+      "id": "2026-12-23_pantura_alsintan-114-unit-bojonegoro",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Bojonegoro Serahkan 114 Unit Alsintan ke 70 Kelompok Tani",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10343/petani-bojonegoro-terima-bantuan-ratusan-unit-alsintan-didorong-terus-berinovasi-dan-regenerasi"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/2tJ74rbtJmraW9gy.jpg",
+      "tgl_terbit_sumber": "2026-12-22",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Alsintan",
+        "Kelompok Tani",
+        "Padi Gamagora",
+        "Setyo Wahono",
+        "Regenerasi Petani"
+      ],
+      "catatan": "",
+      "jumlah_kata": 269,
+      "file_md": "artikel/2026-12-23_pantura_alsintan-114-unit-bojonegoro.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-23_madura_se-bupati-nataru-minim-sampah-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Sumenep Imbau Natal dan Tahun Baru Minim Sampah lewat SE Bupati",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/diskominfo-sumenep-sosialisasikan-se-bupati-nataru-minim-sampah"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/6c7c2cd67200c2d670534643463ff31dbc332932.png",
+      "tgl_terbit_sumber": "2026-12-22",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Surat Edaran Bupati 50 Tahun 2026",
+        "Minim Sampah",
+        "Plastik Sekali Pakai",
+        "Diskominfo Sumenep",
+        "Nataru"
+      ],
+      "catatan": "",
+      "jumlah_kata": 229,
+      "file_md": "artikel/2026-12-23_madura_se-bupati-nataru-minim-sampah-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-23_mataraman_hari-ibu-ke-98-jombang",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Hari Ibu ke-98 di Jombang, Petugas Upacara Seluruhnya Perempuan",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/peringati-hari-ibu-ke-98-bupati-jombang-tegaskan-peran-strategis-perempuan-persatuan-dan-bela-negara-26681"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/ae1b1a5a-fb8e-492b-aa4e-4b31783e8290.jpg",
+      "tgl_terbit_sumber": "2026-12-22",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "Hari Ibu ke-98",
+        "Pemberdayaan Perempuan",
+        "Hari Bela Negara",
+        "Hari Nusantara",
+        "Salmanudin"
+      ],
+      "catatan": "",
+      "jumlah_kata": 243,
+      "file_md": "artikel/2026-12-23_mataraman_hari-ibu-ke-98-jombang.md",
+      "status": "butuh_gambar"
     }
   ]
 }
