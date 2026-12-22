@@ -4,6 +4,8 @@ BLITAR – Tim NU Peduli PCNU Kabupaten Blitar mengajak masyarakat membangun ima
 
 Muhammad Thoha Ma'ruf dan Mambaul Huda hadir mewakili NU Peduli. Kegiatan yang menjadi bagian dari tur Tanasaghara dan Samanesna dalam "Hikayat Gelombang" itu diisi nonton bareng film dokumenter *Tambang Emas Ra Ritek* dan diskusi ekologi.
 
+Kegiatan ini diinisiasi berbagai pihak, yakni Ruang Sipil Blitar, Solidaritas Blitar, Lapak Baca Ceria, serta masyarakat Blitar.
+
 Menurut Thoha, upaya merawat lingkungan perlu berangkat dari bayangan bersama tentang masa depan yang ingin diwariskan.
 
 "Kita perlu imajinasi kolektif. Kita bayangkan bersama Blitar yang mata airnya hidup, hutannya kembali, dan anak cucu kita tidak kesulitan air. Dari bayangan yang sama itu, kita bisa bergerak bersama," ujar Thoha.
