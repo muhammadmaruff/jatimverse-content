@@ -13528,7 +13528,7 @@
       "jumlah_kata": 236,
       "file_md": "artikel/2026-12-03_mataraman_pppk-paruh-waktu-disdik-kota-kediri-dibina.md",
       "status": "draf",
-      "catatan": "foto diproses, menunggu verifikasi",
+      "catatan": "di luar rentang waktu",
       "rentang_jam_khusus": 480,
       "file_jpg": "foto/2026-12-03_mataraman_pppk-paruh-waktu-disdik-kota-kediri-dibina.jpg",
       "ukuran_kb": 98.0,
@@ -13558,7 +13558,7 @@
       "jumlah_kata": 232,
       "file_md": "artikel/2026-12-03_mataraman_mapan-bestari-kelurahan-rejomulyo-kota-kediri.md",
       "status": "butuh_gambar",
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685388539_3eec833d4f_z.jpg",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "rentang_jam_khusus": 480
     },
     {
@@ -14615,7 +14615,7 @@
         "Kesiapsiagaan Bencana",
         "BMKG"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689178841_80a5200ef0_z.jpg",
+      "catatan": "jpg hilang",
       "file_md": "artikel/2026-12-05_mataraman_apel-siaga-bencana-kota-kediri.md",
       "jumlah_kata": 235,
       "status": "butuh_gambar",
@@ -14642,7 +14642,7 @@
         "PBVSI Kota Kediri",
         "Pembinaan Atlet"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689324314_cae19bb896.jpg",
+      "catatan": "jpg hilang",
       "file_md": "artikel/2026-12-05_mataraman_kejuaraan-voli-pelajar-kota-kediri.md",
       "jumlah_kata": 228,
       "status": "butuh_gambar",
@@ -15076,7 +15076,7 @@
         "Qowimuddin",
         "HUT ke-151"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689336539_d2d682963c.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 268,
       "file_md": "artikel/2026-12-06_mataraman_minisoccer-hut-rsud-gambiran-kediri.md",
       "status": "butuh_gambar",
@@ -16707,7 +16707,7 @@
         "Vinanda Prameswati",
         "Kelurahan Pojok"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696857419_9b0e69c198.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 234,
       "file_md": "artikel/2026-12-09_kediri-kota_rtlh-faoyan-pojok.md",
       "status": "butuh_gambar",
@@ -16733,15 +16733,23 @@
         "Ramah Disabilitas",
         "Vinanda Prameswati"
       ],
-      "catatan": "foto diproses, menunggu verifikasi",
+      "catatan": "",
       "jumlah_kata": 252,
       "file_md": "artikel/2026-12-09_kediri-kota_perpustakaan-daerah-baru.md",
-      "status": "draf",
+      "status": "lengkap",
       "tanda_48j": true,
       "rentang_jam_khusus": 480,
       "file_jpg": "foto/2026-12-09_kediri-kota_perpustakaan-daerah-baru.jpg",
       "ukuran_kb": 98.6,
-      "dimensi": "1280x720"
+      "dimensi": "1280x720",
+      "wp_media_id": 3196,
+      "wp_post_id": 3197,
+      "wp_url": "https://jatimverse.id/?p=3197",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-22T08:48:38+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "91ec1b2836c3cfb7c940b5df0f5cfc5a9485a6be",
+      "tgl_tayang": "2026-12-22T09:33+07:00"
     },
     {
       "id": "2026-12-09_kediri-kota_apel-atlet-cagar-budaya",
@@ -16763,7 +16771,7 @@
         "Kormi",
         "Innovative Government Award 2026"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696501231_370000cb27.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 247,
       "file_md": "artikel/2026-12-09_kediri-kota_apel-atlet-cagar-budaya.md",
       "status": "butuh_gambar",
@@ -17191,7 +17199,7 @@
         "Vinanda Prameswati",
         "MAPAN Terlindungi"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55698198391_d6587dd26e.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 292,
       "file_md": "artikel/2026-12-10_kediri-kota_ucj-bpjs-ketenagakerjaan.md",
       "status": "butuh_gambar",
@@ -17895,7 +17903,7 @@
         "Rajab 1448 H"
       ],
       "tanda_48j": true,
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55700547715_c4c8247550_z.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-11_mataraman_pengajian-akbar-pesantren-kediri.md",
       "status": "butuh_gambar",
