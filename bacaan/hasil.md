@@ -1,250 +1,258 @@
-## https://sumenepkab.go.id/berita/baca/bupati-achmad-fauzi-terima-ika-unesa-award-diapresiasi-atas-pengembangan-pariwisata-sumenep
+## DAFTAR https://surabaya.go.id/id/berita
 STATUS 200
-JUDUL: Bupati Achmad Fauzi Terima IKA Unesa Award, Diapresiasi atas Pengembangan Pariwisata Sumenep
-TGL_META: 
-OG_IMAGE: https://sumenepkab.go.id/uploads/images/news_news/ce2821c4010caad8ff131c6e90bb670eebe88133.jpg
-GAMBAR: https://sumenepkab.go.id/assets/theme2/img/logo.png | https://sumenepkab.go.id/assets/theme2/img/berakhlak-bangga-melayani-bangsa.png | https://sumenepkab.go.id/uploads/images/news_news/ce2821c4010caad8ff131c6e90bb670eebe88133.jpg | https://sumenepkab.go.id/uploads/images/news_news/ce2821c4010caad8ff131c6e90bb670eebe88133.jpg | https://sumenepkab.go.id/uploads/images/news_news/efb71dedccfad85553b2a5c78074fede20edb853.jpg | https://sumenepkab.go.id/uploads/images/news_news/e3068dd40c6f167cdd19531be96cd9e0862a69c6.jpg | https://sumenepkab.go.id/uploads/images/news_news/5f1165402ba187c21700b64f91f2e34b26e8f8e2.jpg | https://sumenepkab.go.id/uploads/images/news_news/558f9bccc3659f4092d603dceae2596b6f20690d.jpg
-ISI:
-Bupati Achmad Fauzi Terima IKA Unesa Award, Diapresiasi atas Pengembangan Pariwisata Sumenep | Kabupaten Sumenep
-ADMIN
-20-12-2026
-240 Kali
-Bupati Achmad Fauzi Terima IKA Unesa Award, Diapresiasi atas Pengembangan Pariwisata Sumenep
-Media Center, Minggu ( 20/12 ) Bupati Sumenep Achmad Fauzi Wongsojudo menerima penghargaan IKA Unesa Award dalam kategori Tokoh Kepala Daerah Pengembang Pariwisata Inspiratif.
-Penghargaan ini menjadi bentuk apresiasi atas upaya dan komitmen pemerintah daerah dalam mengembangkan sektor pariwisata sebagai salah satu potensi unggulan untuk mendorong pembangunan daerah.
-“Yang jelas, penghargaan ini bukan semata-mata pencapaian pribadi semata, melainkan hasil kerja bersama seluruh jajaran pemerintah daerah, pelaku pariwisata, komunitas, serta masyarakat yang berkontribusi dalam memajukan pariwisata daerah,” kata Bupati kepada Media Center, Minggu (20/12/2026).
-Diharapkan, penghargaan menjadi motivasi untuk mengembangkan potensi pariwisata daerah, karena pariwisata bukan hanya tentang destinasi, tetapi mampu menghadirkan manfaat ekonomi, membuka peluang usaha, menciptakan lapangan kerja, serta meningkatkan kesejahteraan masyarakat.
-Pemerintah daerah berupaya mengembangkan pariwisata yang mengarah pada penguatan potensi lokal, peningkatan kualitas destinasi, pelestarian budaya dan kearifan lokal, serta peningkatan keterlibatan masyarakat dalam setiap proses pembangunan sektor pariwisata.
-“Melalui kolaborasi antara pemerintah, dunia usaha, komunitas, akademisi, dan masyarakat, diharapkan sektor pariwisata daerah semakin berkembang dan mampu menjadi penggerak pertumbuhan ekonomi,” ungkapnya.
-Bupati Sumenep menerima penghargaan sebagai Tokoh Kepala Daerah Pengembang Pariwisata Inspiratif dalam rangka Dies Natalis ke-62 Universitas Negeri Surabaya 2026.
-Karena itu, kata Bupati penghargaan IKA Unesa Award sebagai penyemangat untuk menghadirkan inovasi dan terobosan dalam pembangunan pariwisata, sekaligus memperkuat posisi Kabupaten Sumenep sebagai salah satu daerah di Jawa Timur,  yang memiliki daya tarik wisata dan potensi unggulan.
-‘Kami ingin Kabupaten Sumenep menjadi kebanggaan bersama sekaligus dorongan untuk mewujudkan pariwisata daerah yang maju, berdaya saing, dan berkelanjutan,” pungkas Bupati. ( Yasik, Fer )
-Berita Terbaru
-20-12-2026
-Bupati Achmad Fauzi Terima IKA Unesa Award, Diapresiasi atas Pengembangan Pariwisata Sumenep
-19-12-2026
-Hujan Deras Robohkan Rumah Warga, Babinsa Manding Turun Tangan
-19-12-2026
-Respons Cepat Laporan Warga, Babinsa Turun Amankan Aktivitas Penggalian Pantai Badur
-19-12-2026
-TNI Kawal Penetapan APBDes 2027 di Kebundadap Timur Sumenep
-19-12-2026
-Danramil Dampingi Review Kesiapan Gerai KDKMP Sumenep
 
-## https://pacitankab.go.id/1-003-pelari-meriahkan-nyaman-jiwo-beach-run-pacitan-2026/
-STATUS 200
-JUDUL: 1.003 Pelari Meriahkan Nyaman Jiwo Beach Run Pacitan 2026
-TGL_META: 2026-12-20T08:34:35.000Z
-OG_IMAGE: https://wp1.pacitankab.go.id/wp-content/uploads/2026/12/1.003-Pelari-Ambil-Bagian-di-Nyaman-Jiwo-Beach-Run-Pacitan-Minggu-Pagi-matahari-masih-malu-menam-14-1024x681.webp
-GAMBAR: https://pacitankab.go.id/_next/image/?url=%2Fimages%2Flogo-dark.webp&w=1080&q=75 | https://pacitankab.go.id/_next/image/?url=%2Fimages%2Flogo-light.webp&w=1080&q=75 | https://pacitankab.go.id/_next/image/?url=https%3A%2F%2Fwp1.pacitankab.go.id%2Fwp-content%2Fuploads%2F2026%2F12%2F1.003-Pelari-Ambil-Bagian-di-Nyaman-Jiwo-Beach-Run-Pacitan-Minggu-Pagi-matahari-masih-malu-menam-14-1024x681.webp&w=3840&q=75 | https://wp1.pacitankab.go.id/wp-content/uploads/2026/12/snapgram.io_yi7c333oey2s.webp | https://wp1.pacitankab.go.id/wp-content/uploads/2026/12/1.003-Pelari-Ambil-Bagian-di-Nyaman-Jiwo-Beach-Run-Pacitan-Minggu-Pagi-matahari-masih-malu-menam-15.webp | https://wp1.pacitankab.go.id/wp-content/uploads/2026/12/1.003-Pelari-Ambil-Bagian-di-Nyaman-Jiwo-Beach-Run-Pacitan-Minggu-Pagi-matahari-masih-malu-menam-13.webp | https://wp1.pacitankab.go.id/wp-content/uploads/2026/12/snapgram.io_109ehe4i8p01.webp | https://wp1.pacitankab.go.id/wp-content/uploads/2026/12/1.003-Pelari-Ambil-Bagian-di-Nyaman-Jiwo-Beach-Run-Pacitan-Minggu-Pagi-matahari-masih-malu-menam-7.webp
-ISI:
-1.003 Pelari Meriahkan Nyaman Jiwo Beach Run Pacitan 2026 — Pemerintah Kabupaten Pacitan
-Lompat ke konten utama
-PACITAN
- — Sebanyak 1.003 pelari ambil bagian dalam ajang perdana Nyaman Jiwo Beach Run Pacitan yang digelar pada Minggu (20/12/2026) pagi. Peserta dari berbagai kalangan—mulai pelari kompetitif, pemula, komunitas, hingga keluarga—menaklukkan tantangan lintasan pesisir selatan Pacitan sejak fajar menyingsing.
-Pemberangkatan simbolis dilakukan oleh Bupati Pacitan Indrata Nur Bayuaji untuk kategori 12K yang memulai lomba dari Pantai Karang Bolong. Sementara itu, kategori 21K bertolak dari Pantai Nyawiji, sedangkan kategori 7K dan Family Run 2K sama-sama memulai start di Pantai Srau sebelum seluruh peserta mengakhiri lomba di garis finis Pantai Srau.
-Panorama 28 Pantai dan Penggerak Ekonomi Lokal
-Sepanjang jalur, para pelari disuguhi lanskap pesisir Pacitan dengan total 28 pantai yang membentang dari kawasan Pantai Nyawiji hingga finis di Pantai Srau. Perpaduan olahraga lari lintas alam dan wisata bahari ini dirancang untuk memperluas daya tarik 
-sport tourism
- daerah.
-Bupati Pacitan Indrata Nur Bayuaji mengapresiasi penyelenggaraan perdana tersebut karena membuka ruang pengenalan Pacitan yang lebih dekat. Kehadiran peserta luar daerah diharapkan tidak berhenti pada garis finis, melainkan berlanjut pada lama tinggal, kunjungan wisata, serta belanja kuliner lokal yang mendorong perputaran ekonomi masyarakat.
-“Karena ini yang perdana, semoga pelaksanaannya sukses,” kata Indrata Nur Bayuaji, Minggu (20/12/2026).
-Utamakan Keselamatan dan Sinergi Lintas Unsur
-Bupati juga mengingatkan para peserta, khususnya pelari pemula, agar tidak memaksakan diri saat kondisi fisik menurun. Menurutnya, keselamatan pelari harus menjadi prioritas utama sepanjang lomba.
-Kemeriahan Nyaman Jiwo Beach Run Pacitan turut melibatkan unsur Forkopimda serta sejumlah pimpinan perangkat daerah yang turun langsung sebagai peserta. 
-(Pemkab Pacitan)
-Bagikan:
-WhatsApp
-Facebook
-X
-Berita Terkait
-berita
-12 Desember 2026
-Apresiasi Insan Pariwisata Pacitan Tourism Award # 4 Kembali Digelar
-Pemerintah Kabupaten Pacitan kembali menggelar Pacitan Tourism Award # 4. Sebuah penganugerahan sebagai bentuk apresiasi untuk para pelaku pariwisata yang telah berkontribusi…
-berita
-10 Desember 2026
-Komitmen Kesetaraan Gender Bawa Pacitan Raih Penghargaan Parahita Ekapraya 2026
-PACITAN — Kabupaten Pacitan meraih Penghargaan Parahita Ekapraya (PPE) 2026 Kategori “Nindya” dari Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Kemen PPPA) Republik…
-berita
-19 November 2026
-Kabupaten Pacitan Raih Penghargaan Terbaik Kinerja Pembiayaan UMKM Prima 2026 Dari Gubernur Jatim
-Pemerintah Kabupaten Pacitan meraih penghargaan Terbaik dengan kategori Kinerja Pembiayaan UMKM Prima Tahun 2026. Penghargaan diberikan Gubernur Jawa Timur Khofifah Indar…
-Sarana aksesibilitas
-Pengaduan masyarakat
-Akses cepat layanan publik
 
-## https://www.blitarkab.go.id/2026/12/20/bupati-blitar-buka-fun-bike-peringati-hut-ke-55-korpri-hut-ke-81-pgri-dan-hkn-ke-62-serta-hari-bakti-pekerjaan-umum-ke-81/
-STATUS 200
-JUDUL: Bupati Blitar Buka Fun Bike Peringati HUT ke-55 KORPRI, HUT ke-81 PGRI, dan HKN ke-62 serta Hari Bakti Pekerjaan Umum ke-81
-TGL_META: 
-OG_IMAGE: https://i1.wp.com/www.blitarkab.go.id/wp-content/uploads/2026/12/Screenshot_20261220_212917_Gallery.jpg?w=625&ssl=1
-GAMBAR: https://www.blitarkab.go.id/assets/files/header_pemkab.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/Screenshot_20261220_212917_Gallery.jpg | https://www.blitarkab.go.id/wp-content/uploads/2026/12/Screenshot_20261220_212842_Gallery-1024x748.jpg | https://www.blitarkab.go.id/assets/files/logo-kab.png
-ISI:
-Bupati Blitar Buka Fun Bike Peringati HUT ke-55 KORPRI, HUT ke-81 PGRI, dan HKN ke-62 serta Hari Bakti Pekerjaan Umum ke-81
-Bupati Blitar Buka Fun Bike Peringati HUT ke-55 KORPRI, HUT ke-81 PGRI, dan HKN ke-62 serta Hari Bakti Pekerjaan Umum ke-81
-Upload by Web Admin - Minggu, 20 Desember 2026
-Pemkab Blitar
- – Bupati Blitar Drs. H. Rijanto., MM secara resmi membuka kegiatan Fun Bike dalam rangka memperingati HUT ke-55 KORPRI, HUT ke-81 PGRI, dan Hari Bakti Pekerjaan Umum ke 81 dan Hari Kesehatan Nasional (HKN) ke-62 Tahun 2026 yang di gelar di Alon-Alon Kanigoro pada Minggu (20/12/2026).
-Dalam sambutannya, Bupati Blitar menyampaikan apresiasi kepada seluruh ASN, panitia, donatur, dan pihak yang telah mendukung kegiatan tersebut. Ia berharap Fun Bike menjadi sarana mempererat silaturahmi, meningkatkan kekompakan, sekaligus mendorong pola hidup sehat di kalangan ASN.
-Kegiatan ini juga dirangkai dengan bakti sosial berupa santunan anak yatim dan penyerahan bantuan Rumah Layak Huni melalui kerja sama dengan BAZNAS Provinsi Jawa Timur dan BAZNAS Kabupaten Blitar serta peresmian jalan cor Desa Karangrejo sampai Desa Sumberagung Kabupaten Blitar
-Tak hanya itu, Bupati turut mengajak seluruh ASN untuk terus meningkatkan profesionalisme, disiplin, integritas, serta kualitas pelayanan publik. Ia juga menekankan pentingnya semangat berbagi, gotong royong, dan kepedulian terhadap masyarakat.
-Berita Lainnya
-Bupati Blitar Buka Fun Bike Peringati HUT ke-55 KORPRI, HUT ke-81 PGRI, dan HKN ke-62 serta Hari Bakti Pekerjaan Umum ke-81
-Bupati Blitar Dorong Percepatan Tanam Padi, Kejar Target 52.000 Hektare untuk Dukung Swasembada Pangan 2026
-Pemkab Blitar Terima Kunjungan PT Berdikari, Bahas Rencana Pembangunan Pabrik Tepung Telur
-Program RTLH Kabupaten Blitar Tahun 2026 Sasar 396 Rumah, Wabup Beky Tinjau Bantuan di Wonodadi
-Bupati Blitar Temui Mensos, Usulkan Sekolah Rakyat dan Tambah Kuota PBI JK
+## DAFTAR https://sidoarjokab.go.id/
+STATUS 403 
 
-## https://pasuruankab.go.id/berita/cantiknya-krisan-kecamatan-tutur-kesegarannya-awet-hingga-dua-pekan
-STATUS 200
-JUDUL: Cantiknya Krisan Kecamatan Tutur, Kesegarannya Awet Hingga Dua Pekan
-TGL_META: 
-OG_IMAGE: https://pasuruankab.go.id/download-image/cantiknya-krisan-kecamatan-tutur-kesegarannya-awet-hingga-dua-pekan/posts/tumbnail
-GAMBAR: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Lambang_Kabupaten_Pasuruan.png/250px-Lambang_Kabupaten_Pasuruan.png | https://pasuruankab.go.id/download-file/eyJpdiI6IkJDdXU0L0d4S0Y4cHVQdWkwNEtSOFE9PSIsInZhbHVlIjoiMCtVN3prNjcxOUFHeGdSQ256T0NUQT09IiwibWFjIjoiN2VhZjVhMzEzZjA2OGU3NWJlOGU3YWNjY2FjYzU0ZTkyMmIzYjkwMDliZDEzZjJjOGMzMmE4MGQ4NDNmZmQ2MSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IlluWFM4YXRwTjR1czVDUklLNXY0QWc9PSIsInZhbHVlIjoicjVSYzRjcjFTSW5WZnJvazhOT2p1Zz09IiwibWFjIjoiMmU5YTc2NWZmYjVkMGEzZTk5ZjUwMjM4MGE4NWQwZmZmZTVhYzE5YWU2MmE5YjViZDczMGUzYTEzODJlMmNlMiIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6Ik1WY0ZhZEZrVUZPR0hCTnk0Q1ErZlE9PSIsInZhbHVlIjoieWhScy83STlINDBhZjVmVnBvTGVCdz09IiwibWFjIjoiMjE2MDIxZWQ5MTRhYzFhODNkZjJlZWZiOGQzNTcyMTI4NDNkNzU4MWVhYTVkNDYxMjc5MjhjMDBlY2JiY2U4NiIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6ImZzY3E3WXBSaUNsZ3hkWXVBV1psZ1E9PSIsInZhbHVlIjoieVc1WG1COWpOQ0hGQ3hlRitIcjR0dz09IiwibWFjIjoiM2IxYTZjZjkzNTM4ZTg5YWVkNjUwMGU4NDMwYTgxYzdkMmQ1MjRiNzdlNGVjMjE2ZmQ5Y2NiOTdiMDY3MDBlYiIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6ImdONktrWk1ML2FpODF6VG50dTFMVUE9PSIsInZhbHVlIjoiQlE0TWtlZFFxZnZ1cTJnQ09MOUhpdz09IiwibWFjIjoiZDliZTJmYzEzMDgxMzIzZDRjN2I2Njk2MWNmODNlN2Q5ZjJmZjBhN2U1YmY2YTBjZjMyMTM3NzZjMDhkYzExYSIsInRhZyI6IiJ9/posts/gambar_posts/berita | https://pasuruankab.go.id/download-file/eyJpdiI6IlMreW1uTW1lNVJLNVVFejc0R0pjZFE9PSIsInZhbHVlIjoiYUpZMXAxV1VPT2ZrN0ZEM3hsZ1dIQT09IiwibWFjIjoiZDhmNDA4YjQwMTQyYzYxZGEzNDlkMTUyZjZiNzNiZDI0NzFjN2U2MGY0MGFkYmUzNjA5YmI0MTQzZWFlOTViMCIsInRhZyI6IiJ9/posts/gambar_posts/berita
-ISI:
-Cantiknya Krisan Kecamatan Tutur, Kesegarannya Awet Hingga Dua Pekan | Website Pemerintah Kabupaten Pasuruan
- Cantiknya Krisan Kecamatan Tutur, Kesegarannya Awet Hingga Dua Pekan
-20 Desember 2026 (22:41)
-Ekonomi
-103x Dilihat
-0 Komentar
-Eka Maria
- E-Paper PDF
- E-Paper JPG
-Selain dikenal sebagai daerah penghasil Apel segar berkualitas, Kecamatan Tutur juga identik sebagai salah satu sentra budidaya bunga Krisan terbesar di Jawa Timur. Dengan luas lahan sekitar 80 hektar, bunga bermahkota warna-warni cerah rupawan tersebut banyak dikembangkan di beberapa Desa. Seperti Tutur, Pungging, Gendro, Wonosari, Tlogosari, Kalipucang dan Blarang.
-Berkat sistem penanaman secara organik, bunga hasil budidaya para petani disana terjaga kualitasnya. Baik dari segi keindahan kuntum, kecerahan warna maupun dari segi keawetan bunga potong tersebut hingga lebih dari dua pekan. Bahkan kelopak bunganya akan tetap terjaga kesegarannya hingga 20 hari.  
-Adalah Sudartono, diantara petani Krisan di Dusun Kadipaten, Desa Tutur yang  menerapkan pola tanam organik di kebun Krisan miliknya. Sedikitnya ada 40 varietas yang dibudidayakannya sejak beberapa tahun silam. Dengan masa panen setiap 3 bulan sekali, ia mampu memasok Krisan ke kota-kota besar. Tidak hanya di sekitar Pasuruan, Malang, Batu dan sekitaran wilayah Jawa Timur saja. Tetapi juga melayani pengiriman hingga pulau Dewata.
-“Kelebihan Krisan kami, selain warnanya yang cantik dan cerah, bunganya-pun tahan lama. Jika ditaruh di dalam vas berisi air bisa tahan sampai 20 hari. Alhamdulillah setiap panennya bisa memenuhi para pembeli, kebanyakan 
-florist
- di kota-kota besar di Jatim. Bahkan pengirimannya sampai Bali,” tuturnya kepada Tim Humas Dinas Kominfo Kabupaten Pasuruan pada hari Minggu (20/12/2026) sore.   
-Berbekal 
-platform 
-media sosial semisal 
-Facebook, Instagram, WhatsApp
- dan 
-Tiktok
- yang dijadikannya sebagai media promosi, Sudartono mengaku sangat terbantu dalam memasarkan hasil panennya. Sehingga lebih memotivasinya untuk terus meningkatkan mutu bunga-bunga Krisan yang dibudidayakannya. Mulai dari proses pemupukan, pemenuhan kebutuhan nutrisi hingga pengamanan tanaman dari serangan hama.
-Praktis, dengan kualitas bunga super yang tetap terjaga, hasil panen kembang Seruninya selalu diminati dan dinanti pelanggannya ketika musim panen tiba. Harga jualnya beragam, tergantung jenis bunga. Kisarannya mulai dari Rp 13.000 hingga Rp 20.000 per ikat (isi 10 tangkai). (Eka Maria)
-Bagikan :
-17
-17
-Ringkasan AI 
-Beta
- Ringkasan AI adalah alat untuk mempermudah Anda membaca berita dalam bentuk poin-poin
- penting. Ringkasan ini dibuat oleh kecerdasan buatan (AI), dan kami tidak menjamin
- keakuratan sepenuhnya.
- Silakan klik tombol di bawah ini untuk menghasilkan ringkasan berita oleh AI.
- Generate Ringkasan oleh AI 
- Komentar
- Belum ada komentar. Jadilah yang pertama berkomentar!
-Tinggalkan Komentar:
-Berita Lainnya
- Cantiknya Krisan Kecamatan Tutur, Kesegarannya Awet Hingga Dua Pekan
- Selain dikenal sebagai daerah penghasil Apel segar berkualitas, Kecamatan Tutur...
-20 Desember 2026
- Ekonomi
- Cetak Atlet Berprestasi Masa Depan, Mas Rusdi Buka Kejuaraan Renang Bupati Pasuruan Cup 2026
- Sebagai ajang untuk mencetak atlet-atlet berprestasi masa depan,&nbsp;&nbsp;Fede...
-19 Desember 2026
- Olahraga
- Tampil Menggila. Persekabpas Babat Habis PS Ngada 9-3
- Tim sepakbola kebanggaan Kabupaten Pasuruan, Persekabpas&nbsp; tampil mengganas...
-18 Desember 2026
- Olahraga
- Hadiri Apel Akbar Satlinmas se-Jatim. Wabup Pasuruan, Gus Shobih Jadi Pimpinan Defile
- Wakil Bupati Pasuruan, Shobih Asrori mengikuti Apel Akbar Satuan Perlindungan Ma...
-17 Desember 2026
- Pemerintahan
- Ratusan atlet POPDA, PEPARPEDA dan PORWAPROV Berprestasi, Terima Bonus dari Pemkab Pasuruan
- Pemerintah Kabupaten Pasuruan memberikan reward kepada ratusan atlet yang meraih...
-16 Desember 2026
- Olahraga
-Kategori
-Agrowisata
-Bantuan
-Budaya
-Ekonomi
-Kepegawaian
-Kesehatan
-Lingkungan
-Nasionalisme
-Olahraga
-Pariwisata
-Pelayanan Publik
-Pemerintahan
-Pendidikan
-Politik
-Umum
-Wisata Budaya 
- Home
- Profil
- Profil Daerah
- Arti Lambang
- Peta Pasuruan
- Visi dan Misi
- Sejarah Kabupaten Pasuruan
- Gambaran Umum Kabupaten Pasuruan
- Pimpinan Daerah
- Bupati & Wakil Bupati
- Lembaga Legislatif
- Lembaga Eksekutif
- Perangkat Daerah
- Layanan
- Kependudukan
- Perizinan & Investasi
- Perpajakan & Retribusi
- Kesehatan
- Pendidikan
- Transportasi dan Perhubungan
- Perikanan
- Keolahragaan
- Tanaga Kerja
- Lingkungan Hidup & Persampahan
- Informasi
- Berita
- Agenda
- Galeri
- Galeri Foto
- Galeri Video
- PPID
- Jelajah
- Fasilitas Umum
- Potensi Daerah
- Kontak
+## DAFTAR https://mojokertokab.go.id/list-berita
+STATUS 525 
 
-## https://lumajangkab.go.id/berita-opd/detail/16135
+## DAFTAR https://kedirikota.go.id/kategori/berita/1
 STATUS 200
-JUDUL: Sambut Terbitnya Permendikdasmen Nomor 28 Tahun 2026, Dindikbud Lumajang Dorong Penguatan Profesionalisme dan Tata Kelola Karier GTK - Website Resmi Pemerintah Kabupaten Lumajang
-TGL_META: 
-OG_IMAGE: https://dindikbud.lumajangkab.go.id/storage/news/bRZLEIqDgvnOsuqVIYXKF0vIPN0mxjh0UCFHxNbC.jpg
-GAMBAR: https://lumajangkab.go.id/assets/images/logo%20kabupaten.png | https://lumajangkab.go.id/assets/images/head.jpg | https://lumajangkab.go.id/assets/images/daun hijau 74.png | https://lumajangkab.go.id/assets/images/daun kuning 74.png | https://dindikbud.lumajangkab.go.id/storage/news/bRZLEIqDgvnOsuqVIYXKF0vIPN0mxjh0UCFHxNbC.jpg
-ISI:
-Sambut Terbitnya Permendikdasmen Nomor 28 Tahun 2026, Dindikbud Lumajang Dorong Penguatan Profesionalisme dan Tata Kelola Karier GTK - Website Resmi Pemerintah Kabupaten Lumajang
-INFO OPD
-Sambut Terbitnya Permendikdasmen Nomor 28 Tahun 2026, Dindikbud Lumajang Dorong Penguatan Profesionalisme dan Tata Kelola Karier GTK
-19 Desember 2026
- DINDIKBUD 
-Dinas Pendidikan dan Kebudayaan (Dindikbud) Kabupaten Lumajang melalui Bidang Guru dan Tenaga Kependidikan (GTK) menyosialisasikan terbitnya Peraturan Menteri Pendidikan Dasar dan Menengah (Permendikdasmen) Nomor 28 Tahun 2026 tentang Petunjuk Pelaksanaan dan Petunjuk Teknis Jabatan Fungsional di Bidang Pendidik dan Pengawasan Mutu Pendidikan
-. Regulasi yang resmi diundangkan pada 16 November 2026 tersebut diterbitkan oleh Kementerian Pendidikan Dasar dan Menengah sebagai pedoman terbaru dalam mengatur pengembangan karier, peningkatan profesionalisme, serta peningkatan kinerja bagi Guru, Pamong Belajar, Pengawas Sekolah, dan Penilik
-.
-Kepala Dindikbud Kabupaten Lumajang, Patria Dwi Hastiadi mengajak seluruh pendidik dan pengawas mutu pendidikan di wilayahnya untuk segera mempelajari serta memedomani aturan baru tersebut
-. Ia menegaskan bahwa pembaruan regulasi jabatan fungsional ini harus disikapi secara positif sebagai langkah strategis guna meningkatkan mutu pembelajaran di satuan pendidikan. "Mari jadikan Permendikdasmen Nomor 28 Tahun 2026 sebagai momentum memperkuat kompetensi, profesionalisme, dan tata kelola karier demi layanan pendidikan terbaik bagi peserta didik kita," tegas Patria Dwi Hastiadi
-.
-Berdasarkan rangkuman yang dirilis Bidang GTK Dindikbud Lumajang, Permendikdasmen Nomor 28 Tahun 2026 memetakan jenjang karier untuk empat jabatan fungsional Pegawai Negeri Sipil (PNS) di bidang pendidik dan pengawasan mutu pendidikan
-. Jabatan Guru mencakup jenjang Ahli Pertama hingga Ahli Utama, Pamong Belajar mencakup jenjang Ahli Pertama hingga Ahli Madya, sedangkan Pengawas Sekolah dan Penilik masing-masing berada pada jenjang Ahli Muda hingga Ahli Utama
-. Adapun mekanisme pengangkatan dalam jabatan fungsional tersebut dapat dilakukan melalui tiga jalur, yakni pengangkatan pertama, perpindahan dari jabatan lain, dan promosi, dengan ketentuan khusus bahwa jalur pengangkatan pertama tidak berlaku bagi jabatan Pengawas Sekolah dan Penilik
-.
-Selain mengatur pola pengangkatan, regulasi ini juga menetapkan sejumlah prasyarat ketat bagi aparatur yang akan mengajukan kenaikan jenjang jabatan
-. Kandidat wajib memenuhi angka kredit kumulatif, lulus uji kompetensi, serta mengantongi predikat kinerja paling rendah Baik dalam satu tahun terakhir
-. Lebih lanjut, ketentuan tersebut mensyaratkan kepemilikan sertifikat pendidik khusus bagi Guru dan Pengawas Sekolah, serta kualifikasi pendidikan minimal Strata 2 (S-2) bagi Pengawas Sekolah dan Penilik pada jenjang Ahli Utama
-.
-Permendikdasmen terbaru ini turut memperjelas skema transisi karier dan penugasan di lingkungan satuan pendidikan
-. Bagi Guru yang akan beralih menjadi Pengawas Sekolah, diwajibkan memiliki pengalaman manajerial sebagai Kepala Sekolah minimal dua tahun atau pengalaman manajerial lain yang relevan minimal empat tahun
-. Namun demikian, untuk pemenuhan kebutuhan strategis, pengalaman manajerial tersebut dapat dipertimbangkan minimal satu tahun bagi Kepala Sekolah atau minimal tiga tahun bagi jabatan manajerial lainnya
-. Di sisi lain, aturan ini juga menegaskan bahwa baik Guru maupun Pamong Belajar dapat diberikan penugasan sebagai Kepala Satuan Pendidikan
-.
-Guna memastikan pemahaman yang utuh dan seragam di seluruh lini pendidikan daerah, Bidang GTK Dindikbud Kabupaten Lumajang mengimbau para Guru, Pamong Belajar, Pengawas Sekolah, dan Penilik untuk membaca serta mengunduh dokumen resmi Permendikdasmen Nomor 28 Tahun 2026 melalui tautan 
-https://s.id/Permendikdasmen-28-2026
-. Pemahaman yang tepat terhadap petunjuk pelaksanaan dan petunjuk teknis ini diharapkan mampu mewujudkan pengembangan karier aparatur pendidikan yang lebih terarah, transparan, dan berdampak langsung pada kemajuan pendidikan di Kabupaten Lumajang.
-UNDUH PERMENDIKDASMEN NO.28 TAHUN 2026
+- Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, | https://kedirikota.go.id/p/berita/10114372/wali-kota-kediri-berikan-bantuan-untuk-warga-disabilitas-netra | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Mbak Wali Salurkan Berbagai Bantuan dan Apresiasi Capaian Kinerja untuk Tingkatkan Pelayanan Masyarakat Pemerintah Kota Kediri terus memperk | https://kedirikota.go.id/p/berita/10114374/mbak-wali-salurkan-berbagai-bantuan-dan-apresiasi-capaian-kinerja-untuk-tingkatkan-pelayanan-masyarakat | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Hadiri Rapat Paripurna, Mbak Wali Perkuat Sinergi Susun Regulasi Daerah Berkualitas Wali Kota Kediri Vinanda Prameswati menghadiri Rapat Par | https://kedirikota.go.id/p/berita/10114373/hadiri-rapat-paripurna-mbak-wali-perkuat-sinergi-susun-regulasi-daerah-berkualitas | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Karang Taruna Kota Kediri Diharapkan Hadirkan Program Nyata untuk Masyarakat Karang Taruna diharapkan terus meningkatkan perannya melalui be | https://kedirikota.go.id/p/berita/10114371/karang-taruna-kota-kediri-diharapkan-hadirkan-program-nyata-untuk-masyarakat | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Mbak Wali Dampingi Gubernur Jatim Tinjau Kesiapan Wisma Surya sebagai Asrama Haji Embarkasi Dhoho Wali Kota Kediri Vinanda Prameswati mendam | https://kedirikota.go.id/p/berita/10114370/mbak-wali-dampingi-gubernur-jatim-tinjau-kesiapan-wisma-surya-sebagai-asrama-haji-embarkasi-dhoho | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Pemkot Kediri Evaluasi Mal Pelayanan Publik, Targetkan Layanan Lebih Mudah dan Cepat bagi Masyarakat Pemerintah Kota Kediri melakukan evalua | https://kedirikota.go.id/p/berita/10114369/pemkot-kediri-evaluasi-mal-pelayanan-publik-targetkan-layanan-lebih-mudah-dan-cepat-bagi-masyarakat | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Gus Qowim Tekankan Khidmah dan Akhlak Pelayanan di MPP Kota Kediri Wakil Wali Kota Kediri, Qowimuddin Thoha (Gus Qowim), memberikan penguata | https://kedirikota.go.id/p/berita/10114368/gus-qowim-tekankan-khidmah-dan-akhlak-pelayanan-di-mpp-kota-kediri | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Dari Bantuan Biaya Pendidikan hingga Tebus Ijazah, 722 Murid di Kota Kediri Dapat Peluang Baru Meraih Masa Depan Wali Kota Kediri Vinanda Pr | https://kedirikota.go.id/p/berita/10114367/dari-bantuan-biaya-pendidikan-hingga-tebus-ijazah-722-murid-di-kota-kediri-dapat-peluang-baru-meraih-masa-depan | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Kejuaraan Pencak Silat Antar-Boarding School PERSINAS ASAD, Buka Peluang Lahirnya Atlet Berprestasi dari Kalangan Santri Kejuaraan Pencak Si | https://kedirikota.go.id/p/berita/10114366/kejuaraan-pencak-silat-antar-boarding-school-persinas-asad-buka-peluang-lahirnya-atlet-berprestasi-dari-kalangan-santri | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+- Pengajian Malam Jumat di Balai Kota Kediri, Perkuat Keimanan dan Kerukunan Masyarakat Balai Kota Kediri dan sekitarnya dipenuhi jamaah dalam | https://kedirikota.go.id/p/berita/10114365/pengajian-malam-jumat-di-balai-kota-kediri-perkuat-keimanan-dan-kerukunan-masyarakat | List (7288) Kategori berita Wali Kota Kediri Berikan Bantuan untuk Warga Disabilitas Netra Sebelum mengalami gangguan penglihatan, Rumini (70), warga Kelurahan Tosaren, sehari-hari berjualan pecel punten. Namun, sejak se
+
+## DAFTAR https://madiunkota.go.id/kategori/berita
+STATUS 403 
+
+## DAFTAR https://www.jemberkab.go.id/category/berita-terbaru/
+STATUS 403 
+
+## DAFTAR https://pamekasankab.go.id/berita
+STATUS 200
+- Bupati Pamekasan Ajak Investor Kembangkan Destinasi Wisata | https://pamekasankab.go.id/berita/1642/bupati-pamekasan-ajak-investor-kembangkan-destinasi-wisata | Bupati Pamekasan Ajak Investor Kembangkan Destinasi Wisata Selasa, 15 Desember 2026 209 Pemkab Pamekasan- Bupati Pamekasan, Madura, Jawa Timur, Dr. KH. Kholilurrahman mengajak para investor untuk bersama-sama mengembangk
+- Hari Rabu Warga Pamekasan di Jayapura Dipulangkan | https://pamekasankab.go.id/berita/1641/hari-rabu-warga-pamekasan-di-jayapura-dipulangkan | Hari Rabu Warga Pamekasan di Jayapura Dipulangkan Selasa, 08 Desember 2026 438 Pamekasan- Pemerintah Kabupaten Pamekasan, Jawa Timur, memastikan bahwa pemulangan 16 warga Pamekasan yang sedang mengungsi di Jayapura Papua
+- Pemkab Pamekasan Raih Peringkat 6 Kabupaten/Kota Informatif dalam KI Jatim Awards 2026 | https://pamekasankab.go.id/berita/1640/pemkab-pamekasan-raih-peringkat-6-kabupatenkota-informatif-dalam-ki-jatim-awards-2026 | Pemkab Pamekasan Raih Peringkat 6 Kabupaten/Kota Informatif dalam KI Jatim Awards 2026 Senin, 07 Desember 2026 381 Pemkab Pamekasan- Pemerintah Kabupaten Pamekasan kembali memperoleh apresiasi dalam ajang Malam Anugerah 
+- Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat | https://pamekasankab.go.id/berita/1639/pemkab-pamekasan-raih-iga-2026-kategori-sangat-inovatif-dari-pemerintah-pusat | Pemkab Pamekasan Raih IGA 2026 Kategori Sangat Inovatif dari Pemerintah Pusat Sabtu, 05 Desember 2026 311 Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur kembali menorehkan prestasi di tingk
+- HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi | https://pamekasankab.go.id/berita/1638/hut-ke55-korpri-bupati-pamekasan-ajak-asn-berinovasi | HUT ke-55 Korpri, Bupati Pamekasan Ajak ASN Berinovasi Selasa, 01 Desember 2026 316 Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur menggelar upacara hari ulang tahun ke-55 Korps Pegawai Rep
+- Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat | https://pamekasankab.go.id/berita/1637/luncurkan-nutri-level-upaya-pemkab-pamekasan-tingkatkan-literasi-gizi-masyarakat | Luncurkan Nutri Level, Upaya Pemkab Pamekasan Tingkatkan Literasi Gizi Masyarakat Selasa, 24 November 2026 462 Pemkab Pamekasan- Dinas Kesehatan (Dinkes) Kabupaten Pamekasan, Madura, Jawa Timur meluncurkan program Nutri 
+- Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim | https://pamekasankab.go.id/berita/1636/pamekasan-sukses-jadi-tuan-rumah-hut-ke81-pgri-sejatim | Pamekasan Sukses jadi Tuan Rumah HUT ke-81 PGRI se-Jatim Senin, 23 November 2026 720 Pemkab Pamekasan- Perayaan hari ulang tahun (HUT) ke 81 Persatuan Guru Republik Indonesia (PGRI) se Jawa Timur yang berlokasi di Kabupa
+- Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasan Ditingkatkan | https://pamekasankab.go.id/berita/1635/jaga-kondusivitas-daerah-wabup-sukriyanto-minta-kolaborasi-pemkab-dan-lapas-pamekasan-ditingkatkan | Jaga Kondusivitas Daerah, Wabup Sukriyanto Minta Kolaborasi Pemkab dan Lapas Pamekasan Ditingkatkan Kamis, 19 November 2026 554 Pamekasan – Wakil Bupati Pamekasan, Sukriyanto, mendorong penguatan kerja sama lintas instan
+- HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan | https://pamekasankab.go.id/berita/1634/hkn-2026-bupati-pamekasan--mantapkan-komitmen-membangun-sektor-kesehatan | HKN 2026, Bupati Pamekasan : Mantapkan Komitmen Membangun Sektor Kesehatan Kamis, 19 November 2026 511 Pemkab Pamekasan- Pemerintah Kabupaten (Pemkab) Pamekasan, Madura, Jawa Timur menggelar upacara Hari Kesehatan Nasion
+- KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan | https://pamekasankab.go.id/berita/1633/ksad-dan-gubernur-jatim-hadiri-penutupan-tmmd-ke-130-di-pamekasan- | KSAD dan Gubernur Jatim Hadiri Penutupan TMMD ke 130 di Pamekasan Kamis, 12 November 2026 1.021 Pemkab Pamekasan- Penutupan TNI Manunggal Membangun Desa (TMMD) ke 130 yang berlangsung di Lapangan Nagara Bhakti Mandhapa A
+
+## DAFTAR https://sumenepkab.go.id/berita
+STATUS 200
+- Cegah Risiko Kejahatan Digital, Menkomdigi Ajak Keluarga Jaga Layar Anak | https://sumenepkab.go.id/berita/baca/cegah-risiko-kejahatan-digital-menkomdigi-ajak-keluarga-jaga-layar-anak | Cegah Risiko Kejahatan Digital, Menkomdigi Ajak Keluarga Jaga Layar Anak 21-12-2026 117 kali Media Center, Senin ( 21/12 ) Kementerian Komunikasi dan Digital (Kemkomdigi) memperkuat pengawasan ruang digital selama period
+- Antisipasi Lonjakan Mobilitas di Periode Natal dan Tahun Baru, Kemkomdigi Perkuat Kesiapan Jaringan Telekomunikasi | https://sumenepkab.go.id/berita/baca/antisipasi-lonjakan-mobilitas-di-periode-natal-dan-tahun-baru-kemkomdigi-perkuat-kesiapan-jaringan-telekomunikasi | Antisipasi Lonjakan Mobilitas di Periode Natal dan Tahun Baru, Kemkomdigi Perkuat Kesiapan Jaringan Telekomunikasi 21-12-2026 119 kali Media Center, Senin ( 21/12 ) Kementerian Komunikasi dan Digital (Kemkomdigi) memasti
+- Kasrem Bhaskara Jaya Minta Pembangunan KDMP Dikebut hingga Tuntas | https://sumenepkab.go.id/berita/baca/kasrem-bhaskara-jaya-minta-pembangunan-kdmp-dikebut-hingga-tuntas | Kasrem Bhaskara Jaya Minta Pembangunan KDMP Dikebut hingga Tuntas 21-12-2026 96 kali Media Center, Senin (21/12) Kasrem 084/Bhaskara Jaya Kolonel Arh Donny Indiawan, S.I.P., M.I.P., bersama Dandim 0827/Sumenep Letkol Inf
+- Babinsa Saronggi Dampingi Penyaluran Pupuk Subsidi di Desa Saroka | https://sumenepkab.go.id/berita/baca/babinsa-saronggi-dampingi-penyaluran-pupuk-subsidi-di-desa-saroka | Babinsa Saronggi Dampingi Penyaluran Pupuk Subsidi di Desa Saroka 21-12-2026 148 kali Media Center, Senin ( 21/12 ) Penyaluran pupuk subsidi di Desa Saroka, Kecamatan Saronggi, Kabupaten Sumenep, mendapat pendampingan Ba
+- Satlantas Polresta Sumenep Sosialisasikan Pembatasan Operasional Angkutan Barang Bersumbu Tiga Selama Nataru | https://sumenepkab.go.id/berita/baca/satlantas-polresta-sumenep-sosialisasikan-pembatasan-operasional-angkutan-barang-bersumbu-tiga-selama-nataru | Satlantas Polresta Sumenep Sosialisasikan Pembatasan Operasional Angkutan Barang Bersumbu Tiga Selama Nataru 21-12-2026 159 kali Media Center, Senin ( 21/12 ) Satuan Lalu Lintas (Satlantas) Polresta Sumenep melakukan sos
+- TP-PKK Sumenep Raih Juara I Kategori Kriya UP2K PKK Got Talent 2026 Jawa Timur | https://sumenepkab.go.id/berita/baca/tp-pkk-sumenep-raih-juara-i-kategori-kriya-up2k-pkk-got-talent-2026-jawa-timur | 15-12-2026 TP-PKK Sumenep Raih Juara I Kategori Kriya UP2K PKK Got Talent 2026 Jawa Timur
+- Kemenag Sumenep Gandeng BAZNAS Salurkan Bantuan Baiti Jannati pada Kick Off HAB ke-81 | https://sumenepkab.go.id/berita/baca/kemenag-sumenep-gandeng-baznas-salurkan-bantuan-baiti-jannati-pada-kick-off-hab-ke-81 | 16-12-2026 Kemenag Sumenep Gandeng BAZNAS Salurkan Bantuan Baiti Jannati pada Kick Off HAB ke-81
+- Bupati Sumenep: Apel Akbar Jadi Momentum Aktifkan Kembali Peran Satlinmas di Masyarakat | https://sumenepkab.go.id/berita/baca/bupati-sumenep-apel-akbar-jadi-momentum-aktifkan-kembali-peran-satlinmas-di-masyarakat | 16-12-2026 Bupati Sumenep: Apel Akbar Jadi Momentum Aktifkan Kembali Peran Satlinmas di Masyarakat
+- BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun | https://sumenepkab.go.id/berita/baca/bkm-barokah-kepanjin-gelar-rwt-2026-aset-hampir-1-miliar-eksis-selama-19-tahun | 18-12-2026 BKM Barokah Kepanjin Gelar RWT 2026, Aset Hampir 1 Miliar Eksis Selama 19 Tahun
+- Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur | https://sumenepkab.go.id/berita/baca/babinsa-saronggi-dan-warga-gotong-royong-perbaiki-dinding-saluran-irigasi-di-kambingan-timur | 18-12-2026 Babinsa Saronggi dan Warga Gotong Royong Perbaiki Dinding Saluran Irigasi di Kambingan Timur
+
+## DAFTAR https://ngawikab.go.id/category/berita/
+STATUS 200
+- Pengumuman Hasil Seleksi Akhir Calon Dewan Pengawas Perumda Sumber Sarana Sentosa Kabupaten Ngawi | https://ngawikab.go.id/2026/12/09/pengumuman-hasil-seleksi-akhir-calon-dewan-pengawas-perumda-sumber-sarana-sentosa-kabupaten-ngawi/ | Pengumuman Hasil Seleksi Akhir Calon Dewan Pengawas Perumda Sumber Sarana Sentosa Kabupaten Ngawi Dec 9, 2026 | Berita Panitia Seleksi Calon Dewan Pengawas Perusahaan Umum Daerah (Perumda) Sumber Sarana Sentosa Kabupaten
+- Pengumuman Hasil Seleksi Uji Kelayakan dan Kepatutan Calon Dewan Pengawas Perusahaan Umum Daerah Air Minum Tirto Kertonegoro Kabupaten Ngawi | https://ngawikab.go.id/2025/10/31/pengumuman-hasil-seleksi-uji-kelayakan-dan-kepatutan-calon-dewan-pengawas-perusahaan-umum-daerah-air-minum-tirto-kertonegoro-kabupaten-ngawi/ | Pengumuman Hasil Seleksi Uji Kelayakan dan Kepatutan Calon Dewan Pengawas Perusahaan Umum Daerah Air Minum Tirto Kertonegoro Kabupaten Ngawi Oct 31, 2025 | Berita Pengumuman Hasil Seleksi Uji Kelayakan dan Kepatutan Calo
+- RLPPD Kabupaten Ngawi Tahun Anggaran 2024 | https://ngawikab.go.id/2025/03/27/rlppd-kabupaten-ngawi-tahun-anggaran-2024/ | RLPPD Kabupaten Ngawi Tahun Anggaran 2024 Mar 27, 2025 | Berita Penyampaian Ringkasan Laporan Penyelenggaraan Pemerintahan Daerah merupakan kewajiban konstitusional Kepala Daerah yang tertuang dalam Pasal 69 ayat (1) Und
+- Gelar FKP, DPMPTSP Kabupaten Ngawi Berkomitmen Memberikan Pelayanan Yang Berkualitas Bagi Masyarakat | https://ngawikab.go.id/2024/12/09/gelar-fkp-dpmptsp-kabupaten-ngawi-berkomitmen-memberikan-pelayanan-yang-berkualitas-bagi-masyarakat/ | Gelar FKP, DPMPTSP Kabupaten Ngawi Berkomitmen Memberikan Pelayanan Yang Berkualitas Bagi Masyarakat Dec 9, 2024 | Berita Untuk mewujudkan pelayanan yang berkualitas bagi masyarakat, Dinas Penanaman Modal dan Pelayanan T
+- Workshop Peningkatan SDM Pertanian Ngawi | https://ngawikab.go.id/2024/09/04/worshop-peningkatan-sdm-pertanian-ngawi/ | Workshop Peningkatan SDM Pertanian Ngawi Sep 4, 2024 | Berita Guna tingkatkan Sumber Daya Manusia (SDM) Pertanian di Kabupaten Ngawi, Dinas Pertanian dan Ketahanan Pangan Kab Ngawi menggelar Workshop Peningkatan SDM Pert
+- Ngawi Terima Maskot Pilkada Serentak 2024 | https://ngawikab.go.id/2024/09/03/ngawi-terima-maskot-pilkada-serentak-2024/ | Ngawi Terima Maskot Pilkada Serentak 2024 Sep 3, 2024 | Bakohumas , Berita , Kabar Kita , Kabar Ngawi , Pemerintahan Komisi Pemilihan Umum (KPU) Ngawi terima Kirab Maskot Pilkada Serentak 2024 dari KPU Bojonegoro, Selasa
+- Instagram 13.4k Followers | https://www.instagram.com/ngawikab/ | 
+
+## DAFTAR https://pacitankab.go.id/category/pacitan-hari-ini
+STATUS 200
+- 1.003 Pelari Meriahkan Nyaman Jiwo Beach Run Pacitan 2026 | https://pacitankab.go.id/1-003-pelari-meriahkan-nyaman-jiwo-beach-run-pacitan-2026/ | 20 Desember 2026 1.003 Pelari Meriahkan Nyaman Jiwo Beach Run Pacitan 2026 PACITAN — Sebanyak 1.003 pelari ambil bagian dalam ajang perdana Nyaman Jiwo Beach Run Pacitan yang digelar pada Minggu (20/12/2026) pagi. Pesert
+- Apresiasi Insan Pariwisata Pacitan Tourism Award # 4 Kembali Digelar | https://pacitankab.go.id/apresiasi-insan-pariwisata-pacitan-tourism-award-4-kembali-digelar/ | 12 Desember 2026 Apresiasi Insan Pariwisata Pacitan Tourism Award # 4 Kembali Digelar Pemerintah Kabupaten Pacitan kembali menggelar Pacitan Tourism Award # 4. Sebuah penganugerahan sebagai bentuk apresiasi untuk para pe
+- Komitmen Kesetaraan Gender Bawa Pacitan Raih Penghargaan Parahita Ekapraya 2026 | https://pacitankab.go.id/komitmen-kesetaraan-gender-bawa-pacitan-raih-penghargaan-parahita-ekapraya-2026/ | 10 Desember 2026 Komitmen Kesetaraan Gender Bawa Pacitan Raih Penghargaan Parahita Ekapraya 2026 PACITAN — Kabupaten Pacitan meraih Penghargaan Parahita Ekapraya (PPE) 2026 Kategori “Nindya” dari Kementerian Pemberdayaan
+- Kabupaten Pacitan Tuan Rumah Forum Sinergi Perempuan se-Bakorwil 1 Madiun | https://pacitankab.go.id/kabupaten-pacitan-tuan-rumah-forum-sinergi-perempuan-se-bakorwil-1-madiun/ | 3 Desember 2026 Kabupaten Pacitan Tuan Rumah Forum Sinergi Perempuan se-Bakorwil 1 Madiun Kabupaten Pacitan Kembali menjadi tuan rumah dalam acara Forum Sinergi Perempuan se-Bakorwil 1 Madiun. Acara yang juga di rangkaik
+- Kabupaten Pacitan Raih Penghargaan Terbaik Kinerja Pembiayaan UMKM Prima 2026 Dari Gubernur Jatim | https://pacitankab.go.id/kabupaten-pacitan-raih-penghargaan-terbaik-kinerja-pembiayaan-umkm-prima-2026-dari-gubernur-jatim/ | 19 November 2026 Kabupaten Pacitan Raih Penghargaan Terbaik Kinerja Pembiayaan UMKM Prima 2026 Dari Gubernur Jatim Pemerintah Kabupaten Pacitan meraih penghargaan Terbaik dengan kategori Kinerja Pembiayaan UMKM Prima Tah
+- Gelar Bakti sosial Akademi TNI Dan Akpol Bagikan 5000 Sembako | https://pacitankab.go.id/gelar-bakti-sosial-akademi-tni-dan-akpol-bagikan-5000-sembako/ | 9 November 2026 Gelar Bakti sosial Akademi TNI Dan Akpol Bagikan 5000 Sembako Mewakili Bupati Pacitan, Sekretaris Daerah (Sekda) Pacitan Heru Wiwoho hadir dalam acara bakti sosial dalam rangka latihan napak tilas rute ge
+- POPDA Jatim 2026, 82 Atlet Pacitan Bawa Misi Prestasi dan Harga Diri Daerah | https://pacitankab.go.id/popda-jatim-2026-82-atlet-pacitan-bawa-misi-prestasi-dan-harga-diri-daerah/ | 5 November 2026 POPDA Jatim 2026, 82 Atlet Pacitan Bawa Misi Prestasi dan Harga Diri Daerah PACITAN– Sebanyak 82 atlet pelajar Kabupaten Pacitan resmi berangkat menuju Pekan Olahraga Pelajar Daerah (POPDA) Jawa Timur XV 
+- Nyaman Jiwo Beachrun Pacitan 2026 Bidik 1.000 Pelari, Hadirkan Pengalaman Berlari di Jalur Pesisir | https://pacitankab.go.id/nyaman-jiwo-beachrun-pacitan-2026-bidik-1-000-pelari-hadirkan-pengalaman-berlari-di-jalur-pesisir/ | 27 Oktober 2026 Nyaman Jiwo Beachrun Pacitan 2026 Bidik 1.000 Pelari, Hadirkan Pengalaman Berlari di Jalur Pesisir PACITAN – Kabupaten Pacitan bersiap menjadi tuan rumah ajang lari trail bertaraf nasional melalui Nyaman 
+- Jelang Revalidasi UNESCO 2027, Tiga Wilayah Perkuat Kolaborasi Pengelolaan Geopark Gunung Sewu | https://pacitankab.go.id/jelang-revalidasi-unesco-2027-tiga-wilayah-perkuat-kolaborasi-pengelolaan-geopark-gunung-sewu/ | 24 Oktober 2026 Jelang Revalidasi UNESCO 2027, Tiga Wilayah Perkuat Kolaborasi Pengelolaan Geopark Gunung Sewu PACITAN – Pemerintah Kabupaten Pacitan bersama Kabupaten Wonogiri dan Kabupaten Gunungkidul memperkuat koordi
+
+## DAFTAR https://kabar.tulungagung.go.id/
+STATUS 200
+- Tulungagung Borong Dua Penghargaan di Anugerah Penyiaran KPID Jatim | https://kabar.tulungagung.go.id/tulungagung-raih-dua-penghargaan-anugerah-penyiaran-kpid-jawa-timur-2026-bukti-komitmen-bangun-penyiaran-berkualitas-dan-inklusif/ | 
+- Plt Bupati Tulungagung Kukuhkan Tim OPOP, Dorong Pesantren Jadi Motor Penggerak Ekonomi | https://kabar.tulungagung.go.id/plt-bupati-tulungagung-kukuhkan-tim-opop-dorong-pesantren-jadi-motor-penggerak-ekonomi/ | 
+- Pemkab Tulungagung Perkuat Sinergi Lintas Sektor dalam Layanan Kegawatdaruratan PSC 119 | https://kabar.tulungagung.go.id/pemkab-tulungagung-perkuat-sinergi-lintas-sektor-dalam-layanan-kegawatdaruratan-psc-119/ | 
+- Plt. Bupati Tulungagung Dorong ASN Salurkan ZIS Melalui Baznas | https://kabar.tulungagung.go.id/plt-bupati-tulungagung-dorong-asn-salurkan-zis-melalui-baznas/ | 
+- Tulungagung Perkuat Tata Kelola Pertanahan Dan Pajak Melalui SISGITA | https://kabar.tulungagung.go.id/tulungagung-perkuat-tata-kelola-pertanahan-dan-pajak-melalui-sisgita/ | 
+- 50 Inovasi Mejeng di GIGA Fest 2026, Ide Sederhana Bisa Bawa Perubahan Besar | https://kabar.tulungagung.go.id/50-inovasi-mejeng-di-giga-fest-2026-ide-sederhana-bisa-bawa-perubahan-besar/ | 
+- Pemkab Tulungagung Dukung Sensus Ekonomi 2026, 1.145 Petugas Sisir 143 Ribu Lebih Usaha di Tulungagung | https://kabar.tulungagung.go.id/pemkab-tulungagung-dukung-sensus-ekonomi-2026-1-145-petugas-sisir-143-ribu-lebih-usaha-di-tulungagung/ | 
+- TULUNGAGUNG PERCEPAT DIGITALISASI KEUANGAN DAERAH – SOSIALISASI ELEKTRONIFIKASI KEUANGAN DAERAH (EPTD) 2025 TINJAU IMPLEMENTASI NON-TUNAI | https://kabar.tulungagung.go.id/tulungagung-percepat-digitalisasi-keuangan-daerah-sosialisasi-elektronifikasi-keuangan-daerah-eptd-2025-tinjau-implementasi-non-tunai/ | 
+- GELAR KARYA UMKM 2025 : SEMANGAT EKONOMI KREATIF RAYAKAN HARI JADI KE-820 TULUNGAGUNG | https://kabar.tulungagung.go.id/gelar-karya-umkm-2025-semangat-ekonomi-kreatif-rayakan-hari-jadi-ke-820-tulungagung/ | 
+- RAPAT PARIPURNA DPRD TULUNGAGUNG SAHKAN APBD 2026 DAN UMUMKAN PROPEMDA | https://kabar.tulungagung.go.id/rapat-paripurna-dprd-tulungagung-sahkan-apbd-2026-dan-umumkan-propemda/ | 
+- DANA CUKAI MEMBERI NAPAS SEGAR : DBHCHT TULUNGAGUNG 2025 DIPRIORITASKAN UNTUK KESEJAHTERAAN, KESEHATAN, DAN PEMBANGUNAN MASYARAKAT | https://kabar.tulungagung.go.id/dana-cukai-memberi-napas-segar-dbhcht-tulungagung-2025-diprioritaskan-untuk-kesejahteraan-kesehatan-dan-pembangunan-masyarakat/ | 
+- Pemerintah Kabupaten Tulungagung Kucurkan Reward Bagi 230 Atlet Berprestasi di Peringatan Haornas ke-43 | https://kabar.tulungagung.go.id/pemerintah-kabupaten-tulungagung-kucurkan-reward-bagi-230-atlet-berprestasi-di-peringatan-haornas-ke-43/ | 
+- Pameran Museum Tulungagung 2026 Resmi Dibuka, Jadi Ruang Kenalkan Jejak Sejarah dan Budaya | https://kabar.tulungagung.go.id/pameran-museum-tulungagung-2026-resmi-dibuka-jadi-ruang-kenalkan-jejak-sejarah-dan-budaya/ | 
+- Semarak MTQ XXXII Tulungagung, 470 Peserta dari 19 Kecamatan Berpartisipasi | https://kabar.tulungagung.go.id/semarak-mtq-xxxii-tulungagung-470-peserta-dari-19-kecamatan-berpartisipasi/ | 
+- 40 Pramuka Terbaik Tulungagung Siap Berlaga di Jambore Nasional XII 2026 | https://kabar.tulungagung.go.id/40-pramuka-terbaik-tulungagung-siap-berlaga-di-jambore-nasional-xii-2026/ | 
+- Plt. Bupati Tulungagung Buka Tantingan Calon Paskibraka Tahun 2026 | https://kabar.tulungagung.go.id/plt-bupati-tulungagung-buka-tantingan-calon-paskibraka-tahun-2026/ | 
+
+## DAFTAR https://www.blitarkab.go.id/
+STATUS 0 GAGAL: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+
+## DAFTAR https://www.jombangkab.go.id/berita
+STATUS 200
+- Semangat Sport Tourism di Wonosalam Green Trail 2026 | https://www.jombangkab.go.id/berita/semangat-sport-tourism-di-wonosalam-green-trail-2026-26680 | 20 Desember 2026 Semangat Sport Tourism di Wonosalam Green Trail 2026 Pemerintah Kabupaten Jombang menggelar ajang lari lintas alam Wonosalam Green Trail 2026 bertema “Trail Charity for Steps Humanity” di Wisata Bukit Ma
+- Jombang Raih Peringkat 6 Terbaik se-Jawa Timur dalam Capaian Tim Terpadu Penanganan Konflik Sosial | https://www.jombangkab.go.id/berita/jombang-raih-peringkat-6-terbaik-se-jawa-timur-dalam-capaian-tim-terpadu-penanganan-konflik-sosial-26626 | 19 Desember 2026 Jombang Raih Peringkat 6 Terbaik se-Jawa Timur dalam Capaian Tim Terpadu Penanganan Konflik Sosial Pemerintah Kabupaten (Pemkab) Jombang kembali menorehkan prestasi di tingkat Provinsi Jawa Timur. Kabupa
+- Kolaborasi Pemkab Jombang dan Komunitas Tanam 35.000 Bibit Pohon untuk Rehabilitasi Lahan di Wonosalam | https://www.jombangkab.go.id/berita/kolaborasi-pemkab-jombang-dan-komunitas-tanam-35000-bibit-pohon-untuk-rehabilitasi-lahan-di-wonosalam-26671 | 18 Desember 2026 Kolaborasi Pemkab Jombang dan Komunitas Tanam 35.000 Bibit Pohon untuk Rehabilitasi Lahan di Wonosalam Pemerintah Kabupaten (Pemkab) Jombang terus memperkuat komitmen dalam menjaga kelestarian lingkungan
+- Pemkab Jombang Perkuat Sinergi Lintas Sektor, Satukan Langkah Ciptakan Nataru 2026-2027 yang Aman dan Damai | https://www.jombangkab.go.id/berita/pemkab-jombang-perkuat-sinergi-lintas-sektor-satukan-langkah-ciptakan-nataru-2026-2027-yang-aman-dan-damai-26624 | 18 Desember 2026 Pemkab Jombang Perkuat Sinergi Lintas Sektor, Satukan Langkah Ciptakan Nataru 2026-2027 yang Aman dan Damai Pemerintah Kabupaten (Pemkab) Jombang bersama Forum Koordinasi Pimpinan Daerah (Forkopimda) dan
+- Sekdakab Jombang Pimpin Peserta Defile pada Apel Akbar ASLINMAS Jawa Timur | https://www.jombangkab.go.id/berita/sekdakab-jombang-pimpin-peserta-defile-pada-apel-akbar-aslinmas-jawa-timur-26607 | 16 Desember 2026 Sekdakab Jombang Pimpin Peserta Defile pada Apel Akbar ASLINMAS Jawa Timur Sekretaris Daerah Kabupaten (Sekdakab) Jombang, Agus Purnomo, S.H., M.Si., memimpin langsung barisan defile Kabupaten Jombang da
+- Pemkab Jombang Jemput Dua Penyintas Situasi Keamanan Papua, Salurkan Bantuan hingga Siapkan Pendampingan Sosial | https://www.jombangkab.go.id/berita/pemkab-jombang-jemput-dua-penyintas-situasi-keamanan-papua-salurkan-bantuan-hingga-siapkan-pendampingan-sosial-26590 | 16 Desember 2026 Pemkab Jombang Jemput Dua Penyintas Situasi Keamanan Papua, Salurkan Bantuan hingga Siapkan Pendampingan Sosial Pemerintah Kabupaten (Pemkab) Jombang melalui Dinas Sosial (Dinsos) dan Badan Penanggulanga
+- Jombang Raih Juara 3 Keanggotaan ASLINMAS.ID Se-Jatim | https://www.jombangkab.go.id/berita/jombang-raih-juara-3-keanggotaan-aslinmasid-se-jatim-26589 | 16 Desember 2026 Jombang Raih Juara 3 Keanggotaan ASLINMAS.ID Se-Jatim Pemerintah Kabupaten (Pemkab) Jombang berhasil meraih prestasi di tingkat regional, dinobatkan sebagai Juara 3 Kategori Jumlah Keanggotaan ASLINMAS.I
+- Wabup Salmanudin Apresiasi Wisuda Tahfidz 2.510 Siswa MI di Jombang, Dorong Pengamalan Nilai Al-Qur’an | https://www.jombangkab.go.id/berita/wabup-salmanudin-apresiasi-wisuda-tahfidz-2510-siswa-mi-di-jombang-dorong-pengamalan-nilai-al-quran-26576 | 15 Desember 2026 Wabup Salmanudin Apresiasi Wisuda Tahfidz 2.510 Siswa MI di Jombang, Dorong Pengamalan Nilai Al-Qur’an Wakil Bupati Jombang, Salmanudin, S.Ag., M.Pd., mengapresiasi terselenggaranya Wisuda Tahfidz Al-Qur
+- Pemkab Jombang Fasilitasi Kepulangan Penyintas Situasi Wamena Asal Jombang Menuju Rumah Suami di Bojonegoro | https://www.jombangkab.go.id/berita/pemkab-jombang-fasilitasi-kepulangan-penyintas-situasi-wamena-asal-jombang-menuju-rumah-suami-di-bojonegoro-26571 | 14 Desember 2026 Pemkab Jombang Fasilitasi Kepulangan Penyintas Situasi Wamena Asal Jombang Menuju Rumah Suami di Bojonegoro Kepala Dinas Sosial (Kadinsos) Kabupaten Jombang, Agung Hariadi, S.T., M.M., bersama Kepala Pel
+
+## DAFTAR https://pasuruankab.go.id/berita
+STATUS 200
+- Pelayanan Publik Menteri Haji dan Umrah RI, Mochamad Irfan Yusuf Ap... Pemerintah Kabupaten (Pemkab) Pasuruan secara resmi menghibahkan aset | https://pasuruankab.go.id/berita/menteri-haji-dan-umrah-ri-mochamad-irfan-yusuf-apresiasi-pemkab-pasuruan-hibahkan-tanah-untuk-pembangunan-kantor-plhut | 
+- Pemerintahan Mas Rusdi Tegaskan Konsolidasi PBJ Berhasil Ciptak... Bupati Pasuruan, Rusdi Sutejo menegaskan konsolidasi pengadaan bukan s... | https://pasuruankab.go.id/berita/mas-rusdi-tegaskan-konsolidasi-pbj-berhasil-ciptakan-sistem-pengadaan-yang-efisien-transparan-dan-beri-kepastian-penyedia | 
+- Pemerintahan Teken Kontrak Payung Konsolidasi Kertas HVS dan Pa... Pemerintah Kabupaten Pasuruan menggelar acara Pengarahan serta Penanda... | https://pasuruankab.go.id/berita/teken-kontrak-payung-konsolidasi-kertas-hvs-dan-paving-2027-mas-rusdi-soroti-proteksi-pengusaha-lokal | 
+- Ekonomi Cantiknya Krisan Kecamatan Tutur, Kesegarannya Awe... Selain dikenal sebagai daerah penghasil Apel segar berkualitas, Kecama... 20 D | https://pasuruankab.go.id/berita/cantiknya-krisan-kecamatan-tutur-kesegarannya-awet-hingga-dua-pekan | 
+- Olahraga Cetak Atlet Berprestasi Masa Depan, Mas Rusdi Buka... Sebagai ajang untuk mencetak atlet-atlet berprestasi masa depan, ... 19 Desem | https://pasuruankab.go.id/berita/cetak-atlet-berprestasi-masa-depan-mas-rusdi-buka-kejuaraan-renang-bupati-pasuruan-cup-2026 | 
+- Olahraga Tampil Menggila. Persekabpas Babat Habis PS Ngada ... Tim sepakbola kebanggaan Kabupaten Pasuruan, Persekabpas tampil ... 18 Desemb | https://pasuruankab.go.id/berita/tampil-menggila-persekabpas-babat-habis-ps-ngada-9-3 | 
+- Pemerintahan Hadiri Apel Akbar Satlinmas se-Jatim. Wabup Pasuru... Wakil Bupati Pasuruan, Shobih Asrori mengikuti Apel Akbar Satuan Perli... | https://pasuruankab.go.id/berita/hadiri-apel-akbar-satlinmas-se-jatim-wabup-pasuruan-gus-shobih-jadi-pimpinan-defile | 
+- Olahraga Ratusan atlet POPDA, PEPARPEDA dan PORWAPROV Berpr... Pemerintah Kabupaten Pasuruan memberikan reward kepada ratusan atlet y... 16  | https://pasuruankab.go.id/berita/ratusan-atlet-popda-peparpeda-dan-porwaprov-berprestasi-terima-bonus-dari-pemkab-pasuruan | 
+- Olahraga FORPROV III Jatim, ILDI dan IESPA Kabupaten Pasuru... Para pegiat inorga ILDI (Ikatan Langkah Dansa Indonesia) dan IESPA (In... 16  | https://pasuruankab.go.id/berita/forprov-iii-jatim-ildi-dan-iespa-kabupaten-pasuruan-sumbang-2-perak-dan-1-perunggu | 
+- Pelayanan Publik Pelayanan Publik Pemkab Pasuruan Raih Opini Kualit... Di Penghujung tahun 2026, penghargaan di level nasional kembali diter | https://pasuruankab.go.id/berita/pelayanan-publik-pemkab-pasuruan-raih-opini-kualitas-tertinggi-dan-10-besar-pemda-terbaik-nasional | 
+- Lingkungan Cargill, Cempaka Foundation dan Pemkab Pasuruan Ap... PT Sorini Agro Asia Corporindo bersama Cempaka Foundation dan Pemerint... 1 | https://pasuruankab.go.id/berita/cargill-cempaka-foundation-dan-pemkab-pasuruan-apresiasi-stake-holder-ikut-jaga-konservasi-air-dan-hutan-gunung-arjuno-welirang | 
+- Pemerintahan Terima Kunjungan Kerja Banggar DPR RI, Wabup Shobi... Pemerintah Kabupaten Pasuruan menyambut langsung kunjungan kerja Pimpi... | https://pasuruankab.go.id/berita/terima-kunjungan-kerja-banggar-dpr-ri-wabup-shobih-pasuruan-paparkan-capaian-ekonomi-dan-usulkan-intervensi-apbn | 
+- Sejarah Kabupaten Pasuruan | https://pasuruankab.go.id/halaman/sejarah-singkat-kab-pasuruan | 
+- Gambaran Umum Kabupaten Pasuruan | https://pasuruankab.go.id/halaman/gambaran-umum-kabupaten-pasuruan-2025 | 
+- Transportasi dan Perhubungan | https://pasuruankab.go.id/layanan/transportasi | 
+- Lingkungan Hidup & Persampahan | https://pasuruankab.go.id/layanan/lingkungan | 
+
+## DAFTAR https://www.surabaya.go.id/
+STATUS 200
+- Wali Kota Eri Cahyadi Resmikan Tunjungan Loop, Ikon Olahraga ... Minggu, 20 Desember 2026 | 2 hari yang lalu | https://www.surabaya.go.id/id/berita/26088/wali-kota-eri-cahyadi-resmikan-tunjungan-loop-ikon-olahraga-baru-di-pusat-kota-pahlawan | 
+- Menang Lomba Lingkungan, Anak-anak Surabaya Bakal Jadi Kepal ... Senin, 21 Desember 2026 | 2 jam yang lalu | https://www.surabaya.go.id/id/berita/26094/menang-lomba-lingkungan-anak-anak-surabaya-bakal-jadi-kepala-dinas-sehari | 
+- Ribuan Penggerak Lingkungan Diganjar Penghargaan, Pemkot Sur ... Senin, 21 Desember 2026 | 14 jam yang lalu | https://www.surabaya.go.id/id/berita/26093/ribuan-penggerak-lingkungan-diganjar-penghargaan-pemkot-surabaya-bidik-aksi-berkelanjutan | 
+- Pemkot Surabaya Siapkan Perayaan Tahun Baru 2027 di Lima Wil ... Senin, 21 Desember 2026 | 20 jam yang lalu | https://www.surabaya.go.id/id/berita/26092/pemkot-surabaya-siapkan-perayaan-tahun-baru-2027-di-lima-wilayah-kalimas-jadi-puncak-acara | 
+- Peringati HBN ke-78, Pemkot Surabaya Tekankan Perlindungan D ... Senin, 21 Desember 2026 | 23 jam yang lalu | https://www.surabaya.go.id/id/berita/26091/peringati-hbn-ke-78-pemkot-surabaya-tekankan-perlindungan-data-dan-layanan-publik | 
+- Belum Tunaikan Nafkah Pascacerai, 9.945 NIK di Surabaya Kena ... Minggu, 20 Desember 2026 | 1 hari yang lalu | https://www.surabaya.go.id/id/berita/26089/belum-tunaikan-nafkah-pascacerai-9-945-nik-di-surabaya-kena-tagging | 
+- Pemkot Surabaya Perketat Pengawasan Parkir Digital, Hentikan ... Minggu, 20 Desember 2026 | 2 hari yang lalu | https://www.surabaya.go.id/id/berita/26090/pemkot-surabaya-perketat-pengawasan-parkir-digital-hentikan-pengadaan-voucer-baru | 
+- PENGUMUMAN HASIL SELEKSI UJIAN TERTULIS KEAHLIAN, FOCUS GROU ... Rabu, 4 November 2026 | 2 bulan yang lalu | https://www.surabaya.go.id/id/agenda/25895/pengumuman-hasil-seleksi-ujian-tertulis-keahlian-focus-group-discussion-fgd-serta-presentasi-makalah-rencana-bisnis-anggota-direksi-perusahaan-umum-daerah-kebun-binatang-surabaya | 
+- PENGUMUMAN HASIL UJIAN TERTULIS KEAHLIAN, FOCUS GROUP DISCUS ... Rabu, 4 November 2026 | 2 bulan yang lalu | https://www.surabaya.go.id/id/agenda/25894/pengumuman-hasil-ujian-tertulis-keahlian-focus-group-discussion-fgd-serta-presentasi-makalah-strategi-pengawasan-calon-anggota-komisaris-perseroan-terbatas-bank-perekonomian-rakyat-surya-artha-utama-perseroda | 
+- PENGUMUMAN HASIL SELEKSI UJIAN TERTULIS KEAHLIAN, FOCUS GROU ... Rabu, 4 November 2026 | 2 bulan yang lalu | https://www.surabaya.go.id/id/agenda/25893/pengumuman-hasil-seleksi-ujian-tertulis-keahlian-focus-group-discussion-fgd-serta-presentasi-makalah-rencana-bisnis-anggota-direksi-perseroan-terbatas-pasar-surya-perseroda | 
+- PENGUMUMAN HASIL SELEKSI ANGGOTA KOMISARIS DAN ANGGOTA DIREK ... Senin, 7 Desember 2026 | 2 minggu yang lalu | https://www.surabaya.go.id/id/agenda/26029/pengumuman-hasil-seleksi-anggota-komisaris-dan-anggota-direksi-pt-yekape-surabaya-perseroda | 
+- PENGUMUMAN HASIL SELEKSI ANGGOTA KOMISARIS DAN ANGGOTA DIREK ... Senin, 7 Desember 2026 | 2 minggu yang lalu | https://www.surabaya.go.id/id/agenda/26028/pengumuman-hasil-seleksi-anggota-komisaris-dan-anggota-direksi-perseroan-terbatas-pasar-surya-perseroda | 
+- PENGUMUMAN HASIL SELEKSI AKHIR ANGGOTA KOMISARIS DAN ANGGOT ... Senin, 7 Desember 2026 | 2 minggu yang lalu | https://www.surabaya.go.id/id/agenda/26027/pengumuman-hasil-seleksi-akhir-anggota-komisaris-dan-anggota-direksi-perseroan-terbatas-rumah-potong-hewan-surabaya-perseroda | 
+- PENGUMUMAN HASIL SELEKSI ANGGOTA DEWAN PENGAWAS DAN ANGGOTA ... Senin, 7 Desember 2026 | 2 minggu yang lalu | https://www.surabaya.go.id/id/agenda/26026/pengumuman-hasil-seleksi-anggota-dewan-pengawas-dan-anggota-direksi-perusahaan-umum-daerah-kebun-binatang-surabaya | 
+- PENGUMUMAN HASIL UJIAN TERTULIS KEAHLIAN, FGD (FOCUS GROUP D ... Rabu, 11 November 2026 | 1 bulan yang lalu | https://www.surabaya.go.id/id/agenda/25928/pengumuman-hasil-ujian-tertulis-keahlian-fgd-focus-group-discussion-dan-presentasi-makalah-rencana-bisnis-calon-direktur-utama-perseroan-terbatas-rumah-potong-hewan-surabaya-perseroda | 
+- PENGUMUMAN HASIL SELEKSI PSIKOTES CALON DIREKTUR UTAMA PERSE ... Senin, 9 November 2026 | 1 bulan yang lalu | https://www.surabaya.go.id/id/agenda/25916/pengumuman-hasil-seleksi-psikotes-calon-direktur-utama-perseroan-terbatas-rumah-potong-hewan-surabaya-perseroda | 
+- PENGUMUMAN HASIL UJIAN TERTULIS KEAHLIAN, FOCUS GROUP DISCUS ... Rabu, 4 November 2026 | 2 bulan yang lalu | https://www.surabaya.go.id/id/agenda/25896/pengumuman-hasil-ujian-tertulis-keahlian-focus-group-discussion-fgd-serta-presentasi-makalah-rencana-bisnis-calon-anggota-direksi-perseroan-terbatas-bank-perekonomian-rakyat-surya-artha-utama-perseroda | 
+- Administrasi Kependudukan | https://www.surabaya.go.id/id/berita/10287/administrasi-kependudukan | Ketenagakerjaan Administrasi Kependudukan BLC E-Health JDIH RUP LPSE Pengaduan Masyarakat Pemberdayaan Ekonomi Pelayanan Informasi (PPID Kota Surabaya) Pelayanan Dinas Sosial Pelayanan DISPENDIK SSW Alfa Satu Data
+- Pelayanan Informasi (PPID Kota Surabaya) | https://ppid.surabaya.go.id/ | Ketenagakerjaan Administrasi Kependudukan BLC E-Health JDIH RUP LPSE Pengaduan Masyarakat Pemberdayaan Ekonomi Pelayanan Informasi (PPID Kota Surabaya) Pelayanan Dinas Sosial Pelayanan DISPENDIK SSW Alfa Satu Data
+
+## DAFTAR https://www.malangkota.go.id/
+STATUS 200
+- Jl. Tugu No.1, Kiduldalem, Kec. Klojen, Kota Malang | https://maps.google.com/?q=Balaikota+Malang | Alamat Jl. Tugu No.1, Kiduldalem, Kec. Klojen, Kota Malang
+- bag-umum@malangkota.go.id | mailto:bag-umum@malangkota.go.id | Surel Resmi bag-umum@malangkota.go.id
+- #Dinas Kominfo Provinsi Jatim | https://www.malangkota.go.id/berita/tag/dinas-kominfo-provinsi-jatim/ | Sering Dicari: #ekonomi kreatif #Prestasi Kota Malang #UMKM #makan bergizi gratis #Dinas Kominfo Provinsi Jatim
+- Profil Kota Malang Gambaran Umum, Profil Kepala Daerah, Visi Misi, Sejarah, dan Geografis | https://www.malangkota.go.id/profil-kota-malang | Profil Kota Malang Gambaran Umum, Profil Kepala Daerah, Visi Misi, Sejarah, dan Geografis Layanan Publik Layanan kependudukan, perizinan, pajak, PPID, satu data, JDIH, dan layan publik lainnya Berita & Media Kabar terbar
+- Layanan Publik Layanan kependudukan, perizinan, pajak, PPID, satu data, JDIH, dan layan publik lainnya | https://www.malangkota.go.id/layanan-publik/ | Profil Kota Malang Gambaran Umum, Profil Kepala Daerah, Visi Misi, Sejarah, dan Geografis Layanan Publik Layanan kependudukan, perizinan, pajak, PPID, satu data, JDIH, dan layan publik lainnya Berita & Media Kabar terbar
+- Berita & Media Kabar terbaru dan pusat media Pemerintah Kota Malang | https://www.malangkota.go.id/berita-dan-media/ | Profil Kota Malang Gambaran Umum, Profil Kepala Daerah, Visi Misi, Sejarah, dan Geografis Layanan Publik Layanan kependudukan, perizinan, pajak, PPID, satu data, JDIH, dan layan publik lainnya Berita & Media Kabar terbar
+- Dokumen Daerah Dokumen perencanaan, anggaran, laporan kinerja, SAKIP, peta administrasi, dan dokumen daerah lainnya | https://www.malangkota.go.id/daftar-dokumen/ | Profil Kota Malang Gambaran Umum, Profil Kepala Daerah, Visi Misi, Sejarah, dan Geografis Layanan Publik Layanan kependudukan, perizinan, pajak, PPID, satu data, JDIH, dan layan publik lainnya Berita & Media Kabar terbar
+- Malang City of Media Arts Kota Malang resmi ditetapkan sebagai Kota Kreatif UNESCO di bidang Media Arts (UNESCO Creative Cities Network / UC | https://creative.malangkota.go.id/ | Profil Kota Malang Gambaran Umum, Profil Kepala Daerah, Visi Misi, Sejarah, dan Geografis Layanan Publik Layanan kependudukan, perizinan, pajak, PPID, satu data, JDIH, dan layan publik lainnya Berita & Media Kabar terbar
+
+## DAFTAR https://www.gresikkab.go.id/
+STATUS 200
+
+
+## DAFTAR https://www.lamongankab.go.id/
+STATUS 200
+- Layanan Informasi Publik Layanan Informasi Publik | https://ppid.lamongankab.go.id/ | 
+- Computer Security Incident Response Team (CSIRT) | https://csirt.lamongankab.go.id | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan | http://jdih.lamongankab.go.id/ | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan | https://play.google.com/store/apps/details?id=id.go.lamongan.lamongantourism | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- PAHALA DAFTAR HARGA KOMODITI PANGAN POKOK | https://pahala.lamongankab.go.id/ | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- Satu Data Lamongan Layanan Satu Data Lamongan | https://satudata.lamongankab.go.id/ | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- SI SAPI Lamongan Sistem Informasi Pemasaran Sapi | https://sisapi.lamongankab.go.id/ | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- SIILA Sistem Informasi Industri Lamongan | https://siila.lamongankab.go.id/ | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- SIPADI + Aplikasi pelaporan data tanaman pangan, hortikultura, dan perkebunan | http://sipadiplus.lamongankab.go.id/ | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- SKALA Sistem Informasi Tata Ruang Kabupaten Lamongan | https://skala.lamongankab.go.id/ | Computer Security Incident Response Team (CSIRT) JDIH Jaringan Dokumentasi dan Informasi Hukum Kabupaten Lamongan Lamongan Tourism (Android) Portal informasi wisata Kabupaten Lamongan PAHALA DAFTAR HARGA KOMODITI PANGAN 
+- Laporan Kinerja Instansi Pemerintah | https://ppid.lamongankab.go.id/data/laporan-kinerja-instansi-pemerintah/ | 
+- Laporan Penyelenggaraan Pemerintahan Daerah | https://ppid.lamongankab.go.id/data/laporan-penyelenggaraan-pemerintahan-daerah/ | 
+- Pengelolaan Keuangan Daerah | https://ppid.lamongankab.go.id/data/pengelolaan-keuangan-daerah/ | 
+- Rencana Kerja Pemerintah Daerah | https://ppid.lamongankab.go.id/data/rencana-kerja-pemerintah-daerah/ | 
+- Rencana Pembangunan Jangka Menengah Daerah | https://ppid.lamongankab.go.id/data/rencana-pembangunan-jangka-menengah-daerah/ | 
+- Rencana Pembangunan Jangka Panjang Daerah | https://ppid.lamongankab.go.id/data/rencana-pembangunan-jangka-panjang-daerah/ | 
+- Roadmap Reformasi Birokrasi | https://lamongankab.go.id/portal/post/5797 | 
+- Standar Harga Satuan 2025 | https://diskominfo.lamongankab.go.id/posting/21684 | 
+- Sistem Pengadaan Secara Elektronik | https://spse.inaproc.id/lamongankab | 
+- LAPOR WBS Whistle Blowing System | http://laporwbs.lamongankab.go.id/ | 
+- SPIKER PERAK Sistem Pengaduan Online Kekerasan terhadap Perempuan dan Anak | https://api.whatsapp.com/send?phone=6281276770778 | 
+- Lamongan Tourism Portal informasi wisata Kabupaten Lamongan | http://lamongantourism.com/ | 
+- Layanan Administrasi Desa | https://lamongankab.go.id/sigenduk.lamongankab.go.id | 
+- Layanan Informasi Harga Bahan Pokok | https://sipuldabapok.lamongankab.go.id/ | 
+- Layanan Publikasi Jurnal Ilmiah | https://e-jurnal.lamongankab.go.id/index.php/e-jurnal | 
+- Layanan Tata Pemerintahan | https://sibatman.lamongankab.go.id/ | 
+- POL Pasar Online Lamongan | https://pdpasar.lamongankab.go.id/layanan | 
+- Sistem Informasi Layanan Lingkungan | https://silila.lamongankab.go.id/login.php | 
+- Survei Kepuasan Masyarakat Survei Kepuasan Masyarakat | https://senyumla.lamongankab.go.id/ | 
+- Karakteristik Lokasi dan Wilayah | https://lamongankab.go.id/artikel/44 | 
+- Susunan Organisasi, Tugas dan Fungsi serta Tata Kerja | http://ppid.lamongankab.go.id/data/susunan-organisasi-tugas-dan-fungsi-serta-tata-kerja/ | 
+- ABADI (Asyik Bermain Angka Digital Interaktif) | https://www.instagram.com/sdn_rayunggumuk/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- AGENCY (Agen Generation Literacy dan Numeracy) | https://www.instagram.com/sdnpendowolimo_p5?igsh=MWMxMXYwa2s1MDAzZQ== | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) | https://disdik.lamongankab.go.id/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMINASI) | https://puskesmas-lamongan.lamongankab.go.id/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- AKU SEMAKIN GEMES (Aku Senang Makan Ikan, Gelorakan, Mengatasi Stunting) | https://www.instagram.com/pkm_mantup/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- ALARM SI MYCO (System Informasi Mycobacterium TB) | https://puskesmas-kedungpring.lamongankab.go.id/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- APIK (Aksi Pengusaha Cilik) | https://www.instagram.com/sdn2sumberjo/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- APIK SERASI (Apel Pagi, Berkarakter, Sholat Dhuha, Education, Ramah Anak, Asmaul Husna, Sholawat, dan Literasi) | https://www.instagram.com/sdn3.made/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- ARMOLIPAS (Augmented Reality Monopoli Interaktif IPAS) | http://sites.google.com/view/sdnmragel/halaman-muka | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- ASIK POL (Aku Suka Penyakit Terkontrol) | https://puskesmas-karanggeneng.lamongankab.go.id/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- ASMARA CENTIL (Atasi masalah remaja untuk cegah Tindakan Buliying ) | https://puskesmas-tikung.lamongankab.go.id/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- BABLAS (Bayi Lahir Berkas Langsung Tuntas) | https://rsud-ngimbang.lamongankab.go.id/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- BAJAI BAJURI (Bahasa Jawa Inovatif Bagus Jujur dengan Permainan Monopoli) | https://www.instagram.com/sdnpangkatrejo_/ | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+- BAPOPI (Bahasa Pop-Up Interaktif) | https://portal.lamongankab.go.id/posting/28487 | ABADI (Asyik Bermain Angka Digital Interaktif) AGENCY (Agen Generation Literacy dan Numeracy) AKSI BIRU (ATS Kembali Sekolah Melalui Bakti Insan Guru) AKU CINTA DIA (AKSI TEMUKAN TUBERCULOSIS DENGAN TERPADU MENUJU ELIMIN
+
+## DAFTAR https://www.bojonegorokab.go.id/
+STATUS 200
+- Agenda Kabupaten/Pemerintah | https://bojonegorokab.go.id/agenda-kabupaten | 
+- BADAN KEPEGAWAIAN, PENDIDIKAN, DAN PELATIHAN | http://bkpp.bojonegorokab.go.id | 
+- BADAN PERENCANAAN PEMBANGUNAN DAERAH | http://bappeda.bojonegorokab.go.id | 
+- BADAN PENGELOLAAN KEUANGAN DAN ASET DAERAH | http://bpkad.bojonegorokab.go.id | 
+- BADAN KESATUAN BANGSA DAN POLITIK | http://bakesbangpol.bojonegorokab.go.id | 
+- BADAN PENANGGULANGAN BENCANA DAERAH | http://bpbd.bojonegorokab.go.id | 
+- BADAN RISET DAN INOVASI DAERAH | http://brida.bojonegorokab.go.id | 
+- DINAS PEKERJAAN UMUM BINA MARGA DAN PENATAAN RUANG | http://dpubimapr.bojonegorokab.go.id | 
+- DINAS PEKERJAAN UMUM SUMBER DAYA AIR | http://dipusda.bojonegorokab.go.id | 
+- DINAS PERUMAHAN, KAWASAN PERMUKIMAN DAN CIPTA KARYA | http://dpkpciptakarya.bojonegorokab.go.id | 
+- SATUAN POLISI PAMONG PRAJA | http://satpolpp.bojonegorokab.go.id | 
+- DINAS PEMBERDAYAAN PEREMPUAN, PERLINDUNGAN ANAK DAN KELUARGA BERENCANA | http://dp3akb.bojonegorokab.go.id | 
+- DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL | http://dinasdukcapil.bojonegorokab.go.id | 
+- DINAS PEMBERDAYAAN MASYARAKAT DAN DESA | http://dinpmd.bojonegorokab.go.id | 
+- DINAS KOMUNIKASI DAN INFORMATIKA | http://dinkominfo.bojonegorokab.go.id | 
+- DINAS KEPEMUDAAN DAN OLAHRAGA | http://dinpora.bojonegorokab.go.id | 
+- DINAS PENANAMAN MODAL DAN PELAYANAN TERPADU SATU PINTU | http://dpmptsp.bojonegorokab.go.id | 
+- DINAS PERPUSTAKAAN DAN KEARSIPAN | http://dinasperpusarsip.bojonegorokab.go.id | 
+- DINAS PERINDUSTRIAN DAN TENAGA KERJA | http://dinperinaker.bojonegorokab.go.id | 
+- DINAS KEBUDAYAAN DAN PARIWISATA | http://dinbudpar.bojonegorokab.go.id | 
+- DINAS PERDAGANGAN, KOPERASI DAN USAHA MIKRO | http://dindag.bojonegorokab.go.id | 
+- DINAS KETAHANAN PANGAN DAN PERTANIAN | http://dinperta.bojonegorokab.go.id | 
+- DINAS PETERNAKAN DAN PERIKANAN | http://dinasnakkan.bojonegorokab.go.id | 
+- BAGIAN ADMINISTRASI PEMBANGUNAN | http://bagpembangunan.bojonegorokab.go.id | 
+- BAGIAN PEREKONOMIAN DAN SUMBER DAYA ALAM | http://bagekonomi.bojonegorokab.go.id | 
+- BAGIAN KESEJAHTERAAN RAKYAT | http://bagkesra.bojonegorokab.go.id | 
+- BAGIAN PROTOKOL DAN KOMUNIKASI PIMPINAN | http://baghumas.bojonegorokab.go.id | 
+- BAGIAN PENGADAAN BARANG / JASA | http://baglpbj.bojonegorokab.go.id | 
+- PT. Bojonegoro Bangun Sarana (BBS) | http://bbs-bumd-bjn.com | 
+- PD. Bank Perkreditan Rakyat (BPR) | https://bankdaerahbojonegoro.com | 
+- PERSEBARAN KANTOR PELAYANAN PUBLIK | https://bojonegorokab.go.id/gis-persebaran-kantor-pelayanan-publik/3 | 
+- PETA TEMPAT OLEH-OLEH (SENTRA USAHA KECIL) | https://bojonegorokab.go.id/gis-peta-tempat-oleh-oleh-sentra-usaha-kecil/10 | 
+- Streaming Radio Malowopati | http://radiomalowopati.online/ | 
+- Layanan Pemadam Kebakaran | http://dindamkar.bojonegorokab.go.id/ | 
+- Informasi Tanam dan Panen | http://simtapat.bojonegorokab.go.id/ | 
+
+## DAFTAR https://www.banyuwangikab.go.id/
+STATUS 0 GAGAL: ConnectionError: HTTPSConnectionPool(host='www.banyuwangikab.go.id', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='www.banyuwangikab.go.id', p
+
+## DAFTAR https://www.ponorogo.go.id/
+STATUS 404 
