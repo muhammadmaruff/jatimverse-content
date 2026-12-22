@@ -19560,6 +19560,133 @@
       "catatan_wp": "",
       "sidik_meta": "5ae473e8c153f2fb8ef325928f3f4edaac3a7be1",
       "tgl_tayang": "2026-12-21T14:43+07:00"
+    },
+    {
+      "id": "2026-12-22_madura_pembatasan-angkutan-barang-nataru-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Satlantas Sumenep Sosialisasikan Pembatasan Angkutan Barang Saat Nataru",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/satlantas-polresta-sumenep-sosialisasikan-pembatasan-operasional-angkutan-barang-bersumbu-tiga-selama-nataru"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/a02d1ad16bd00e01407b9f1befb3e1fef1a6c584.jpg",
+      "tgl_terbit_sumber": "2026-12-21",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Pembatasan Angkutan Barang",
+        "Nataru 2026-2027",
+        "Satlantas Polresta Sumenep",
+        "SKB",
+        "Truk Sumbu Tiga"
+      ],
+      "catatan": "",
+      "jumlah_kata": 231,
+      "file_md": "artikel/2026-12-22_madura_pembatasan-angkutan-barang-nataru-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-22_mataraman_wonosalam-green-trail-jombang",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Wonosalam Green Trail 2026 Diikuti 300 Pelari se-Jawa-Bali",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/semangat-sport-tourism-di-wonosalam-green-trail-2026-26680"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/4d8cf4db-5f79-4593-89ce-56e7e51821c2.jpg",
+      "tgl_terbit_sumber": "2026-12-20",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "bola",
+      "rubrik": "derbi-jatim",
+      "tag": [
+        "Wonosalam Green Trail",
+        "Sport Tourism",
+        "Trail Run",
+        "Disporapar Jombang",
+        "Bukit Matahari"
+      ],
+      "catatan": "rentang 48 jam diizinkan pengguna",
+      "jumlah_kata": 243,
+      "file_md": "artikel/2026-12-22_mataraman_wonosalam-green-trail-jombang.md",
+      "status": "butuh_gambar",
+      "tanda_48j": true
+    },
+    {
+      "id": "2026-12-22_tapal-kuda_kontrak-payung-kertas-hvs-paving-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Pemkab Pasuruan Teken Kontrak Payung Kertas HVS dan Paving 2027",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/mas-rusdi-tegaskan-konsolidasi-pbj-berhasil-ciptakan-sistem-pengadaan-yang-efisien-transparan-dan-beri-kepastian-penyedia",
+        "https://pasuruankab.go.id/berita/teken-kontrak-payung-konsolidasi-kertas-hvs-dan-paving-2027-mas-rusdi-soroti-proteksi-pengusaha-lokal"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/mas-rusdi-tegaskan-konsolidasi-pbj-berhasil-ciptakan-sistem-pengadaan-yang-efisien-transparan-dan-beri-kepastian-penyedia/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-21",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Konsolidasi Pengadaan",
+        "Kontrak Payung",
+        "Katalog Elektronik V6",
+        "Rusdi Sutejo",
+        "Pengusaha Lokal"
+      ],
+      "catatan": "",
+      "jumlah_kata": 256,
+      "file_md": "artikel/2026-12-22_tapal-kuda_kontrak-payung-kertas-hvs-paving-pasuruan.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-22_pantura_operasi-lilin-semeru-bojonegoro",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Operasi Lilin Semeru 2026 di Bojonegoro, 45 Gereja Jadi Sasaran Pengamanan",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10340/operasi-lilin-semeru-2026-digelar-selama-nataru-wujudkan-rasa-aman-dan-nyaman-bagi-warga-bojonegoro"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/XyoKRX13skaGbOdS.jpg",
+      "tgl_terbit_sumber": "2026-12-21",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Operasi Lilin Semeru 2026",
+        "Nataru",
+        "Polres Bojonegoro",
+        "Pengamanan Gereja",
+        "Yenni Diarty"
+      ],
+      "catatan": "",
+      "jumlah_kata": 232,
+      "file_md": "artikel/2026-12-22_pantura_operasi-lilin-semeru-bojonegoro.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-22_pantura_hospital-tourism-rsud-sosodoro-bojonegoro",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "RSUD Sosodoro Bojonegoro Luncurkan Hospital Tourism, Stem Cell, dan CENES",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/10339/bojonegoro-luncurkan-hospital-tourism-stem-cell-dan-cenes-untuk-integrasikan-layanan-dan-potensi-ekonomi"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/artikel/1mFiWX1Lrb5F6KTA.jpg",
+      "tgl_terbit_sumber": "2026-12-21",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Hospital Tourism",
+        "RSUD Sosodoro Djatikoesoemo",
+        "Stem Cell",
+        "CENES",
+        "Layanan Kesehatan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 242,
+      "file_md": "artikel/2026-12-22_pantura_hospital-tourism-rsud-sosodoro-bojonegoro.md",
+      "status": "butuh_gambar"
     }
   ]
 }
