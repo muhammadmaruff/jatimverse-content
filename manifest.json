@@ -13558,7 +13558,7 @@
       "jumlah_kata": 232,
       "file_md": "artikel/2026-12-03_mataraman_mapan-bestari-kelurahan-rejomulyo-kota-kediri.md",
       "status": "butuh_gambar",
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685388539_3eec833d4f_z.jpg",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "rentang_jam_khusus": 480
     },
     {
@@ -14615,7 +14615,7 @@
         "Kesiapsiagaan Bencana",
         "BMKG"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689178841_80a5200ef0_z.jpg",
+      "catatan": "jpg hilang",
       "file_md": "artikel/2026-12-05_mataraman_apel-siaga-bencana-kota-kediri.md",
       "jumlah_kata": 235,
       "status": "butuh_gambar",
@@ -14642,7 +14642,7 @@
         "PBVSI Kota Kediri",
         "Pembinaan Atlet"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689324314_cae19bb896.jpg",
+      "catatan": "jpg hilang",
       "file_md": "artikel/2026-12-05_mataraman_kejuaraan-voli-pelajar-kota-kediri.md",
       "jumlah_kata": 228,
       "status": "butuh_gambar",
@@ -15076,7 +15076,7 @@
         "Qowimuddin",
         "HUT ke-151"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689336539_d2d682963c.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 268,
       "file_md": "artikel/2026-12-06_mataraman_minisoccer-hut-rsud-gambiran-kediri.md",
       "status": "butuh_gambar",
@@ -16707,7 +16707,7 @@
         "Vinanda Prameswati",
         "Kelurahan Pojok"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696857419_9b0e69c198.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 234,
       "file_md": "artikel/2026-12-09_kediri-kota_rtlh-faoyan-pojok.md",
       "status": "butuh_gambar",
@@ -16771,7 +16771,7 @@
         "Kormi",
         "Innovative Government Award 2026"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696501231_370000cb27.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 247,
       "file_md": "artikel/2026-12-09_kediri-kota_apel-atlet-cagar-budaya.md",
       "status": "butuh_gambar",
@@ -17199,7 +17199,7 @@
         "Vinanda Prameswati",
         "MAPAN Terlindungi"
       ],
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55698198391_d6587dd26e.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 292,
       "file_md": "artikel/2026-12-10_kediri-kota_ucj-bpjs-ketenagakerjaan.md",
       "status": "butuh_gambar",
@@ -17903,7 +17903,7 @@
         "Rajab 1448 H"
       ],
       "tanda_48j": true,
-      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55700547715_c4c8247550_z.jpg",
+      "catatan": "jpg hilang",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-11_mataraman_pengajian-akbar-pesantren-kediri.md",
       "status": "butuh_gambar",
@@ -19598,7 +19598,18 @@
       "catatan": "",
       "jumlah_kata": 231,
       "file_md": "artikel/2026-12-22_madura_pembatasan-angkutan-barang-nataru-sumenep.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-22_madura_pembatasan-angkutan-barang-nataru-sumenep.jpg",
+      "ukuran_kb": 99.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 3198,
+      "wp_post_id": 3199,
+      "wp_url": "https://jatimverse.id/?p=3199",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-22T08:53:06+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "88371f01a2b2d4135ff8b1496d3d9337a91926d1",
+      "tgl_tayang": "2026-12-22T10:18+07:00"
     },
     {
       "id": "2026-12-22_mataraman_wonosalam-green-trail-jombang",
@@ -19620,11 +19631,22 @@
         "Disporapar Jombang",
         "Bukit Matahari"
       ],
-      "catatan": "rentang 48 jam diizinkan pengguna",
+      "catatan": "",
       "jumlah_kata": 243,
       "file_md": "artikel/2026-12-22_mataraman_wonosalam-green-trail-jombang.md",
-      "status": "butuh_gambar",
-      "tanda_48j": true
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-22_mataraman_wonosalam-green-trail-jombang.jpg",
+      "ukuran_kb": 84.6,
+      "dimensi": "1280x720",
+      "wp_media_id": 3200,
+      "wp_post_id": 3201,
+      "wp_url": "https://jatimverse.id/?p=3201",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-22T08:53:14+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "cd4cd91dd6d1b606eba91cda9d578b03351db0c7",
+      "tgl_tayang": "2026-12-22T11:03+07:00"
     },
     {
       "id": "2026-12-22_tapal-kuda_kontrak-payung-kertas-hvs-paving-pasuruan",
@@ -19650,7 +19672,18 @@
       "catatan": "",
       "jumlah_kata": 256,
       "file_md": "artikel/2026-12-22_tapal-kuda_kontrak-payung-kertas-hvs-paving-pasuruan.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-22_tapal-kuda_kontrak-payung-kertas-hvs-paving-pasuruan.jpg",
+      "ukuran_kb": 93.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 3202,
+      "wp_post_id": 3203,
+      "wp_url": "https://jatimverse.id/?p=3203",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-22T08:53:21+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "5450f6eaa130504b4f8981dad0831507b14fa551",
+      "tgl_tayang": "2026-12-22T11:48+07:00"
     },
     {
       "id": "2026-12-22_pantura_operasi-lilin-semeru-bojonegoro",
@@ -19675,7 +19708,18 @@
       "catatan": "",
       "jumlah_kata": 232,
       "file_md": "artikel/2026-12-22_pantura_operasi-lilin-semeru-bojonegoro.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-22_pantura_operasi-lilin-semeru-bojonegoro.jpg",
+      "ukuran_kb": 95.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 3204,
+      "wp_post_id": 3205,
+      "wp_url": "https://jatimverse.id/?p=3205",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-22T08:53:30+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "2f839f2a9959dcc950d9445f446dd71ed8fda63d",
+      "tgl_tayang": "2026-12-22T12:33+07:00"
     },
     {
       "id": "2026-12-22_pantura_hospital-tourism-rsud-sosodoro-bojonegoro",
@@ -19700,7 +19744,18 @@
       "catatan": "",
       "jumlah_kata": 242,
       "file_md": "artikel/2026-12-22_pantura_hospital-tourism-rsud-sosodoro-bojonegoro.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-22_pantura_hospital-tourism-rsud-sosodoro-bojonegoro.jpg",
+      "ukuran_kb": 98.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 3206,
+      "wp_post_id": 3207,
+      "wp_url": "https://jatimverse.id/?p=3207",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-22T08:53:37+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "2590ac290ec2f8e0d509c04d2bc771714ffa039c",
+      "tgl_tayang": "2026-12-22T13:18+07:00"
     }
   ]
 }
