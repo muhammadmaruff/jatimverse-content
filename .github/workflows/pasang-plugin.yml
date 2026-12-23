@@ -1,0 +1,50 @@
+name: pasang-plugin
+
+# Hanya manual. Memasang plugins/jatimverse-traktir-kopi ke WordPress; lihat plugins/pasang.py.
+on:
+  workflow_dispatch:
+    inputs:
+      aksi:
+        description: "cek = uji koneksi saja | pasang | atur = QRIS dan status | nonaktifkan"
+        type: choice
+        options: [cek, pasang, atur, nonaktifkan]
+        default: cek
+      status:
+        description: "Untuk atur: admin = uji coba (hanya admin) | publik | mati"
+        type: choice
+        options: [admin, publik, mati]
+        default: admin
+      penerima:
+        description: "Untuk atur: nama merchant QRIS (kosong = tidak diubah)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pasang-plugin
+  cancel-in-progress: false
+
+jobs:
+  pasang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Jalankan
+        env:
+          WP_URL: ${{ secrets.WP_URL }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          AKSI: ${{ inputs.aksi }}
+          STATUS: ${{ inputs.status }}
+          PENERIMA: ${{ inputs.penerima }}
+        run: python plugins/pasang.py
