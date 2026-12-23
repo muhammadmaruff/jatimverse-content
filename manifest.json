@@ -19901,6 +19901,181 @@
       "catatan_wp": "",
       "sidik_meta": "22a333eb23e0a779ea7c5c08388c1d622d06149d",
       "tgl_tayang": "2026-12-23T09:41+07:00"
+    },
+    {
+      "id": "2026-12-24_madura_banjir-bandang-muangan-saronggi-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Banjir Bandang di Muangan Saronggi Putus Akses Jalan, BPBD Asesmen",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/jalan-terputus-akibat-banjir-bandang-bpbd-sumenep-turun-lakukan-asesmen"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/9246a509a5c2c89a9eb050e71629f2e266cec8fa.jpg",
+      "tgl_terbit_sumber": "2026-12-23",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Banjir Bandang",
+        "BPBD Sumenep",
+        "SiLaPoR 112",
+        "Saronggi",
+        "Cuaca Ekstrem"
+      ],
+      "catatan": "",
+      "jumlah_kata": 230,
+      "file_md": "artikel/2026-12-24_madura_banjir-bandang-muangan-saronggi-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-24_madura_dialog-pajak-pengusaha-rokok-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Pengusaha Rokok Sumenep Sampaikan Kendala Pajak dalam Dialog dengan KPP",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/pengusaha-rokok-sumenep-sampaikan-kendala-perpajakan-dalam-dialog-bersama-kpp-pratama-pamekasan"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/f6c34dea00434451cef95e10f530108e4faa34df.jpg",
+      "tgl_terbit_sumber": "2026-12-23",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Industri Hasil Tembakau",
+        "KPP Pratama Pamekasan",
+        "Pajak",
+        "Pengusaha Rokok",
+        "Ganding"
+      ],
+      "catatan": "",
+      "jumlah_kata": 249,
+      "file_md": "artikel/2026-12-24_madura_dialog-pajak-pengusaha-rokok-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-24_madura_spektakuler-teknologi-smkn1-kalianget",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "SMKN 1 Kalianget Pamerkan Karya Siswa di Spektakuler Teknologi dan Bazar",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/smkn-1-kalianget-gelar-spektakuler-teknologi-dan-bazar-tampilkan-inovasi-dan-kreativitas-siswa"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/1d71eea2b13bb136d55d835a9124f156be5aaf29.jpg",
+      "tgl_terbit_sumber": "2026-12-23",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "SMKN 1 Kalianget",
+        "Pendidikan Vokasi",
+        "Kewirausahaan Siswa",
+        "Bazar",
+        "Motor Modifikasi"
+      ],
+      "catatan": "",
+      "jumlah_kata": 230,
+      "file_md": "artikel/2026-12-24_madura_spektakuler-teknologi-smkn1-kalianget.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-24_mataraman_insentif-fiskal-jombang-rp37-miliar",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Jombang Terima Dana Insentif Fiskal Rp3,7 Miliar atas Kinerja Keuangan",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/kinerja-pengelolaan-keuangan-daerah-kian-akuntabel-pemkab-jombang-terima-insentif-fiskal-rp369-miliar-26717"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/656335ed-26d3-4e53-bad5-e337a6943cb8.jpg",
+      "tgl_terbit_sumber": "2026-12-23",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Dana Insentif Fiskal",
+        "WTP ke-13",
+        "Keuangan Daerah",
+        "KMK 450 Tahun 2026",
+        "Warsubi"
+      ],
+      "catatan": "Judul sumber menulis Rp369 miliar, tetapi isi sumber menyebut Rp3.699.920.000 (sekitar Rp3,7 miliar); artikel memakai angka dari isi.",
+      "jumlah_kata": 230,
+      "file_md": "artikel/2026-12-24_mataraman_insentif-fiskal-jombang-rp37-miliar.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-24_mataraman_perpanjangan-kontrak-568-pppk-jombang",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Pemkab Jombang Perpanjang Kontrak 568 PPPK Angkatan 2022",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/pemkab-jombang-perpanjang-kontrak-568-pppk-angkatan-2022-26716"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/a0eef4a5-6b9d-446f-b840-d45d8f825dcc.jpg",
+      "tgl_terbit_sumber": "2026-12-23",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "PPPK",
+        "Perpanjangan Kontrak",
+        "Guru dan Tenaga Kesehatan",
+        "BKN",
+        "Salmanudin"
+      ],
+      "catatan": "",
+      "jumlah_kata": 207,
+      "file_md": "artikel/2026-12-24_mataraman_perpanjangan-kontrak-568-pppk-jombang.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-24_tapal-kuda_hut-47-rsud-bangil-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "HUT ke-47 RSUD Bangil, Pegawai Berprestasi Terima Penghargaan",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/hut-ke-47-rsud-bangil-apresiasi-pegawai-berprestasi-sampai-gelar-khitan-massal"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/hut-ke-47-rsud-bangil-apresiasi-pegawai-berprestasi-sampai-gelar-khitan-massal/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-23",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "RSUD Bangil",
+        "HUT ke-47",
+        "Layanan Kesehatan",
+        "Khitan Massal",
+        "Merita Rusdi Sutejo"
+      ],
+      "catatan": "",
+      "jumlah_kata": 234,
+      "file_md": "artikel/2026-12-24_tapal-kuda_hut-47-rsud-bangil-pasuruan.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-24_tapal-kuda_efisiensi-anggaran-asn-perkim-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Bupati Pasuruan Minta ASN Perkim dan Cipta Karya Prioritaskan Belanja",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/dihadapkan-efisiensi-anggaran-bupati-rusdi-minta-asn-perkim-dan-cipta-karya-tetap-fokus-layani-warga"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/dihadapkan-efisiensi-anggaran-bupati-rusdi-minta-asn-perkim-dan-cipta-karya-tetap-fokus-layani-warga/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-23",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Efisiensi Anggaran",
+        "Bimtek ASN",
+        "Rusdi Sutejo",
+        "Dinas Perkim",
+        "Cipta Karya dan Tata Ruang"
+      ],
+      "catatan": "",
+      "jumlah_kata": 228,
+      "file_md": "artikel/2026-12-24_tapal-kuda_efisiensi-anggaran-asn-perkim-pasuruan.md",
+      "status": "butuh_gambar"
     }
   ]
 }
