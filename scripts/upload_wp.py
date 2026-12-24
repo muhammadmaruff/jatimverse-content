@@ -285,10 +285,17 @@ def perlu_sinkron(cfg, p, semua=False):
 
 
 def uji_koneksi(wp):
-    try:
-        r = wp.req("GET", "/")
-    except requests.RequestException as e:
-        sys.exit(f"KONEKSI GAGAL: {type(e).__name__}: {e}"[:300])
+    # Koneksi ke situs kadang putus sesaat dari runner GitHub (Errno 101). req() hanya
+    # mencoba ~15 detik, jadi di sini ditunggu lebih lama sebelum run dinyatakan gagal.
+    for tunggu in (30, 60, 90, None):
+        try:
+            r = wp.req("GET", "/")
+            break
+        except requests.RequestException as e:
+            if tunggu is None:
+                sys.exit(f"KONEKSI GAGAL: {type(e).__name__}: {e}"[:300])
+            print(f"koneksi belum bisa ({type(e).__name__}); coba lagi {tunggu} detik lagi")
+            time.sleep(tunggu)
     if r.status_code in (403, 406) or "text/html" in r.headers.get("content-type", ""):
         sys.exit(f"WP-JSON DIBLOKIR (HTTP {r.status_code}); kemungkinan WAF/keamanan menolak IP GitHub Actions.")
     if not r.ok:
