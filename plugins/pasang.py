@@ -171,7 +171,10 @@ def main():
     if aksi == "cek":
         plugin = wp.plugin()
         print(f"WordPress: akses Administrator OK; Traktir Kopi: {plugin.get(f'{NAMA}/{NAMA}', 'belum terpasang')}")
-        buka_ftp(plugin).quit()
+        if all(os.environ.get(k, "").strip() for k in ("FTP_HOST", "FTP_USER", "FTP_PASSWORD")):
+            buka_ftp(plugin).quit()
+        else:
+            print("FTPS: secret FTP belum diisi; hanya dibutuhkan untuk aksi pasang.")
         print("SIAP. Tidak ada yang diubah.")
     elif aksi == "pasang":
         pasang(wp)
