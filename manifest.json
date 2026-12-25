@@ -20318,13 +20318,14 @@
         "GKJW Suwaru",
         "Toleransi"
       ],
-      "catatan": "di luar rentang waktu",
+      "catatan": "rentang 48 jam diizinkan pengguna",
       "jumlah_kata": 225,
       "file_md": "artikel/2026-12-26_malang-raya_patroli-malam-natal-gkjw-suwaru.md",
       "status": "draf",
       "file_jpg": "foto/2026-12-26_malang-raya_patroli-malam-natal-gkjw-suwaru.jpg",
       "ukuran_kb": 94.7,
-      "dimensi": "1280x720"
+      "dimensi": "1280x720",
+      "tanda_48j": true
     },
     {
       "id": "2026-12-26_malang-raya_natal-gsja-ebenhaezer-kepuharjo",
