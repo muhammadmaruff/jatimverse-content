@@ -14615,7 +14615,7 @@
         "Kesiapsiagaan Bencana",
         "BMKG"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "file_md": "artikel/2026-12-05_mataraman_apel-siaga-bencana-kota-kediri.md",
       "jumlah_kata": 235,
       "status": "butuh_gambar",
@@ -14642,7 +14642,7 @@
         "PBVSI Kota Kediri",
         "Pembinaan Atlet"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "file_md": "artikel/2026-12-05_mataraman_kejuaraan-voli-pelajar-kota-kediri.md",
       "jumlah_kata": 228,
       "status": "butuh_gambar",
@@ -15076,7 +15076,7 @@
         "Qowimuddin",
         "HUT ke-151"
       ],
-      "catatan": "jpg hilang",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "jumlah_kata": 268,
       "file_md": "artikel/2026-12-06_mataraman_minisoccer-hut-rsud-gambiran-kediri.md",
       "status": "butuh_gambar",
@@ -20153,6 +20153,150 @@
       "catatan_wp": "",
       "sidik_meta": "0687024b5cd54091bbe08d473fc3cf15c57b892e",
       "tgl_tayang": "2026-12-24T12:03+07:00"
+    },
+    {
+      "id": "2026-12-25_madura_tanggul-jebol-muangan-saronggi",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Tanggul Jebol di Muangan Saronggi, Pemkab Sumenep Siapkan Alat Berat",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/pemkab-sumenep-siapkan-alat-berat-untuk-tangani-tanggul-jebol-di-desa-muangan"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/7e0d80a2bb36150194c0718f5e84a621b6a6b7af.jpg",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Tanggul Jebol",
+        "Muangan",
+        "Dinas PUTR",
+        "Alat Berat",
+        "Banjir"
+      ],
+      "catatan": "",
+      "jumlah_kata": 200,
+      "file_md": "artikel/2026-12-25_madura_tanggul-jebol-muangan-saronggi.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-25_madura_tanggul-jebol-muangan-saronggi.jpg",
+      "ukuran_kb": 96.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3249,
+      "wp_post_id": 3250,
+      "wp_url": "https://jatimverse.id/?p=3250",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-25T07:23:20+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "c7234ade7b1989c386918ec39e0b58d319b7eda0",
+      "tgl_tayang": "2026-12-25T08:08+07:00"
+    },
+    {
+      "id": "2026-12-25_pantura_bupati-bojonegoro-pantau-natal-gereja",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Bupati Bojonegoro Pantau Persiapan Natal 2026 di Sejumlah Gereja",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/bupati-bersama-wakil-bupati-bojonegoro-pantau-persiapan-perayaan-natal-2026-di-sejumlah-gereja"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/media/1798120321_O7c6mxKeg8.webp",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Natal 2026",
+        "Toleransi",
+        "Setyo Wahono",
+        "Forkopimda",
+        "Gereja Bojonegoro"
+      ],
+      "catatan": "",
+      "jumlah_kata": 202,
+      "file_md": "artikel/2026-12-25_pantura_bupati-bojonegoro-pantau-natal-gereja.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-25_pantura_bupati-bojonegoro-pantau-natal-gereja.jpg",
+      "ukuran_kb": 93.9,
+      "dimensi": "1280x720",
+      "wp_media_id": 3251,
+      "wp_post_id": 3252,
+      "wp_url": "https://jatimverse.id/?p=3252",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-25T07:23:29+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "2b4adb710fa8cbc3eb87575a85e206447ae99a46",
+      "tgl_tayang": "2026-12-25T08:53+07:00"
+    },
+    {
+      "id": "2026-12-25_madura_kebakaran-jalan-kemala-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Kebakaran di Jalan Kemala Sumenep, Warga Diimbau Waspada Saat Liburan",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/kebakaran-di-jalan-kemala-pemkab-sumenep-imbau-masyarakat-waspada-selama-libur-nataru"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/3196efbd4947e9bf447d0f38b178f8b5df10744c.jpg",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Kebakaran",
+        "SiLaPoR 112",
+        "Satpol PP Sumenep",
+        "Libur Nataru",
+        "Bangselok"
+      ],
+      "catatan": "",
+      "jumlah_kata": 217,
+      "file_md": "artikel/2026-12-25_madura_kebakaran-jalan-kemala-sumenep.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-25_madura_kebakaran-jalan-kemala-sumenep.jpg",
+      "ukuran_kb": 99.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 3253,
+      "wp_post_id": 3254,
+      "wp_url": "https://jatimverse.id/?p=3254",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-25T07:23:37+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "e84061bffa54c63401dbd3df16554ce1186c2cd1",
+      "tgl_tayang": "2026-12-25T09:38+07:00"
+    },
+    {
+      "id": "2026-12-25_tapal-kuda_larangan-pedagang-durian-cheng-hoo-pandaan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Pedagang Durian Dilarang Berjualan di Pasar Wisata Cheng Hoo Pandaan",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/per-hari-ini-seluruh-pedagang-durian-dilarang-berjualan-di-kawasan-pasar-wisata-cheng-hoo-pandaan"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/per-hari-ini-seluruh-pedagang-durian-dilarang-berjualan-di-kawasan-pasar-wisata-cheng-hoo-pandaan/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "ekonomi",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Pedagang Durian",
+        "Pasar Wisata Cheng Hoo",
+        "Satpol PP",
+        "Diskoperindag",
+        "Pandaan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 205,
+      "file_md": "artikel/2026-12-25_tapal-kuda_larangan-pedagang-durian-cheng-hoo-pandaan.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-25_tapal-kuda_larangan-pedagang-durian-cheng-hoo-pandaan.jpg",
+      "ukuran_kb": 98.0,
+      "dimensi": "1280x720",
+      "wp_media_id": 3255,
+      "wp_post_id": 3256,
+      "wp_url": "https://jatimverse.id/?p=3256",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-25T07:23:47+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "b0d3a88694d4968ab0837d3121cf2129872a7089",
+      "tgl_tayang": "2026-12-25T10:23+07:00"
     }
   ]
 }
