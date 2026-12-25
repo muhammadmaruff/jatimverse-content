@@ -20297,6 +20297,81 @@
       "catatan_wp": "",
       "sidik_meta": "b0d3a88694d4968ab0837d3121cf2129872a7089",
       "tgl_tayang": "2026-12-25T10:23+07:00"
+    },
+    {
+      "id": "2026-12-26_malang-raya_patroli-malam-natal-gkjw-suwaru",
+      "wilayah": "Malang Raya",
+      "kabkota": "Kabupaten Malang",
+      "judul": "Wabup Malang Patroli Malam Natal di GKJW Suwaru Pagelaran",
+      "url_sumber": [
+        "https://lawang.malangkab.go.id/berita/patroli-malam-natal-2026-wabup-lathifah-pastikan-umat-kristiani-beribadah-dengan-aman-dan-khidmat"
+      ],
+      "url_foto_sumber": "https://web-admin.malangkab.go.id/5/uploads/artikel/1798124968_db211ec67dacf35819a9.jpeg",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Malang",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Natal 2026",
+        "Pengamanan Gereja",
+        "Lathifah Shohib",
+        "GKJW Suwaru",
+        "Toleransi"
+      ],
+      "catatan": "",
+      "jumlah_kata": 225,
+      "file_md": "artikel/2026-12-26_malang-raya_patroli-malam-natal-gkjw-suwaru.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-26_malang-raya_natal-gsja-ebenhaezer-kepuharjo",
+      "wilayah": "Malang Raya",
+      "kabkota": "Kabupaten Malang",
+      "judul": "Wabup Malang Hadiri Perayaan Natal GSJA Ebenhaezer di Karangploso",
+      "url_sumber": [
+        "https://jasayasa.malangkab.go.id/berita/hangat-dan-penuh-kasih-wakil-bupati-malang-hadiri-perayaan-natal-di-gsja-ebenhaezer-kepuharjo"
+      ],
+      "url_foto_sumber": "https://web-admin.malangkab.go.id/5/uploads/artikel/1798169446_172b40b7fa4c7498b7d4.jpg",
+      "tgl_terbit_sumber": "2026-12-25",
+      "kredit_foto": "Pemkab Malang",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Natal 2026",
+        "GSJA Ebenhaezer",
+        "Lathifah Shohib",
+        "Karangploso",
+        "Kerukunan Beragama"
+      ],
+      "catatan": "",
+      "jumlah_kata": 218,
+      "file_md": "artikel/2026-12-26_malang-raya_natal-gsja-ebenhaezer-kepuharjo.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-26_mataraman_bupati-jombang-kunjungi-gereja-natal",
+      "wilayah": "Mataraman",
+      "kabkota": "Kabupaten Jombang",
+      "judul": "Bupati Jombang Sebut Daerahnya Miniatur Indonesia saat Kunjungi Gereja",
+      "url_sumber": [
+        "https://www.jombangkab.go.id/berita/malam-natal-2026-bupati-dan-forkopimda-kunjungi-gereja-di-jombang-perkuat-toleransi-dan-sinergi-26721"
+      ],
+      "url_foto_sumber": "https://resources.jombangkab.go.id/berita/uploads/2026/12/376235ea-ba8b-4f35-9663-87bdf2ddb935.jpg",
+      "tgl_terbit_sumber": "2026-12-25",
+      "kredit_foto": "Pemkab Jombang",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Natal 2026",
+        "Warsubi",
+        "Forkopimda Jombang",
+        "Toleransi",
+        "Gereja Jombang"
+      ],
+      "catatan": "",
+      "jumlah_kata": 223,
+      "file_md": "artikel/2026-12-26_mataraman_bupati-jombang-kunjungi-gereja-natal.md",
+      "status": "butuh_gambar"
     }
   ]
 }
