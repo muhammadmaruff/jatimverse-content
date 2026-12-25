@@ -20153,6 +20153,106 @@
       "catatan_wp": "",
       "sidik_meta": "0687024b5cd54091bbe08d473fc3cf15c57b892e",
       "tgl_tayang": "2026-12-24T12:03+07:00"
+    },
+    {
+      "id": "2026-12-25_madura_tanggul-jebol-muangan-saronggi",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Tanggul Jebol di Muangan Saronggi, Pemkab Sumenep Siapkan Alat Berat",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/pemkab-sumenep-siapkan-alat-berat-untuk-tangani-tanggul-jebol-di-desa-muangan"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/7e0d80a2bb36150194c0718f5e84a621b6a6b7af.jpg",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Tanggul Jebol",
+        "Muangan",
+        "Dinas PUTR",
+        "Alat Berat",
+        "Banjir"
+      ],
+      "catatan": "",
+      "jumlah_kata": 200,
+      "file_md": "artikel/2026-12-25_madura_tanggul-jebol-muangan-saronggi.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-25_pantura_bupati-bojonegoro-pantau-natal-gereja",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Bupati Bojonegoro Pantau Persiapan Natal 2026 di Sejumlah Gereja",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/bupati-bersama-wakil-bupati-bojonegoro-pantau-persiapan-perayaan-natal-2026-di-sejumlah-gereja"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/media/1798120321_O7c6mxKeg8.webp",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Natal 2026",
+        "Toleransi",
+        "Setyo Wahono",
+        "Forkopimda",
+        "Gereja Bojonegoro"
+      ],
+      "catatan": "",
+      "jumlah_kata": 202,
+      "file_md": "artikel/2026-12-25_pantura_bupati-bojonegoro-pantau-natal-gereja.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-25_madura_kebakaran-jalan-kemala-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Kebakaran di Jalan Kemala Sumenep, Warga Diimbau Waspada Saat Liburan",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/kebakaran-di-jalan-kemala-pemkab-sumenep-imbau-masyarakat-waspada-selama-libur-nataru"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/3196efbd4947e9bf447d0f38b178f8b5df10744c.jpg",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Kebakaran",
+        "SiLaPoR 112",
+        "Satpol PP Sumenep",
+        "Libur Nataru",
+        "Bangselok"
+      ],
+      "catatan": "",
+      "jumlah_kata": 217,
+      "file_md": "artikel/2026-12-25_madura_kebakaran-jalan-kemala-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-25_tapal-kuda_larangan-pedagang-durian-cheng-hoo-pandaan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Pedagang Durian Dilarang Berjualan di Pasar Wisata Cheng Hoo Pandaan",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/per-hari-ini-seluruh-pedagang-durian-dilarang-berjualan-di-kawasan-pasar-wisata-cheng-hoo-pandaan"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/per-hari-ini-seluruh-pedagang-durian-dilarang-berjualan-di-kawasan-pasar-wisata-cheng-hoo-pandaan/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-24",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "ekonomi",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Pedagang Durian",
+        "Pasar Wisata Cheng Hoo",
+        "Satpol PP",
+        "Diskoperindag",
+        "Pandaan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 205,
+      "file_md": "artikel/2026-12-25_tapal-kuda_larangan-pedagang-durian-cheng-hoo-pandaan.md",
+      "status": "butuh_gambar"
     }
   ]
 }
