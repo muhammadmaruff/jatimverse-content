@@ -20318,14 +20318,22 @@
         "GKJW Suwaru",
         "Toleransi"
       ],
-      "catatan": "rentang 48 jam diizinkan pengguna",
+      "catatan": "",
       "jumlah_kata": 225,
       "file_md": "artikel/2026-12-26_malang-raya_patroli-malam-natal-gkjw-suwaru.md",
-      "status": "draf",
+      "status": "lengkap",
       "file_jpg": "foto/2026-12-26_malang-raya_patroli-malam-natal-gkjw-suwaru.jpg",
       "ukuran_kb": 94.7,
       "dimensi": "1280x720",
-      "tanda_48j": true
+      "tanda_48j": true,
+      "wp_media_id": 3265,
+      "wp_post_id": 3266,
+      "wp_url": "https://jatimverse.id/?p=3266",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-26T06:45:33+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "b256c4a1d6feb244cf6e2723b86a333ded1a6bc7",
+      "tgl_tayang": "2026-12-26T08:48+07:00"
     },
     {
       "id": "2026-12-26_malang-raya_natal-gsja-ebenhaezer-kepuharjo",
