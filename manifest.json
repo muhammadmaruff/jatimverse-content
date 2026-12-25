@@ -20318,7 +20318,7 @@
         "GKJW Suwaru",
         "Toleransi"
       ],
-      "catatan": "",
+      "catatan": "jpg hilang; di luar rentang waktu",
       "jumlah_kata": 225,
       "file_md": "artikel/2026-12-26_malang-raya_patroli-malam-natal-gkjw-suwaru.md",
       "status": "butuh_gambar"
@@ -20343,7 +20343,7 @@
         "Karangploso",
         "Kerukunan Beragama"
       ],
-      "catatan": "",
+      "catatan": "jpg hilang",
       "jumlah_kata": 218,
       "file_md": "artikel/2026-12-26_malang-raya_natal-gsja-ebenhaezer-kepuharjo.md",
       "status": "butuh_gambar"
@@ -20371,7 +20371,18 @@
       "catatan": "",
       "jumlah_kata": 223,
       "file_md": "artikel/2026-12-26_mataraman_bupati-jombang-kunjungi-gereja-natal.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-26_mataraman_bupati-jombang-kunjungi-gereja-natal.jpg",
+      "ukuran_kb": 91.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 3261,
+      "wp_post_id": 3262,
+      "wp_url": "https://jatimverse.id/?p=3262",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-26T06:33:33+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "9df06e75aa00183ae64000bb1448d5b4bf32351e",
+      "tgl_tayang": "2026-12-26T07:18+07:00"
     }
   ]
 }
