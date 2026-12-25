@@ -25,7 +25,7 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; JatimverseBot/1.0)"}
 
 
 # Host dengan rantai sertifikat tidak lengkap; verifikasi TLS dimatikan HANYA untuk host ini.
-HOST_TANPA_VERIFIKASI = {"bojonegorokab.go.id"}
+HOST_TANPA_VERIFIKASI = {"bojonegorokab.go.id", "web-admin.malangkab.go.id"}
 
 
 def unduh(url):
