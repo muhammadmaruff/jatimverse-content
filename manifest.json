@@ -20406,6 +20406,81 @@
       "catatan_wp": "",
       "sidik_meta": "9df06e75aa00183ae64000bb1448d5b4bf32351e",
       "tgl_tayang": "2026-12-26T07:18+07:00"
+    },
+    {
+      "id": "2026-12-26_madura_mudik-gratis-kalianget-kangean",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "410 Penumpang Ikuti Mudik Gratis Nataru dari Kalianget ke Kangean",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/mudik-gratis-nataru-ratusan-penumpang-berangkat-dari-kalianget-ke-kangean"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/cb737809e7dac53d97a1bebcd37f0d3b710649a2.jpg",
+      "tgl_terbit_sumber": "2026-12-26",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Mudik Gratis",
+        "Kangean",
+        "Pelabuhan Kalianget",
+        "Nataru",
+        "Transportasi Laut"
+      ],
+      "catatan": "",
+      "jumlah_kata": 202,
+      "file_md": "artikel/2026-12-26_madura_mudik-gratis-kalianget-kangean.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-26_madura_pencak-silat-dandim-sumenep-cup",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Dandim Sumenep Cup I Jadi Ajang Cari Bibit Atlet Pencak Silat",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/dandim-sumenep-cup-i-bidik-bibit-atlet-pencak-silat-berprestasi"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/a2bbc08a35508ce71abebb2332465e2137d124ed.jpg",
+      "tgl_terbit_sumber": "2026-12-26",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "bola",
+      "rubrik": "derbi-jatim",
+      "tag": [
+        "Pencak Silat",
+        "Dandim Cup I",
+        "IPSI Sumenep",
+        "Atlet Pelajar",
+        "GOR KONI Sumenep"
+      ],
+      "catatan": "",
+      "jumlah_kata": 202,
+      "file_md": "artikel/2026-12-26_madura_pencak-silat-dandim-sumenep-cup.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-26_madura_upgrading-guru-quran-lp4q-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "55 Peserta Ikuti Upgrading Guru Al-Quran LP4Q NU Kota Sumenep",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/lp4q-mwc-nu-kota-sumenep-gelar-upgrading-tartila-bil-qolam-tingkatkan-kompetensi-guru-al-quran"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/b17bf08b500c6a1a8967e590d66e735acbc20682.jpg",
+      "tgl_terbit_sumber": "2026-12-26",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "LP4Q",
+        "Tartila bil Qolam",
+        "Guru Ngaji",
+        "MWC NU Kota Sumenep",
+        "Pendidikan Al-Quran"
+      ],
+      "catatan": "",
+      "jumlah_kata": 207,
+      "file_md": "artikel/2026-12-26_madura_upgrading-guru-quran-lp4q-sumenep.md",
+      "status": "butuh_gambar"
     }
   ]
 }
