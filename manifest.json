@@ -20539,7 +20539,10 @@
       "catatan": "",
       "jumlah_kata": 200,
       "file_md": "artikel/2026-12-27_surabaya-raya_denda-sampah-ktp-diblokir.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-27_surabaya-raya_denda-sampah-ktp-diblokir.jpg",
+      "ukuran_kb": 99.0,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-27_malang-raya_tournament-silat-malang-cup-vii",
@@ -20565,7 +20568,10 @@
       "catatan": "",
       "jumlah_kata": 230,
       "file_md": "artikel/2026-12-27_malang-raya_tournament-silat-malang-cup-vii.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-27_malang-raya_tournament-silat-malang-cup-vii.jpg",
+      "ukuran_kb": 83.9,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-27_mataraman_tanah-ambles-janti-mojoagung-jombang",
@@ -20592,7 +20598,10 @@
       "catatan": "",
       "jumlah_kata": 220,
       "file_md": "artikel/2026-12-27_mataraman_tanah-ambles-janti-mojoagung-jombang.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-27_mataraman_tanah-ambles-janti-mojoagung-jombang.jpg",
+      "ukuran_kb": 94.8,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-27_mataraman_sapa-nelayan-tambakrejo-blitar",
@@ -20615,7 +20624,7 @@
         "Rijanto"
       ],
       "tanda_48j": true,
-      "catatan": "",
+      "catatan": "jpg hilang",
       "jumlah_kata": 211,
       "file_md": "artikel/2026-12-27_mataraman_sapa-nelayan-tambakrejo-blitar.md",
       "status": "butuh_gambar"
@@ -20644,7 +20653,10 @@
       "catatan": "",
       "jumlah_kata": 213,
       "file_md": "artikel/2026-12-27_tapal-kuda_kebun-apel-tutur-pasuruan.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-27_tapal-kuda_kebun-apel-tutur-pasuruan.jpg",
+      "ukuran_kb": 92.7,
+      "dimensi": "1280x720"
     }
   ]
 }
