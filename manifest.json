@@ -20829,13 +20829,14 @@
         "Pendidikan",
         "Rata-rata Lama Sekolah"
       ],
-      "catatan": "di luar rentang waktu",
+      "catatan": "rentang 48 jam diizinkan pengguna",
       "jumlah_kata": 221,
       "file_md": "artikel/2026-12-28_tapal-kuda_kesepakatan-ipm-pemkab-pcnu-pasuruan.md",
       "status": "draf",
       "file_jpg": "foto/2026-12-28_tapal-kuda_kesepakatan-ipm-pemkab-pcnu-pasuruan.jpg",
       "ukuran_kb": 93.4,
-      "dimensi": "1280x720"
+      "dimensi": "1280x720",
+      "tanda_48j": true
     },
     {
       "id": "2026-12-28_malang-raya_agroforestry-tangkilsari-tajinan",
