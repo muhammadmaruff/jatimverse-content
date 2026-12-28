@@ -13558,7 +13558,7 @@
       "jumlah_kata": 232,
       "file_md": "artikel/2026-12-03_mataraman_mapan-bestari-kelurahan-rejomulyo-kota-kediri.md",
       "status": "butuh_gambar",
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55685388539_3eec833d4f_z.jpg",
       "rentang_jam_khusus": 480
     },
     {
@@ -14615,7 +14615,7 @@
         "Kesiapsiagaan Bencana",
         "BMKG"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689178841_80a5200ef0_z.jpg",
       "file_md": "artikel/2026-12-05_mataraman_apel-siaga-bencana-kota-kediri.md",
       "jumlah_kata": 235,
       "status": "butuh_gambar",
@@ -14642,7 +14642,7 @@
         "PBVSI Kota Kediri",
         "Pembinaan Atlet"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689324314_cae19bb896.jpg",
       "file_md": "artikel/2026-12-05_mataraman_kejuaraan-voli-pelajar-kota-kediri.md",
       "jumlah_kata": 228,
       "status": "butuh_gambar",
@@ -15076,7 +15076,7 @@
         "Qowimuddin",
         "HUT ke-151"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55689336539_d2d682963c.jpg",
       "jumlah_kata": 268,
       "file_md": "artikel/2026-12-06_mataraman_minisoccer-hut-rsud-gambiran-kediri.md",
       "status": "butuh_gambar",
@@ -16707,7 +16707,7 @@
         "Vinanda Prameswati",
         "Kelurahan Pojok"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696857419_9b0e69c198.jpg",
       "jumlah_kata": 234,
       "file_md": "artikel/2026-12-09_kediri-kota_rtlh-faoyan-pojok.md",
       "status": "butuh_gambar",
@@ -16771,7 +16771,7 @@
         "Kormi",
         "Innovative Government Award 2026"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55696501231_370000cb27.jpg",
       "jumlah_kata": 247,
       "file_md": "artikel/2026-12-09_kediri-kota_apel-atlet-cagar-budaya.md",
       "status": "butuh_gambar",
@@ -17199,7 +17199,7 @@
         "Vinanda Prameswati",
         "MAPAN Terlindungi"
       ],
-      "catatan": "jpg hilang; di luar rentang waktu",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55698198391_d6587dd26e.jpg",
       "jumlah_kata": 292,
       "file_md": "artikel/2026-12-10_kediri-kota_ucj-bpjs-ketenagakerjaan.md",
       "status": "butuh_gambar",
@@ -17903,7 +17903,7 @@
         "Rajab 1448 H"
       ],
       "tanda_48j": true,
-      "catatan": "jpg hilang",
+      "catatan": "foto gagal: HTTPError: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/55700547715_c4c8247550_z.jpg",
       "jumlah_kata": 257,
       "file_md": "artikel/2026-12-11_mataraman_pengajian-akbar-pesantren-kediri.md",
       "status": "butuh_gambar",
@@ -20881,6 +20881,251 @@
       "catatan_wp": "",
       "sidik_meta": "59d685fc92bee826600ce80c88e067ca806c1bd2",
       "tgl_tayang": "2026-12-28T10:57+07:00"
+    },
+    {
+      "id": "2026-12-29_surabaya-raya_evaluasi-drainase-genangan-margorejo",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Wali Kota Eri Evaluasi Drainase usai Genangan Surabaya Selatan",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26109/wali-kota-eri-evaluasi-sistem-drainase-genangan-surabaya-selatan-surut-maksimal-tiga-jam"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26109/blob_9082_0.jpg",
+      "tgl_terbit_sumber": "2026-12-28",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Genangan Surabaya",
+        "Drainase",
+        "Rumah Pompa",
+        "Margorejo",
+        "Eri Cahyadi"
+      ],
+      "catatan": "",
+      "jumlah_kata": 203,
+      "file_md": "artikel/2026-12-29_surabaya-raya_evaluasi-drainase-genangan-margorejo.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-29_surabaya-raya_evaluasi-drainase-genangan-margorejo.jpg",
+      "ukuran_kb": 98.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 3309,
+      "wp_post_id": 3310,
+      "wp_url": "https://jatimverse.id/?p=3310",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-29T00:39:25+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "7f912855b5509fc057c45765ab89e59992c8e584",
+      "tgl_tayang": "2026-12-29T01:24+07:00"
+    },
+    {
+      "id": "2026-12-29_surabaya-raya_skema-asuransi-pohon",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Surabaya Siapkan Asuransi Pohon, Ditargetkan Mulai 2027",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26110/ditargetkan-berlaku-2027-pemkot-surabaya-siapkan-skema-asuransi-pohon"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26110/blob_4165_0.jpg",
+      "tgl_terbit_sumber": "2026-12-28",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "Asuransi Pohon",
+        "Pohon Tumbang",
+        "DLH Surabaya",
+        "M Fikser",
+        "Perlindungan Warga"
+      ],
+      "catatan": "foto ganda dengan 2026-11-13_surabaya-raya_kampung-pancasila-ksh",
+      "jumlah_kata": 206,
+      "file_md": "artikel/2026-12-29_surabaya-raya_skema-asuransi-pohon.md",
+      "status": "draf",
+      "file_jpg": "foto/2026-12-29_surabaya-raya_skema-asuransi-pohon.jpg",
+      "ukuran_kb": 99.3,
+      "dimensi": "1280x720"
+    },
+    {
+      "id": "2026-12-29_surabaya-raya_bpbd-hujan-ekstrem-pohon-tumbang",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Hujan Ekstrem Surabaya Tumbangkan Lima Pohon, Satu Rumah Rusak",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26113/bpbd-surabaya-tangani-dampak-hujan-ekstrem-lima-pohon-tumbang-dan-satu-rumah-rusak"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26113/blob_3833_0.jpg",
+      "tgl_terbit_sumber": "2026-12-28",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "viral",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Hujan Ekstrem",
+        "BPBD Surabaya",
+        "Pohon Tumbang",
+        "Cuaca Ekstrem",
+        "Command Center 112"
+      ],
+      "catatan": "",
+      "jumlah_kata": 207,
+      "file_md": "artikel/2026-12-29_surabaya-raya_bpbd-hujan-ekstrem-pohon-tumbang.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-29_surabaya-raya_bpbd-hujan-ekstrem-pohon-tumbang.jpg",
+      "ukuran_kb": 99.4,
+      "dimensi": "1280x720",
+      "wp_media_id": 3311,
+      "wp_post_id": 3312,
+      "wp_url": "https://jatimverse.id/?p=3312",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-29T00:39:33+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "887b2603e9af25f614ffcd4ec9fcf4d4698a4e2b",
+      "tgl_tayang": "2026-12-29T02:09+07:00"
+    },
+    {
+      "id": "2026-12-29_surabaya-raya_layanan-mortalita-akta-kematian",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Surabaya Hadirkan MORTALITA, Akta Kematian Terbit Sehari",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26108/berduka-tak-lagi-ribet-urus-dokumen-disdukcapil-surabaya-hadirkan-mortalita"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26108/blob_2462_0.jpg",
+      "tgl_terbit_sumber": "2026-12-27",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "politik",
+      "rubrik": "biar-paham",
+      "tag": [
+        "MORTALITA",
+        "Akta Kematian",
+        "Disdukcapil Surabaya",
+        "Kartu Keluarga",
+        "Layanan Publik"
+      ],
+      "catatan": "",
+      "jumlah_kata": 237,
+      "file_md": "artikel/2026-12-29_surabaya-raya_layanan-mortalita-akta-kematian.md",
+      "status": "lengkap",
+      "tanda_48j": true,
+      "file_jpg": "foto/2026-12-29_surabaya-raya_layanan-mortalita-akta-kematian.jpg",
+      "ukuran_kb": 91.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 3313,
+      "wp_post_id": 3314,
+      "wp_url": "https://jatimverse.id/?p=3314",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-29T00:39:42+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "2ad3f74e984b02b6916b7376ef6a3db8a795e92f",
+      "tgl_tayang": "2026-12-29T02:54+07:00"
+    },
+    {
+      "id": "2026-12-29_malang-raya_gebyar-hari-guru-bupati-sanusi",
+      "wilayah": "Malang Raya",
+      "kabkota": "Kabupaten Malang",
+      "judul": "Bupati Malang Gratiskan Perizinan Lembaga Pendidikan di Hari Guru",
+      "url_sumber": [
+        "https://www.malangkab.go.id/berita/gebyar-hari-guru-2026-penuh-kejutan-bupati-malang-beri-kemudahan-perizinan-dan-dorong-sekolah-lebih-maju"
+      ],
+      "url_foto_sumber": "https://web-admin.malangkab.go.id/5/uploads/artikel/1798439635_6b5d67ad3770c4ab4142.jpg",
+      "tgl_terbit_sumber": "2026-12-28",
+      "kredit_foto": "Pemkab Malang",
+      "kategori": "politik",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Hari Guru 2026",
+        "Perizinan Sekolah",
+        "Sanusi",
+        "Universitas Brawijaya Kepanjen",
+        "Yayasan Dharma Wanita"
+      ],
+      "catatan": "",
+      "jumlah_kata": 235,
+      "file_md": "artikel/2026-12-29_malang-raya_gebyar-hari-guru-bupati-sanusi.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-29_malang-raya_gebyar-hari-guru-bupati-sanusi.jpg",
+      "ukuran_kb": 94.1,
+      "dimensi": "1280x720",
+      "wp_media_id": 3315,
+      "wp_post_id": 3316,
+      "wp_url": "https://jatimverse.id/?p=3316",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-29T00:39:53+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "11da0da1ddeadca1298e88d237b5b2893a796114",
+      "tgl_tayang": "2026-12-29T03:39+07:00"
+    },
+    {
+      "id": "2026-12-29_tapal-kuda_pelantikan-360-pejabat-pasuruan",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Pasuruan",
+      "judul": "Bupati Pasuruan Lantik 360 Pejabat, Sejumlah Kepala Dinas Dirotasi",
+      "url_sumber": [
+        "https://pasuruankab.go.id/berita/mas-rusdi-lantik-360-pejabat-eselon-ii-iii-iv-dan-jabatan-fungsional"
+      ],
+      "url_foto_sumber": "https://pasuruankab.go.id/download-image/mas-rusdi-lantik-360-pejabat-eselon-ii-iii-iv-dan-jabatan-fungsional/posts/tumbnail",
+      "tgl_terbit_sumber": "2026-12-28",
+      "kredit_foto": "Pemkab Pasuruan",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "Pelantikan Pejabat",
+        "Mutasi Jabatan",
+        "Rusdi Sutejo",
+        "Eselon II",
+        "Pemkab Pasuruan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 237,
+      "file_md": "artikel/2026-12-29_tapal-kuda_pelantikan-360-pejabat-pasuruan.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-29_tapal-kuda_pelantikan-360-pejabat-pasuruan.jpg",
+      "ukuran_kb": 92.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 3317,
+      "wp_post_id": 3318,
+      "wp_url": "https://jatimverse.id/?p=3318",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-29T00:40:02+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "776b29c44ed86ac276f69228289d89447eb05e5d",
+      "tgl_tayang": "2026-12-29T04:24+07:00"
+    },
+    {
+      "id": "2026-12-29_pantura_sidak-proyek-jalan-sumberagung-dander",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Tim Gabungan Bojonegoro Cek Proyek Jalan Sumberagung yang Viral",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/respon-informasi-warga-tim-gabungan-pemkab-bojonegoro-turun-ke-lokasi-proyek-jalan-di-sumberagung-dander"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/media/1798444254_tkISyTuPbT.webp",
+      "tgl_terbit_sumber": "2026-12-28",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "viral",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Proyek Jalan Beton",
+        "Sumberagung",
+        "Dander",
+        "Inspektorat Bojonegoro",
+        "BKKD"
+      ],
+      "catatan": "",
+      "jumlah_kata": 210,
+      "file_md": "artikel/2026-12-29_pantura_sidak-proyek-jalan-sumberagung-dander.md",
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-29_pantura_sidak-proyek-jalan-sumberagung-dander.jpg",
+      "ukuran_kb": 99.6,
+      "dimensi": "1280x720",
+      "wp_media_id": 3319,
+      "wp_post_id": 3320,
+      "wp_url": "https://jatimverse.id/?p=3320",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-29T00:40:19+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "e30a62580abd0f2a23f750e49060e48fe0ce329c",
+      "tgl_tayang": "2026-12-29T05:09+07:00"
     }
   ]
 }
