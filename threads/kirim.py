@@ -32,7 +32,12 @@ def foto(tautan):
     m = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', html)
     if not m:
         sys.exit(f"Foto artikel tidak ditemukan: {tautan}")
-    return m.group(1)
+    # Threads di Repliz hanya menerima JPEG/PNG; situs menyajikan salinan .jpg di samping .webp
+    url = re.sub(r"\.webp$", ".jpg", m.group(1))
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
+        if r.headers.get_content_type() not in ("image/jpeg", "image/png"):
+            sys.exit(f"Foto bukan JPEG/PNG: {url}")
+    return url
 
 
 def main():
