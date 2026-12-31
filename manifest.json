@@ -21438,7 +21438,18 @@
       "catatan": "",
       "jumlah_kata": 202,
       "file_md": "artikel/2026-12-31_surabaya-raya_lapor-pohon-rawan.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-31_surabaya-raya_lapor-pohon-rawan.jpg",
+      "ukuran_kb": 98.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3351,
+      "wp_post_id": 3352,
+      "wp_url": "https://jatimverse.id/?p=3352",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-31T09:35:41+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "a4f68b2eccb18b5a1e180b73c92b219b6a418e60",
+      "tgl_tayang": "2026-12-31T10:20+07:00"
     },
     {
       "id": "2026-12-31_malang-raya_amoro-space-cafe-dampit",
@@ -21463,7 +21474,18 @@
       "catatan": "",
       "jumlah_kata": 209,
       "file_md": "artikel/2026-12-31_malang-raya_amoro-space-cafe-dampit.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-31_malang-raya_amoro-space-cafe-dampit.jpg",
+      "ukuran_kb": 89.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 3353,
+      "wp_post_id": 3354,
+      "wp_url": "https://jatimverse.id/?p=3354",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-31T09:35:49+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "d4b27b4a57c4cc61cc6ae4657900f4e1a9585216",
+      "tgl_tayang": "2026-12-31T11:05+07:00"
     },
     {
       "id": "2026-12-31_surabaya-raya_sembako-csr-jasamarga",
@@ -21485,10 +21507,13 @@
         "Desil 1-3",
         "Dinas Sosial"
       ],
-      "catatan": "",
+      "catatan": "jumlah_kata manifest 213 != 210",
       "jumlah_kata": 213,
       "file_md": "artikel/2026-12-31_surabaya-raya_sembako-csr-jasamarga.md",
-      "status": "butuh_gambar"
+      "status": "draf",
+      "file_jpg": "foto/2026-12-31_surabaya-raya_sembako-csr-jasamarga.jpg",
+      "ukuran_kb": 96.9,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-31_malang-raya_gebyar-hut-korpri-55",
@@ -21513,7 +21538,18 @@
       "catatan": "",
       "jumlah_kata": 229,
       "file_md": "artikel/2026-12-31_malang-raya_gebyar-hut-korpri-55.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-31_malang-raya_gebyar-hut-korpri-55.jpg",
+      "ukuran_kb": 99.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3355,
+      "wp_post_id": 3356,
+      "wp_url": "https://jatimverse.id/?p=3356",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-31T09:35:55+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "c4e4246c68469e6cc39d4f441498197c419883e0",
+      "tgl_tayang": "2026-12-31T11:50+07:00"
     },
     {
       "id": "2026-12-31_madura_rilis-akhir-tahun-polresta-sumenep",
@@ -21538,7 +21574,18 @@
       "catatan": "",
       "jumlah_kata": 230,
       "file_md": "artikel/2026-12-31_madura_rilis-akhir-tahun-polresta-sumenep.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-31_madura_rilis-akhir-tahun-polresta-sumenep.jpg",
+      "ukuran_kb": 97.5,
+      "dimensi": "1280x720",
+      "wp_media_id": 3357,
+      "wp_post_id": 3358,
+      "wp_url": "https://jatimverse.id/?p=3358",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-31T09:36:04+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "f5c5601f0a496501e2cf0d172936429d1961a645",
+      "tgl_tayang": "2026-12-31T12:35+07:00"
     },
     {
       "id": "2026-12-31_madura_pengukuhan-pejabat-tiga-opd-sumenep",
@@ -21560,10 +21607,13 @@
         "Achmad Fauzi",
         "Reformasi Birokrasi"
       ],
-      "catatan": "",
+      "catatan": "jumlah_kata manifest 209 != 208",
       "jumlah_kata": 209,
       "file_md": "artikel/2026-12-31_madura_pengukuhan-pejabat-tiga-opd-sumenep.md",
-      "status": "butuh_gambar"
+      "status": "draf",
+      "file_jpg": "foto/2026-12-31_madura_pengukuhan-pejabat-tiga-opd-sumenep.jpg",
+      "ukuran_kb": 93.9,
+      "dimensi": "1280x720"
     },
     {
       "id": "2026-12-31_madura_bantuan-modal-pamekasan-berdaya",
@@ -21588,7 +21638,18 @@
       "catatan": "",
       "jumlah_kata": 203,
       "file_md": "artikel/2026-12-31_madura_bantuan-modal-pamekasan-berdaya.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-31_madura_bantuan-modal-pamekasan-berdaya.jpg",
+      "ukuran_kb": 95.7,
+      "dimensi": "1280x720",
+      "wp_media_id": 3359,
+      "wp_post_id": 3360,
+      "wp_url": "https://jatimverse.id/?p=3360",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-31T09:36:11+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "027000eede0d3c22a7b8913421d1b8f13dfd4d35",
+      "tgl_tayang": "2026-12-31T13:20+07:00"
     },
     {
       "id": "2026-12-31_tapal-kuda_pohon-tumbang-sumbersuko-pasirian",
@@ -21613,7 +21674,18 @@
       "catatan": "",
       "jumlah_kata": 202,
       "file_md": "artikel/2026-12-31_tapal-kuda_pohon-tumbang-sumbersuko-pasirian.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-31_tapal-kuda_pohon-tumbang-sumbersuko-pasirian.jpg",
+      "ukuran_kb": 95.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 3361,
+      "wp_post_id": 3362,
+      "wp_url": "https://jatimverse.id/?p=3362",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-31T09:36:19+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "0f59bde0ab932528f46cf95737b4e888aa46e88b",
+      "tgl_tayang": "2026-12-31T14:05+07:00"
     },
     {
       "id": "2026-12-31_tapal-kuda_kebakaran-dapur-yosowilangun",
@@ -21638,7 +21710,18 @@
       "catatan": "",
       "jumlah_kata": 207,
       "file_md": "artikel/2026-12-31_tapal-kuda_kebakaran-dapur-yosowilangun.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-31_tapal-kuda_kebakaran-dapur-yosowilangun.jpg",
+      "ukuran_kb": 97.2,
+      "dimensi": "1280x720",
+      "wp_media_id": 3363,
+      "wp_post_id": 3364,
+      "wp_url": "https://jatimverse.id/?p=3364",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-31T09:36:25+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "ce0b1d3956c44f32443bdfcf05e4c861aa66ecc2",
+      "tgl_tayang": "2026-12-31T14:50+07:00"
     },
     {
       "id": "2026-12-31_pantura_apel-akhir-tahun-wabup-bojonegoro",
@@ -21663,7 +21746,18 @@
       "catatan": "",
       "jumlah_kata": 204,
       "file_md": "artikel/2026-12-31_pantura_apel-akhir-tahun-wabup-bojonegoro.md",
-      "status": "butuh_gambar"
+      "status": "lengkap",
+      "file_jpg": "foto/2026-12-31_pantura_apel-akhir-tahun-wabup-bojonegoro.jpg",
+      "ukuran_kb": 97.8,
+      "dimensi": "1280x720",
+      "wp_media_id": 3365,
+      "wp_post_id": 3366,
+      "wp_url": "https://jatimverse.id/?p=3366",
+      "status_wp": "future",
+      "tgl_upload": "2026-12-31T09:36:32+07:00",
+      "catatan_wp": "",
+      "sidik_meta": "b1876a0193592dfa64ffea02c8226ca8d4793232",
+      "tgl_tayang": "2026-12-31T15:35+07:00"
     }
   ]
 }
