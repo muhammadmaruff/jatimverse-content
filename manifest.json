@@ -21414,6 +21414,256 @@
       "catatan_wp": "",
       "sidik_meta": "0a0ba6aff2db2cce4c5e341f23d1f717ce022f04",
       "tgl_tayang": "2026-12-30T14:19+07:00"
+    },
+    {
+      "id": "2026-12-31_surabaya-raya_lapor-pohon-rawan",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "Warga Surabaya Diminta Laporkan Pohon Rawan Tumbang",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26119/pemkot-surabaya-imbau-warga-aktif-laporkan-pohon-rawan-bahayakan-pengguna-jalan"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26119/blob_5419_0.jpg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "viral",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Pohon Rawan",
+        "Cuaca Ekstrem",
+        "DLH Surabaya",
+        "Perantingan Pohon",
+        "Lapor Cak Eri"
+      ],
+      "catatan": "",
+      "jumlah_kata": 202,
+      "file_md": "artikel/2026-12-31_surabaya-raya_lapor-pohon-rawan.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_malang-raya_amoro-space-cafe-dampit",
+      "wilayah": "Malang Raya",
+      "kabkota": "Kabupaten Malang",
+      "judul": "Resmikan Kafe di Dampit, Bupati Malang Soroti Ekonomi Desa",
+      "url_sumber": [
+        "https://www.malangkab.go.id/berita/bupati-malang-cafe-di-desa-bukan-sekedar-usaha-tapi-tuang-lahirnya-ide-positif"
+      ],
+      "url_foto_sumber": "https://web-admin.malangkab.go.id/5/uploads/artikel/1798614119_b253ba66208c6c6a8b03.jpeg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "Pemkab Malang",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Ekonomi Kreatif",
+        "Dampit",
+        "UMKM Desa",
+        "Sanusi",
+        "Desa Pamotan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 209,
+      "file_md": "artikel/2026-12-31_malang-raya_amoro-space-cafe-dampit.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_surabaya-raya_sembako-csr-jasamarga",
+      "wilayah": "Surabaya Raya",
+      "kabkota": "Kota Surabaya",
+      "judul": "400 Paket Sembako Disiapkan untuk Warga Sekitar Tol Surabaya",
+      "url_sumber": [
+        "https://www.surabaya.go.id/id/berita/26121/pemkot-dan-jasamarga-salurkan-400-paket-sembako-csr-untuk-warga-desil-1-3-kawasan-tol-surabaya-gempol"
+      ],
+      "url_foto_sumber": "https://surabaya.go.id/uploads/images/posts/post_26121/blob_2902_0.jpg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "Pemkot Surabaya",
+      "kategori": "ekonomi",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Sembako",
+        "CSR Jasamarga",
+        "Tol Surabaya-Gempol",
+        "Desil 1-3",
+        "Dinas Sosial"
+      ],
+      "catatan": "",
+      "jumlah_kata": 213,
+      "file_md": "artikel/2026-12-31_surabaya-raya_sembako-csr-jasamarga.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_malang-raya_gebyar-hut-korpri-55",
+      "wilayah": "Malang Raya",
+      "kabkota": "Kabupaten Malang",
+      "judul": "HUT Ke-55 Korpri, Bupati Malang Minta ASN Manfaatkan Teknologi",
+      "url_sumber": [
+        "https://www.malangkab.go.id/berita/gebyar-hut-ke-55-korpri-kabupaten-malang-bupati-sanusi-ajak-asn-perkuat-pengabdian-dan-tingkatkan-kualitas-pelayanan-publik"
+      ],
+      "url_foto_sumber": "https://web-admin.malangkab.go.id/5/uploads/artikel/1798614202_1613e8e7478c6a681e9d.jpeg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "Pemkab Malang",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "HUT Korpri",
+        "ASN",
+        "Sanusi",
+        "Pelayanan Publik",
+        "Pemkab Malang"
+      ],
+      "catatan": "",
+      "jumlah_kata": 229,
+      "file_md": "artikel/2026-12-31_malang-raya_gebyar-hut-korpri-55.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_madura_rilis-akhir-tahun-polresta-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Kasus Pidana Sumenep Turun, Korban Tewas Kecelakaan Naik",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/polresta-sumenep-gelar-press-release-akhir-2026-bentuk-transparansi-dan-keterbukaan-informasi-publik"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/3f97e82461ec451c6cc6025e2b9ca7cf5b3cca38.jpg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "viral",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Polresta Sumenep",
+        "Kriminalitas",
+        "Narkoba",
+        "Kecelakaan Lalu Lintas",
+        "Rilis Akhir Tahun"
+      ],
+      "catatan": "",
+      "jumlah_kata": 230,
+      "file_md": "artikel/2026-12-31_madura_rilis-akhir-tahun-polresta-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_madura_pengukuhan-pejabat-tiga-opd-sumenep",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Sumenep",
+      "judul": "Tiga Dinas di Sumenep Berubah Struktur, Pejabat Dikukuhkan",
+      "url_sumber": [
+        "https://sumenepkab.go.id/berita/baca/bupati-sumenep-kukuhkan-22-pejabat-tiga-opd-alami-perubahan-struktur-organisasi"
+      ],
+      "url_foto_sumber": "https://sumenepkab.go.id/uploads/images/news_news/9ce3a73a62a2fb8a4aee7de168f0b82eb07447d3.jpg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "Pemkab Sumenep",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "Pengukuhan Pejabat",
+        "Struktur Organisasi",
+        "OPD Sumenep",
+        "Achmad Fauzi",
+        "Reformasi Birokrasi"
+      ],
+      "catatan": "",
+      "jumlah_kata": 209,
+      "file_md": "artikel/2026-12-31_madura_pengukuhan-pejabat-tiga-opd-sumenep.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_madura_bantuan-modal-pamekasan-berdaya",
+      "wilayah": "Madura",
+      "kabkota": "Kabupaten Pamekasan",
+      "judul": "Pamekasan Siapkan Modal Usaha Rp2 Juta untuk 600 Keluarga",
+      "url_sumber": [
+        "https://pamekasankab.go.id/berita/1643/resmi-pemkab-pamekasan-kucurkan-dana-rp-12-miliar-untuk-modal-usaha-masyarakat-dapat-rp-2-juta"
+      ],
+      "url_foto_sumber": "https://pamekasankab.go.id/img-berita/431798638087.jpg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "Pemkab Pamekasan",
+      "kategori": "ekonomi",
+      "rubrik": "cuan-jatim",
+      "tag": [
+        "Modal Usaha",
+        "Pamekasan Berdaya",
+        "Sukriyanto",
+        "Keluarga Penerima Manfaat",
+        "Kewirausahaan"
+      ],
+      "catatan": "",
+      "jumlah_kata": 203,
+      "file_md": "artikel/2026-12-31_madura_bantuan-modal-pamekasan-berdaya.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_tapal-kuda_pohon-tumbang-sumbersuko-pasirian",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Lumajang",
+      "judul": "Pohon Tumbang Tutup Separuh Jalan Sumbersuko-Pasirian",
+      "url_sumber": [
+        "https://lumajangkab.go.id/berita-opd/detail/16243"
+      ],
+      "url_foto_sumber": "https://bpbd.lumajangkab.go.id/storage/news/cVX4lWdASkCtsVNHGhnyGPW2kxCasd2A0kL2cNIK.jpg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "BPBD Lumajang",
+      "kategori": "viral",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Pohon Tumbang",
+        "Sumbersuko",
+        "BPBD Lumajang",
+        "Cuaca Ekstrem",
+        "Jalan Raya"
+      ],
+      "catatan": "",
+      "jumlah_kata": 202,
+      "file_md": "artikel/2026-12-31_tapal-kuda_pohon-tumbang-sumbersuko-pasirian.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_tapal-kuda_kebakaran-dapur-yosowilangun",
+      "wilayah": "Tapal Kuda",
+      "kabkota": "Kabupaten Lumajang",
+      "judul": "Atap Dapur Warga Yosowilangun Lumajang Terbakar",
+      "url_sumber": [
+        "https://lumajangkab.go.id/berita-opd/detail/16242"
+      ],
+      "url_foto_sumber": "https://bpbd.lumajangkab.go.id/storage/news/x1N3cED2Znxzm0jAJMI7OcSxCed3PD3xH2DoX0KT.jpg",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "BPBD Lumajang",
+      "kategori": "viral",
+      "rubrik": "suara-arek",
+      "tag": [
+        "Kebakaran Rumah",
+        "Yosowilangun",
+        "BPBD Lumajang",
+        "Pemadam Kebakaran",
+        "Bantuan Darurat"
+      ],
+      "catatan": "",
+      "jumlah_kata": 207,
+      "file_md": "artikel/2026-12-31_tapal-kuda_kebakaran-dapur-yosowilangun.md",
+      "status": "butuh_gambar"
+    },
+    {
+      "id": "2026-12-31_pantura_apel-akhir-tahun-wabup-bojonegoro",
+      "wilayah": "Pantura",
+      "kabkota": "Kabupaten Bojonegoro",
+      "judul": "Wabup Bojonegoro Minta Program 2027 Fokus pada Manfaat Warga",
+      "url_sumber": [
+        "https://bojonegorokab.go.id/berita/pimpin-apel-di-akhir-tahun-wakil-bupati-bojonegoro-tegaskan-program-2027-fokus-manfaat-bagi-warga"
+      ],
+      "url_foto_sumber": "https://bojonegorokab.go.id/storage/uploads/media/1798634493_zBFccdD0l0.webp",
+      "tgl_terbit_sumber": "2026-12-30",
+      "kredit_foto": "Pemkab Bojonegoro",
+      "kategori": "politik",
+      "rubrik": "wakil-kita",
+      "tag": [
+        "Nurul Azizah",
+        "Program 2027",
+        "Apel Akhir Tahun",
+        "Anggaran Daerah",
+        "Pemkab Bojonegoro"
+      ],
+      "catatan": "",
+      "jumlah_kata": 204,
+      "file_md": "artikel/2026-12-31_pantura_apel-akhir-tahun-wabup-bojonegoro.md",
+      "status": "butuh_gambar"
     }
   ]
 }
